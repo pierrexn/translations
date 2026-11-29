@@ -197,7 +197,7 @@
     <string name="database_clear_thumbnails_confirm">Delete every cached thumbnail? They will be re-generated as you browse.</string>
     <string name="database_clear_cache">Clear cache</string>
     <string name="database_clear_cache_summary">Empties the metadata catalogue and rebuilds it.</string>
-    <string name="database_clear_cache_confirm">要清空資料庫裡的後製資料嗎? 內嵌在檔案中的評分與關鍵字仍會保留著; 資料庫將會從零開始重新建立 (若資料庫龐大, 此過程可能需要一些時間).</string>
+    <string name="database_clear_cache_confirm">要清空資料庫裡的後製資料嗎？內嵌在檔案中的評分與關鍵字仍會保留著; 資料庫將會從零開始重新建立 (若資料庫龐大, 此過程可能需要一些時間).</string>
     <string name="database_stat_files">Files</string>
     <string name="database_stat_extracted">Metadata extracted</string>
     <string name="database_stat_extracted_value">%1$d / %2$d</string>
@@ -243,7 +243,7 @@
     <string name="field_label_program">Program</string>
     <string name="field_label_object_name">Document title</string>
     <string name="field_label_city">City</string>
-    <string name="field_label_location">Location</string>
+    <string name="field_label_location">位置</string>
     <string name="field_label_state">State/Province</string>
     <string name="field_label_country">國家/地區</string>
     <string name="field_label_contact">Contact</string>
@@ -348,21 +348,21 @@
     <string name="edit_requires_android13">Exposure, highlights, shadows, vibrance, vignette and curves need Android 13 or later.</string>
     <!-- Delete / trash confirmation + outcomes -->
     <string name="delete_confirm_title">Delete %1$d file(s)?</string>
-    <string name="delete_confirm_trash_text">Files moved to the trash can be restored for about 30 days.</string>
+    <string name="delete_confirm_trash_text">移至垃圾桶的檔案可以在大約 30 天內恢復.</string>
     <string name="delete_confirm_permanent_text">This cannot be undone.</string>
-    <string name="delete_action_trash">Move to trash</string>
+    <string name="delete_action_trash">移至垃圾桶</string>
     <string name="delete_action_permanent">Delete permanently</string>
     <string name="delete_progress_title">Deleting…</string>
-    <string name="delete_result_trashed">%1$d moved to trash</string>
+    <string name="delete_result_trashed">%1$d 移至垃圾桶</string>
     <string name="delete_result_deleted">%1$d deleted</string>
-    <string name="delete_result_trashed_partial">%1$d moved to trash, %2$d failed</string>
-    <string name="delete_result_trashed_mixed">%1$d moved to trash, %2$d deleted permanently (SD card)</string>
+    <string name="delete_result_trashed_partial">%1$d 移至垃圾桶, %2$d 失敗</string>
+    <string name="delete_result_trashed_mixed">%1$d 移至垃圾桶, %2$d 永久刪除 (SD 卡)</string>
     <string name="delete_result_deleted_partial">%1$d deleted, %2$d failed</string>
     <string name="delete_result_none">Nothing deleted</string>
     <string name="delete_busy_retry">Some files were still being written. Try again in a moment.</string>
     <string name="delete_cancelled_partial">Cancelled — %1$d deleted</string>
     <string name="delete_no_trash_title">Delete %1$d file(s) permanently?</string>
-    <string name="delete_no_trash_text">This storage has no trash, so these files can\'t be moved to it. Deleting them cannot be undone.</string>
+    <string name="delete_no_trash_text">此儲存空間沒有垃圾桶, 因此無法將這些檔案移入其中. 這些檔案刪除後將無法復原.</string>
     <!-- Copy / Move outcomes -->
     <string name="copy_progress_title">Copying…</string>
     <string name="move_progress_title">Moving…</string>
@@ -542,14 +542,14 @@
     <!-- Sources -->
     <string name="date_today">Today</string>
     <string name="date_yesterday">Yesterday</string>
-    <string name="source_storage">Device memory</string>
+    <string name="source_storage">裝置記憶體</string>
     <string name="source_sdcard">SD card</string>
     <string name="source_usb">USB drive</string>
     <string name="source_removable">Removable storage</string>
     <!-- A removable volume's name, then its id ("1234-ABCD") telling it from a volume of the same name. -->
     <string name="source_volume_with_id">%1$s (%2$s)</string>
     <string name="volume_removed">%1$s was disconnected</string>
-    <string name="volume_unavailable">This folder is on a storage device that is not connected</string>
+    <string name="volume_unavailable">此資料夾位於未連線的儲存裝置上</string>
     <string name="source_pictures">Pictures</string>
     <string name="source_downloads">Downloads</string>
     <string name="source_dcim">DCIM</string>
@@ -575,12 +575,12 @@
     <string name="sheet_affichage_title">Display</string>
     <string name="sheet_tab_group">Group</string>
     <string name="sheet_tab_sort">Sort</string>
-    <string name="layout_style_title">Style</string>
+    <string name="layout_style_title">風格</string>
     <string name="layout_style_grid">Grid</string>
     <string name="layout_style_list">List</string>
     <string name="sheet_filter_section_type">File type</string>
     <string name="sheet_filter_section_rating">評分</string>
-    <string name="sheet_filter_section_gps">Geolocation</string>
+    <string name="sheet_filter_section_gps">地理位置</string>
     <string name="sheet_filter_gps_present">With GPS</string>
     <string name="sheet_filter_gps_absent">No GPS</string>
     <string name="sheet_filter_text_hint">Search in name, path and metadata…</string>
@@ -671,9 +671,9 @@
     <string name="month_short_12">Dec</string>
     <string name="drawer_map">地圖</string>
     <string name="drawer_backups">Backups</string>
-    <string name="drawer_trash">Trash</string>
-    <string name="trash_empty_action">Empty trash</string>
-    <string name="trash_empty_confirm_title">Empty the trash?</string>
+    <string name="drawer_trash">垃圾桶</string>
+    <string name="trash_empty_action">清空垃圾桶</string>
+    <string name="trash_empty_confirm_title">要清空垃圾桶嗎？</string>
     <plurals name="trash_empty_confirm_text">
         <item quantity="one">%1$d item will be deleted permanently. This cannot be undone.</item>
         <item quantity="other">%1$d items will be deleted permanently. This cannot be undone.</item>
@@ -683,7 +683,7 @@
         <item quantity="other">%1$d days left</item>
     </plurals>
     <string name="trash_expires_soon">Expires soon</string>
-    <string name="trash_limited_access_message">Limited photo access — the trash may be incomplete.</string>
+    <string name="trash_limited_access_message">影像存取權限受限 —— 垃圾桶內的檔案可能不完整.</string>
     <string name="map_empty">快取中尚無包含地理標記的影像</string>
     <string name="map_type_menu">地圖風格</string>
     <string name="map_type_normal">Normal</string>
@@ -736,7 +736,7 @@
     <string name="sortby_type">Type</string>
     <string name="sortby_size">Size</string>
     <string name="sortby_rating">評分</string>
-    <string name="sort_unavailable_on_network">Not available on network locations. Sorted by: %1$s</string>
+    <string name="sort_unavailable_on_network">網路位置不可用. 排序方式: %1$s</string>
     <string name="sort_only_this_folder">僅限此資料夾</string>
     <string name="sort_only_this_album">僅限此相簿</string>
     <string name="cd_folder_own_sort">這個資料夾有它自己的排序方式</string>
@@ -902,7 +902,7 @@
     <string name="settings_folder_thumbnail_count_four">四張縮圖 (2×2)</string>
     <string name="settings_animate_thumbnails">Animate thumbnails</string>
     <string name="settings_animate_thumbnails_hint">Play animated files in thumbnails.</string>
-    <string name="settings_network_video_thumbnails">Network video thumbnails</string>
+    <string name="settings_network_video_thumbnails">網路影片縮圖</string>
     <string name="settings_network_video_thumbnails_hint">For videos the server shows no thumbnail of: read part of the file to show its cover or a frame. Reads at most 16 MB of each video.</string>
     <string name="settings_network_video_thumbnails_off">Off</string>
     <string name="settings_network_video_thumbnails_wifi">Wi-Fi only</string>
@@ -925,7 +925,7 @@
     <string name="pixel_art_mode_small">Small pictures</string>
     <string name="pixel_art_mode_small_summary">Pictures under 256 px, such as icons and sprites</string>
     <string name="pixel_art_mode_always">Always</string>
-    <string name="pixel_art_mode_always_summary">Any picture up to 16 MP. Large ones use more memory and open more slowly</string>
+    <string name="pixel_art_mode_always_summary">支援最高 1600 萬畫素的影像. 檔案較大的影像會佔用更多記憶體且開啟速度也會較慢</string>
     <string name="settings_folder_breadcrumbs">資料夾路徑列</string>
     <string name="settings_folder_breadcrumbs_summary">顯示 \'裝置記憶體或 SD 卡\' 中目前開啟的資料夾之路徑; 點選資料夾即可返回該處</string>
     <string name="settings_viewer_tap_action">Tap on the picture</string>
@@ -1151,7 +1151,7 @@
     <string name="draw_fill">Fill</string>
     <string name="draw_outline">Outline</string>
     <string name="draw_fill_none">No fill</string>
-    <string name="draw_line_style">Line style</string>
+    <string name="draw_line_style">線條風格</string>
     <string name="draw_style_solid">Solid</string>
     <string name="draw_style_dashed">Dashed</string>
     <string name="draw_style_dotted">Dotted</string>
@@ -1169,18 +1169,18 @@
     <string name="draw_rotation_value" translatable="false">%1$d°</string>
     <!-- Picking an image: Draw and the watermark -->
     <string name="image_pick_unreadable">This image can\'t be used.</string>
-    <string name="image_pick_no_picker">No app to pick images on this device.</string>
+    <string name="image_pick_no_picker">此裝置上沒有可用於選取影像的應用程式.</string>
     <!-- Network locations (read-only SMB browsing) -->
-    <string name="drawer_network">Network</string>
-    <string name="remote_add_location">Add location</string>
+    <string name="drawer_network">網路</string>
+    <string name="remote_add_location">新增位置</string>
     <string name="remote_location_menu">More options for %1$s</string>
     <string name="remote_edit">Edit</string>
     <string name="remote_remove">Remove</string>
     <string name="remote_remove_title">Remove %1$s?</string>
-    <string name="remote_remove_message">The location and its saved password are removed from this device. Nothing is deleted on the server.</string>
-    <string name="remote_remove_media_server_message">The media server is removed from this device. Nothing is deleted on the server.</string>
-    <string name="remote_editor_title_add">Add network location</string>
-    <string name="remote_editor_title_edit">Edit network location</string>
+    <string name="remote_remove_message">該位置及其已儲存的密碼已從此裝置移除. 伺服器上的任何資料均未被刪除.</string>
+    <string name="remote_remove_media_server_message">媒體伺服器已從此裝置移除. 伺服器上的任何內容均未被刪除.</string>
+    <string name="remote_editor_title_add">新增網路位置</string>
+    <string name="remote_editor_title_edit">編輯網路位置</string>
     <string name="remote_save">Save</string>
     <string name="remote_section_server">Server</string>
     <string name="remote_field_host">Server address</string>
@@ -1193,7 +1193,7 @@
     <string name="remote_field_domain">Domain (optional)</string>
     <string name="remote_field_password">Password</string>
     <string name="remote_field_password_keep">Leave blank to keep the saved password</string>
-    <string name="remote_field_password_stored">Stored encrypted, on this device only</string>
+    <string name="remote_field_password_stored">已加密儲存 (僅限於此裝置)</string>
     <string name="remote_password_show">Show password</string>
     <string name="remote_password_hide">Hide password</string>
     <string name="remote_section_share">共用資料夾</string>
@@ -1212,21 +1212,21 @@
     <string name="remote_error_share_invalid">Not a valid share name</string>
     <string name="remote_error_path_invalid">無效的資料夾路徑</string>
     <string name="remote_err_host_not_found">Server not found. Check its name, or use its IP address.</string>
-    <string name="remote_err_unreachable">The server does not answer. Check the address and the port, and that this device is on the same network.</string>
-    <string name="remote_err_local_network_denied">XnView is not allowed to reach devices on your local network. Allow it in the app settings (Nearby devices).</string>
+    <string name="remote_err_unreachable">伺服器沒有回應. 請檢查位址與連接埠, 並確認此裝置是否位於同一個網路上.</string>
+    <string name="remote_err_local_network_denied">XnView 無法存取您區域網路上的裝置. 請在此應用程式的 \'鄰近裝置\' 設定中允許此存取權限.</string>
     <string name="remote_err_timeout">The server took too long to answer.</string>
     <string name="remote_err_auth_failed">The server refused the user name or password.</string>
-    <string name="remote_err_credentials_missing">The password of this location is not stored on this device.</string>
+    <string name="remote_err_credentials_missing">該位置的密碼未儲存在此裝置上.</string>
     <string name="remote_err_share_not_found">This share does not exist on the server.</string>
     <string name="remote_err_path_not_found">此資料夾或檔案在伺服器上已不存在.</string>
     <string name="remote_err_access_denied">You are not allowed to open this.</string>
     <string name="remote_err_connection_lost">The connection to the server was lost.</string>
-    <string name="remote_err_too_large">This file is too large to preview over the network.</string>
+    <string name="remote_err_too_large">此檔案過大, 無法透過網路預覽.</string>
     <string name="remote_err_not_supported">The server does not support this.</string>
-    <string name="remote_err_unknown">This location cannot be reached right now.</string>
+    <string name="remote_err_unknown">目前無法連至此位置.</string>
     <string name="remote_retry">Retry</string>
     <string name="remote_refresh">Refresh</string>
-    <string name="remote_edit_location">Edit location</string>
+    <string name="remote_edit_location">編輯位置</string>
     <string name="remote_enter_password">Enter password</string>
     <string name="remote_folder_empty">此資料夾是空的</string>
     <string name="remote_no_shares">在此伺服器上找不到共用資料夾</string>
@@ -1234,28 +1234,28 @@
     <string name="remote_video_unplayable">This video cannot be played.</string>
     <string name="remote_video_no_seek">This server only sends whole files, so this video can only be played from its start, without seeking.</string>
     <string name="remote_video_play_from_start">Play from the start</string>
-    <string name="remote_file_too_large">%1$s is too large to preview over the network (over %2$d MB).</string>
+    <string name="remote_file_too_large">%1$s 過大, 無法透過網路預覽 (超過 %2$d MB).</string>
     <string name="remote_not_an_image">%1$s is not an image XnView can show.</string>
-    <string name="remote_open_copying">Downloading from the network location…</string>
+    <string name="remote_open_copying">正在從網路位置下載…</string>
     <string name="remote_open_progress">%1$s of %2$s</string>
-    <string name="remote_open_too_large">%1$s is too large to open from a network location (over %2$d MB).</string>
+    <string name="remote_open_too_large">%1$s 過大, 無法從網路位置開啟 (超過 %2$d MB).</string>
     <string name="remote_open_failed">%1$s could not be downloaded. %2$s</string>
     <string name="open_with_chooser_title">Open with</string>
-    <string name="open_with_no_app">No app on this device can open %1$s.</string>
+    <string name="open_with_no_app">此裝置上沒有應用程式可以開啟 %1$s.</string>
     <string name="open_with_failed">%1$s could not be opened.</string>
-    <string name="edit_with_no_app">No app on this device can edit pictures.</string>
+    <string name="edit_with_no_app">此裝置上沒有應用程式可以編輯影像.</string>
     <string name="edit_with_failed">This picture could not be opened for editing.</string>
     <string name="remote_password_title">Password for %1$s</string>
-    <string name="remote_password_required">Enter the password of user %1$s. It is stored encrypted, on this device only.</string>
+    <string name="remote_password_required">請輸入使用者 %1$s 的密碼. 密碼會進行加密且僅儲存於此裝置上.</string>
     <string name="remote_password_rejected">The server refused the password of user %1$s. Enter it again.</string>
-    <string name="remote_save_failed">The location could not be saved. Check the free storage space.</string>
+    <string name="remote_save_failed">無法儲存此位置. 請檢查可用儲存空間.</string>
     <string name="remote_password_connect">Connect</string>
     <string name="remote_nearby_title">Nearby servers</string>
-    <string name="remote_nearby_searching">Searching the local network…</string>
+    <string name="remote_nearby_searching">正在搜尋區域網路…</string>
     <string name="remote_nearby_none">No server found nearby. Type its address above.</string>
     <string name="remote_nearby_search">Search</string>
     <string name="remote_nearby_search_again">Search again</string>
-    <string name="remote_offline_banner">No local network: loading resumes when it is back</string>
+    <string name="remote_offline_banner">無區域網路: 網路連線後將繼續載入</string>
     <string name="remote_offline_message">此裝置未連線至區域網路. 一旦連線, 資料夾便會重新載入.</string>
     <string name="remote_type_smb">File share (SMB)</string>
     <string name="remote_type_dlna">Media server (DLNA)</string>
@@ -1265,30 +1265,30 @@
     <string name="remote_error_url_required">Enter the address of the server\'s description</string>
     <string name="remote_error_url_invalid">Enter an address starting with http:// (https is not supported)</string>
     <string name="remote_nearby_media_title">Nearby media servers</string>
-    <string name="remote_nearby_media_none">No media server found nearby. Some networks block the search: type the address above.</string>
-    <string name="remote_err_not_local_network">This address is not on your local network. Only media servers on the local network can be opened.</string>
-    <string name="remote_err_no_space">There is not enough free storage on this device to download this file.</string>
+    <string name="remote_nearby_media_none">附近未發現媒體伺服器. 部分網路可能會阻擋搜尋功能: 請輸入上方的位址.</string>
+    <string name="remote_err_not_local_network">此位址不在您的區域網路上. 僅限於區域網路上的媒體伺服器才能被開啟.</string>
+    <string name="remote_err_no_space">此裝置上的可用儲存空間不足, 無法下載此檔案.</string>
     <string name="remote_type_smb_short" translatable="false">SMB</string>
     <string name="remote_type_dlna_short" translatable="false">DLNA</string>
     <string name="remote_type_webdav_short" translatable="false">WebDAV</string>
     <string name="remote_type_webdav">WebDAV / Nextcloud</string>
-    <string name="remote_field_webdav_url_hint">https://cloud.example.com, or http:// on the local network only (http://192.168.1.10:5005)</string>
+    <string name="remote_field_webdav_url_hint">https://cloud.example.com, 或僅限於區域網路使用的 http:// (http://192.168.1.10:5005)</string>
     <string name="remote_field_webdav_folder">資料夾 (選填)</string>
     <string name="remote_nextcloud">Nextcloud or ownCloud</string>
     <string name="remote_nextcloud_hint">Opens your files. Sign in with the browser, or type your user name and an app password.</string>
     <string name="remote_nextcloud_sign_in">Sign in with the browser</string>
     <string name="remote_nextcloud_open_again">Open the sign-in page again</string>
     <string name="remote_nextcloud_waiting">Finish signing in with the browser, then come back here.</string>
-    <string name="remote_nextcloud_signed_in">Signed in as %1$s. Save to keep this location.</string>
+    <string name="remote_nextcloud_signed_in">已以 %1$s 登入. 儲存即可保留此位置.</string>
     <string name="remote_nextcloud_no_browser">No browser is installed to sign in with.</string>
-    <string name="remote_field_app_password_browser">App password created by the sign-in, stored encrypted on this device only</string>
+    <string name="remote_field_app_password_browser">透過登入建立的應用程式密碼, 密碼會進行加密且僅儲存於此裝置上</string>
     <string name="remote_section_certificate">Server certificate</string>
-    <string name="remote_err_certificate_untrusted">This device does not trust the server\'s certificate: it is self-signed, or issued for another name.</string>
+    <string name="remote_err_certificate_untrusted">此裝置不信任該伺服器的憑證: 該憑證為自簽憑證, 或是針對其它名稱所簽發的.</string>
     <string name="remote_err_certificate_changed">The server\'s certificate has changed since you trusted it. If you did not change it, someone may be intercepting the connection.</string>
-    <string name="remote_err_session_expired">The app password of this location was revoked or has expired. Sign in again.</string>
-    <string name="remote_err_cleartext_not_local">Plain http only works on the local network. Use an https:// address.</string>
+    <string name="remote_err_session_expired">此位置的應用程式密碼已被撤銷或已過期. 請重新登入.</string>
+    <string name="remote_err_cleartext_not_local">純 http 僅適用於區域網路. 請使用 https:// 位址.</string>
     <string name="remote_err_tls_handshake_failed">The secure (https) connection to the server failed. Check the port, and that the server supports https.</string>
-    <string name="remote_err_server_speaks_http">This server answers over plain http, not https. Type the address with http:// (local network only).</string>
+    <string name="remote_err_server_speaks_http">此伺服器透過一般 HTTP (而非 HTTPS) 回應. 請輸入包含 http:// 的網址 (僅限區域網路).</string>
     <string name="remote_cert_fingerprint">SHA-256 fingerprint</string>
     <string name="remote_cert_check_hint">Trust it only if this fingerprint matches your server\'s certificate.</string>
     <string name="remote_cert_trust">Trust this certificate</string>
@@ -1296,7 +1296,7 @@
     <string name="remote_cert_forget">Forget</string>
     <string name="remote_review_certificate">Check the certificate</string>
     <string name="remote_sign_in_again">Sign in again</string>
-    <string name="remote_remove_app_password_message">The location is removed from this device, and its Nextcloud app password is revoked if the server can be reached. Nothing is deleted on the server.</string>
+    <string name="remote_remove_app_password_message">該位置已從此裝置移除; 若伺服器連線正常, 其 Nextcloud 應用程式密碼也將被撤銷. 伺服器上的資料不會被刪除.</string>
     <string name="remote_error_server_url_invalid">Enter an address starting with https:// or http://</string>
     <plurals name="remote_test_ok_shares">
         <item quantity="one">Connected: %1$d share found</item>
@@ -1317,7 +1317,7 @@
     <string name="file_kind_unknown">File</string>
     <string name="settings_section_backup">Settings backup</string>
     <string name="settings_export_title">Export settings</string>
-    <string name="settings_export_summary">Save your settings to a file, to keep them or move them to another device</string>
+    <string name="settings_export_summary">將 \'您的設定\' 儲存至檔案, 以便保留或轉移至其它裝置</string>
     <string name="settings_import_title">Import settings</string>
     <string name="settings_import_summary">Restore settings from a file exported by XnView</string>
     <string name="settings_import_undo_title">Undo last import</string>
@@ -1338,7 +1338,7 @@
     <string name="transfer_section_favorites_summary">已加入書籤的資料夾與相簿、最愛的影像</string>
     <string name="transfer_section_tags">標籤、篩選與搜尋</string>
     <string name="transfer_section_tags_summary">標記群組、近期的篩選、最後的進階搜尋</string>
-    <string name="transfer_section_network">Network locations</string>
+    <string name="transfer_section_network">網路位置</string>
     <string name="transfer_section_network_summary">Servers and shares, without their passwords: you will be asked for them again</string>
     <string name="transfer_exported">Settings exported</string>
     <string name="transfer_export_failed">Could not write the file</string>
@@ -1351,7 +1351,7 @@
     <string name="transfer_file_empty">This file holds no settings this version of XnView can read</string>
     <string name="transfer_undone">Import undone</string>
     <string name="transfer_undo_failed">Could not undo the import</string>
-    <string name="transfer_no_file_picker">No app to choose a file on this device</string>
+    <string name="transfer_no_file_picker">此裝置上沒有可用於選擇檔案的應用程式</string>
     <string name="transfer_import_recovered">An import of settings that was interrupted has been undone</string>
     <!-- XMP sidecars (forum t=51630) -->
     <string name="settings_read_xmp_sidecars">Read XMP sidecars</string>
