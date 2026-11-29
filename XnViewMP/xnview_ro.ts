@@ -356,7 +356,7 @@
     </message>
     <message>
         <source>Remove &quot;%1&quot; from the history?</source>
-        <translation type="unfinished"></translation>
+        <translation>Elimini „%1” din istoric?</translation>
     </message>
 </context>
 <context>
@@ -687,7 +687,7 @@ Vrei să ștergi favoritul „%1”?</translation>
     </message>
     <message>
         <source>Collapse all trees</source>
-        <translation type="unfinished"></translation>
+        <translation>Restrânge toate structurile arborescente</translation>
     </message>
 </context>
 <context>
@@ -770,7 +770,7 @@ Vrei să ștergi favoritul „%1”?</translation>
     </message>
     <message>
         <source>Show parent category</source>
-        <translation type="unfinished"></translation>
+        <translation>Afișează categoria părinte</translation>
     </message>
 </context>
 <context>
@@ -997,7 +997,7 @@ Vrei să ștergi favoritul „%1”?</translation>
     </message>
     <message>
         <source>Compare</source>
-        <translation>Comparaţie</translation>
+        <translation>Compară</translation>
     </message>
 </context>
 <context>
@@ -1719,11 +1719,11 @@ Vrei să ștergi favoritul „%1”?</translation>
     </message>
     <message>
         <source>Location</source>
-        <translation type="unfinished">Locația</translation>
+        <translation>Locația</translation>
     </message>
     <message>
         <source>Other</source>
-        <translation type="unfinished">Altele</translation>
+        <translation>Altele</translation>
     </message>
 </context>
 <context>
@@ -2966,7 +2966,7 @@ Dorești să-l suprascrii?</translation>
     </message>
     <message>
         <source>Source folder</source>
-        <translation>Dosarul (folderul) sursă</translation>
+        <translation>Folderul sursă (Dosarul sursă)</translation>
     </message>
     <message numerus="yes">
         <source>File list (%n)</source>
@@ -3279,55 +3279,55 @@ Vrei să continui?</translation>
     </message>
     <message>
         <source>Loading</source>
-        <translation type="unfinished"></translation>
+        <translation>Se încarcă</translation>
     </message>
     <message>
         <source>Page %1</source>
-        <translation type="unfinished">Pagina %1</translation>
+        <translation>Pagina %1</translation>
     </message>
     <message>
         <source>Errors</source>
-        <translation type="unfinished"></translation>
+        <translation>Erori</translation>
     </message>
     <message>
         <source>Original</source>
-        <translation type="unfinished">Original</translation>
+        <translation>Original</translation>
     </message>
     <message>
         <source>File</source>
-        <translation type="unfinished">Fişier</translation>
+        <translation>Fişier</translation>
     </message>
     <message>
         <source>Output</source>
-        <translation type="unfinished">Ieșire</translation>
+        <translation>Ieșire</translation>
     </message>
     <message>
         <source>Size</source>
-        <translation type="unfinished"></translation>
+        <translation>Dimensiunea</translation>
     </message>
     <message>
         <source>Ratio</source>
-        <translation type="unfinished">Raportul</translation>
+        <translation>Raportul</translation>
     </message>
     <message>
         <source>Details</source>
-        <translation type="unfinished">Detalii</translation>
+        <translation>Detalii</translation>
     </message>
     <message>
         <source>Summary</source>
-        <translation type="unfinished"></translation>
+        <translation>Rezumat</translation>
     </message>
     <message numerus="yes">
         <source>%n error(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n eroare</numerusform>
+            <numerusform>%n erori</numerusform>
+            <numerusform>%n de erori</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n file(s)</source>
-        <translation type="unfinished">
+        <translation>
             <numerusform>%n fișier</numerusform>
             <numerusform>%n fișiere</numerusform>
             <numerusform>%n de fișiere</numerusform>
@@ -3335,188 +3335,197 @@ Vrei să continui?</translation>
     </message>
     <message>
         <source>Waiting</source>
-        <translation type="unfinished"></translation>
+        <translation>În așteptare</translation>
     </message>
     <message>
         <source>Errors:</source>
-        <translation type="unfinished"></translation>
+        <translation>Erori:</translation>
     </message>
     <message>
         <source>Loading...</source>
-        <translation type="unfinished"></translation>
+        <translation>Se încarcă...</translation>
     </message>
     <message>
         <source>Processing...</source>
-        <translation type="unfinished"></translation>
+        <translation>Se procesează...</translation>
     </message>
     <message>
         <source>Saving...</source>
-        <translation type="unfinished"></translation>
+        <translation>Se salvează...</translation>
     </message>
     <message>
         <source>Stopped</source>
-        <translation type="unfinished"></translation>
+        <translation>Oprit</translation>
     </message>
     <message>
         <source>Deleted: %1, kept: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Șterse: %1, păstrate: %2</translation>
     </message>
     <message>
         <source>Deleted</source>
-        <translation type="unfinished"></translation>
+        <translation>Șters(e)</translation>
     </message>
     <message>
         <source>Kept</source>
-        <translation type="unfinished"></translation>
+        <translation>Păstrat(e)</translation>
     </message>
     <message>
         <source>Hide presets</source>
-        <translation type="unfinished"></translation>
+        <translation>Ascunde presetările</translation>
     </message>
     <message>
         <source>Show presets</source>
-        <translation type="unfinished"></translation>
+        <translation>Afișează presetările</translation>
     </message>
     <message>
         <source>Unreadable preset</source>
-        <translation type="unfinished"></translation>
+        <translation>Presetare imposibil de citit</translation>
     </message>
     <message>
         <source>no action</source>
-        <translation type="unfinished"></translation>
+        <translation>nici o acțiune</translation>
     </message>
     <message numerus="yes">
         <source>%n action(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n acțiune</numerusform>
+            <numerusform>%n acțiuni</numerusform>
+            <numerusform>%n de acțiuni</numerusform>
         </translation>
     </message>
     <message>
         <source>Source folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Folderul sursă (Dosarul sursă)</translation>
     </message>
     <message>
         <source>ZIP: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Codul poștal (Codul ZIP): %1</translation>
     </message>
     <message>
         <source>Email: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Adresa de email: %1</translation>
     </message>
     <message>
         <source>FTP: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Adresa FTP: %1</translation>
     </message>
     <message>
         <source>Presets</source>
-        <translation type="unfinished">Presetări</translation>
+        <translation>Presetări</translation>
     </message>
     <message>
         <source>&amp;Convert</source>
-        <translation type="unfinished">&amp;Convertește</translation>
+        <translation>&amp;Convertește</translation>
     </message>
     <message numerus="yes">
         <source>%n preset(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n presetare</numerusform>
+            <numerusform>%n presetări</numerusform>
+            <numerusform>%n de presetări</numerusform>
         </translation>
     </message>
     <message>
         <source>current settings</source>
-        <translation type="unfinished"></translation>
+        <translation>setările curente</translation>
     </message>
     <message>
         <source>Load preset</source>
-        <translation type="unfinished">Încarcă presetarea</translation>
+        <translation>Încarcă presetarea</translation>
     </message>
     <message>
         <source>Unable to read the preset:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu se poate citi presetarea:
+%1</translation>
     </message>
     <message>
         <source>The preset &quot;%1&quot; has been modified.
 
 Load &quot;%2&quot; and discard the changes?</source>
-        <translation type="unfinished"></translation>
+        <translation>Presetarea „%1” a fost modificată.
+
+Să se încarce „%2” și să se renunțe la modificări?</translation>
     </message>
     <message>
         <source>Load the preset &quot;%1&quot;?
 
 The current settings will be replaced.</source>
-        <translation type="unfinished"></translation>
+        <translation>Să se încarce presetarea „%1”?
+
+Setările curente vor fi înlocuite.</translation>
     </message>
     <message>
         <source>Load preset...</source>
-        <translation type="unfinished"></translation>
+        <translation>Încarcă presetarea...</translation>
     </message>
     <message>
         <source>Export for NConvert...</source>
-        <translation type="unfinished">Exportă pentru NConvert...</translation>
+        <translation>Exportă pentru NConvert...</translation>
     </message>
     <message>
         <source>Sort by name</source>
-        <translation type="unfinished"></translation>
+        <translation>Sortează după nume</translation>
     </message>
     <message>
         <source>Load</source>
-        <translation type="unfinished"></translation>
+        <translation>Încarcă</translation>
     </message>
     <message>
         <source>Remove from list</source>
-        <translation type="unfinished"></translation>
+        <translation>Elimină din listă</translation>
     </message>
     <message>
         <source>This file is not a valid preset:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Acest fișier nu este o presetare validă:
+%1</translation>
     </message>
     <message>
         <source>Save preset</source>
-        <translation type="unfinished">Salvează presetarea</translation>
+        <translation>Salvează presetarea</translation>
     </message>
     <message>
         <source>Unable to write the file:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu s-a putut scrie fișierul:
+%1</translation>
     </message>
     <message>
         <source>%1 / %2 files</source>
-        <translation type="unfinished">%1 / %2 (de) fișiere</translation>
+        <translation>%1 / %2 (de) fișiere</translation>
     </message>
     <message>
         <source>Started %1</source>
-        <translation type="unfinished"></translation>
+        <translation>S-a început %1</translation>
     </message>
     <message>
         <source>%1 elapsed</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 rămas(e)</translation>
     </message>
     <message>
         <source>%1 remaining (end %2)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 rămas(e) (se termină cu %2)</translation>
     </message>
     <message>
         <source>%1: may replace the original files, also read by the other presets</source>
-        <translation type="unfinished"></translation>
+        <translation>%1: poate înlocui fișierele originale, care sunt citite și de celelalte presetări</translation>
     </message>
     <message>
         <source>%1 and %2: same folder, filename and format</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 și %2: același folder (același dosar), nume de fișier și format</translation>
     </message>
     <message>
         <source>Do you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>Vrei să continui?</translation>
     </message>
     <message>
         <source>The preset &apos;%1&apos; can&apos;t be read, or its output is not a folder.
 
 ZIP, email and FTP outputs are not possible with several presets.</source>
-        <translation type="unfinished"></translation>
+        <translation>Presetarea „%1” nu poate fi citită, sau rezultatul acesteia nu este un folder (un dosar).
+
+Ieșirile pentru codul poștal (codul ZIP), adresa email sau adresa FTP nu sunt posibile cu multe presetări.</translation>
     </message>
 </context>
 <context>
@@ -4293,7 +4302,7 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
     </message>
     <message>
         <source>Source folder</source>
-        <translation>Dosarul (Folderul) sursă</translation>
+        <translation>Folderul sursă (Dosarul sursă)</translation>
     </message>
     <message>
         <source>Settings</source>
@@ -4397,83 +4406,83 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
     </message>
     <message>
         <source>&lt;</source>
-        <translation type="unfinished">&lt;</translation>
+        <translation>&lt;</translation>
     </message>
     <message>
         <source>Save</source>
-        <translation type="unfinished">Salvează</translation>
+        <translation>Salvează</translation>
     </message>
     <message>
         <source>Save preset as...</source>
-        <translation type="unfinished"></translation>
+        <translation>Salvează presetarea ca...</translation>
     </message>
     <message>
         <source>Save as...</source>
-        <translation type="unfinished">Salvează ca...</translation>
+        <translation>Salvează ca...</translation>
     </message>
     <message>
         <source>Move up</source>
-        <translation type="unfinished"></translation>
+        <translation>Mută în sus</translation>
     </message>
     <message>
         <source>Move down</source>
-        <translation type="unfinished"></translation>
+        <translation>Mută în jos</translation>
     </message>
     <message>
         <source>If file exists</source>
-        <translation type="unfinished"></translation>
+        <translation>Dacă fișierul există</translation>
     </message>
     <message>
         <source>Recipient</source>
-        <translation type="unfinished"></translation>
+        <translation>Destinatar</translation>
     </message>
     <message>
         <source>Output filename</source>
-        <translation type="unfinished"></translation>
+        <translation>Numele fișierului de ieșire</translation>
     </message>
     <message>
         <source>Template</source>
-        <translation type="unfinished"></translation>
+        <translation>Șablon</translation>
     </message>
     <message>
         <source>Example</source>
-        <translation type="unfinished"></translation>
+        <translation>Exemplu</translation>
     </message>
     <message>
         <source>Preserve</source>
-        <translation type="unfinished"></translation>
+        <translation>Conservă</translation>
     </message>
     <message>
         <source>Metadata</source>
-        <translation type="unfinished">Metadate</translation>
+        <translation>Metadate</translation>
     </message>
     <message>
         <source>Color profile</source>
-        <translation type="unfinished">Profil de culoare</translation>
+        <translation>Profil de culoare</translation>
     </message>
     <message>
         <source>Original date/time</source>
-        <translation type="unfinished"></translation>
+        <translation>Data/ora originală</translation>
     </message>
     <message>
         <source>Original extension</source>
-        <translation type="unfinished"></translation>
+        <translation>Extensia originală</translation>
     </message>
     <message>
         <source>Keep multipage (when possible)</source>
-        <translation type="unfinished"></translation>
+        <translation>Păstrează formatul cu mai multe pagini (când e posibil)</translation>
     </message>
     <message>
         <source>Convert all pages</source>
-        <translation type="unfinished"></translation>
+        <translation>Convertește toate paginile</translation>
     </message>
     <message>
         <source>Advanced</source>
-        <translation type="unfinished"></translation>
+        <translation>Avansat (Complex)</translation>
     </message>
     <message>
         <source>Exit</source>
-        <translation type="unfinished"></translation>
+        <translation>Ieșire</translation>
     </message>
 </context>
 <context>
@@ -6466,11 +6475,11 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
     </message>
     <message>
         <source>Preview</source>
-        <translation type="unfinished">Previzualizare</translation>
+        <translation>Previzualizare</translation>
     </message>
     <message>
         <source>Map</source>
-        <translation type="unfinished">Hartă</translation>
+        <translation>Hartă</translation>
     </message>
 </context>
 <context>
@@ -7669,7 +7678,7 @@ Subfolderele (Subdosarele) vor fi create.. </translation>
     </message>
     <message>
         <source>No action</source>
-        <translation>Nicio acțiune</translation>
+        <translation>Nici o acțiune</translation>
     </message>
     <message>
         <source>Categories to assign (use ; to separate categories)</source>
@@ -13922,31 +13931,31 @@ Dorești să ștergi favoritul „%1”?</translation>
     <name>GeoPlaces</name>
     <message>
         <source>Africa</source>
-        <translation type="unfinished"></translation>
+        <translation>Africa</translation>
     </message>
     <message>
         <source>Antarctica</source>
-        <translation type="unfinished"></translation>
+        <translation>Antarctica</translation>
     </message>
     <message>
         <source>Asia</source>
-        <translation type="unfinished"></translation>
+        <translation>Asia</translation>
     </message>
     <message>
         <source>Europe</source>
-        <translation type="unfinished"></translation>
+        <translation>Europa</translation>
     </message>
     <message>
         <source>North America</source>
-        <translation type="unfinished"></translation>
+        <translation>America de nord</translation>
     </message>
     <message>
         <source>Oceania</source>
-        <translation type="unfinished"></translation>
+        <translation>Oceania</translation>
     </message>
     <message>
         <source>South America</source>
-        <translation type="unfinished"></translation>
+        <translation>America de sud</translation>
     </message>
 </context>
 <context>
@@ -14124,7 +14133,7 @@ Dorești să ștergi favoritul „%1”?</translation>
     </message>
     <message>
         <source>Output filename</source>
-        <translation>Nume fișier de ieșiree</translation>
+        <translation>Numele fișierului de ieșire</translation>
     </message>
     <message>
         <source>Print size</source>
@@ -14408,7 +14417,7 @@ Dorești să ștergi favoritul „%1”?</translation>
     </message>
     <message>
         <source>Geolocation</source>
-        <translation type="unfinished"></translation>
+        <translation>Geolocație</translation>
     </message>
 </context>
 <context>
@@ -15500,23 +15509,23 @@ Vrei să continui?</translation>
     </message>
     <message>
         <source>Location</source>
-        <translation type="unfinished">Locația</translation>
+        <translation>Locația</translation>
     </message>
     <message>
         <source>Continent</source>
-        <translation type="unfinished"></translation>
+        <translation>Continent</translation>
     </message>
     <message>
         <source>Country</source>
-        <translation type="unfinished">Țară</translation>
+        <translation>Țară</translation>
     </message>
     <message>
         <source>State</source>
-        <translation type="unfinished">Statul</translation>
+        <translation>Statul</translation>
     </message>
     <message>
         <source>City</source>
-        <translation type="unfinished">Orașul</translation>
+        <translation>Orașul</translation>
     </message>
 </context>
 <context>
@@ -17118,7 +17127,7 @@ Vrei să continui?</translation>
     </message>
     <message>
         <source>Compare open images</source>
-        <translation type="unfinished"></translation>
+        <translation>Compară imaginile deschise</translation>
     </message>
 </context>
 <context>
@@ -18386,19 +18395,19 @@ Vrei să continui?</translation>
     </message>
     <message>
         <source>A linear scale that allows extremely high peaks to clip; Photoshop-style; Best for most images</source>
-        <translation type="unfinished"></translation>
+        <translation>O scară liniară care permite tăierea (clipirea) vârfurilor extrem de înalte; în stil Photoshop; ideală pentru majoritatea imaginilor</translation>
     </message>
     <message>
         <source>Non-linear adaptive scale</source>
-        <translation type="unfinished"></translation>
+        <translation>Scară adaptivă neliniară</translation>
     </message>
     <message>
         <source>Compresses high peaks to keep them on the scale (uses asinh stretching); Low values will appear higher; Best for astrophotography and HDR images</source>
-        <translation type="unfinished"></translation>
+        <translation>Comprimă vârfurile înalte pentru a le menține în limitele scalei (scării) (folosește extensia asinh); valorile scăzute vor apărea mai ridicate; ideal pentru astrofotografie și imagini HDR</translation>
     </message>
     <message>
         <source>Useful for very high dynamic range images that have detail in extremely low and high value </source>
-        <translation type="unfinished"></translation>
+        <translation>Util pentru imagini cu o gamă dinamică foarte largă, care conțin detalii atât în zonele cu valori extrem de scăzute, cât și în cele cu valori extrem de ridicate </translation>
     </message>
 </context>
 <context>
@@ -18457,7 +18466,7 @@ Vrei să continui?</translation>
     </message>
     <message>
         <source>Compare open images</source>
-        <translation type="unfinished"></translation>
+        <translation>Compară imaginile deschise</translation>
     </message>
 </context>
 <context>
@@ -19965,11 +19974,11 @@ nu vor fi salvate în baza de date.</translation>
     </message>
     <message>
         <source>Compare</source>
-        <translation type="unfinished">Comparaţie</translation>
+        <translation>Compară</translation>
     </message>
     <message>
         <source>At least 2 images must be opened in tabs.</source>
-        <translation type="unfinished"></translation>
+        <translation>Cel puțin 2 imagini trebuie deschise în file (în tab-uri).</translation>
     </message>
 </context>
 </TS>
