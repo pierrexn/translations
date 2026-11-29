@@ -186,7 +186,7 @@
     <string name="set_metadata_clear_value">Clear value</string>
     <string name="set_metadata_pick_on_map">在地圖上選取</string>
     <string name="set_metadata_gps_altitude_field">Altitude (m)</string>
-    <string name="map_picker_hint">Tap the map to place the marker, or touch and hold it to drag it</string>
+    <string name="map_picker_hint">點按地圖以放置標記, 或長按並將其拖曳</string>
     <string name="set_metadata_placeholder_example">e.g. %1$s</string>
     <string name="set_metadata_placeholder_list">beach; sunset; holiday</string>
     <!-- Open-source licenses dialog (settings). -->
