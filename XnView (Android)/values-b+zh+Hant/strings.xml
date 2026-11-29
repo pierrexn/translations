@@ -184,7 +184,7 @@
     </plurals>
     <string name="set_metadata_gps_field">GPS position</string>
     <string name="set_metadata_clear_value">Clear value</string>
-    <string name="set_metadata_pick_on_map">Choose on map</string>
+    <string name="set_metadata_pick_on_map">在地圖上選取</string>
     <string name="set_metadata_gps_altitude_field">Altitude (m)</string>
     <string name="map_picker_hint">Tap the map to place the marker, or touch and hold it to drag it</string>
     <string name="set_metadata_placeholder_example">e.g. %1$s</string>
@@ -560,13 +560,13 @@
     </plurals>
     <string name="rating_album_unrated">Unrated</string>
     <string name="source_label_search">Search</string>
-    <string name="drawer_favorites">Favorites</string>
-    <string name="drawer_bookmarks">Bookmarks</string>
+    <string name="drawer_favorites">最愛</string>
+    <string name="drawer_bookmarks">書籤</string>
     <string name="drawer_folders">資料夾</string>
     <string name="drawer_tags">標記</string>
     <string name="drawer_all_media">圖庫</string>
     <string name="drawer_albums">相簿</string>
-    <string name="drawer_bookmarks_section">Bookmarks</string>
+    <string name="drawer_bookmarks_section">書籤</string>
     <!-- Standard album shortcuts (drawer, indented under "Albums"). Matched by the
          MediaStore bucket display name returned by AndroidMediaRepository.listStandardAlbums. -->
     <string name="album_camera">相機</string>
@@ -861,8 +861,8 @@
     <string name="startup_view_albums">相簿</string>
     <string name="startup_view_gallery">圖庫</string>
     <string name="startup_view_folders">資料夾</string>
-    <string name="startup_view_favorites">Favorites</string>
-    <string name="startup_view_bookmarks">Bookmarks</string>
+    <string name="startup_view_favorites">最愛</string>
+    <string name="startup_view_bookmarks">書籤</string>
     <string name="settings_info_box">Information box on thumbnail</string>
     <string name="settings_info_box_content">Overlay</string>
     <string name="info_box_slot_left">Line %1$d, left</string>
@@ -870,7 +870,7 @@
     <string name="field_picker_none">None</string>
     <string name="settings_badge_gps">GPS</string>
     <string name="settings_badge_tags">標記</string>
-    <string name="settings_badge_favorite">Favorites</string>
+    <string name="settings_badge_favorite">最愛</string>
     <string name="settings_badge_rating">評分</string>
     <string name="settings_labels">Thumbnail\'s labels</string>
     <string name="settings_center_labels">Center label text</string>
@@ -1334,10 +1334,10 @@
     <string name="transfer_section_editing_summary">File options, conversion, save options, watermark</string>
     <string name="transfer_section_folders">資料夾和相簿</string>
     <string name="transfer_section_folders_summary">隱藏與釘選相簿、隱藏資料夾、封面、個別資料夾的排序方式</string>
-    <string name="transfer_section_favorites">Favorites and bookmarks</string>
+    <string name="transfer_section_favorites">最愛與書籤</string>
     <string name="transfer_section_favorites_summary">已加入書籤的資料夾與相簿、最愛的影像</string>
     <string name="transfer_section_tags">標籤、篩選與搜尋</string>
-    <string name="transfer_section_tags_summary">Tag groups, recent filters, last advanced search</string>
+    <string name="transfer_section_tags_summary">標記群組、近期的篩選、最後的進階搜尋</string>
     <string name="transfer_section_network">Network locations</string>
     <string name="transfer_section_network_summary">Servers and shares, without their passwords: you will be asked for them again</string>
     <string name="transfer_exported">Settings exported</string>
