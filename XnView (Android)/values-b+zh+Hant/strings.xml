@@ -1,13 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name" translatable="false">XnView</string>
     <string name="app_title">XnView Mobile</string>
-
     <!-- AppBar actions -->
     <string name="cd_filter">Filter</string>
     <string name="menu_search">Search</string>
     <string name="menu_select_all">Select all</string>
     <string name="menu_settings">Settings</string>
-
     <!-- Bottom sheets : tri / groupe / filtre -->
     <string name="sort_ascending">Ascending</string>
     <string name="sort_descending">Descending</string>
@@ -24,16 +23,15 @@
     <string name="filter_video">Video</string>
     <string name="filter_other">Other</string>
     <string name="cd_anim_test">Animation playground</string>
-
     <!-- Selection mode -->
     <string name="cd_selection_close">Exit selection</string>
     <string name="cd_selection_select_all">Select all</string>
     <string name="cd_selection_deselect_all">Deselect all</string>
     <string name="action_rename">Rename</string>
-    <string name="action_compare">Compare</string>
+    <string name="action_compare">比對</string>
     <string name="action_convert_resize">Convert / Resize</string>
     <string name="action_resize">Resize</string>
-    <string name="action_tag">Tag</string>
+    <string name="action_tag">標記</string>
     <string name="action_delete">Delete</string>
     <string name="action_share">Share</string>
     <string name="action_pin_album">Pin</string>
@@ -41,10 +39,10 @@
     <string name="action_choose_cover">Choose cover…</string>
     <string name="action_automatic_cover">Automatic cover</string>
     <string name="cover_picker_title">Choose a cover</string>
-    <string name="cover_picker_empty">No pictures in this album</string>
-    <string name="cover_picker_unreadable">The pictures in this album could not be read</string>
+    <string name="cover_picker_empty">此相簿內沒有影像</string>
+    <string name="cover_picker_unreadable">此相簿中的影像無法讀取</string>
     <string name="cover_picker_current">Current cover</string>
-    <string name="action_hide_folder">Hide</string>
+    <string name="action_hide_folder">隱藏</string>
     <string name="action_restore">Restore</string>
     <string name="share_chooser_title">Share via</string>
     <string name="share_nothing">Nothing to share</string>
@@ -58,13 +56,12 @@
     <string name="actions_group_metadata">Metadata</string>
     <string name="actions_group_tools">Tools</string>
     <string name="actions_group_image">Image</string>
-    <string name="actions_group_album">Album</string>
-    <string name="actions_group_folder">Folder</string>
+    <string name="actions_group_album">相簿</string>
+    <string name="actions_group_folder">資料夾</string>
     <string name="action_edit_date">Date</string>
-    <string name="action_edit_rating">Rating</string>
+    <string name="action_edit_rating">評分</string>
     <string name="action_expand_filters">Expand filters</string>
     <string name="action_collapse_filters">Collapse filters</string>
-
     <!-- Edit date screen -->
     <string name="edit_date_title">Edit date &amp; time</string>
     <string name="edit_date_mode_pick">Pick</string>
@@ -91,25 +88,24 @@
     <string name="edit_date_shift_seconds">s</string>
     <string name="edit_date_apply">Apply</string>
     <string name="edit_date_selection_count">%1$d selected</string>
-
     <!-- Rating bottom sheet -->
-    <string name="edit_rating_title">Rating</string>
+    <string name="edit_rating_title">評分</string>
     <string name="edit_rating_apply">Apply</string>
-    <string name="edit_rating_mixed">Ratings differ across the selection — pick one to apply to all</string>
-    <string name="cd_rating_star">Set rating to %1$d</string>
-    <string name="cd_rating_clear">Clear rating</string>
+    <string name="edit_rating_mixed">不同選取項目的評分各不相同 —— 請選擇一個評分套用至全部的選取項目</string>
+    <string name="cd_rating_star">將評分設定為 %1$d</string>
+    <string name="cd_rating_clear">清空評分</string>
     <!-- Feedback after writing the rating into the files. -->
     <plurals name="rating_write_success">
         <item quantity="one">Rated %1$d file</item>
         <item quantity="other">Rated %1$d files</item>
     </plurals>
-    <string name="rating_write_cleared">Rating cleared</string>
+    <string name="rating_write_cleared">評分已清空</string>
     <string name="rating_write_partial">Rated %1$d, skipped %2$d (unsupported format)</string>
     <string name="rating_write_partial_failed">Rated %1$d, %2$d failed</string>
     <string name="rating_write_partial_full">Rated %1$d, %2$d failed, %3$d skipped</string>
-    <string name="rating_write_error">Could not save the rating</string>
-    <string name="rating_write_permission_denied">Permission denied — rating not saved</string>
-    <string name="rating_write_title">Applying rating…</string>
+    <string name="rating_write_error">無法儲存評分</string>
+    <string name="rating_write_permission_denied">權限不足 —— 評分未儲存</string>
+    <string name="rating_write_title">正在套用評分…</string>
     <string name="action_color_label">Color label</string>
     <string name="action_set_metadata_short">Edit</string>
     <string name="color_label_mixed">Labels differ — pick one to apply</string>
@@ -130,7 +126,7 @@
         <item quantity="other">Labeled %1$d files</item>
     </plurals>
     <string name="date_write_title">Applying dates…</string>
-    <string name="tags_write_title">Applying tags…</string>
+    <string name="tags_write_title">正在套用標記…</string>
     <string name="fields_write_title">Applying metadata…</string>
     <string name="rating_write_progress">%1$d / %2$d</string>
     <string name="rating_write_cancelled_partial">Cancelled — %1$d saved</string>
@@ -154,7 +150,6 @@
     <string name="orientation_write_partial_failed">%1$d changed, %2$d failed</string>
     <string name="orientation_write_partial_full">%1$d changed, %2$d failed, %3$d skipped</string>
     <string name="orientation_write_unsupported_format">Nothing changed: %1$s files can’t be rotated or flipped</string>
-
     <!-- Feedback after writing dates into the files. -->
     <plurals name="date_write_success">
         <item quantity="one">Updated %1$d file</item>
@@ -167,20 +162,17 @@
     <string name="date_write_error">Could not save the dates</string>
     <string name="date_write_permission_denied">Permission denied — dates not saved</string>
     <string name="date_write_cancelled_partial">Cancelled — %1$d saved</string>
-
     <!-- Feedback after writing tags into the files. -->
     <plurals name="tags_write_success">
-        <item quantity="one">Tagged %1$d file</item>
-        <item quantity="other">Tagged %1$d files</item>
+        <item quantity="other">已標記 %1$d 個檔案</item>
     </plurals>
-    <string name="tags_write_partial">Tagged %1$d, skipped %2$d (unsupported format)</string>
-    <string name="tags_write_partial_failed">Tagged %1$d, %2$d failed</string>
-    <string name="tags_write_partial_full">Tagged %1$d, %2$d failed, %3$d skipped</string>
-    <string name="tags_write_no_change">Tags already up to date</string>
-    <string name="tags_write_error">Could not save the tags</string>
-    <string name="tags_write_permission_denied">Permission denied — tags not saved</string>
+    <string name="tags_write_partial">已標記 %1$d 個, 跳過 %2$d 個 (格式不支援)</string>
+    <string name="tags_write_partial_failed">已標記 %1$d 個, %2$d 個失敗</string>
+    <string name="tags_write_partial_full">已標記 %1$d 個, %2$d 個失敗, %3$d 個已跳過</string>
+    <string name="tags_write_no_change">標記已經是最新狀態</string>
+    <string name="tags_write_error">無法儲存標記</string>
+    <string name="tags_write_permission_denied">權限不足 —— 標記未儲存</string>
     <string name="tags_write_cancelled_partial">Cancelled — %1$d saved</string>
-
     <!-- Set-metadata editor (batch EXIF / IPTC / XMP field editing). -->
     <string name="action_set_metadata">Metadata</string>
     <string name="set_metadata_title">Set metadata</string>
@@ -197,7 +189,6 @@
     <string name="map_picker_hint">Tap the map to place the marker, or touch and hold it to drag it</string>
     <string name="set_metadata_placeholder_example">e.g. %1$s</string>
     <string name="set_metadata_placeholder_list">beach; sunset; holiday</string>
-
     <!-- Open-source licenses dialog (settings). -->
     <string name="settings_section_database">Database</string>
     <string name="database_statistics">Statistics</string>
@@ -206,11 +197,11 @@
     <string name="database_clear_thumbnails_confirm">Delete every cached thumbnail? They will be re-generated as you browse.</string>
     <string name="database_clear_cache">Clear cache</string>
     <string name="database_clear_cache_summary">Empties the metadata catalogue and rebuilds it.</string>
-    <string name="database_clear_cache_confirm">Empty the metadata catalogue? Ratings and keywords stay in your files; the catalogue is rebuilt from scratch, which takes a while on a large library.</string>
+    <string name="database_clear_cache_confirm">要清空資料庫裡的後製資料嗎? 內嵌在檔案中的評分與關鍵字仍會保留著; 資料庫將會從零開始重新建立 (若資料庫龐大, 此過程可能需要一些時間).</string>
     <string name="database_stat_files">Files</string>
     <string name="database_stat_extracted">Metadata extracted</string>
     <string name="database_stat_extracted_value">%1$d / %2$d</string>
-    <string name="database_stat_folders">Folders</string>
+    <string name="database_stat_folders">資料夾</string>
     <string name="database_stat_size">Database size</string>
     <string name="database_stat_types">File types</string>
     <string name="database_stat_no_extension">(no extension)</string>
@@ -228,7 +219,7 @@
     <string name="oss_licenses_forked">Modified fork bundled with the app</string>
     <!-- Localized field labels for the Set-metadata editor (IPTC/XMP twins share one string). -->
     <string name="field_label_make">Maker</string>
-    <string name="field_label_model">Camera model</string>
+    <string name="field_label_model">相機型號</string>
     <string name="field_label_lens">Lens</string>
     <string name="field_label_software">Software</string>
     <string name="field_label_user_comment">User comment</string>
@@ -254,11 +245,11 @@
     <string name="field_label_city">City</string>
     <string name="field_label_location">Location</string>
     <string name="field_label_state">State/Province</string>
-    <string name="field_label_country">Country</string>
+    <string name="field_label_country">國家/地區</string>
     <string name="field_label_contact">Contact</string>
     <string name="field_label_date_created">Date created</string>
     <string name="field_label_release_date">Release date</string>
-    <string name="field_label_rating">Rating</string>
+    <string name="field_label_rating">評分</string>
     <string name="field_label_title">Title</string>
     <string name="field_label_creator">Creator</string>
     <string name="field_label_description">Description</string>
@@ -272,7 +263,7 @@
     <string name="set_metadata_invalid_gps">Invalid GPS position</string>
     <string name="set_metadata_invalid_altitude">Enter an altitude in metres between %1$d and %2$d</string>
     <string name="set_metadata_removed_with_position">Removed with the position</string>
-    <string name="set_metadata_invalid_rating">Rating must be 0–5</string>
+    <string name="set_metadata_invalid_rating">評分範圍為 0-5 分</string>
     <string name="set_metadata_unsupported_field">Field not writable</string>
     <plurals name="fields_write_success">
         <item quantity="one">Updated %1$d file</item>
@@ -286,7 +277,6 @@
     <string name="fields_write_error">Could not save the metadata</string>
     <string name="fields_write_permission_denied">Permission denied — metadata not saved</string>
     <string name="fields_write_cancelled_partial">Cancelled — %1$d saved</string>
-
     <!-- Convert bottom sheet -->
     <string name="convert_format_label">Format</string>
     <string name="convert_apply">Convert</string>
@@ -298,7 +288,7 @@
     <string name="convert_estimate_computing">Estimating…</string>
     <string name="convert_estimate_failed">Cannot estimate this file</string>
     <string name="convert_estimate_percent">%1$d%% of the original</string>
-    <string name="convert_estimate_compare">Compare</string>
+    <string name="convert_estimate_compare">比對</string>
     <!-- Crop editor -->
     <string name="crop_title">Crop &amp; rotate</string>
     <string name="crop_save">Save</string>
@@ -388,7 +378,7 @@
     <string name="move_cancelled_sources_kept">Cancelled — %1$d moved, %2$d copied (original kept)</string>
     <string name="fileop_skipped_in_place">%1$d already in the destination folder</string>
     <!-- A/B image comparison -->
-    <string name="compare_title">Compare</string>
+    <string name="compare_title">比對</string>
     <string name="compare_toggle_orientation">Toggle separator orientation</string>
     <string name="compare_swap_sides">Swap the two pictures</string>
     <string name="compare_toggle_histograms">Show histograms</string>
@@ -424,15 +414,15 @@
     <string name="rename_cancelled_partial">Cancelled — %1$d renamed</string>
     <string name="rename_permission_denied">Permission denied — files not renamed</string>
     <!-- In-app destination folder picker (used when the app can write shared storage directly) -->
-    <string name="folder_picker_select">Use this folder</string>
-    <string name="folder_picker_new_folder">New folder</string>
-    <string name="folder_picker_new_folder_name">Folder name</string>
-    <string name="folder_picker_create">Create</string>
-    <string name="folder_picker_create_failed">Couldn\'t create this folder</string>
+    <string name="folder_picker_select">使用此資料夾</string>
+    <string name="folder_picker_new_folder">新資料夾</string>
+    <string name="folder_picker_new_folder_name">資料夾名稱</string>
+    <string name="folder_picker_create">建立</string>
+    <string name="folder_picker_create_failed">無法建立此資料夾</string>
     <string name="folder_picker_hidden_name">A leading dot hides the folder — turn on Show hidden files first</string>
-    <string name="folder_picker_up">Parent folder</string>
-    <string name="folder_picker_empty">No subfolders</string>
-    <string name="folder_picker_shortcuts">Shortcuts</string>
+    <string name="folder_picker_up">父資料夾</string>
+    <string name="folder_picker_empty">無子資料夾</string>
+    <string name="folder_picker_shortcuts">捷徑</string>
     <!-- Convert outcome toasts -->
     <string name="convert_result_success">%1$d converted</string>
     <string name="convert_result_partial">%1$d converted, %2$d failed</string>
@@ -440,7 +430,7 @@
     <string name="convert_result_none">Nothing to convert</string>
     <string name="convert_result_error">Conversion failed</string>
     <string name="convert_result_error_partial">%1$d converted, then the conversion failed</string>
-    <string name="convert_result_original_not_kept">original not backed up, kept as a hidden file in its folder</string>
+    <string name="convert_result_original_not_kept">原始檔案未備份, 將以隱藏檔案形式保留在該資料夾內</string>
     <string name="convert_cancelled_partial">Cancelled — %1$d converted</string>
     <string name="convert_progress_title">Converting…</string>
     <!-- Asked before a batch whose outputs would land on files already in the destination. -->
@@ -456,8 +446,8 @@
     <!-- The output half of a save sheet: where it goes, and what to do with a name already taken. -->
     <string name="output_destination">Destination</string>
     <string name="output_destination_choose">Choose…</string>
-    <string name="output_destination_saf">Chosen folder</string>
-    <string name="output_destination_source">Source folder</string>
+    <string name="output_destination_saf">已選資料夾</string>
+    <string name="output_destination_source">來源資料夾</string>
     <string name="output_existing_label">If the file exists</string>
     <plurals name="output_existing_count">
         <item quantity="one">%1$d already exists.</item>
@@ -466,8 +456,7 @@
     <string name="save_copy">Save a copy</string>
     <string name="save_format_settings">Format settings</string>
     <string name="output_will_overwrite">%1$s exists and will be overwritten.</string>
-    <string name="output_saved_as_beside_source">Will be saved as %1$s in the picture\'s folder.</string>
-
+    <string name="output_saved_as_beside_source">將 (在影像資料夾中) 另存為 %1$s.</string>
     <!-- Ongoing-batch notification (foreground service) -->
     <string name="notification_channel_batch">Ongoing operations</string>
     <string name="convert_notification_title">Converting images</string>
@@ -476,13 +465,12 @@
     <!-- Convert sheet notice when notifications are off (Android 13+) -->
     <string name="batch_notifications_off">Notifications are off: progress and Cancel won\'t show outside the app.</string>
     <string name="batch_notifications_off_action">Notification settings</string>
-
     <!-- Tags editor screen -->
-    <string name="tags_title">Tags</string>
-    <string name="tags_search_hint">Search or add a tag</string>
-    <string name="tags_group_selection">Selection tags</string>
+    <string name="tags_title">標記</string>
+    <string name="tags_search_hint">搜尋或新增標記</string>
+    <string name="tags_group_selection">選取標記</string>
     <string name="tags_group_user">Groups</string>
-    <string name="tags_group_all">All tags</string>
+    <string name="tags_group_all">全部標記</string>
     <string name="tags_add_new">Add \"%1$s\"</string>
     <string name="tags_apply">Apply</string>
     <string name="tags_display_chips">Chips</string>
@@ -491,12 +479,11 @@
     <string name="tags_choose_group">Choose a group</string>
     <string name="tags_new_group">New group</string>
     <string name="tags_no_groups">No groups yet</string>
-    <string name="tags_create_group_title">New tag group</string>
+    <string name="tags_create_group_title">新標籤群組</string>
     <string name="tags_group_name">Group name</string>
     <string name="tags_create">Create</string>
     <string name="tags_cancel">Cancel</string>
     <string name="cd_tags_display">Display mode</string>
-
     <!-- Slideshow settings -->
     <string name="slideshow_title">Slideshow</string>
     <string name="slideshow_resume">Resume</string>
@@ -539,10 +526,9 @@
     <string name="slideshow_info_bottom_left">Bottom left</string>
     <string name="slideshow_info_bottom_center">Bottom center</string>
     <string name="slideshow_info_bottom_right">Bottom right</string>
-
     <!-- Convert sheet: resize group -->
     <string name="resize_mode_label">Mode</string>
-    <string name="resize_mode_percent">Percentage</string>
+    <string name="resize_mode_percent">百分比</string>
     <string name="resize_mode_max_dimensions">Max dimensions</string>
     <string name="resize_mode_max_width">Max width</string>
     <string name="resize_mode_max_height">Max height</string>
@@ -550,10 +536,9 @@
     <string name="resize_mode_shortest_side">Shortest side</string>
     <string name="resize_field_width">Width</string>
     <string name="resize_field_height">Height</string>
-    <string name="resize_field_percent">Percentage</string>
+    <string name="resize_field_percent">百分比</string>
     <string name="resize_field_pixels">Pixels</string>
     <string name="resize_enlarge">Enlarge smaller images</string>
-
     <!-- Sources -->
     <string name="date_today">Today</string>
     <string name="date_yesterday">Yesterday</string>
@@ -568,7 +553,7 @@
     <string name="source_pictures">Pictures</string>
     <string name="source_downloads">Downloads</string>
     <string name="source_dcim">DCIM</string>
-    <string name="drawer_ratings">Ratings</string>
+    <string name="drawer_ratings">評分</string>
     <plurals name="rating_album_stars">
         <item quantity="one">%d star</item>
         <item quantity="other">%d stars</item>
@@ -577,16 +562,16 @@
     <string name="source_label_search">Search</string>
     <string name="drawer_favorites">Favorites</string>
     <string name="drawer_bookmarks">Bookmarks</string>
-    <string name="drawer_folders">Folders</string>
-    <string name="drawer_tags">Tags</string>
-    <string name="drawer_all_media">Gallery</string>
-    <string name="drawer_albums">Albums</string>
+    <string name="drawer_folders">資料夾</string>
+    <string name="drawer_tags">標記</string>
+    <string name="drawer_all_media">圖庫</string>
+    <string name="drawer_albums">相簿</string>
     <string name="drawer_bookmarks_section">Bookmarks</string>
     <!-- Standard album shortcuts (drawer, indented under "Albums"). Matched by the
          MediaStore bucket display name returned by AndroidMediaRepository.listStandardAlbums. -->
-    <string name="album_camera">Camera</string>
+    <string name="album_camera">相機</string>
     <string name="album_download">Downloads</string>
-    <string name="album_screenshots">Screenshots</string>
+    <string name="album_screenshots">螢幕截圖</string>
     <string name="sheet_affichage_title">Display</string>
     <string name="sheet_tab_group">Group</string>
     <string name="sheet_tab_sort">Sort</string>
@@ -594,7 +579,7 @@
     <string name="layout_style_grid">Grid</string>
     <string name="layout_style_list">List</string>
     <string name="sheet_filter_section_type">File type</string>
-    <string name="sheet_filter_section_rating">Rating</string>
+    <string name="sheet_filter_section_rating">評分</string>
     <string name="sheet_filter_section_gps">Geolocation</string>
     <string name="sheet_filter_gps_present">With GPS</string>
     <string name="sheet_filter_gps_absent">No GPS</string>
@@ -603,7 +588,7 @@
     <string name="filter_advanced_title">Advanced filter</string>
     <string name="filter_advanced_title_year">Year</string>
     <string name="filter_advanced_title_month">Month</string>
-    <string name="filter_advanced_title_rating">Rating</string>
+    <string name="filter_advanced_title_rating">評分</string>
     <string name="filter_advanced_title_aperture">Aperture</string>
     <string name="filter_advanced_title_iso">ISO</string>
     <string name="filter_advanced_title_size">File size</string>
@@ -634,7 +619,7 @@
     <string name="filter_chip_camera_model">Model</string>
     <string name="filter_chip_image_title">Title</string>
     <string name="filter_chip_image_description">Description</string>
-    <string name="filter_advanced_title_camera_model">Camera model</string>
+    <string name="filter_advanced_title_camera_model">相機型號</string>
     <string name="filter_advanced_title_image_title">Title</string>
     <string name="filter_advanced_title_image_description">Description</string>
     <string name="filter_image_dimension_hint">Pixels</string>
@@ -652,7 +637,7 @@
     <string name="filter_advanced_edit">Update</string>
     <string name="filter_advanced_no_values">No values</string>
     <string name="filter_advanced_no_rating">Unrated</string>
-    <string name="filter_no_tag">No tag</string>
+    <string name="filter_no_tag">無標記</string>
     <string name="filter_facet_search_hint">Search a value</string>
     <string name="filter_facet_search_clear">Clear the search</string>
     <string name="filter_facet_search_empty">No value matches</string>
@@ -665,8 +650,8 @@
     <string name="op_greater_than">Greater than</string>
     <string name="filter_advanced_min">Min</string>
     <string name="filter_advanced_max">Max</string>
-    <string name="sheet_filter_section_tags">Tags</string>
-    <string name="sheet_filter_tags_empty">No tag found in the loaded entries.</string>
+    <string name="sheet_filter_section_tags">標記</string>
+    <string name="sheet_filter_tags_empty">載入的項目中找不到標記.</string>
     <string name="sheet_filter_section_year">Year</string>
     <string name="sheet_filter_section_fnumber">Aperture</string>
     <string name="sheet_filter_section_iso">ISO</string>
@@ -699,21 +684,19 @@
     </plurals>
     <string name="trash_expires_soon">Expires soon</string>
     <string name="trash_limited_access_message">Limited photo access — the trash may be incomplete.</string>
-    <string name="map_empty">No geotagged photos in the cache yet</string>
+    <string name="map_empty">快取中尚無包含地理標記的影像</string>
     <string name="map_type_menu">Map style</string>
     <string name="map_type_normal">Normal</string>
     <string name="map_type_hybrid">Hybrid</string>
     <string name="map_type_satellite">Satellite</string>
     <string name="map_type_terrain">Terrain</string>
-    <string name="map_empty_selection">No geotagged photos in the selection</string>
+    <string name="map_empty_selection">選取項目中沒有包含地理標記的影像</string>
     <string name="action_map">Map</string>
     <string name="cd_open_map">Open map</string>
     <string name="map_no_api_key">Map unavailable — this build has no Google Maps API key</string>
-
     <!-- Top bar / navigation -->
     <string name="nav_sources">Sources</string>
     <string name="view_options">View options</string>
-
     <!-- Permissions -->
     <string name="permission_rationale">Access to your photos is required to browse your images.</string>
     <string name="permission_grant">Grant access</string>
@@ -722,50 +705,45 @@
     <string name="all_files_access_grant">Grant access</string>
     <string name="all_files_access_later">Not now</string>
     <string name="all_files_offer_message">XnView can edit your files without asking permission for each one if you grant it access to all files. Otherwise, a permission is requested per file. You can grant all files access later in Settings &gt; General.</string>
-    <string name="all_files_startup_message">Grant XnView access to all files to list every folder — including folders with a .nomedia file and SD cards — and to edit your files without asking permission for each one. You can grant it later in Settings &gt; General.</string>
+    <string name="all_files_startup_message">授權 XnView 存取所有檔案, 以便列出所有資料夾 (包含含有 .nomedia 檔案的資料夾及 SD 卡), 並可免除每次編輯您的檔案時都需再次請求權限許可. 您也可在之後至 \'設定 &gt; 一般\' 中進行授權.</string>
     <string name="all_files_offer_grant">Grant access</string>
     <string name="all_files_offer_per_file">Ask per file</string>
     <string name="metadata_write_unsupported_format">Nothing saved: %1$s files can’t store metadata yet</string>
-    <string name="write_needs_all_files_access">To edit files in this folder, XnView needs all-files access. Grant it, then apply again.</string>
+    <string name="write_needs_all_files_access">若要編輯此資料夾中的檔案, XnView 需要 \'存取所有檔案\' 的權限. 請授予此權限, 然後再次嘗試.</string>
     <string name="write_all_files_granted_apply_again">All files access granted. Apply the edit again.</string>
-    <string name="write_saf_grant_wrong_folder">That folder doesn\'t contain the selected files. Pick the folder holding them (or the card root).</string>
+    <string name="write_saf_grant_wrong_folder">該資料夾無包含選取的檔案. 請選擇存放這些檔案的資料夾 (或記憶卡的 頂層資料夾/根目錄).</string>
     <string name="diag_storage_title">Storage diagnostics</string>
-    <string name="folder_picker_grant_saf">Grant write access</string>
-
+    <string name="folder_picker_grant_saf">授予寫入權限</string>
     <!-- Banner shown when the user granted only "Selected" (limited) photo access. -->
     <string name="limited_media_access_message">Limited photo access — only your selected photos are shown.</string>
     <string name="limited_media_access_select">Select photos</string>
     <string name="limited_media_access_allow_all">Allow all</string>
-
     <!-- States -->
     <string name="error_format">Error: %1$s</string>
-
     <!-- Group by options -->
     <string name="groupby_none">None</string>
-    <string name="groupby_path">Folder</string>
+    <string name="groupby_path">資料夾</string>
     <string name="groupby_date">Date</string>
     <string name="groupby_date_month">Month</string>
     <string name="groupby_date_year">Year</string>
     <string name="groupby_type">Type</string>
-
     <!-- Sort by options -->
     <string name="sortby_name">Name</string>
-    <string name="sortby_folder">Folder</string>
+    <string name="sortby_folder">資料夾</string>
     <string name="sortby_date">Date taken</string>
     <string name="sortby_date_modified">Modified date</string>
     <string name="sortby_date_created">Created date</string>
     <string name="sortby_type">Type</string>
     <string name="sortby_size">Size</string>
-    <string name="sortby_rating">Rating</string>
+    <string name="sortby_rating">評分</string>
     <string name="sort_unavailable_on_network">Not available on network locations. Sorted by: %1$s</string>
-    <string name="sort_only_this_folder">Only for this folder</string>
-    <string name="sort_only_this_album">Only for this album</string>
-    <string name="cd_folder_own_sort">This folder has its own sort</string>
-    <string name="cd_album_own_sort">This album has its own sort</string>
-
+    <string name="sort_only_this_folder">僅限此資料夾</string>
+    <string name="sort_only_this_album">僅限此相簿</string>
+    <string name="cd_folder_own_sort">這個資料夾有它自己的排序方式</string>
+    <string name="cd_album_own_sort">這個相簿有它自己的排序方式</string>
     <!-- Status bar -->
     <string name="empty_state">No files</string>
-    <string name="status_indexing">Indexing gallery… %1$d/%2$d</string>
+    <string name="status_indexing">正在索引圖庫… %1$d/%2$d</string>
     <string name="status_toggle_labels">Toggle labels</string>
     <string name="status_toggle_info">Toggle the information box</string>
     <plurals name="entry_image_count">
@@ -781,7 +759,6 @@
         <item quantity="one">%1$d video</item>
         <item quantity="other">%1$d videos</item>
     </plurals>
-
     <!-- Viewer -->
     <string name="viewer_title">Details</string>
     <string name="viewer_long_press_hint">Long-press to show or hide the information</string>
@@ -809,7 +786,7 @@
     <string name="viewer_label_icc_copyright">Copyright</string>
     <string name="viewer_label_icc_size">Profile size</string>
     <string name="viewer_label_icc_gain_map">HDR gain map</string>
-    <string name="viewer_label_folder">Folder</string>
+    <string name="viewer_label_folder">資料夾</string>
     <string name="viewer_label_file_name">File name</string>
     <string name="viewer_label_file_size">File size</string>
     <string name="viewer_label_modified_date">Modified date</string>
@@ -817,7 +794,6 @@
     <string name="viewer_label_dimensions">Dimensions</string>
     <string name="viewer_filter_hint">Filter metadata…</string>
     <string name="viewer_entry_unreadable">Cannot open %1$s: the app that shared it gave no readable file.</string>
-
     <!-- Settings -->
     <string name="settings_title">Settings</string>
     <string name="nav_back">Back</string>
@@ -862,7 +838,7 @@
     <string name="codec_png_filter_average">Average</string>
     <string name="codec_png_filter_paeth">Paeth</string>
     <string name="codec_png_filter_all">All (automatic)</string>
-    <string name="codec_section_raw">Camera RAW</string>
+    <string name="codec_section_raw">相機 RAW 格式</string>
     <string name="codec_raw_source">RAW source</string>
     <string name="codec_raw_source_preview">Embedded preview</string>
     <string name="codec_raw_source_developed">Full RAW development</string>
@@ -882,9 +858,9 @@
     <string name="language_russian" translatable="false">Русский</string>
     <string name="language_polish" translatable="false">Polski</string>
     <string name="startup_view_last_used">Last used</string>
-    <string name="startup_view_albums">Albums</string>
-    <string name="startup_view_gallery">Gallery</string>
-    <string name="startup_view_folders">Folders</string>
+    <string name="startup_view_albums">相簿</string>
+    <string name="startup_view_gallery">圖庫</string>
+    <string name="startup_view_folders">資料夾</string>
     <string name="startup_view_favorites">Favorites</string>
     <string name="startup_view_bookmarks">Bookmarks</string>
     <string name="settings_info_box">Information box on thumbnail</string>
@@ -893,9 +869,9 @@
     <string name="info_box_slot_right">Line %1$d, right</string>
     <string name="field_picker_none">None</string>
     <string name="settings_badge_gps">GPS</string>
-    <string name="settings_badge_tags">Tags</string>
+    <string name="settings_badge_tags">標記</string>
     <string name="settings_badge_favorite">Favorites</string>
-    <string name="settings_badge_rating">Rating</string>
+    <string name="settings_badge_rating">評分</string>
     <string name="settings_labels">Thumbnail\'s labels</string>
     <string name="settings_center_labels">Center label text</string>
     <string name="settings_type_label_colors">Label’s color</string>
@@ -915,15 +891,15 @@
     <string name="settings_thumbnail_fit">Thumbnail display</string>
     <string name="settings_thumbnail_fit_fill">Fill (crop)</string>
     <string name="settings_thumbnail_fit_whole">Whole picture</string>
-    <string name="settings_thumbnail_fit_hint">Album and folder covers always fill their tile.</string>
+    <string name="settings_thumbnail_fit_hint">相簿封面與資料夾封面一律鋪排填滿.</string>
     <string name="settings_thumbnail_corner_radius">Rounded corners</string>
     <string name="settings_thumbnail_corner_none">None</string>
     <string name="settings_thumbnail_corner_small">Small</string>
     <string name="settings_thumbnail_corner_medium">Medium</string>
     <string name="settings_thumbnail_corner_large">Large</string>
-    <string name="settings_folder_thumbnail_count">Folder preview</string>
-    <string name="settings_folder_thumbnail_count_one">Single thumbnail</string>
-    <string name="settings_folder_thumbnail_count_four">Four thumbnails (2×2)</string>
+    <string name="settings_folder_thumbnail_count">資料夾預覽</string>
+    <string name="settings_folder_thumbnail_count_one">單一縮圖</string>
+    <string name="settings_folder_thumbnail_count_four">四張縮圖 (2×2)</string>
     <string name="settings_animate_thumbnails">Animate thumbnails</string>
     <string name="settings_animate_thumbnails_hint">Play animated files in thumbnails.</string>
     <string name="settings_network_video_thumbnails">Network video thumbnails</string>
@@ -932,7 +908,7 @@
     <string name="settings_network_video_thumbnails_wifi">Wi-Fi only</string>
     <string name="settings_network_video_thumbnails_always">Always</string>
     <string name="settings_show_hidden">Show hidden files</string>
-    <string name="settings_preserve_dates">Keep file dates when editing</string>
+    <string name="settings_preserve_dates">編輯時保留檔案日期</string>
     <string name="settings_keep_edit_backups">Keep the original when overwriting</string>
     <string name="settings_keep_edit_backups_hint">Kept 30 days in Backups</string>
     <string name="settings_always_rename_copies">Always rename copies</string>
@@ -950,18 +926,18 @@
     <string name="pixel_art_mode_small_summary">Pictures under 256 px, such as icons and sprites</string>
     <string name="pixel_art_mode_always">Always</string>
     <string name="pixel_art_mode_always_summary">Any picture up to 16 MP. Large ones use more memory and open more slowly</string>
-    <string name="settings_folder_breadcrumbs">Folder path bar</string>
-    <string name="settings_folder_breadcrumbs_summary">Shows the path to the open folder in Device memory and on the SD card; tap a folder to go back to it</string>
+    <string name="settings_folder_breadcrumbs">資料夾路徑列</string>
+    <string name="settings_folder_breadcrumbs_summary">顯示 \'裝置記憶體或 SD 卡\' 中目前開啟的資料夾之路徑; 點選資料夾即可返回該處</string>
     <string name="settings_viewer_tap_action">Tap on the picture</string>
     <string name="viewer_tap_none">Nothing</string>
     <string name="viewer_tap_rating_bar">Quick actions bar</string>
     <string name="viewer_tap_previous_next">Previous / next file</string>
     <string name="viewer_tap_details">Photo details</string>
     <string name="viewer_tap_back">Close the viewer</string>
-    <string name="settings_advance_after_rating">Go to the next image after rating</string>
+    <string name="settings_advance_after_rating">評分後移至下張影像</string>
     <string name="settings_advance_after_rating_summary">Applies to the stars of the quick actions bar a tap shows over the picture</string>
     <!-- Fullscreen quick actions bar: what a screen reader says for each value. -->
-    <string name="quick_rating_remove">Remove rating</string>
+    <string name="quick_rating_remove">移除評分</string>
     <string name="quick_rating_toggle">Show or hide the quick actions bar</string>
     <plurals name="quick_rating_rate">
         <item quantity="one">Rate %d star</item>
@@ -970,13 +946,11 @@
     <string name="settings_percent">%1$d%%</string>
     <string name="settings_fullscreen_info">Info overlay text</string>
     <string name="settings_fullscreen_info_undo">Revert to the value when this screen was opened</string>
-
     <!-- Field category tabs (fullscreen overlay editor) -->
     <string name="field_category_file">File</string>
     <string name="field_category_exif">EXIF</string>
     <string name="field_category_iptc">IPTC</string>
     <string name="field_category_xmp">XMP</string>
-
     <!-- File field labels (translated; EXIF/IPTC/XMP labels stay in their source form for now) -->
     <string name="field_file_name">File name</string>
     <string name="field_file_size">File size</string>
@@ -986,10 +960,9 @@
     <string name="field_file_image_height">Image height</string>
     <string name="field_file_image_dimensions">Image dimensions</string>
     <string name="field_file_basename">Name without extension</string>
-    <string name="field_file_folder">Parent folder</string>
-    <string name="field_file_album">Album</string>
+    <string name="field_file_folder">父資料夾</string>
+    <string name="field_file_album">相簿</string>
     <string name="field_file_duration">Duration</string>
-
     <!-- Thumbnail labels -->
     <string name="label_add">Add label</string>
     <string name="label_reorder">Reorder</string>
@@ -1006,21 +979,20 @@
     <string name="field_picker_help_text_example2">{name [-3]} : IMG_0042 → IMG</string>
     <string name="field_picker_help_text_example3">{file:album [2-]} : Rome → ome</string>
     <string name="settings_section_selection_toolbar">Toolbar</string>
-    <string name="settings_hidden_albums">Hidden albums</string>
+    <string name="settings_hidden_albums">隱藏相簿</string>
     <string name="hidden_albums_show_all">Show all</string>
-    <string name="hidden_albums_empty">No hidden albums. Long-press an album to hide it.</string>
+    <string name="hidden_albums_empty">沒有隱藏的相簿. 長按相簿即可將其隱藏.</string>
     <string name="hidden_albums_show">Show %1$s</string>
-    <string name="settings_hidden_folders">Hidden folders</string>
-    <string name="hidden_folders_show_all">Show all</string>
-    <string name="hidden_folders_empty">No hidden folders. Long-press a folder in the device storage to hide it.</string>
-    <string name="hidden_folders_show">Show %1$s</string>
+    <string name="settings_hidden_folders">隱藏資料夾</string>
+    <string name="hidden_folders_show_all">顯示全部</string>
+    <string name="hidden_folders_empty">沒有隱藏資料夾. 長按儲存裝置中的資料夾, 即可將其隱藏.</string>
+    <string name="hidden_folders_show">顯示 %1$s</string>
     <string name="settings_all_files_access">All files access</string>
     <string name="settings_all_files_access_granted">Granted</string>
     <string name="settings_all_files_access_denied">Not granted</string>
     <string name="selection_toolbar_hint">Actions shown in the toolbar when photos are selected (%1$d max). Drag to reorder, swipe to remove — the others stay in the toolbar menu.</string>
     <string name="selection_toolbar_add">Add action</string>
     <string name="selection_toolbar_reset">Restore defaults</string>
-
     <!-- Advanced search builder -->
     <string name="search_title">Search</string>
     <string name="search_add_field">Add field</string>
@@ -1109,7 +1081,7 @@
     <string name="watermark_opacity">Opacity</string>
     <string name="watermark_percent_value">%1$d%%</string>
     <string name="watermark_placement_anchored">Single</string>
-    <string name="watermark_placement_tiled">Tiled</string>
+    <string name="watermark_placement_tiled">鋪排</string>
     <string name="watermark_anchor_top_start">Top left</string>
     <string name="watermark_anchor_top_center">Top center</string>
     <string name="watermark_anchor_top_end">Top right</string>
@@ -1224,10 +1196,10 @@
     <string name="remote_field_password_stored">Stored encrypted, on this device only</string>
     <string name="remote_password_show">Show password</string>
     <string name="remote_password_hide">Hide password</string>
-    <string name="remote_section_share">Shared folder</string>
+    <string name="remote_section_share">共用資料夾</string>
     <string name="remote_field_share">Share</string>
     <string name="remote_field_share_hint">Leave blank to browse every share on the server</string>
-    <string name="remote_field_folder">Folder in the share (optional)</string>
+    <string name="remote_field_folder">共用資料夾 (選填)</string>
     <string name="remote_shares_found">Shares on this server</string>
     <string name="remote_test">Test connection</string>
     <string name="remote_test_running">Connecting…</string>
@@ -1238,7 +1210,7 @@
     <string name="remote_error_port_invalid">The port must be between 1 and 65535</string>
     <string name="remote_error_username_required">Enter a user name, or turn on guest access</string>
     <string name="remote_error_share_invalid">Not a valid share name</string>
-    <string name="remote_error_path_invalid">Not a valid folder path</string>
+    <string name="remote_error_path_invalid">無效的資料夾路徑</string>
     <string name="remote_err_host_not_found">Server not found. Check its name, or use its IP address.</string>
     <string name="remote_err_unreachable">The server does not answer. Check the address and the port, and that this device is on the same network.</string>
     <string name="remote_err_local_network_denied">XnView is not allowed to reach devices on your local network. Allow it in the app settings (Nearby devices).</string>
@@ -1246,7 +1218,7 @@
     <string name="remote_err_auth_failed">The server refused the user name or password.</string>
     <string name="remote_err_credentials_missing">The password of this location is not stored on this device.</string>
     <string name="remote_err_share_not_found">This share does not exist on the server.</string>
-    <string name="remote_err_path_not_found">This folder or file no longer exists on the server.</string>
+    <string name="remote_err_path_not_found">此資料夾或檔案在伺服器上已不存在.</string>
     <string name="remote_err_access_denied">You are not allowed to open this.</string>
     <string name="remote_err_connection_lost">The connection to the server was lost.</string>
     <string name="remote_err_too_large">This file is too large to preview over the network.</string>
@@ -1256,8 +1228,8 @@
     <string name="remote_refresh">Refresh</string>
     <string name="remote_edit_location">Edit location</string>
     <string name="remote_enter_password">Enter password</string>
-    <string name="remote_folder_empty">This folder is empty</string>
-    <string name="remote_no_shares">No shared folder found on this server</string>
+    <string name="remote_folder_empty">此資料夾是空的</string>
+    <string name="remote_no_shares">在此伺服器上找不到共用資料夾</string>
     <string name="remote_video_no_ranges">This server only sends whole files, so this video cannot be played here.</string>
     <string name="remote_video_unplayable">This video cannot be played.</string>
     <string name="remote_video_no_seek">This server only sends whole files, so this video can only be played from its start, without seeking.</string>
@@ -1284,7 +1256,7 @@
     <string name="remote_nearby_search">Search</string>
     <string name="remote_nearby_search_again">Search again</string>
     <string name="remote_offline_banner">No local network: loading resumes when it is back</string>
-    <string name="remote_offline_message">This device is not connected to a local network. The folder loads again as soon as it is.</string>
+    <string name="remote_offline_message">此裝置未連線至區域網路. 一旦連線, 資料夾便會重新載入.</string>
     <string name="remote_type_smb">File share (SMB)</string>
     <string name="remote_type_dlna">Media server (DLNA)</string>
     <string name="remote_section_media_server">Media server</string>
@@ -1301,7 +1273,7 @@
     <string name="remote_type_webdav_short" translatable="false">WebDAV</string>
     <string name="remote_type_webdav">WebDAV / Nextcloud</string>
     <string name="remote_field_webdav_url_hint">https://cloud.example.com, or http:// on the local network only (http://192.168.1.10:5005)</string>
-    <string name="remote_field_webdav_folder">Folder (optional)</string>
+    <string name="remote_field_webdav_folder">資料夾 (選填)</string>
     <string name="remote_nextcloud">Nextcloud or ownCloud</string>
     <string name="remote_nextcloud_hint">Opens your files. Sign in with the browser, or type your user name and an app password.</string>
     <string name="remote_nextcloud_sign_in">Sign in with the browser</string>
@@ -1341,7 +1313,7 @@
     <string name="file_kind_spreadsheet">Spreadsheet</string>
     <string name="file_kind_presentation">Presentation</string>
     <string name="file_kind_sidecar">Metadata sidecar file</string>
-    <string name="file_kind_folder">Folder</string>
+    <string name="file_kind_folder">資料夾</string>
     <string name="file_kind_unknown">File</string>
     <string name="settings_section_backup">Settings backup</string>
     <string name="settings_export_title">Export settings</string>
@@ -1355,16 +1327,16 @@
     <string name="transfer_import_origin">Exported by XnView %1$s on %2$s</string>
     <string name="transfer_import_origin_undated">Exported by XnView %1$s</string>
     <string name="transfer_import_newer">This file comes from a newer version of XnView: what this version does not know is skipped.</string>
-    <string name="transfer_import_rules">Lists (favorites, locations, hidden folders…) are added to yours; the other settings replace yours. You can undo the import afterwards.</string>
+    <string name="transfer_import_rules">\'最愛、位置、隱藏資料夾…\' 之列表會加入您原有的列表中; 其它的設定則會取代您原有的設定. 您可在之後復原此匯入操作.</string>
     <string name="transfer_section_display">Display and appearance</string>
     <string name="transfer_section_display_summary">Theme, language, sorting, thumbnails, viewer, slideshow</string>
     <string name="transfer_section_editing">Files and editing</string>
     <string name="transfer_section_editing_summary">File options, conversion, save options, watermark</string>
-    <string name="transfer_section_folders">Folders and albums</string>
-    <string name="transfer_section_folders_summary">Hidden and pinned albums, hidden folders, covers, per-folder sorting</string>
+    <string name="transfer_section_folders">資料夾和相簿</string>
+    <string name="transfer_section_folders_summary">隱藏與釘選相簿、隱藏資料夾、封面、個別資料夾的排序方式</string>
     <string name="transfer_section_favorites">Favorites and bookmarks</string>
-    <string name="transfer_section_favorites_summary">Bookmarked folders and albums, favorite pictures</string>
-    <string name="transfer_section_tags">Tags, filters and search</string>
+    <string name="transfer_section_favorites_summary">已加入書籤的資料夾與相簿、最愛的影像</string>
+    <string name="transfer_section_tags">標籤、篩選與搜尋</string>
     <string name="transfer_section_tags_summary">Tag groups, recent filters, last advanced search</string>
     <string name="transfer_section_network">Network locations</string>
     <string name="transfer_section_network_summary">Servers and shares, without their passwords: you will be asked for them again</string>
@@ -1383,7 +1355,7 @@
     <string name="transfer_import_recovered">An import of settings that was interrupted has been undone</string>
     <!-- XMP sidecars (forum t=51630) -->
     <string name="settings_read_xmp_sidecars">Read XMP sidecars</string>
-    <string name="settings_read_xmp_sidecars_hint">In folders, a photo.xmp or photo.jpg.xmp file next to a picture overrides its rating, label and captions; such pictures become read-only</string>
+    <string name="settings_read_xmp_sidecars_hint">在資料夾中 \'影像檔案\' 旁邊的 \'photo.xmp 或 photo.jpg.xmp 檔案\' 的 \'評分、標籤、影像說明\' 將被其覆蓋; 而這些影像檔案將變成唯讀狀態</string>
     <string name="badge_xmp_sidecar">Metadata read from an XMP sidecar</string>
     <string name="metadata_write_sidecar_read_only">This metadata is read from an XMP sidecar and is read-only</string>
     <plurals name="metadata_write_sidecar_skipped">
