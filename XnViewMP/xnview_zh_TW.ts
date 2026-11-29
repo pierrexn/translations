@@ -2170,7 +2170,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <location filename="DBFilterModel.cpp" line="178"/>
         <location filename="DBFilterModel.cpp" line="198"/>
         <source>Location</source>
-        <translation type="unfinished">地點</translation>
+        <translation>地點</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="182"/>
@@ -2210,7 +2210,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="DBFilterModel.cpp" line="1867"/>
         <source>Other</source>
-        <translation type="unfinished">其它</translation>
+        <translation>其它</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2012"/>
@@ -3916,13 +3916,14 @@ Do you want to go on the download page?</source>
         <location filename="DlgConvert.cpp" line="2874"/>
         <location filename="DlgConvert.cpp" line="2908"/>
         <source>Save preset</source>
-        <translation type="unfinished">儲存預設合集</translation>
+        <translation>儲存預設合集</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="2874"/>
         <source>Unable to write the file:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>無法寫入檔案:
+%1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3236"/>
@@ -3991,12 +3992,12 @@ Do you want to overwrite it?</source>
     <message>
         <location filename="DlgConvert.cpp" line="494"/>
         <source>Hide presets</source>
-        <translation type="unfinished"></translation>
+        <translation>隱藏預設合集</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="502"/>
         <source>Show presets</source>
-        <translation type="unfinished"></translation>
+        <translation>顯示預設合集</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="973"/>
@@ -4006,64 +4007,64 @@ Do you want to overwrite it?</source>
     <message>
         <location filename="DlgConvert.cpp" line="1090"/>
         <source>Unreadable preset</source>
-        <translation type="unfinished"></translation>
+        <translation>無法讀取的預設合集</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1100"/>
         <source>no action</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">(無動作)</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgConvert.cpp" line="1100"/>
         <source>%n action(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 動作</numerusform>
         </translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1111"/>
         <source>Source folder</source>
-        <translation type="unfinished">來源資料夾</translation>
+        <translation>來源資料夾</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1119"/>
         <source>ZIP: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>ZIP: %1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1121"/>
         <source>Email: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>電子信箱: %1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1123"/>
         <source>FTP: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>FTP: %1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1135"/>
         <location filename="DlgConvert.cpp" line="3574"/>
         <location filename="DlgConvert.cpp" line="3607"/>
         <source>Presets</source>
-        <translation type="unfinished">預設合集</translation>
+        <translation>預設合集</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1144"/>
         <source>&amp;Convert</source>
-        <translation type="unfinished">轉換(&amp;C)</translation>
+        <translation>轉換(&amp;C)</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgConvert.cpp" line="1147"/>
         <source>%n preset(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 預設合集</numerusform>
         </translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1149"/>
         <location filename="DlgConvert.cpp" line="3582"/>
         <source>current settings</source>
-        <translation type="unfinished"></translation>
+        <translation>目前設定</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1311"/>
@@ -4071,42 +4072,47 @@ Do you want to overwrite it?</source>
         <location filename="DlgConvert.cpp" line="2835"/>
         <location filename="DlgConvert.cpp" line="2854"/>
         <source>Load preset</source>
-        <translation type="unfinished">載入預設合集</translation>
+        <translation>載入預設合集</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1311"/>
         <source>Unable to read the preset:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>無法讀取預設合集:
+%1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1358"/>
         <source>The preset &quot;%1&quot; has been modified.
 
 Load &quot;%2&quot; and discard the changes?</source>
-        <translation type="unfinished"></translation>
+        <translation>預設合集 &quot;%1&quot; 已修改.
+
+要載入 &quot;%2&quot; 並捨棄變更嗎?</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1359"/>
         <source>Load the preset &quot;%1&quot;?
 
 The current settings will be replaced.</source>
-        <translation type="unfinished"></translation>
+        <translation>要載入預設合集 &quot;%1&quot; 嗎?
+
+目前的設定將會被取代.</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1464"/>
         <source>Load preset...</source>
-        <translation type="unfinished"></translation>
+        <translation>載入預設合集...</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1466"/>
         <source>Export for NConvert...</source>
-        <translation type="unfinished">匯出給 NConvert...</translation>
+        <translation>匯出供 NConvert 使用...</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1468"/>
         <source>Sort by name</source>
-        <translation type="unfinished"></translation>
+        <translation>依名稱排序</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="2364"/>
@@ -4132,63 +4138,63 @@ The current settings will be replaced.</source>
     <message>
         <location filename="ConvertLogModel.cpp" line="124"/>
         <source>Loading</source>
-        <translation type="unfinished"></translation>
+        <translation>載入中</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="125"/>
         <location filename="ConvertLogModel.cpp" line="424"/>
         <location filename="ConvertLogModel.cpp" line="435"/>
         <source>Page %1</source>
-        <translation type="unfinished">頁 %1</translation>
+        <translation>頁 %1</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="146"/>
         <location filename="ConvertLogModel.cpp" line="390"/>
         <source>Errors</source>
-        <translation type="unfinished"></translation>
+        <translation>錯誤</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="177"/>
         <location filename="ConvertLogModel.cpp" line="553"/>
         <source>Original</source>
-        <translation type="unfinished">原始大小</translation>
+        <translation>原始</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="357"/>
         <source>File</source>
-        <translation type="unfinished">檔案</translation>
+        <translation>檔案</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="357"/>
         <source>Output</source>
-        <translation type="unfinished">輸出</translation>
+        <translation>輸出</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="357"/>
         <source>Size</source>
-        <translation type="unfinished">大小</translation>
+        <translation>大小</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="357"/>
         <source>Ratio</source>
-        <translation type="unfinished">比例</translation>
+        <translation>比例</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="357"/>
         <source>Details</source>
-        <translation type="unfinished">詳細資料</translation>
+        <translation>詳細資料</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="378"/>
         <source>Summary</source>
-        <translation type="unfinished"></translation>
+        <translation>摘要</translation>
     </message>
     <message numerus="yes">
         <location filename="ConvertLogModel.cpp" line="392"/>
         <location filename="DlgConvert.cpp" line="3524"/>
         <source>%n error(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n 錯誤</numerusform>
         </translation>
     </message>
     <message numerus="yes">
@@ -4196,14 +4202,14 @@ The current settings will be replaced.</source>
         <location filename="ConvertLogModel.cpp" line="538"/>
         <location filename="DlgConvert.cpp" line="3521"/>
         <source>%n file(s)</source>
-        <translation type="unfinished">
+        <translation>
             <numerusform>%n 檔案</numerusform>
         </translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="446"/>
         <source>Waiting</source>
-        <translation type="unfinished"></translation>
+        <translation>等待中</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="475"/>
@@ -4248,7 +4254,7 @@ The current settings will be replaced.</source>
     <message>
         <location filename="ConvertLogModel.cpp" line="476"/>
         <source>Errors:</source>
-        <translation type="unfinished"></translation>
+        <translation>錯誤:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="477"/>
@@ -4263,38 +4269,38 @@ The current settings will be replaced.</source>
     <message>
         <location filename="ConvertLogModel.cpp" line="523"/>
         <source>Loading...</source>
-        <translation type="unfinished"></translation>
+        <translation>載入中...</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="524"/>
         <source>Processing...</source>
-        <translation type="unfinished"></translation>
+        <translation>處理中...</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="525"/>
         <source>Saving...</source>
-        <translation type="unfinished"></translation>
+        <translation>儲存中...</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="527"/>
         <location filename="DlgConvert.cpp" line="3519"/>
         <source>Stopped</source>
-        <translation type="unfinished"></translation>
+        <translation>已停止</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="555"/>
         <source>Deleted: %1, kept: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>已刪除: %1, 已保留: %2</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="568"/>
         <source>Deleted</source>
-        <translation type="unfinished"></translation>
+        <translation>已刪除</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="568"/>
         <source>Kept</source>
-        <translation type="unfinished"></translation>
+        <translation>已保留</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3364"/>
@@ -4400,44 +4406,46 @@ Do you want to overwrite it?</oldsource>
     <message>
         <location filename="DlgConvert.cpp" line="3519"/>
         <source>%1 / %2 files</source>
-        <translation type="unfinished">%1 / %2 檔案</translation>
+        <translation>%1 / %2 檔案</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3529"/>
         <source>Started %1</source>
-        <translation type="unfinished"></translation>
+        <translation>已啟動 %1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3529"/>
         <source>%1 elapsed</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">%1 已完成</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3531"/>
         <source>%1 remaining (end %2)</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">剩餘 %1 (結束於 %2)</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3565"/>
         <source>%1: may replace the original files, also read by the other presets</source>
-        <translation type="unfinished"></translation>
+        <translation>%1: 可能會取代原始檔案, 且會被其他預設合集讀取</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3570"/>
         <source>%1 and %2: same folder, filename and format</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 與 %2: 相同的資料夾、檔名、格式</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3574"/>
         <source>Do you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>您想繼續嗎?</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3607"/>
         <source>The preset &apos;%1&apos; can&apos;t be read, or its output is not a folder.
 
 ZIP, email and FTP outputs are not possible with several presets.</source>
-        <translation type="unfinished"></translation>
+        <translation>預設合集 &apos;%1&apos; 無法被讀取, 或其輸出目標不是資料夾.
+
+部分預設合集無法使用 ZIP、電子郵件或 FTP 輸出.</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3618"/>
@@ -5602,32 +5610,32 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvert.ui" line="49"/>
         <source>&lt;</source>
-        <translation type="unfinished">&lt;</translation>
+        <translation>&lt;</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="66"/>
         <source>Save</source>
-        <translation type="unfinished">儲存</translation>
+        <translation>儲存</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="77"/>
         <source>Save preset as...</source>
-        <translation type="unfinished"></translation>
+        <translation>預設合集另存為...</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="80"/>
         <source>Save as...</source>
-        <translation type="unfinished">另存為...</translation>
+        <translation>另存為...</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="107"/>
         <source>Move up</source>
-        <translation type="unfinished"></translation>
+        <translation>向上移動</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="120"/>
         <source>Move down</source>
-        <translation type="unfinished"></translation>
+        <translation>向下移動</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="375"/>
@@ -5653,72 +5661,72 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvert.ui" line="799"/>
         <source>If file exists</source>
-        <translation type="unfinished"></translation>
+        <translation>如果檔案存在</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="861"/>
         <source>Recipient</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">收件人</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="897"/>
         <source>Output filename</source>
-        <translation type="unfinished">輸出檔名</translation>
+        <translation>輸出檔名</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="984"/>
         <source>Template</source>
-        <translation type="unfinished"></translation>
+        <translation>模板</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1079"/>
         <source>Example</source>
-        <translation type="unfinished"></translation>
+        <translation>範例</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1148"/>
         <source>Preserve</source>
-        <translation type="unfinished"></translation>
+        <translation>保存</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1154"/>
         <source>Metadata</source>
-        <translation type="unfinished"></translation>
+        <translation>後製資料</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1161"/>
         <source>Color profile</source>
-        <translation type="unfinished">色彩描述檔</translation>
+        <translation>色彩描述檔</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1168"/>
         <source>Original date/time</source>
-        <translation type="unfinished"></translation>
+        <translation>原始 日期/時間</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1175"/>
         <source>Original extension</source>
-        <translation type="unfinished"></translation>
+        <translation>原始副檔名</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1206"/>
         <source>Keep multipage (when possible)</source>
-        <translation type="unfinished"></translation>
+        <translation>保留多頁 (可能的話)</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1213"/>
         <source>Convert all pages</source>
-        <translation type="unfinished"></translation>
+        <translation>轉換所有頁面</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1223"/>
         <source>Advanced</source>
-        <translation type="unfinished"></translation>
+        <translation>進階</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1332"/>
         <source>Exit</source>
-        <translation type="unfinished"></translation>
+        <translation>離開</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1378"/>
@@ -5930,7 +5938,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertCrystallize.ui" line="123"/>
         <source>Scale</source>
-        <translation type="unfinished">縮放比例</translation>
+        <translation type="unfinished">縮放比例尺</translation>
     </message>
     <message>
         <location filename="DlgConvertCrystallize.ui" line="160"/>
@@ -6608,7 +6616,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertQRcode.ui" line="185"/>
         <source>Scale</source>
-        <translation type="unfinished">縮放比例</translation>
+        <translation type="unfinished">縮放比例尺</translation>
     </message>
     <message>
         <location filename="DlgConvertQRcode.ui" line="216"/>
@@ -7663,17 +7671,17 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgCulling.cpp" line="221"/>
         <source>All</source>
-        <translation type="unfinished">每一個</translation>
+        <translation>每一個</translation>
     </message>
     <message>
         <location filename="DlgCulling.cpp" line="222"/>
         <source>Any</source>
-        <translation type="unfinished">任一個</translation>
+        <translation>任一個</translation>
     </message>
     <message>
         <location filename="DlgCulling.cpp" line="234"/>
         <source>Search in</source>
-        <translation type="unfinished">搜尋對象:</translation>
+        <translation>搜尋對象:</translation>
     </message>
     <message>
         <location filename="DlgCulling.cpp" line="236"/>
@@ -8236,12 +8244,12 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgEditGps.ui" line="166"/>
         <source>Preview</source>
-        <translation type="unfinished"></translation>
+        <translation>預覽</translation>
     </message>
     <message>
         <location filename="DlgEditGps.ui" line="188"/>
         <source>Map</source>
-        <translation type="unfinished"></translation>
+        <translation>地圖</translation>
     </message>
     <message>
         <location filename="DlgEditGps.ui" line="225"/>
@@ -10628,12 +10636,12 @@ Please make sure that files are not read-only!</oldsource>
     <message>
         <location filename="DlgPrint.ui" line="227"/>
         <source>Y scale</source>
-        <translation type="unfinished">垂直縮放比例</translation>
+        <translation type="unfinished">垂直縮放比例尺</translation>
     </message>
     <message>
         <location filename="DlgPrint.ui" line="244"/>
         <source>X scale</source>
-        <translation type="unfinished">水平縮放比例</translation>
+        <translation type="unfinished">水平縮放比例尺</translation>
     </message>
     <message>
         <location filename="DlgPrint.ui" line="284"/>
@@ -12610,7 +12618,7 @@ Do you want to change the &apos;base path&apos;?</source>
     <message>
         <location filename="DlgSettingsCache.cpp" line="603"/>
         <source>Catalog - Synchronize Folders</source>
-        <translation>資料庫 - 同步資料夾列表</translation>
+        <translation>資料庫 - 同步資料夾路徑列表</translation>
     </message>
     <message>
         <location filename="DlgSettingsCache.cpp" line="604"/>
@@ -12675,10 +12683,10 @@ Do you want to remove entries assigned to a Category?</source>
 Do you want to remove entries assigned to a category?</oldsource>
         <translation>注意！此動作將會移除 &apos;資料庫&apos; 中已指派有 &apos;類別、評分標籤、顏色標籤&apos; 的紀錄.
 
-若相關資訊已有匯出到 &apos;主檔案內嵌&apos; 或 &apos;XMP 並行檔案內嵌&apos; 的後製資料中, 
+若相關資訊已有匯出到 &apos;主檔案內嵌&apos; 或 &apos;XMP 並行檔案內&apos; 的後製資料中, 
 您便可以之後再由檔案重新匯入它們.
 
-您確定要移除 &apos;已指派並儲存在資料庫裡的&apos; 項目紀錄嗎？</translation>
+您確定要移除 &apos;已指派且儲存在資料庫裡的&apos; 項目紀錄嗎？</translation>
     </message>
 </context>
 <context>
@@ -17931,37 +17939,37 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="GeoPlaces.cpp" line="37"/>
         <source>Africa</source>
-        <translation type="unfinished"></translation>
+        <translation>非洲</translation>
     </message>
     <message>
         <location filename="GeoPlaces.cpp" line="37"/>
         <source>Antarctica</source>
-        <translation type="unfinished"></translation>
+        <translation>南極洲</translation>
     </message>
     <message>
         <location filename="GeoPlaces.cpp" line="38"/>
         <source>Asia</source>
-        <translation type="unfinished"></translation>
+        <translation>亞洲</translation>
     </message>
     <message>
         <location filename="GeoPlaces.cpp" line="38"/>
         <source>Europe</source>
-        <translation type="unfinished"></translation>
+        <translation>歐洲</translation>
     </message>
     <message>
         <location filename="GeoPlaces.cpp" line="38"/>
         <source>North America</source>
-        <translation type="unfinished"></translation>
+        <translation>北美洲</translation>
     </message>
     <message>
         <location filename="GeoPlaces.cpp" line="39"/>
         <source>Oceania</source>
-        <translation type="unfinished"></translation>
+        <translation>大洋洲</translation>
     </message>
     <message>
         <location filename="GeoPlaces.cpp" line="39"/>
         <source>South America</source>
-        <translation type="unfinished"></translation>
+        <translation>南美洲</translation>
     </message>
 </context>
 <context>
@@ -18353,7 +18361,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="SearchField.cpp" line="51"/>
         <source>Geolocation</source>
-        <translation type="unfinished"></translation>
+        <translation>地理定位</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="52"/>
@@ -19689,7 +19697,7 @@ Do you want to continue?</source>
         <location filename="TemplateData.cpp" line="2813"/>
         <location filename="TemplateData.cpp" line="2830"/>
         <source>Country</source>
-        <translation>國家</translation>
+        <translation>國家/地區</translation>
     </message>
     <message>
         <location filename="InfoIPTCView.cpp" line="26"/>
@@ -20100,27 +20108,27 @@ Do you want to continue?</source>
     <message>
         <location filename="InfoPropertiesView.cpp" line="199"/>
         <source>Location</source>
-        <translation type="unfinished">地點</translation>
+        <translation>地點</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="200"/>
         <source>Continent</source>
-        <translation type="unfinished"></translation>
+        <translation>洲/大陸</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="201"/>
         <source>Country</source>
-        <translation type="unfinished">國家</translation>
+        <translation>國家/地區</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="203"/>
         <source>State</source>
-        <translation type="unfinished">州</translation>
+        <translation>州</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="205"/>
         <source>City</source>
-        <translation type="unfinished">城市</translation>
+        <translation>城市</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="211"/>
@@ -22297,7 +22305,7 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="xnview.cpp" line="1396"/>
         <source>Compare open images</source>
-        <translation type="unfinished"></translation>
+        <translation>比對打開的影像</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="1397"/>
@@ -23872,32 +23880,32 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="MyHistogram.cpp" line="277"/>
         <source>Adaptive scale</source>
-        <translation type="unfinished">自適應縮放比例</translation>
+        <translation type="unfinished">自適應縮放比例尺</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="279"/>
         <source>Logarithmic scale</source>
-        <translation type="unfinished">對數縮放比例</translation>
+        <translation type="unfinished">對數縮放比例尺</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="277"/>
         <source>A linear scale that allows extremely high peaks to clip; Photoshop-style; Best for most images</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">採用線性比例尺, 允許對超高的峰值進行 &apos;裁平削波&apos;; 類似 Photoshop 風格; 最適合於大多數影像</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="278"/>
         <source>Non-linear adaptive scale</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">非線性自適應縮放比例尺</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="278"/>
         <source>Compresses high peaks to keep them on the scale (uses asinh stretching); Low values will appear higher; Best for astrophotography and HDR images</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">壓縮峰值使其保持在比例尺範圍內 (使用 asinh 伸縮); 低值會顯得更高; 最適合於天文攝影和 HDR 影像</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="279"/>
         <source>Useful for very high dynamic range images that have detail in extremely low and high value </source>
-        <translation type="unfinished"></translation>
+        <translation>適用於極高動態範圍的影像, 這類影像在極低與極高數值處仍保有細節. </translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="281"/>
@@ -24019,7 +24027,7 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="MyTabBar.cpp" line="266"/>
         <source>Compare open images</source>
-        <translation type="unfinished"></translation>
+        <translation>比對打開的影像</translation>
     </message>
     <message>
         <location filename="MyTabBar.cpp" line="275"/>
@@ -25203,7 +25211,7 @@ You can change it in Settings › Catalog.</oldsource>
     <message>
         <location filename="ReadSettingsWidget.cpp" line="38"/>
         <source>Camera RAW</source>
-        <translation>Camera RAW</translation>
+        <translation>相機 RAW 格式</translation>
     </message>
 </context>
 <context>
@@ -25881,7 +25889,7 @@ Do you want to keep the thumbnails?
     <message>
         <location filename="xnview.cpp" line="501"/>
         <source>You need to update the catalog (Settings&gt;Catalog&gt;Update metadatas) if you want to use new node in &apos;Catalog Filter&apos;. </source>
-        <translation>若您想要使用 &apos;資料庫篩選器&apos; 中的新增項目, 則您需要先更新資料庫 (設定 &gt; 資料庫 &gt; 由資料夾列表更新資料庫). </translation>
+        <translation>若您想要使用 &apos;資料庫篩選器&apos; 中的新增項目, 則您需要先更新資料庫 (設定 &gt; 資料庫 &gt; 由 &apos;資料夾路徑列表&apos; 更新 &apos;資料庫&apos;). </translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="897"/>
@@ -25897,12 +25905,12 @@ Do you want to keep the thumbnails?
     <message>
         <location filename="xnview.cpp" line="2631"/>
         <source>Compare</source>
-        <translation type="unfinished">比對</translation>
+        <translation>比對</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="2631"/>
         <source>At least 2 images must be opened in tabs.</source>
-        <translation type="unfinished"></translation>
+        <translation>在分頁中必須至少開啟 2 張圖片.</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="2685"/>
