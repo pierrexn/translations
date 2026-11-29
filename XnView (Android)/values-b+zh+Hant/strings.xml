@@ -390,7 +390,7 @@
     <string name="compare_similarity_pixels">%1$s%% identical pixels</string>
     <string name="compare_unavailable">Comparison unavailable</string>
     <string name="compare_name_crc">%1$s · CRC %2$s</string>
-    <string name="compare_diff_map">Difference map</string>
+    <string name="compare_diff_map">差值圖</string>
     <string name="compare_comparing">Comparing…</string>
     <!-- Batch rename screen + outcomes -->
     <string name="rename_title">Rename</string>
@@ -669,7 +669,7 @@
     <string name="month_short_10">Oct</string>
     <string name="month_short_11">Nov</string>
     <string name="month_short_12">Dec</string>
-    <string name="drawer_map">Map</string>
+    <string name="drawer_map">地圖</string>
     <string name="drawer_backups">Backups</string>
     <string name="drawer_trash">Trash</string>
     <string name="trash_empty_action">Empty trash</string>
@@ -685,15 +685,15 @@
     <string name="trash_expires_soon">Expires soon</string>
     <string name="trash_limited_access_message">Limited photo access — the trash may be incomplete.</string>
     <string name="map_empty">快取中尚無包含地理標記的影像</string>
-    <string name="map_type_menu">Map style</string>
+    <string name="map_type_menu">地圖風格</string>
     <string name="map_type_normal">Normal</string>
     <string name="map_type_hybrid">Hybrid</string>
     <string name="map_type_satellite">Satellite</string>
     <string name="map_type_terrain">Terrain</string>
     <string name="map_empty_selection">選取項目中沒有包含地理標記的影像</string>
-    <string name="action_map">Map</string>
-    <string name="cd_open_map">Open map</string>
-    <string name="map_no_api_key">Map unavailable — this build has no Google Maps API key</string>
+    <string name="action_map">地圖</string>
+    <string name="cd_open_map">開啟地圖</string>
+    <string name="map_no_api_key">地圖無法顯示 —— 此版本未包含 Google Maps API 金鑰</string>
     <!-- Top bar / navigation -->
     <string name="nav_sources">Sources</string>
     <string name="view_options">View options</string>
@@ -785,7 +785,7 @@
     <string name="viewer_label_icc_model">Model</string>
     <string name="viewer_label_icc_copyright">Copyright</string>
     <string name="viewer_label_icc_size">Profile size</string>
-    <string name="viewer_label_icc_gain_map">HDR gain map</string>
+    <string name="viewer_label_icc_gain_map">HDR 增益圖</string>
     <string name="viewer_label_folder">資料夾</string>
     <string name="viewer_label_file_name">File name</string>
     <string name="viewer_label_file_size">File size</string>
