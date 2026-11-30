@@ -291,7 +291,7 @@
     <message>
         <location filename="ViewWindow.cpp" line="881"/>
         <source>Click to hide</source>
-        <translation type="unfinished"></translation>
+        <translation>Приховати</translation>
     </message>
     <message>
         <location filename="ViewWindow.cpp" line="1575"/>
@@ -338,7 +338,7 @@
     <message>
         <location filename="ViewWindow.cpp" line="3185"/>
         <source>The file &lt;%1&gt; is read-only. Please choose another file name.</source>
-        <translation type="unfinished"></translation>
+        <translation>Файл &lt;%1&gt; не можна редагувати. Оберіть інше ім&apos;я.</translation>
     </message>
     <message>
         <location filename="ViewWindow.cpp" line="3193"/>
@@ -450,12 +450,12 @@
         <location filename="AddressBar.cpp" line="123"/>
         <location filename="AddressBar.cpp" line="767"/>
         <source>Clear history</source>
-        <translation type="unfinished"></translation>
+        <translation>Очистити історію</translation>
     </message>
     <message>
         <location filename="AddressBar.cpp" line="1198"/>
         <source>Remove &quot;%1&quot; from the history?</source>
-        <translation type="unfinished"></translation>
+        <translation>Видалити &quot;%1&quot; з історії?</translation>
     </message>
 </context>
 <context>
@@ -484,7 +484,7 @@
     <message>
         <location filename="AutoDateTimeEdit.h" line="89"/>
         <source>Not set</source>
-        <translation type="unfinished"></translation>
+        <translation>Не задано</translation>
     </message>
 </context>
 <context>
@@ -590,7 +590,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="BoxUploader.cpp" line="40"/>
         <source>The file is too large to be uploaded (50 MB maximum).</source>
-        <translation type="unfinished"></translation>
+        <translation>Файл завеликий для завантаження (ліміт 50 MB).</translation>
     </message>
 </context>
 <context>
@@ -599,22 +599,22 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <location filename="AddressBar.cpp" line="655"/>
         <location filename="AddressBar.cpp" line="689"/>
         <source>No subfolders</source>
-        <translation type="unfinished"></translation>
+        <translation>Нема підпапок</translation>
     </message>
     <message>
         <location filename="AddressBar.cpp" line="759"/>
         <source>Copy path</source>
-        <translation type="unfinished"></translation>
+        <translation>Копіювати шлях</translation>
     </message>
     <message>
         <location filename="AddressBar.cpp" line="762"/>
         <source>Paste path</source>
-        <translation type="unfinished"></translation>
+        <translation>Вставити шлях</translation>
     </message>
     <message>
         <location filename="AddressBar.cpp" line="764"/>
         <source>Edit path</source>
-        <translation type="unfinished"></translation>
+        <translation>Редагувати шлях</translation>
     </message>
 </context>
 <context>
@@ -740,7 +740,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="BrowserWindow.cpp" line="2116"/>
         <source>Collapse all trees</source>
-        <translation type="unfinished"></translation>
+        <translation>Згорнути всі гілки</translation>
     </message>
     <message>
         <location filename="BrowserWindow.cpp" line="2131"/>
