@@ -454,7 +454,7 @@
     <message>
         <location filename="AddressBar.cpp" line="1198"/>
         <source>Remove &quot;%1&quot; from the history?</source>
-        <translation type="unfinished"></translation>
+        <translation>Odstraniti &quot;%1&quot; iz zgodovine?</translation>
     </message>
 </context>
 <context>
@@ -708,7 +708,7 @@ Ali želite izbrisati priljubljeno &quot;%1&quot;?</translation>
     <message>
         <location filename="BrowserWindow.cpp" line="2116"/>
         <source>Collapse all trees</source>
-        <translation type="unfinished"></translation>
+        <translation>Strni vsa drevesa</translation>
     </message>
     <message>
         <location filename="BrowserWindow.cpp" line="2131"/>
@@ -929,7 +929,7 @@ Ali želite izbrisati priljubljeno &quot;%1&quot;?</translation>
     <message>
         <location filename="CategorySets.cpp" line="107"/>
         <source>Show parent category</source>
-        <translation type="unfinished"></translation>
+        <translation>Prikaži nadrejeno kategorijo</translation>
     </message>
     <message>
         <location filename="CategorySets.cpp" line="206"/>
@@ -2177,7 +2177,7 @@ Ali želite izbrisati priljubljeno &quot;%1&quot;?</translation>
         <location filename="DBFilterModel.cpp" line="178"/>
         <location filename="DBFilterModel.cpp" line="198"/>
         <source>Location</source>
-        <translation type="unfinished">Lokacija</translation>
+        <translation>Lokacija</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="182"/>
@@ -2217,7 +2217,7 @@ Ali želite izbrisati priljubljeno &quot;%1&quot;?</translation>
     <message>
         <location filename="DBFilterModel.cpp" line="1867"/>
         <source>Other</source>
-        <translation type="unfinished">Drugo</translation>
+        <translation>Drugo</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2012"/>
@@ -3995,66 +3995,66 @@ Ali jo želite prepisati?</translation>
     <message>
         <location filename="ConvertLogModel.cpp" line="124"/>
         <source>Loading</source>
-        <translation type="unfinished"></translation>
+        <translation>Nalaganje</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="125"/>
         <location filename="ConvertLogModel.cpp" line="424"/>
         <location filename="ConvertLogModel.cpp" line="435"/>
         <source>Page %1</source>
-        <translation type="unfinished">Stran %1</translation>
+        <translation>Stran %1</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="146"/>
         <location filename="ConvertLogModel.cpp" line="390"/>
         <source>Errors</source>
-        <translation type="unfinished"></translation>
+        <translation>Napake</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="177"/>
         <location filename="ConvertLogModel.cpp" line="553"/>
         <source>Original</source>
-        <translation type="unfinished">Original</translation>
+        <translation>Izvirnik</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="357"/>
         <source>File</source>
-        <translation type="unfinished">Datoteka</translation>
+        <translation>Datoteka</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="357"/>
         <source>Output</source>
-        <translation type="unfinished">Izhod</translation>
+        <translation>Izhod</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="357"/>
         <source>Size</source>
-        <translation type="unfinished"></translation>
+        <translation>Velikost</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="357"/>
         <source>Ratio</source>
-        <translation type="unfinished">Razmerje</translation>
+        <translation>Razmerje</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="357"/>
         <source>Details</source>
-        <translation type="unfinished">Podrobnosti</translation>
+        <translation>Podrobnosti</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="378"/>
         <source>Summary</source>
-        <translation type="unfinished"></translation>
+        <translation>Povzetek</translation>
     </message>
     <message numerus="yes">
         <location filename="ConvertLogModel.cpp" line="392"/>
         <location filename="DlgConvert.cpp" line="3524"/>
         <source>%n error(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>napaka %n</numerusform>
+            <numerusform>%n napaki</numerusform>
+            <numerusform>%n napake</numerusform>
+            <numerusform>%n napak</numerusform>
         </translation>
     </message>
     <message numerus="yes">
@@ -4062,17 +4062,17 @@ Ali jo želite prepisati?</translation>
         <location filename="ConvertLogModel.cpp" line="538"/>
         <location filename="DlgConvert.cpp" line="3521"/>
         <source>%n file(s)</source>
-        <translation type="unfinished">
-            <numerusform>%n datoteke</numerusform>
+        <translation>
+            <numerusform>%n datoteka</numerusform>
             <numerusform>%n datoteki</numerusform>
-            <numerusform>%n datotek</numerusform>
+            <numerusform>%n datoteke</numerusform>
             <numerusform>%n datotek</numerusform>
         </translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="446"/>
         <source>Waiting</source>
-        <translation type="unfinished"></translation>
+        <translation>Čakanje</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="475"/>
@@ -4107,7 +4107,7 @@ Ali jo želite prepisati?</translation>
     <message>
         <location filename="ConvertLogModel.cpp" line="476"/>
         <source>Errors:</source>
-        <translation type="unfinished"></translation>
+        <translation>Napake:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="477"/>
@@ -4117,38 +4117,38 @@ Ali jo želite prepisati?</translation>
     <message>
         <location filename="ConvertLogModel.cpp" line="523"/>
         <source>Loading...</source>
-        <translation type="unfinished"></translation>
+        <translation>Nalaganje...</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="524"/>
         <source>Processing...</source>
-        <translation type="unfinished"></translation>
+        <translation>Obdelava...</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="525"/>
         <source>Saving...</source>
-        <translation type="unfinished"></translation>
+        <translation>Shranjevanje...</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="527"/>
         <location filename="DlgConvert.cpp" line="3519"/>
         <source>Stopped</source>
-        <translation type="unfinished"></translation>
+        <translation>Ustavljeno</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="555"/>
         <source>Deleted: %1, kept: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Izbrisano: %1, shranjeno: %2</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="568"/>
         <source>Deleted</source>
-        <translation type="unfinished"></translation>
+        <translation>Izbrisano</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="568"/>
         <source>Kept</source>
-        <translation type="unfinished"></translation>
+        <translation>Ohranjeno</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3618"/>
@@ -4172,80 +4172,80 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvert.cpp" line="494"/>
         <source>Hide presets</source>
-        <translation type="unfinished"></translation>
+        <translation>Skrij prednastavitve</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="502"/>
         <source>Show presets</source>
-        <translation type="unfinished"></translation>
+        <translation>Prikaži prednastavitve</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1090"/>
         <source>Unreadable preset</source>
-        <translation type="unfinished"></translation>
+        <translation>Neberljiva prednastavitev</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1100"/>
         <source>no action</source>
-        <translation type="unfinished"></translation>
+        <translation>brez dejanja</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgConvert.cpp" line="1100"/>
         <source>%n action(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n dejanje</numerusform>
+            <numerusform>%n dejanja</numerusform>
+            <numerusform>%n dejanja</numerusform>
+            <numerusform>%n dejanj</numerusform>
         </translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1111"/>
         <source>Source folder</source>
-        <translation type="unfinished">Izvorna mapa</translation>
+        <translation>Izvorna mapa</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1119"/>
         <source>ZIP: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>ZIP: %1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1121"/>
         <source>Email: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>E-pošta: %1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1123"/>
         <source>FTP: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>FTP: %1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1135"/>
         <location filename="DlgConvert.cpp" line="3574"/>
         <location filename="DlgConvert.cpp" line="3607"/>
         <source>Presets</source>
-        <translation type="unfinished">Prednastavitve</translation>
+        <translation>Prednastavitve</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1144"/>
         <source>&amp;Convert</source>
-        <translation type="unfinished">&amp;Pretvori</translation>
+        <translation>&amp;Pretvori</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgConvert.cpp" line="1147"/>
         <source>%n preset(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n prednastavitev</numerusform>
+            <numerusform>%n prednastavitvi</numerusform>
+            <numerusform>%n prednastavitve</numerusform>
+            <numerusform>%n prednastavitev</numerusform>
         </translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1149"/>
         <location filename="DlgConvert.cpp" line="3582"/>
         <source>current settings</source>
-        <translation type="unfinished"></translation>
+        <translation>trenutne nastavitve</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1311"/>
@@ -4253,42 +4253,47 @@ Do you want to continue?</source>
         <location filename="DlgConvert.cpp" line="2835"/>
         <location filename="DlgConvert.cpp" line="2854"/>
         <source>Load preset</source>
-        <translation type="unfinished">Naloži prednastavitev</translation>
+        <translation>Naloži prednastavitev</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1311"/>
         <source>Unable to read the preset:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Prednastavitve ni mogoče prebrati:
+%1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1358"/>
         <source>The preset &quot;%1&quot; has been modified.
 
 Load &quot;%2&quot; and discard the changes?</source>
-        <translation type="unfinished"></translation>
+        <translation>Prednastavitev &quot;%1&quot; je bila spremenjena.
+
+Naložim &quot;%2&quot; in zavržem spremembe?</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1359"/>
         <source>Load the preset &quot;%1&quot;?
 
 The current settings will be replaced.</source>
-        <translation type="unfinished"></translation>
+        <translation>Naloži prednastavitev &quot;%1&quot;?
+
+Trenutne nastavitve bodo zamenjane.</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1464"/>
         <source>Load preset...</source>
-        <translation type="unfinished"></translation>
+        <translation>Naloži prednastavitev...</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1466"/>
         <source>Export for NConvert...</source>
-        <translation type="unfinished">Izvozi za NConvert...</translation>
+        <translation>Izvozi za NConvert...</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1468"/>
         <source>Sort by name</source>
-        <translation type="unfinished"></translation>
+        <translation>Razvrsti po imenu</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="2494"/>
@@ -4303,30 +4308,32 @@ The current settings will be replaced.</source>
     <message>
         <location filename="DlgConvert.cpp" line="2796"/>
         <source>Load</source>
-        <translation type="unfinished"></translation>
+        <translation>Naloži</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="2798"/>
         <source>Remove from list</source>
-        <translation type="unfinished"></translation>
+        <translation>Odstrani s seznama</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="2835"/>
         <source>This file is not a valid preset:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ta datoteka ni veljavna prednastavitev:
+%1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="2874"/>
         <location filename="DlgConvert.cpp" line="2908"/>
         <source>Save preset</source>
-        <translation type="unfinished"></translation>
+        <translation>Shrani prednastavitev</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="2874"/>
         <source>Unable to write the file:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Datoteke ni mogoče zapisati: 
+%1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="2947"/>
@@ -4347,44 +4354,44 @@ The current settings will be replaced.</source>
     <message>
         <location filename="DlgConvert.cpp" line="3519"/>
         <source>%1 / %2 files</source>
-        <translation type="unfinished">%1 / %2 datotek</translation>
+        <translation>%1 / %2 datotek</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3529"/>
         <source>Started %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Začelo se je %1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3529"/>
         <source>%1 elapsed</source>
-        <translation type="unfinished"></translation>
+        <translation>Preteklo je %1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3531"/>
         <source>%1 remaining (end %2)</source>
-        <translation type="unfinished"></translation>
+        <translation>Preostane %1 (konec %2)</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3565"/>
         <source>%1: may replace the original files, also read by the other presets</source>
-        <translation type="unfinished"></translation>
+        <translation>%1: lahko nadomesti izvirne datoteke, ki jih berejo tudi druge prednastavitve</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3570"/>
         <source>%1 and %2: same folder, filename and format</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 in %2: ista mapa, ime datoteke in oblika zapisa</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3574"/>
         <source>Do you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>Ali želite nadaljevati?</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3607"/>
         <source>The preset &apos;%1&apos; can&apos;t be read, or its output is not a folder.
 
 ZIP, email and FTP outputs are not possible with several presets.</source>
-        <translation type="unfinished"></translation>
+        <translation>Izhodi v datoteke ZIP, e-pošta in FTP niso mogoči z več prednastavitvami.</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="4418"/>
@@ -5234,32 +5241,32 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvert.ui" line="49"/>
         <source>&lt;</source>
-        <translation type="unfinished">&lt;</translation>
+        <translation>&lt;</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="66"/>
         <source>Save</source>
-        <translation type="unfinished">Shrani</translation>
+        <translation>Shrani</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="77"/>
         <source>Save preset as...</source>
-        <translation type="unfinished"></translation>
+        <translation>Shrani prednastavitev kot...</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="80"/>
         <source>Save as...</source>
-        <translation type="unfinished">Shrani kot...</translation>
+        <translation>Shrani kot...</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="107"/>
         <source>Move up</source>
-        <translation type="unfinished"></translation>
+        <translation>Premakni navzgor</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="120"/>
         <source>Move down</source>
-        <translation type="unfinished"></translation>
+        <translation>Premakni navzdol</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="195"/>
@@ -5630,67 +5637,67 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvert.ui" line="799"/>
         <source>If file exists</source>
-        <translation type="unfinished"></translation>
+        <translation>Če datoteka obstaja</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="861"/>
         <source>Recipient</source>
-        <translation type="unfinished"></translation>
+        <translation>Prejemnik</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="897"/>
         <source>Output filename</source>
-        <translation type="unfinished">Izhodno ime datoteke</translation>
+        <translation>Izhodno ime datoteke</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="984"/>
         <source>Template</source>
-        <translation type="unfinished"></translation>
+        <translation>Predloga</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1079"/>
         <source>Example</source>
-        <translation type="unfinished"></translation>
+        <translation>Primer</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1148"/>
         <source>Preserve</source>
-        <translation type="unfinished"></translation>
+        <translation>Ohrani</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1154"/>
         <source>Metadata</source>
-        <translation type="unfinished">Metapodatki</translation>
+        <translation>Metapodatki</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1161"/>
         <source>Color profile</source>
-        <translation type="unfinished">Barvni profil</translation>
+        <translation>Barvni profil</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1168"/>
         <source>Original date/time</source>
-        <translation type="unfinished"></translation>
+        <translation>Izvirni datum/ura</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1175"/>
         <source>Original extension</source>
-        <translation type="unfinished"></translation>
+        <translation>Prvotna razširitev</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1206"/>
         <source>Keep multipage (when possible)</source>
-        <translation type="unfinished"></translation>
+        <translation>Naj bo večstrani (če je le mogoče)</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1213"/>
         <source>Convert all pages</source>
-        <translation type="unfinished"></translation>
+        <translation>Pretvori vse strani</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1223"/>
         <source>Advanced</source>
-        <translation type="unfinished"></translation>
+        <translation>Napredno</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1311"/>
@@ -5700,7 +5707,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvert.ui" line="1332"/>
         <source>Exit</source>
-        <translation type="unfinished"></translation>
+        <translation>Izhod</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1405"/>
@@ -8314,12 +8321,12 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgEditGps.ui" line="166"/>
         <source>Preview</source>
-        <translation type="unfinished">Predogled</translation>
+        <translation>Predogled</translation>
     </message>
     <message>
         <location filename="DlgEditGps.ui" line="188"/>
         <source>Map</source>
-        <translation type="unfinished"></translation>
+        <translation>Zemljevid</translation>
     </message>
     <message>
         <location filename="DlgEditGps.ui" line="225"/>
@@ -18004,37 +18011,37 @@ Ali želite izbrisati priljubljeno &quot;%1&quot;?</translation>
     <message>
         <location filename="GeoPlaces.cpp" line="37"/>
         <source>Africa</source>
-        <translation type="unfinished"></translation>
+        <translation>Afrika</translation>
     </message>
     <message>
         <location filename="GeoPlaces.cpp" line="37"/>
         <source>Antarctica</source>
-        <translation type="unfinished"></translation>
+        <translation>Antarktika</translation>
     </message>
     <message>
         <location filename="GeoPlaces.cpp" line="38"/>
         <source>Asia</source>
-        <translation type="unfinished"></translation>
+        <translation>Azija</translation>
     </message>
     <message>
         <location filename="GeoPlaces.cpp" line="38"/>
         <source>Europe</source>
-        <translation type="unfinished"></translation>
+        <translation>Evropa</translation>
     </message>
     <message>
         <location filename="GeoPlaces.cpp" line="38"/>
         <source>North America</source>
-        <translation type="unfinished"></translation>
+        <translation>Severna Amerika</translation>
     </message>
     <message>
         <location filename="GeoPlaces.cpp" line="39"/>
         <source>Oceania</source>
-        <translation type="unfinished"></translation>
+        <translation>Oceanija</translation>
     </message>
     <message>
         <location filename="GeoPlaces.cpp" line="39"/>
         <source>South America</source>
-        <translation type="unfinished"></translation>
+        <translation>Južna Amerika</translation>
     </message>
 </context>
 <context>
@@ -18089,7 +18096,7 @@ Ali želite izbrisati priljubljeno &quot;%1&quot;?</translation>
     <message>
         <location filename="SearchField.cpp" line="51"/>
         <source>Geolocation</source>
-        <translation type="unfinished"></translation>
+        <translation>Geolokacija</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="52"/>
@@ -20170,27 +20177,27 @@ Do you want to continue?</source>
     <message>
         <location filename="InfoPropertiesView.cpp" line="199"/>
         <source>Location</source>
-        <translation type="unfinished">Lokacija</translation>
+        <translation>Lokacija</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="200"/>
         <source>Continent</source>
-        <translation type="unfinished"></translation>
+        <translation>Celina</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="201"/>
         <source>Country</source>
-        <translation type="unfinished">Država</translation>
+        <translation>Država</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="203"/>
         <source>State</source>
-        <translation type="unfinished">Država</translation>
+        <translation>Država</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="205"/>
         <source>City</source>
-        <translation type="unfinished">Mesto</translation>
+        <translation>Mesto</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="211"/>
@@ -22372,7 +22379,7 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="xnview.cpp" line="1396"/>
         <source>Compare open images</source>
-        <translation type="unfinished"></translation>
+        <translation>Primerjaj odprte slike</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="1397"/>
@@ -23959,22 +23966,22 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="MyHistogram.cpp" line="277"/>
         <source>A linear scale that allows extremely high peaks to clip; Photoshop-style; Best for most images</source>
-        <translation type="unfinished"></translation>
+        <translation>Linearna lestvica, ki omogoča izrezovanje izjemno visokih vrhov; v slogu Photoshopa; najboljše za večino slik</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="278"/>
         <source>Non-linear adaptive scale</source>
-        <translation type="unfinished"></translation>
+        <translation>Nelinearna prilagodljiva lestvica</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="278"/>
         <source>Compresses high peaks to keep them on the scale (uses asinh stretching); Low values will appear higher; Best for astrophotography and HDR images</source>
-        <translation type="unfinished"></translation>
+        <translation>Stisne visoke vrhove, da ostanejo na lestvici (uporablja asinh stretching); Nizke vrednosti bodo videti višje; Najboljše za astrofotografijo in HDR slike</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="279"/>
         <source>Useful for very high dynamic range images that have detail in extremely low and high value </source>
-        <translation type="unfinished"></translation>
+        <translation>Uporabno za slike z zelo visokim dinamičnim razponom, ki imajo podrobnosti pri izjemno nizkih in visokih vrednostih </translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="281"/>
@@ -24096,7 +24103,7 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="MyTabBar.cpp" line="266"/>
         <source>Compare open images</source>
-        <translation type="unfinished"></translation>
+        <translation>Primerjaj odprte slike</translation>
     </message>
     <message>
         <location filename="MyTabBar.cpp" line="275"/>
@@ -25983,12 +25990,12 @@ Do you want to keep the thumbnails?
     <message>
         <location filename="xnview.cpp" line="2631"/>
         <source>Compare</source>
-        <translation type="unfinished">Primerjaj</translation>
+        <translation>Primerjaj</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="2631"/>
         <source>At least 2 images must be opened in tabs.</source>
-        <translation type="unfinished"></translation>
+        <translation>V zavihkih morata biti odprti vsaj dve sliki.</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="2685"/>
