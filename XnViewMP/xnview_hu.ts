@@ -4034,28 +4034,28 @@ Szeretné folytatni?</translation>
         <location filename="ConvertLogModel.cpp" line="146"/>
         <location filename="ConvertLogModel.cpp" line="390"/>
         <source>Errors</source>
-        <translation type="unfinished"></translation>
+        <translation>Hibák</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="177"/>
         <location filename="ConvertLogModel.cpp" line="553"/>
         <source>Original</source>
-        <translation type="unfinished">Eredeti</translation>
+        <translation>Eredeti</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="357"/>
         <source>File</source>
-        <translation type="unfinished">Fájl</translation>
+        <translation>Fájl</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="357"/>
         <source>Output</source>
-        <translation type="unfinished">Kimenet</translation>
+        <translation>Kimenet</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="357"/>
         <source>Size</source>
-        <translation type="unfinished">Méret</translation>
+        <translation>Méret</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="357"/>
@@ -4065,7 +4065,7 @@ Szeretné folytatni?</translation>
     <message>
         <location filename="ConvertLogModel.cpp" line="357"/>
         <source>Details</source>
-        <translation type="unfinished">Részletek</translation>
+        <translation>Részletek</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="378"/>
@@ -4076,8 +4076,8 @@ Szeretné folytatni?</translation>
         <location filename="ConvertLogModel.cpp" line="392"/>
         <location filename="DlgConvert.cpp" line="3524"/>
         <source>%n error(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n hiba</numerusform>
         </translation>
     </message>
     <message numerus="yes">
@@ -4085,7 +4085,7 @@ Szeretné folytatni?</translation>
         <location filename="ConvertLogModel.cpp" line="538"/>
         <location filename="DlgConvert.cpp" line="3521"/>
         <source>%n file(s)</source>
-        <translation type="unfinished">
+        <translation>
             <numerusform>%n fájl</numerusform>
         </translation>
     </message>
@@ -4127,7 +4127,7 @@ Szeretné folytatni?</translation>
     <message>
         <location filename="ConvertLogModel.cpp" line="476"/>
         <source>Errors:</source>
-        <translation type="unfinished"></translation>
+        <translation>Hibák:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="477"/>
@@ -4142,12 +4142,12 @@ Szeretné folytatni?</translation>
     <message>
         <location filename="ConvertLogModel.cpp" line="524"/>
         <source>Processing...</source>
-        <translation type="unfinished"></translation>
+        <translation>Feldolgozás...</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="525"/>
         <source>Saving...</source>
-        <translation type="unfinished"></translation>
+        <translation>Mentés...</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="527"/>
@@ -4257,7 +4257,7 @@ Szeretné folytatni?</translation>
     <message>
         <location filename="DlgConvert.cpp" line="1111"/>
         <source>Source folder</source>
-        <translation type="unfinished">Forrás mappa</translation>
+        <translation>Forrásmappa</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1119"/>
@@ -4267,12 +4267,12 @@ Szeretné folytatni?</translation>
     <message>
         <location filename="DlgConvert.cpp" line="1121"/>
         <source>Email: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>E-mail: %1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1123"/>
         <source>FTP: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>FTP: %1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1135"/>
@@ -4284,7 +4284,7 @@ Szeretné folytatni?</translation>
     <message>
         <location filename="DlgConvert.cpp" line="1144"/>
         <source>&amp;Convert</source>
-        <translation type="unfinished">&amp;Konvertálás</translation>
+        <translation>&amp;Konvertálás</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgConvert.cpp" line="1147"/>
@@ -4345,12 +4345,12 @@ The current settings will be replaced.</source>
     <message>
         <location filename="DlgConvert.cpp" line="2796"/>
         <source>Load</source>
-        <translation type="unfinished"></translation>
+        <translation>Betöltés</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="2798"/>
         <source>Remove from list</source>
-        <translation type="unfinished"></translation>
+        <translation>Eltávolítás a listából</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="2835"/>
@@ -4411,7 +4411,7 @@ Felül szeretné írni?</translation>
     <message>
         <location filename="DlgConvert.cpp" line="3519"/>
         <source>%1 / %2 files</source>
-        <translation type="unfinished">%1 / %2 fájl</translation>
+        <translation>%1 / %2 fájl</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3529"/>
@@ -4441,7 +4441,7 @@ Felül szeretné írni?</translation>
     <message>
         <location filename="DlgConvert.cpp" line="3574"/>
         <source>Do you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>Folytatni szeretné?</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3607"/>
@@ -5508,12 +5508,12 @@ Biztos folytassuk?</translation>
     <message>
         <location filename="DlgConvert.ui" line="49"/>
         <source>&lt;</source>
-        <translation type="unfinished">&lt;</translation>
+        <translation>&lt;</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="66"/>
         <source>Save</source>
-        <translation type="unfinished">Mentés</translation>
+        <translation>Mentés</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="77"/>
@@ -5523,7 +5523,7 @@ Biztos folytassuk?</translation>
     <message>
         <location filename="DlgConvert.ui" line="80"/>
         <source>Save as...</source>
-        <translation type="unfinished">Mentés másként...</translation>
+        <translation>Mentés másként...</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="107"/>
@@ -5568,7 +5568,7 @@ Biztos folytassuk?</translation>
     <message>
         <location filename="DlgConvert.ui" line="897"/>
         <source>Output filename</source>
-        <translation type="unfinished">Kimeneti fájlnév</translation>
+        <translation>Kimeneti fájlnév</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="984"/>
@@ -5588,22 +5588,22 @@ Biztos folytassuk?</translation>
     <message>
         <location filename="DlgConvert.ui" line="1154"/>
         <source>Metadata</source>
-        <translation type="unfinished"></translation>
+        <translation>Metaadat</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1161"/>
         <source>Color profile</source>
-        <translation type="unfinished">Színprofil</translation>
+        <translation>Színprofil</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1168"/>
         <source>Original date/time</source>
-        <translation type="unfinished"></translation>
+        <translation>Eredeti dátum/idő</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1175"/>
         <source>Original extension</source>
-        <translation type="unfinished"></translation>
+        <translation>Eredeti kiterjesztés</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1206"/>
@@ -5618,7 +5618,7 @@ Biztos folytassuk?</translation>
     <message>
         <location filename="DlgConvert.ui" line="1223"/>
         <source>Advanced</source>
-        <translation type="unfinished"></translation>
+        <translation>Haladó</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1318"/>
@@ -5628,7 +5628,7 @@ Biztos folytassuk?</translation>
     <message>
         <location filename="DlgConvert.ui" line="1332"/>
         <source>Exit</source>
-        <translation type="unfinished"></translation>
+        <translation>Kilépés</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1405"/>
@@ -7594,7 +7594,7 @@ Biztos folytassuk?</translation>
         <location filename="DlgCulling.cpp" line="147"/>
         <location filename="DlgCulling.cpp" line="412"/>
         <source>Input</source>
-        <translation type="unfinished">Bemenet</translation>
+        <translation>Bemenet</translation>
     </message>
     <message>
         <location filename="DlgCulling.cpp" line="148"/>
