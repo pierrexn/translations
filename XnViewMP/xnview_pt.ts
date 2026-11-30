@@ -455,7 +455,7 @@
     <message>
         <location filename="AddressBar.cpp" line="1198"/>
         <source>Remove &quot;%1&quot; from the history?</source>
-        <translation type="unfinished"></translation>
+        <translation>Remover &quot;%1&quot; do histórico?</translation>
     </message>
 </context>
 <context>
@@ -692,7 +692,7 @@ Deseja apagar o favorito &quot;%1&quot;?</translation>
     <message>
         <location filename="BrowserWindow.cpp" line="2116"/>
         <source>Collapse all trees</source>
-        <translation type="unfinished"></translation>
+        <translation>Colapsar todas as ramificações</translation>
     </message>
     <message>
         <location filename="BrowserWindow.cpp" line="2341"/>
@@ -932,7 +932,7 @@ Deseja apagar o favorito &quot;%1&quot;?</translation>
     <message>
         <location filename="CategorySets.cpp" line="107"/>
         <source>Show parent category</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar a categoria superior</translation>
     </message>
     <message>
         <location filename="CategorySets.cpp" line="206"/>
@@ -1326,7 +1326,7 @@ Deseja apagar o favorito &quot;%1&quot;?</translation>
         <location filename="DlgConvertEmpty.h" line="29"/>
         <location filename="DlgConvertProcess.h" line="173"/>
         <source>No settings</source>
-        <translation>Sem parâmetros</translation>
+        <translation>Sem definições</translation>
     </message>
     <message>
         <location filename="DlgConvertProcess.h" line="232"/>
@@ -2183,7 +2183,7 @@ Deseja apagar o favorito &quot;%1&quot;?</translation>
         <location filename="DBFilterModel.cpp" line="178"/>
         <location filename="DBFilterModel.cpp" line="198"/>
         <source>Location</source>
-        <translation type="unfinished">Local</translation>
+        <translation>Local</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="182"/>
@@ -2223,7 +2223,7 @@ Deseja apagar o favorito &quot;%1&quot;?</translation>
     <message>
         <location filename="DBFilterModel.cpp" line="1867"/>
         <source>Other</source>
-        <translation type="unfinished"></translation>
+        <translation>Outra</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2012"/>
@@ -2301,7 +2301,7 @@ Deseja apagar o favorito &quot;%1&quot;?</translation>
     <message>
         <location filename="DlgAcquireInto.ui" line="119"/>
         <source>Settings...</source>
-        <translation>Configurações...</translation>
+        <translation>Definições...</translation>
     </message>
     <message>
         <location filename="DlgAcquireInto.ui" line="141"/>
@@ -2444,7 +2444,7 @@ Deseja apagar o favorito &quot;%1&quot;?</translation>
     <message>
         <location filename="DlgBanner.ui" line="48"/>
         <source>Settings</source>
-        <translation>Configurações</translation>
+        <translation>Definições</translation>
     </message>
     <message>
         <location filename="DlgBanner.ui" line="56"/>
@@ -2831,7 +2831,7 @@ Deseja apagar o favorito &quot;%1&quot;?</translation>
     <message>
         <location filename="DlgBatchResize.ui" line="1027"/>
         <source>Settings...</source>
-        <translation>Parâmetros...</translation>
+        <translation>Definições...</translation>
     </message>
     <message>
         <location filename="DlgBatchResize.ui" line="1039"/>
@@ -2912,7 +2912,7 @@ Deseja apagar o favorito &quot;%1&quot;?</translation>
     <message>
         <location filename="DlgBatchResize.ui" line="171"/>
         <source>Settings</source>
-        <translation>Configurações</translation>
+        <translation>Definições</translation>
     </message>
     <message>
         <location filename="DlgBatchResize.ui" line="1280"/>
@@ -2952,7 +2952,7 @@ Deseja apagar o favorito &quot;%1&quot;?</translation>
     <message>
         <location filename="DlgBatchResize.ui" line="1371"/>
         <source>Load format settings...</source>
-        <translation>Carregar parâmetros de formatação...</translation>
+        <translation>Carregar definições de formatação...</translation>
     </message>
     <message>
         <location filename="DlgBatchResize.ui" line="199"/>
@@ -3019,7 +3019,7 @@ Deseja apagar o favorito &quot;%1&quot;?</translation>
         <location filename="DlgBatchResize.cpp" line="590"/>
         <source>The &apos;Use multiple CPU Cores&apos; setting was disabled. This setting can&apos;t be combined with &apos;Ask&apos; mode or multipage PDF files.</source>
         <oldsource>The &apos;Use CPU Cores&apos; setting was disabled. This setting can&apos;t be combined with &apos;Ask&apos; mode or multipage PDF files.</oldsource>
-        <translation>A configuração &apos;Usar Núcleos de CPU&apos; foi inactivada. Esta configuração não pode ser combinada com o modo &apos;Perguntar&apos; ou com ficheiros PDF de páginas múltiplas.</translation>
+        <translation>A definição &apos;Usar Núcleos de CPU&apos; foi inactivada. Esta configuração não pode ser combinada com o modo &apos;Perguntar&apos; ou com ficheiros PDF de páginas múltiplas.</translation>
     </message>
     <message>
         <location filename="DlgBatchResize.cpp" line="638"/>
@@ -3271,7 +3271,7 @@ Deseja substituí-lo?</translation>
     <message>
         <location filename="DlgCapture.ui" line="216"/>
         <source>Settings...</source>
-        <translation>Configurações...</translation>
+        <translation>Definições...</translation>
     </message>
     <message>
         <location filename="DlgCapture.ui" line="264"/>
@@ -3517,7 +3517,7 @@ Deseja substituí-lo?</translation>
     <message>
         <location filename="DlgContactSheet.ui" line="34"/>
         <source>Settings</source>
-        <translation>Configurações</translation>
+        <translation>Definições</translation>
     </message>
     <message>
         <location filename="DlgContactSheet.ui" line="42"/>
@@ -3688,7 +3688,7 @@ Deseja substituí-lo?</translation>
     <message>
         <location filename="DlgContactSheet.ui" line="693"/>
         <source>Settings...</source>
-        <translation>Configuração...</translation>
+        <translation>Definições...</translation>
     </message>
     <message>
         <location filename="DlgContactSheet.ui" line="704"/>
@@ -4004,12 +4004,12 @@ Deseja gravar por cima?</translation>
     <message>
         <location filename="DlgConvert.cpp" line="494"/>
         <source>Hide presets</source>
-        <translation type="unfinished"></translation>
+        <translation>Ocultar pré-configurações</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="502"/>
         <source>Show presets</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar pré-configurações</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="973"/>
@@ -4019,66 +4019,66 @@ Deseja gravar por cima?</translation>
     <message>
         <location filename="DlgConvert.cpp" line="1090"/>
         <source>Unreadable preset</source>
-        <translation type="unfinished"></translation>
+        <translation>Pré-configuração ilegível</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1100"/>
         <source>no action</source>
-        <translation type="unfinished"></translation>
+        <translation>nenhuma acção</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgConvert.cpp" line="1100"/>
         <source>%n action(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n acção</numerusform>
+            <numerusform>%n acções</numerusform>
         </translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1111"/>
         <source>Source folder</source>
-        <translation type="unfinished">Pasta de origem</translation>
+        <translation>Pasta de origem</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1119"/>
         <source>ZIP: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>ZIP: %1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1121"/>
         <source>Email: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Email: %1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1123"/>
         <source>FTP: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>FTP: %1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1135"/>
         <location filename="DlgConvert.cpp" line="3574"/>
         <location filename="DlgConvert.cpp" line="3607"/>
         <source>Presets</source>
-        <translation type="unfinished"></translation>
+        <translation>Pré-configurações</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1144"/>
         <source>&amp;Convert</source>
-        <translation type="unfinished">&amp;Converter</translation>
+        <translation>&amp;Converter</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgConvert.cpp" line="1147"/>
         <source>%n preset(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n pré-configuração</numerusform>
+            <numerusform>%n pré-configurações</numerusform>
         </translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1149"/>
         <location filename="DlgConvert.cpp" line="3582"/>
         <source>current settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Definições actuais</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1311"/>
@@ -4086,42 +4086,47 @@ Deseja gravar por cima?</translation>
         <location filename="DlgConvert.cpp" line="2835"/>
         <location filename="DlgConvert.cpp" line="2854"/>
         <source>Load preset</source>
-        <translation type="unfinished">Carregar pré-configuração</translation>
+        <translation>Carregar pré-configuração</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1311"/>
         <source>Unable to read the preset:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível ler a pré-configuração:
+%1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1358"/>
         <source>The preset &quot;%1&quot; has been modified.
 
 Load &quot;%2&quot; and discard the changes?</source>
-        <translation type="unfinished"></translation>
+        <translation>A pré-configuração &quot;%1&quot; foi modificada
+
+Carregar &quot;%2&quot; sem gravar as alterações?</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1359"/>
         <source>Load the preset &quot;%1&quot;?
 
 The current settings will be replaced.</source>
-        <translation type="unfinished"></translation>
+        <translation>Carregar a pré-configuração &quot;%1&quot;?
+
+As actuais definições serão substituídas.</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1464"/>
         <source>Load preset...</source>
-        <translation type="unfinished"></translation>
+        <translation>Carregar pré-configuração...</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1466"/>
         <source>Export for NConvert...</source>
-        <translation type="unfinished">Exportar para NConvert...</translation>
+        <translation>Exportar para NConvert...</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1468"/>
         <source>Sort by name</source>
-        <translation type="unfinished"></translation>
+        <translation>Ordenar pelo nome</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="2364"/>
@@ -4147,92 +4152,94 @@ The current settings will be replaced.</source>
     <message>
         <location filename="DlgConvert.cpp" line="2796"/>
         <source>Load</source>
-        <translation type="unfinished"></translation>
+        <translation>Carregar</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="2798"/>
         <source>Remove from list</source>
-        <translation type="unfinished"></translation>
+        <translation>Remover da lista</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="2835"/>
         <source>This file is not a valid preset:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Este ficheiro não é uma pré-configuração válida:
+%1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="2874"/>
         <location filename="DlgConvert.cpp" line="2908"/>
         <source>Save preset</source>
-        <translation type="unfinished">Gravar pré-configuração</translation>
+        <translation>Gravar pré-configuração</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="2874"/>
         <source>Unable to write the file:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Não foi possível gravar o ficheiro:
+%1</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="124"/>
         <source>Loading</source>
-        <translation type="unfinished"></translation>
+        <translation>Carregando</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="125"/>
         <location filename="ConvertLogModel.cpp" line="424"/>
         <location filename="ConvertLogModel.cpp" line="435"/>
         <source>Page %1</source>
-        <translation type="unfinished">Página %1</translation>
+        <translation>Página %1</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="146"/>
         <location filename="ConvertLogModel.cpp" line="390"/>
         <source>Errors</source>
-        <translation type="unfinished"></translation>
+        <translation>Erros</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="177"/>
         <location filename="ConvertLogModel.cpp" line="553"/>
         <source>Original</source>
-        <translation type="unfinished">Original</translation>
+        <translation>Original</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="357"/>
         <source>File</source>
-        <translation type="unfinished">Ficheiro</translation>
+        <translation>Ficheiro</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="357"/>
         <source>Output</source>
-        <translation type="unfinished"></translation>
+        <translation>Destino</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="357"/>
         <source>Size</source>
-        <translation type="unfinished">Tamanho</translation>
+        <translation>Tamanho</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="357"/>
         <source>Ratio</source>
-        <translation type="unfinished">Proporção</translation>
+        <translation>Proporção</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="357"/>
         <source>Details</source>
-        <translation type="unfinished">Detalhes</translation>
+        <translation>Detalhes</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="378"/>
         <source>Summary</source>
-        <translation type="unfinished"></translation>
+        <translation>Resumo</translation>
     </message>
     <message numerus="yes">
         <location filename="ConvertLogModel.cpp" line="392"/>
         <location filename="DlgConvert.cpp" line="3524"/>
         <source>%n error(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>&amp;n erro</numerusform>
+            <numerusform>&amp;n erros</numerusform>
         </translation>
     </message>
     <message numerus="yes">
@@ -4240,7 +4247,7 @@ The current settings will be replaced.</source>
         <location filename="ConvertLogModel.cpp" line="538"/>
         <location filename="DlgConvert.cpp" line="3521"/>
         <source>%n file(s)</source>
-        <translation type="unfinished">
+        <translation>
             <numerusform>%n ficheiro</numerusform>
             <numerusform>%n ficheiros</numerusform>
         </translation>
@@ -4248,7 +4255,7 @@ The current settings will be replaced.</source>
     <message>
         <location filename="ConvertLogModel.cpp" line="446"/>
         <source>Waiting</source>
-        <translation type="unfinished"></translation>
+        <translation>Aguardando</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="475"/>
@@ -4293,7 +4300,7 @@ The current settings will be replaced.</source>
     <message>
         <location filename="ConvertLogModel.cpp" line="476"/>
         <source>Errors:</source>
-        <translation type="unfinished"></translation>
+        <translation>Erros:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="477"/>
@@ -4308,38 +4315,38 @@ The current settings will be replaced.</source>
     <message>
         <location filename="ConvertLogModel.cpp" line="523"/>
         <source>Loading...</source>
-        <translation type="unfinished"></translation>
+        <translation>Carregando...</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="524"/>
         <source>Processing...</source>
-        <translation type="unfinished"></translation>
+        <translation>Processando...</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="525"/>
         <source>Saving...</source>
-        <translation type="unfinished"></translation>
+        <translation>Gravando...</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="527"/>
         <location filename="DlgConvert.cpp" line="3519"/>
         <source>Stopped</source>
-        <translation type="unfinished"></translation>
+        <translation>Parado</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="555"/>
         <source>Deleted: %1, kept: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Apagado: %1, mantido: %2</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="568"/>
         <source>Deleted</source>
-        <translation type="unfinished"></translation>
+        <translation>Apagado</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="568"/>
         <source>Kept</source>
-        <translation type="unfinished"></translation>
+        <translation>Mantido</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3364"/>
@@ -4445,44 +4452,46 @@ Deseja substituí-lo?</translation>
     <message>
         <location filename="DlgConvert.cpp" line="3519"/>
         <source>%1 / %2 files</source>
-        <translation type="unfinished">%1 / %2 ficheiros</translation>
+        <translation>%1 / %2 ficheiros</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3529"/>
         <source>Started %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Iniciado %1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3529"/>
         <source>%1 elapsed</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 passado</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3531"/>
         <source>%1 remaining (end %2)</source>
-        <translation type="unfinished"></translation>
+        <translation>Faltam %1 (termina em %2)</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3565"/>
         <source>%1: may replace the original files, also read by the other presets</source>
-        <translation type="unfinished"></translation>
+        <translation>%1: pode substituir os ficheiros originais, bem como ler as outras pré-configurações</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3570"/>
         <source>%1 and %2: same folder, filename and format</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 e %2: mesma pasta, nome e formato</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3574"/>
         <source>Do you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>Deseja continuar?</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3607"/>
         <source>The preset &apos;%1&apos; can&apos;t be read, or its output is not a folder.
 
 ZIP, email and FTP outputs are not possible with several presets.</source>
-        <translation type="unfinished"></translation>
+        <translation>A pré-configuração &apos;%1&apos; não pôde ser lida, ou o seu destino não é uma pasta.
+
+Destinos de ZIP, email e FTP não são possíveis em certas pré-configurações.</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3618"/>
@@ -4520,7 +4529,7 @@ Deseja continuar?</translation>
         <location filename="DlgConvert.cpp" line="3797"/>
         <source>The &apos;Use multiple CPU Cores&apos; setting was disabled. This setting can&apos;t be combined with &apos;Ask&apos; mode or multipage PDF files.</source>
         <oldsource>The &apos;Use CPU Cores&apos; setting was disabled. This setting can&apos;t be combined with &apos;Ask&apos; mode or multipage PDF files.</oldsource>
-        <translation>A configuração &apos;Usar Núcleos de CPU&apos; foi inactivada. Esta configuração não pode ser combinada com o modo &apos;Perguntar&apos; ou com ficheiros PDF de páginas múltiplas.</translation>
+        <translation>A definição &apos;Usar Núcleos de CPU&apos; foi inactivada. Esta configuração não pode ser combinada com o modo &apos;Perguntar&apos; ou com ficheiros PDF de páginas múltiplas.</translation>
     </message>
 </context>
 <context>
@@ -5141,32 +5150,32 @@ Deseja continuar?</translation>
     <message>
         <location filename="DlgConvert.ui" line="49"/>
         <source>&lt;</source>
-        <translation type="unfinished">&lt;</translation>
+        <translation>&lt;</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="66"/>
         <source>Save</source>
-        <translation type="unfinished">Gravar</translation>
+        <translation>Gravar</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="77"/>
         <source>Save preset as...</source>
-        <translation type="unfinished"></translation>
+        <translation>Gravar pré-configuração como...</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="80"/>
         <source>Save as...</source>
-        <translation type="unfinished">Gravar como...</translation>
+        <translation>Gravar como...</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="107"/>
         <source>Move up</source>
-        <translation type="unfinished"></translation>
+        <translation>Deslocar para cima</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="120"/>
         <source>Move down</source>
-        <translation type="unfinished"></translation>
+        <translation>Deslocar para baixo</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="375"/>
@@ -5186,22 +5195,22 @@ Deseja continuar?</translation>
     <message>
         <location filename="DlgConvert.ui" line="799"/>
         <source>If file exists</source>
-        <translation type="unfinished"></translation>
+        <translation>Se o ficheiro já existe</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="861"/>
         <source>Recipient</source>
-        <translation type="unfinished"></translation>
+        <translation>Destinatário</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="897"/>
         <source>Output filename</source>
-        <translation type="unfinished">Nome do ficheiro de destino</translation>
+        <translation>Nome do ficheiro de destino</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="984"/>
         <source>Template</source>
-        <translation type="unfinished"></translation>
+        <translation>Modelo</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1004"/>
@@ -5259,7 +5268,7 @@ Deseja continuar?</translation>
         <location filename="DlgConvert-old.ui" line="1322"/>
         <location filename="DlgConvert-old.ui" line="1473"/>
         <source>Settings...</source>
-        <translation>Parâmetros...</translation>
+        <translation>Definições...</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="693"/>
@@ -5560,47 +5569,47 @@ Deseja continuar?</translation>
     <message>
         <location filename="DlgConvert.ui" line="1079"/>
         <source>Example</source>
-        <translation type="unfinished"></translation>
+        <translation>Exemplo</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1148"/>
         <source>Preserve</source>
-        <translation type="unfinished"></translation>
+        <translation>Manter</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1154"/>
         <source>Metadata</source>
-        <translation type="unfinished">Metadados</translation>
+        <translation>Metadados</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1161"/>
         <source>Color profile</source>
-        <translation type="unfinished">Perfil de cor</translation>
+        <translation>Perfil de cor</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1168"/>
         <source>Original date/time</source>
-        <translation type="unfinished"></translation>
+        <translation>Data/hora original</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1175"/>
         <source>Original extension</source>
-        <translation type="unfinished"></translation>
+        <translation>Extensão original</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1206"/>
         <source>Keep multipage (when possible)</source>
-        <translation type="unfinished"></translation>
+        <translation>Manter formato multipágina (dentro do possível)</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1213"/>
         <source>Convert all pages</source>
-        <translation type="unfinished"></translation>
+        <translation>Converter todas as páginas</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1223"/>
         <source>Advanced</source>
-        <translation type="unfinished"></translation>
+        <translation>Avançado</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1318"/>
@@ -5610,13 +5619,13 @@ Deseja continuar?</translation>
     <message>
         <location filename="DlgConvert.ui" line="1332"/>
         <source>Exit</source>
-        <translation type="unfinished"></translation>
+        <translation>Sair</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1682"/>
         <location filename="DlgConvert-old.ui" line="101"/>
         <source>Load format settings...</source>
-        <translation>Carregar parâmetros de formatação...</translation>
+        <translation>Carregar definições de formatação...</translation>
     </message>
     <message>
         <location filename="DlgConvert-old.ui" line="162"/>
@@ -5715,7 +5724,7 @@ Deseja continuar?</translation>
     <message>
         <location filename="DlgConvert.ui" line="1405"/>
         <source>Settings</source>
-        <translation>Configurações</translation>
+        <translation>Definições</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1458"/>
@@ -5775,7 +5784,7 @@ Deseja continuar?</translation>
     <message>
         <location filename="DlgConvert.ui" line="1584"/>
         <source>Note: You need to start with admin rights to be able to change this setting</source>
-        <translation>Nota: precisa de abrir o programa como administrador para poder modificar esta configuração</translation>
+        <translation>Nota: precisa de abrir o programa como administrador para poder modificar esta definição</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1645"/>
@@ -6302,7 +6311,7 @@ Deseja continuar?</translation>
     <message>
         <location filename="DlgConvertIptc.ui" line="193"/>
         <source>Works only for JPEG, TIFF, PNG output format</source>
-        <translation>Funciona apenas com formatos de output JPEG, TIFF ou PNG</translation>
+        <translation>Funciona apenas com formatos de destino JPEG, TIFF ou PNG</translation>
     </message>
     <message>
         <location filename="DlgConvertIptc.h" line="243"/>
@@ -7330,7 +7339,7 @@ Deseja continuar?</translation>
     <message>
         <location filename="DlgConvertWatermark.ui" line="39"/>
         <source>Proportional</source>
-        <translation>Proporção</translation>
+        <translation>Proporcional</translation>
     </message>
     <message>
         <location filename="DlgConvertWatermark.ui" line="148"/>
@@ -7562,7 +7571,7 @@ Deseja continuar?</translation>
     <message>
         <location filename="DlgCreateMulti.ui" line="222"/>
         <source>Settings...</source>
-        <translation>Configuração...</translation>
+        <translation>Definições...</translation>
     </message>
     <message>
         <location filename="DlgCreateMulti.cpp" line="123"/>
@@ -8284,12 +8293,12 @@ Deseja continuar?</translation>
     <message>
         <location filename="DlgEditGps.ui" line="166"/>
         <source>Preview</source>
-        <translation type="unfinished">Pré-visualização</translation>
+        <translation>Pré-visualização</translation>
     </message>
     <message>
         <location filename="DlgEditGps.ui" line="188"/>
         <source>Map</source>
-        <translation type="unfinished">Mapa</translation>
+        <translation>Mapa</translation>
     </message>
     <message>
         <location filename="DlgEditGps.ui" line="225"/>
@@ -8444,7 +8453,7 @@ Por favor verifique se os ficheiros não estão protegidos!</translation>
     <message>
         <location filename="DlgEmail.ui" line="79"/>
         <source>SMTP settings...</source>
-        <translation>Parâmetros SMTP...</translation>
+        <translation>Definições SMTP...</translation>
     </message>
     <message>
         <location filename="DlgEmail.ui" line="88"/>
@@ -8523,7 +8532,7 @@ Por favor verifique se os ficheiros não estão protegidos!</translation>
     <message>
         <location filename="DlgEmailSettings.ui" line="14"/>
         <source>Email settings</source>
-        <translation>Parâmetros de email</translation>
+        <translation>Definições de email</translation>
     </message>
     <message>
         <location filename="DlgEmailSettings.ui" line="22"/>
@@ -9376,7 +9385,7 @@ Por favor tente, abrindo o programa como administrador.</translation>
     <message>
         <location filename="DlgFtp.ui" line="35"/>
         <source>Save settings</source>
-        <translation>Gravar parâmetros</translation>
+        <translation>Gravar definições</translation>
     </message>
     <message>
         <location filename="DlgFtp.ui" line="49"/>
@@ -11319,7 +11328,7 @@ Por favor verifique se os ficheiros não estão protegidos!</translation>
     <message>
         <location filename="DlgReadSettings.ui" line="14"/>
         <source>Load format settings</source>
-        <translation>Carregar parâmetros de formatação</translation>
+        <translation>Carregar definições de formatação</translation>
     </message>
 </context>
 <context>
@@ -11327,7 +11336,7 @@ Por favor verifique se os ficheiros não estão protegidos!</translation>
     <message>
         <location filename="DlgReadWriteSettings.ui" line="14"/>
         <source>Format settings</source>
-        <translation>Parâmetros de formatação</translation>
+        <translation>Definições de formatação</translation>
     </message>
     <message>
         <location filename="DlgReadWriteSettings.ui" line="27"/>
@@ -11781,7 +11790,7 @@ Prefere retirá-los?</translation>
     <message>
         <location filename="DlgResize.ui" line="39"/>
         <source>Save current settings as new preset</source>
-        <translation>Gravar o configuração actual como nova pré-definição</translation>
+        <translation>Gravar a definição actual como nova pré-configuração</translation>
     </message>
     <message>
         <location filename="DlgResize.ui" line="113"/>
@@ -12918,7 +12927,7 @@ Deseja remover registos atribuídos a uma categoria?</translation>
     <message>
         <location filename="DlgSettings.ui" line="14"/>
         <source>Settings</source>
-        <translation>Parâmetros</translation>
+        <translation>Definições</translation>
     </message>
     <message>
         <location filename="DlgSettings.ui" line="30"/>
@@ -13195,7 +13204,7 @@ Miniatura</translation>
     <message>
         <location filename="DlgSettingsFormat.ui" line="123"/>
         <source>Show write settings before saving</source>
-        <translation>Mostrar primeiro as configurações de gravação</translation>
+        <translation>Mostrar primeiro as definições de gravação</translation>
     </message>
     <message>
         <location filename="DlgSettingsFormat.ui" line="131"/>
@@ -13818,7 +13827,7 @@ Miniatura</translation>
     <message>
         <location filename="DlgSettingsIntegration.ui" line="184"/>
         <source>Settings - General</source>
-        <translation>Configurações - Geral</translation>
+        <translation>Definições - Geral</translation>
     </message>
     <message>
         <location filename="DlgSettingsIntegration.ui" line="201"/>
@@ -13832,7 +13841,7 @@ Miniatura</translation>
     <message>
         <location filename="DlgSettingsIntegration.ui" line="230"/>
         <source>Settings - Other</source>
-        <translation>Configurações - Outras</translation>
+        <translation>Definições - Outras</translation>
     </message>
     <message>
         <location filename="DlgSettingsIntegration.ui" line="280"/>
@@ -14975,7 +14984,7 @@ Pretende reatribuir?</translation>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="211"/>
         <source>Go to Thumbnail DB related settings &gt;&gt;</source>
-        <translation>Configurações relacionadas com a DB de miniaturas &gt;&gt;</translation>
+        <translation>Definições relacionadas com a DB de miniaturas &gt;&gt;</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="247"/>
@@ -15257,7 +15266,7 @@ Pretende reatribuir?</translation>
         <location filename="DlgSettingsView.ui" line="898"/>
         <source>(From Settings › File list › Custom Filter)</source>
         <oldsource>(From Settings&gt;File list&gt;Custom Filter)</oldsource>
-        <translation>(Da Configuração › Lista de ficheiros › Filtro Personalizado)</translation>
+        <translation>(De Definições › Lista de ficheiros › Filtro Personalizado)</translation>
     </message>
     <message>
         <location filename="DlgSettingsView.ui" line="739"/>
@@ -15391,7 +15400,7 @@ Pretende reatribuir?</translation>
     <message>
         <location filename="DlgSettingsView.ui" line="190"/>
         <source>Clipping warning</source>
-        <translation>Aviso de distorção (clipping)</translation>
+        <translation>Aviso de corte tonal (clipping)</translation>
     </message>
     <message>
         <location filename="DlgSettingsView.ui" line="215"/>
@@ -15841,7 +15850,7 @@ Pretende reatribuir?</translation>
     <message>
         <location filename="DlgSlideshow.ui" line="34"/>
         <source>Settings</source>
-        <translation>Configurações</translation>
+        <translation>Definições</translation>
     </message>
     <message>
         <location filename="DlgSlideshow.ui" line="142"/>
@@ -16060,7 +16069,7 @@ Pretende reatribuir?</translation>
     <message>
         <location filename="DlgSplit.ui" line="273"/>
         <source>Settings...</source>
-        <translation>Configurações...</translation>
+        <translation>Definições...</translation>
     </message>
     <message>
         <location filename="DlgSplit.cpp" line="21"/>
@@ -16150,7 +16159,7 @@ Pretende reatribuir?</translation>
         <location filename="DlgStartupWizard.ui" line="79"/>
         <source>Settings</source>
         <oldsource>XnView settings</oldsource>
-        <translation>Configurações</translation>
+        <translation>Definições</translation>
     </message>
     <message>
         <location filename="DlgStartupWizard.ui" line="128"/>
@@ -16312,7 +16321,7 @@ Pretende reatribuir?</translation>
         <location filename="DlgStrip.ui" line="34"/>
         <location filename="DlgStrip.ui" line="300"/>
         <source>Settings</source>
-        <translation>Configurações</translation>
+        <translation>Definições</translation>
     </message>
     <message>
         <location filename="DlgStrip.ui" line="308"/>
@@ -17393,7 +17402,7 @@ Deseja continuar?</translation>
     <message>
         <location filename="DlgWriteSettings.ui" line="14"/>
         <source>Write settings</source>
-        <translation>Parâmetros de gravação</translation>
+        <translation>Definições de gravação</translation>
     </message>
 </context>
 <context>
@@ -18000,37 +18009,37 @@ Deseja apagar o favorito &quot;%1&quot;?</translation>
     <message>
         <location filename="GeoPlaces.cpp" line="37"/>
         <source>Africa</source>
-        <translation type="unfinished"></translation>
+        <translation>África</translation>
     </message>
     <message>
         <location filename="GeoPlaces.cpp" line="37"/>
         <source>Antarctica</source>
-        <translation type="unfinished"></translation>
+        <translation>Antártida</translation>
     </message>
     <message>
         <location filename="GeoPlaces.cpp" line="38"/>
         <source>Asia</source>
-        <translation type="unfinished"></translation>
+        <translation>Ásia</translation>
     </message>
     <message>
         <location filename="GeoPlaces.cpp" line="38"/>
         <source>Europe</source>
-        <translation type="unfinished"></translation>
+        <translation>Europa</translation>
     </message>
     <message>
         <location filename="GeoPlaces.cpp" line="38"/>
         <source>North America</source>
-        <translation type="unfinished"></translation>
+        <translation>América do Norte</translation>
     </message>
     <message>
         <location filename="GeoPlaces.cpp" line="39"/>
         <source>Oceania</source>
-        <translation type="unfinished"></translation>
+        <translation>Oceânia</translation>
     </message>
     <message>
         <location filename="GeoPlaces.cpp" line="39"/>
         <source>South America</source>
-        <translation type="unfinished"></translation>
+        <translation>América do Sul</translation>
     </message>
 </context>
 <context>
@@ -18278,7 +18287,7 @@ Deseja apagar o favorito &quot;%1&quot;?</translation>
         <location filename="InfoPropertiesView.cpp" line="523"/>
         <location filename="InfoPropertiesView.cpp" line="542"/>
         <source>Format settings</source>
-        <translation>Parâmetros de formatação</translation>
+        <translation>Definições de formatação</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="526"/>
@@ -18422,7 +18431,7 @@ Deseja apagar o favorito &quot;%1&quot;?</translation>
     <message>
         <location filename="SearchField.cpp" line="51"/>
         <source>Geolocation</source>
-        <translation type="unfinished"></translation>
+        <translation>Geolocalização</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="52"/>
@@ -19395,7 +19404,7 @@ Deseja continuar?</translation>
     <message>
         <location filename="TemplateData.cpp" line="2735"/>
         <source>Device settings desc.</source>
-        <translation>Configurações aparelho desc.</translation>
+        <translation>Descrição das definições do dispositivo</translation>
     </message>
     <message>
         <location filename="TemplateData.cpp" line="2736"/>
@@ -20174,27 +20183,27 @@ Deseja continuar?</translation>
     <message>
         <location filename="InfoPropertiesView.cpp" line="199"/>
         <source>Location</source>
-        <translation type="unfinished">Local</translation>
+        <translation>Lugar</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="200"/>
         <source>Continent</source>
-        <translation type="unfinished"></translation>
+        <translation>Continente</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="201"/>
         <source>Country</source>
-        <translation type="unfinished">País</translation>
+        <translation>País</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="203"/>
         <source>State</source>
-        <translation type="unfinished">Estado</translation>
+        <translation>Estado</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="205"/>
         <source>City</source>
-        <translation type="unfinished">Cidade</translation>
+        <translation>Cidade</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="211"/>
@@ -21157,12 +21166,12 @@ Deseja continuar?</translation>
     <message>
         <location filename="BrowserMenu.h" line="668"/>
         <source>Show clipping</source>
-        <translation>Mostrar recorte</translation>
+        <translation>Mostrar corte tonal (clipping)</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="669"/>
         <source>Channel clipping</source>
-        <translation>Recorte por canais</translation>
+        <translation>Corte (clipping) por canais</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="677"/>
@@ -22354,7 +22363,7 @@ Deseja continuar?</translation>
         <location filename="xnview.cpp" line="1385"/>
         <location filename="xnview.cpp" line="1387"/>
         <source>Settings...</source>
-        <translation>Configuração...</translation>
+        <translation>Definições...</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="1391"/>
@@ -22379,7 +22388,7 @@ Deseja continuar?</translation>
     <message>
         <location filename="xnview.cpp" line="1396"/>
         <source>Compare open images</source>
-        <translation type="unfinished"></translation>
+        <translation>Comparar imagens abertas</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="1397"/>
@@ -22673,7 +22682,7 @@ Deseja continuar?</translation>
     <message>
         <location filename="ViewMenu.h" line="322"/>
         <source>Format settings...</source>
-        <translation>Parâmetros de formatação...</translation>
+        <translation>Definições de formatação...</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="325"/>
@@ -23021,7 +23030,7 @@ Deseja continuar?</translation>
     <message>
         <location filename="ViewMenu.h" line="456"/>
         <source>Grid settings...</source>
-        <translation>Configuração da grelha...</translation>
+        <translation>Definições da grelha...</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="457"/>
@@ -23385,7 +23394,7 @@ Deseja continuar?</translation>
     <message>
         <location filename="ViewMenu.h" line="472"/>
         <source>Show clipping</source>
-        <translation>Mostrar recorte</translation>
+        <translation>Mostrar corte tonal (clipping)</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="479"/>
@@ -23639,7 +23648,7 @@ Deseja continuar?</translation>
         <location filename="MyView.cpp" line="106"/>
         <location filename="ViewMenu.h" line="477"/>
         <source>Clipping warning</source>
-        <translation>Aviso de distorção (clipping)</translation>
+        <translation>Aviso de corte tonal (clipping)</translation>
     </message>
 </context>
 <context>
@@ -23968,22 +23977,22 @@ Deseja continuar?</translation>
     <message>
         <location filename="MyHistogram.cpp" line="277"/>
         <source>A linear scale that allows extremely high peaks to clip; Photoshop-style; Best for most images</source>
-        <translation type="unfinished"></translation>
+        <translation>Uma escala linear que corta picos extremamente altos; estilo Photoshop; Ideal para a maior parte das imagens</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="278"/>
         <source>Non-linear adaptive scale</source>
-        <translation type="unfinished"></translation>
+        <translation>Escala adaptativa não-linear</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="278"/>
         <source>Compresses high peaks to keep them on the scale (uses asinh stretching); Low values will appear higher; Best for astrophotography and HDR images</source>
-        <translation type="unfinished"></translation>
+        <translation>Comprime picos elevados para mantê-los na escala (usa o método asinh de alongamento); Valores mais baixos podem ficar mais elevados; Ideal para astrofotografia e imagens HDR</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="279"/>
         <source>Useful for very high dynamic range images that have detail in extremely low and high value </source>
-        <translation type="unfinished"></translation>
+        <translation>Útil para imagens com margem dinâmica muito elevada que têm detalhes em valores extremamente baixos ou altos </translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="281"/>
@@ -23998,12 +24007,12 @@ Deseja continuar?</translation>
     <message>
         <location filename="MyHistogram.cpp" line="292"/>
         <source>Show clipping</source>
-        <translation>Mostrar recorte</translation>
+        <translation>Mostrar corte tonal (clipping)</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="301"/>
         <source>Clipping mode</source>
-        <translation>Modo de recorte (clipping)</translation>
+        <translation>Modo de corte tonal (clipping)</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="319"/>
@@ -24106,12 +24115,12 @@ Deseja continuar?</translation>
     <message>
         <location filename="MyTabBar.cpp" line="266"/>
         <source>Compare open images</source>
-        <translation type="unfinished"></translation>
+        <translation>Comparar as imagens abertas</translation>
     </message>
     <message>
         <location filename="MyTabBar.cpp" line="275"/>
         <source>Tab settings...</source>
-        <translation>Parâmetros do separador...</translation>
+        <translation>Definições do separador...</translation>
     </message>
     <message>
         <location filename="MyTabBar.cpp" line="277"/>
@@ -24142,7 +24151,7 @@ You can change it in Settings › Catalog.</source>
         <oldsource>Size of cached thumbnails is smaller than choosen one. 
 You can change it in Settings › Catalog.</oldsource>
         <translation>O tamanho das miniaturas em cache é menor que o escolhido. 
-Pode mudá-lo em Configurações &gt; Catálogo.</translation>
+Pode mudá-lo em Definições &gt; Catálogo.</translation>
     </message>
     <message>
         <location filename="MyThumbView.cpp" line="785"/>
@@ -25971,7 +25980,7 @@ Quer manter as miniaturas?
     <message>
         <location filename="xnview.cpp" line="492"/>
         <source>There is a problem to open catalog, check your settings or folder used!</source>
-        <translation>Há um problema a abrir o catálogo, veificar configurações ou pasta utilizados!</translation>
+        <translation>Há um problema a abrir o catálogo, verificar definições ou pasta utilizados!</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="501"/>
@@ -25981,7 +25990,7 @@ Quer manter as miniaturas?
     <message>
         <location filename="xnview.cpp" line="501"/>
         <source>You need to update the catalog (Settings&gt;Catalog&gt;Update metadatas) if you want to use new node in &apos;Catalog Filter&apos;. </source>
-        <translation>Tem de actualizar o catálogo (Parâmetros&gt;Catálogo&gt;Actualizar metadados) para poder usar o novo nó no &apos;Filtro de catálogo&apos;. </translation>
+        <translation>Tem de actualizar o catálogo (Definições&gt;Catálogo&gt;Actualizar metadados) para poder usar o novo nó no &apos;Filtro de catálogo&apos;. </translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="897"/>
@@ -25997,12 +26006,12 @@ Quer manter as miniaturas?
     <message>
         <location filename="xnview.cpp" line="2631"/>
         <source>Compare</source>
-        <translation type="unfinished">Comparar</translation>
+        <translation>Comparar</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="2631"/>
         <source>At least 2 images must be opened in tabs.</source>
-        <translation type="unfinished"></translation>
+        <translation>Pelo menos 2 imagens têm de estar abertas em separadores.</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="2685"/>
@@ -26012,7 +26021,7 @@ Quer manter as miniaturas?
     <message>
         <location filename="xnview.cpp" line="2685"/>
         <source>The tab bar is hidden, but tabs will still open. Set a tab limit in Settings&gt;Interface&gt;Tabs</source>
-        <translation>A barra de separadores está oculta, mas os separadores ainda abrem. Defina um número-limite de separadores em Configurações&gt;Interface&gt;Separadores</translation>
+        <translation>A barra de separadores está oculta, mas os separadores ainda abrem. Defina um número-limite de separadores em Definições&gt;Interface&gt;Separadores</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="3219"/>
