@@ -797,7 +797,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="BrowserWindow.cpp" line="4670"/>
         <source>Open in file manager</source>
-        <translation>開啟至檔案總管中</translation>
+        <translation>開啟於檔案總管中</translation>
     </message>
     <message>
         <location filename="BrowserWindow.cpp" line="4673"/>
@@ -3465,7 +3465,7 @@ Do you want to overwrite it?</oldsource>
         <location filename="DlgComment.ui" line="145"/>
         <source>Write &amp;all</source>
         <oldsource>Write all</oldsource>
-        <translation>寫入全部檔案(&amp;A)</translation>
+        <translation>寫入複選的全部檔案(&amp;A)</translation>
     </message>
 </context>
 <context>
@@ -5340,7 +5340,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvert-old.ui" line="1916"/>
         <source>Export for NConvert...</source>
-        <translation>匯出給 NConvert...</translation>
+        <translation>匯出供 NConvert 使用...</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1774"/>
@@ -7999,7 +7999,7 @@ Do you want to continue?</source>
         <location filename="DlgDBClean.ui" line="40"/>
         <source>Remove data for orphaned directories</source>
         <oldsource>Check for orphaned directories</oldsource>
-        <translation>移除孤立資料夾之紀錄</translation>
+        <translation>移除孤立資料夾路徑之紀錄</translation>
     </message>
     <message>
         <location filename="DlgDBClean.ui" line="47"/>
@@ -8269,7 +8269,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgEditGps.ui" line="287"/>
         <source>Write all</source>
-        <translation>寫入全部檔案</translation>
+        <translation>寫入複選的全部檔案</translation>
     </message>
     <message>
         <location filename="DlgEditGps.cpp" line="41"/>
@@ -8320,7 +8320,7 @@ Do you want to continue?</source>
         <location filename="DlgEditXMP.cpp" line="42"/>
         <source>Write &amp;to all files</source>
         <oldsource>Write to all files</oldsource>
-        <translation>寫入全部檔案(&amp;T)</translation>
+        <translation>寫入複選的全部檔案</translation>
     </message>
     <message>
         <location filename="DlgEditXMP.cpp" line="43"/>
@@ -9842,7 +9842,7 @@ Subfolders will be created. </source>
         <location filename="DlgIptc.cpp" line="48"/>
         <source>Write &amp;to all files</source>
         <oldsource>Write to all files</oldsource>
-        <translation>寫入全部檔案(&amp;T)</translation>
+        <translation>寫入複選的全部檔案</translation>
     </message>
     <message>
         <location filename="DlgIptc.cpp" line="49"/>
@@ -11509,7 +11509,7 @@ Do you want to remove them?</source>
         <location filename="DlgRename.ui" line="293"/>
         <source>Replace diacritic characters</source>
         <oldsource>Clean diacritic characters</oldsource>
-        <translation>清除變音符號 (附加符號)</translation>
+        <translation>清除 變音符號/附加符號</translation>
     </message>
     <message>
         <location filename="DlgRename.ui" line="209"/>
@@ -12011,7 +12011,7 @@ Do you want to remove them?</source>
     <message>
         <location filename="DlgSearch.ui" line="145"/>
         <source>Search in</source>
-        <translation>[ v ] 搜尋對象:</translation>
+        <translation>・ 搜尋對象:</translation>
     </message>
     <message>
         <location filename="DlgSearch.ui" line="153"/>
@@ -12337,7 +12337,7 @@ Do you want to remove them?</source>
     <message>
         <location filename="DlgSettingsBrowser.ui" line="111"/>
         <source>View scroll the content by thumbnail</source>
-        <translation>用滾動 (取代捲動) 方式查看 &apos;縮圖列表&apos;</translation>
+        <translation>以滾動 (取代捲動) 方式查看 &apos;縮圖列表&apos;</translation>
     </message>
     <message>
         <location filename="DlgSettingsBrowser.ui" line="118"/>
@@ -12762,13 +12762,13 @@ Do you want to remove entries assigned to a category?</oldsource>
     <message>
         <location filename="DlgSettingsCache.ui" line="323"/>
         <source>Filter</source>
-        <translation>路徑篩選</translation>
+        <translation>資料夾路徑篩選</translation>
     </message>
     <message>
         <location filename="DlgSettingsCache.ui" line="354"/>
         <source>Directory</source>
         <oldsource>Cached directory</oldsource>
-        <translation>資料夾路徑</translation>
+        <translation>資料夾路徑 (此 &apos;列表&apos; 也儲存於 &apos;資料庫&apos; 中)</translation>
     </message>
     <message>
         <location filename="DlgSettingsCache.ui" line="359"/>
@@ -12795,7 +12795,7 @@ Do you want to remove entries assigned to a category?</oldsource>
     <message>
         <location filename="DlgSettingsCache.ui" line="437"/>
         <source>Import folder...</source>
-        <translation>匯入 &apos;資料夾路徑&apos; (記錄)...</translation>
+        <translation>匯入/記錄 &apos;資料夾路徑&apos;...</translation>
     </message>
     <message>
         <location filename="DlgSettingsCache.ui" line="471"/>
@@ -12806,7 +12806,7 @@ Do you want to remove entries assigned to a category?</oldsource>
         <location filename="DlgSettingsCache.ui" line="485"/>
         <source>Update metadata</source>
         <oldsource>Update metadata...</oldsource>
-        <translation>由 &apos;資料夾路徑列表&apos; 更新 &apos;資料庫&apos;</translation>
+        <translation>由 &apos;資料夾路徑列表 (檔案系統)&apos; 更新 &apos;資料庫&apos; 之後製資料</translation>
     </message>
     <message>
         <location filename="DlgSettingsCache.ui" line="542"/>
@@ -12833,7 +12833,7 @@ Do you want to remove entries assigned to a category?</oldsource>
         <location filename="DlgSettingsCache.ui" line="478"/>
         <source>Synchronize Folders...</source>
         <oldsource>Check folders...</oldsource>
-        <translation>同步 &apos;資料夾路徑列表&apos; 及 &apos;資料庫&apos;...</translation>
+        <translation>同步 &apos;資料夾路徑列表 (檔案系統)&apos; 及 &apos;資料庫&apos; 之後製資料...</translation>
     </message>
     <message>
         <location filename="DlgSettingsCache.ui" line="502"/>
@@ -13066,7 +13066,7 @@ Thumbnail</source>
     <message>
         <location filename="DlgSettingsFilelist.ui" line="163"/>
         <source>Display file size in bytes</source>
-        <translation>以位元組 ( = bytes = B ) 為單位, 顯示檔案大小</translation>
+        <translation>以 &apos;位元組 ( = bytes = B )&apos; 為單位, 顯示檔案大小</translation>
     </message>
     <message>
         <location filename="DlgSettingsFilelist.ui" line="203"/>
@@ -15464,7 +15464,7 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsView.ui" line="1364"/>
         <source>(appear when the mouse is moved to the top or right of the screen)</source>
-        <translation>(當滑鼠移到螢幕上方或右方時, 顯示面板)</translation>
+        <translation>(當滑鼠移到全螢幕的上方或右方時, 顯示面板)</translation>
     </message>
     <message>
         <location filename="DlgSettingsView.ui" line="1181"/>
@@ -16465,7 +16465,7 @@ Do you want to continue?</source>
         <location filename="DlgTimestamp.ui" line="555"/>
         <source>Write to all files</source>
         <oldsource>Write all</oldsource>
-        <translation>寫入全部檔案</translation>
+        <translation>寫入複選的全部檔案</translation>
     </message>
 </context>
 <context>
@@ -18361,7 +18361,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="SearchField.cpp" line="51"/>
         <source>Geolocation</source>
-        <translation>地理定位</translation>
+        <translation>地理位置</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="52"/>
@@ -21635,7 +21635,7 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="BrowserMenu.h" line="464"/>
         <source>Show header</source>
-        <translation>顯示詳細資料列表表頭</translation>
+        <translation>顯示 &apos;詳細資料列表&apos; 之表頭</translation>
     </message>
     <message>
         <location filename="CompareWidget.cpp" line="482"/>
@@ -25910,7 +25910,7 @@ Do you want to keep the thumbnails?
     <message>
         <location filename="xnview.cpp" line="2631"/>
         <source>At least 2 images must be opened in tabs.</source>
-        <translation>在分頁中必須至少開啟 2 張圖片.</translation>
+        <translation>在頁籤中必須至少開啟 2 張圖片.</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="2685"/>
