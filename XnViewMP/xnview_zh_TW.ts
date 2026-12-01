@@ -687,7 +687,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="BrowserWindow.cpp" line="2116"/>
         <source>Collapse all trees</source>
-        <translation>摺疊所有樹狀結構</translation>
+        <translation>收合所有樹狀結構</translation>
     </message>
     <message>
         <location filename="BrowserWindow.cpp" line="2341"/>
@@ -4416,7 +4416,7 @@ Do you want to overwrite it?</oldsource>
     <message>
         <location filename="DlgConvert.cpp" line="3529"/>
         <source>%1 elapsed</source>
-        <translation type="unfinished">%1 已完成</translation>
+        <translation type="unfinished">%1 已運行</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3531"/>
@@ -4519,7 +4519,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertAdjust.ui" line="98"/>
         <source>Gamma</source>
-        <translation>伽瑪濃度</translation>
+        <translation>Gamma值/伽瑪值</translation>
     </message>
 </context>
 <context>
@@ -8559,7 +8559,7 @@ Please make sure that files are not read-only!</oldsource>
     <message>
         <location filename="DlgEnhanceColors.ui" line="94"/>
         <source>Gamma</source>
-        <translation>伽瑪濃度</translation>
+        <translation>Gamma值/伽瑪值</translation>
     </message>
     <message>
         <location filename="DlgEnhanceColors.ui" line="612"/>
@@ -11120,7 +11120,7 @@ Please make sure that files are not read-only!</oldsource>
     <message>
         <location filename="DlgReadHDRI.ui" line="22"/>
         <source>Gamma</source>
-        <translation>伽瑪濃度</translation>
+        <translation>Gamma值/伽瑪值</translation>
     </message>
 </context>
 <context>
@@ -11148,7 +11148,7 @@ Please make sure that files are not read-only!</oldsource>
     <message>
         <location filename="DlgReadOpenEXR.ui" line="22"/>
         <source>Gamma</source>
-        <translation>伽瑪濃度</translation>
+        <translation>Gamma值/伽瑪值</translation>
     </message>
 </context>
 <context>
@@ -12299,7 +12299,7 @@ Do you want to remove them?</source>
     <message>
         <location filename="DlgSettingsBrowser.cpp" line="592"/>
         <source>Collapse All</source>
-        <translation>摺疊所有樹狀結構</translation>
+        <translation>收合所有樹狀結構</translation>
     </message>
     <message>
         <location filename="DlgSettingsBrowser.cpp" line="912"/>
@@ -12580,7 +12580,7 @@ Do you want to remove them?</source>
     <message>
         <location filename="DlgSettingsCache.cpp" line="167"/>
         <source>Database [catalog: %1 %2 - metadata: %5 %6 - thumbnails: %3 %4]</source>
-        <translation>資料庫 [後製資料: %1 %2 - EXIF: %5 %6 - 縮圖: %3 %4]</translation>
+        <translation>資料庫 [檔案路徑+後製資料: %1 %2 - EXIF: %5 %6 - 縮圖: %3 %4]</translation>
     </message>
     <message>
         <location filename="DlgSettingsCache.cpp" line="272"/>
@@ -12800,13 +12800,13 @@ Do you want to remove entries assigned to a category?</oldsource>
     <message>
         <location filename="DlgSettingsCache.ui" line="471"/>
         <source>Rebuild thumbnails</source>
-        <translation>重建縮圖</translation>
+        <translation>重建 &apos;資料庫&apos; 裡的縮圖</translation>
     </message>
     <message>
         <location filename="DlgSettingsCache.ui" line="485"/>
         <source>Update metadata</source>
         <oldsource>Update metadata...</oldsource>
-        <translation>由 &apos;資料夾路徑列表 (檔案系統)&apos; 更新 &apos;資料庫&apos; 之後製資料</translation>
+        <translation>由 &apos;(資料夾路徑列表之) 檔案系統&apos; 更新 &apos;資料庫&apos; 裡的後製資料</translation>
     </message>
     <message>
         <location filename="DlgSettingsCache.ui" line="542"/>
@@ -12833,7 +12833,7 @@ Do you want to remove entries assigned to a category?</oldsource>
         <location filename="DlgSettingsCache.ui" line="478"/>
         <source>Synchronize Folders...</source>
         <oldsource>Check folders...</oldsource>
-        <translation>同步 &apos;資料夾路徑列表 (檔案系統)&apos; 及 &apos;資料庫&apos; 之後製資料...</translation>
+        <translation>同步 &apos;(資料夾路徑列表之) 檔案系統&apos; 及 &apos;資料庫&apos; 裡的後製資料...</translation>
     </message>
     <message>
         <location filename="DlgSettingsCache.ui" line="502"/>
@@ -16784,7 +16784,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgUserFilter.ui" line="489"/>
         <source>Bias</source>
-        <translation>偏誤/偏見</translation>
+        <translation>EV/曝光補償</translation>
     </message>
     <message>
         <location filename="DlgUserFilter.ui" line="482"/>
@@ -19190,7 +19190,7 @@ Do you want to continue?</source>
     <message>
         <location filename="TemplateData.cpp" line="2705"/>
         <source>Exposure Bias</source>
-        <translation>曝光補償/EV</translation>
+        <translation>EV/曝光補償</translation>
     </message>
     <message>
         <location filename="TemplateData.cpp" line="2706"/>
@@ -23304,7 +23304,7 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="ViewMenu.h" line="470"/>
         <source>Gamma</source>
-        <translation type="unfinished">伽瑪濃度</translation>
+        <translation>Gamma值/伽瑪值</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="472"/>
@@ -24482,7 +24482,7 @@ You can change it in Settings › Catalog.</oldsource>
     <message>
         <location filename="PaintWidget.ui" line="1481"/>
         <source>Hardness</source>
-        <translation type="unfinished">筆刷硬度</translation>
+        <translation>筆刷硬度</translation>
     </message>
     <message>
         <location filename="PaintWidget.ui" line="1560"/>
