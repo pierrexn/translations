@@ -1386,7 +1386,7 @@ Voulez-vous effacer le favori &quot;%1&quot;?</translation>
         <location filename="DlgConvertProcess.h" line="2516"/>
         <source>Set DPI</source>
         <oldsource>Set dpi</oldsource>
-        <translation>Modifier les PPI</translation>
+        <translation>Modifier les PPP</translation>
     </message>
     <message>
         <location filename="DlgConvertProcess.h" line="2555"/>
@@ -3544,7 +3544,7 @@ Voulez-vous l&apos;écraser?</translation>
     <message>
         <location filename="DlgContactSheet.ui" line="156"/>
         <source>DPI</source>
-        <translation>PPI</translation>
+        <translation>PPP</translation>
     </message>
     <message>
         <location filename="DlgContactSheet.ui" line="193"/>
@@ -10424,7 +10424,7 @@ Merci de vérifier si les fichiers ne sont pas en lecture seule!</translation>
     <message>
         <location filename="DlgNew.ui" line="85"/>
         <source>DPI</source>
-        <translation>PPI</translation>
+        <translation>PPP</translation>
     </message>
     <message>
         <location filename="DlgNew.ui" line="106"/>
@@ -10621,7 +10621,7 @@ Merci de vérifier si les fichiers ne sont pas en lecture seule!</translation>
     <message>
         <location filename="DlgPrint.ui" line="57"/>
         <source>Single - DPI</source>
-        <translation>Unique - PPI</translation>
+        <translation>Unique - PPP</translation>
     </message>
     <message>
         <location filename="DlgPrint.ui" line="62"/>
@@ -12219,7 +12219,7 @@ Voulez-vous les enlever?</translation>
         <location filename="DlgSetDpi.ui" line="14"/>
         <source>Set DPI</source>
         <oldsource>Change DPI</oldsource>
-        <translation>Changer les PPI</translation>
+        <translation>Changer les PPP</translation>
     </message>
     <message>
         <location filename="DlgSetDpi.ui" line="122"/>
@@ -12229,7 +12229,7 @@ Voulez-vous les enlever?</translation>
     <message>
         <location filename="DlgSetDpi.ui" line="144"/>
         <source>Change EXIF DPI if exists</source>
-        <translation>Changer EXIF PPI si possible</translation>
+        <translation>Changer EXIF PPP si possible</translation>
     </message>
 </context>
 <context>
@@ -13235,13 +13235,13 @@ Vignette</translation>
     <message>
         <location filename="DlgSettingsGeneral.ui" line="177"/>
         <source>Use EXIF DPI (if exists)</source>
-        <translation>Utiliser les PPI EXIF (si présent)</translation>
+        <translation>Utiliser les PPP EXIF (si présent)</translation>
     </message>
     <message>
         <location filename="DlgSettingsGeneral.ui" line="184"/>
         <source>Adjust image if X/Y DPI are different</source>
         <oldsource>Adjust zoom if X/Y DPI are different</oldsource>
-        <translation>Ajuster l&apos;image si les X/Y PPI sont différents</translation>
+        <translation>Ajuster l&apos;image si les X/Y PPP sont différents</translation>
     </message>
     <message>
         <location filename="DlgSettingsGeneral.ui" line="193"/>
@@ -18242,7 +18242,7 @@ Voulez-vous effacer le favori &quot;%1&quot;?</translation>
         <location filename="TemplateData.cpp" line="2642"/>
         <location filename="TemplateData.cpp" line="2664"/>
         <source>DPI</source>
-        <translation>PPI</translation>
+        <translation>PPP</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="96"/>
@@ -23071,7 +23071,7 @@ Voulez-vous continuer ?</translation>
     <message>
         <location filename="ViewMenu.h" line="490"/>
         <source>Set DPI...</source>
-        <translation>Modifier les PPI...</translation>
+        <translation>Modifier les PPP...</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="493"/>
