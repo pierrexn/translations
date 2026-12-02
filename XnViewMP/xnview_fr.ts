@@ -1172,12 +1172,12 @@ Voulez-vous effacer le favori &quot;%1&quot;?</translation>
     <message>
         <location filename="CompareWidget.cpp" line="610"/>
         <source>Previous file</source>
-        <translation type="unfinished">Fichier précédent</translation>
+        <translation>Fichier précédent</translation>
     </message>
     <message>
         <location filename="CompareWidget.cpp" line="614"/>
         <source>Next file</source>
-        <translation type="unfinished">Fichier suivant</translation>
+        <translation>Fichier suivant</translation>
     </message>
     <message>
         <location filename="CompareWidget.cpp" line="620"/>
@@ -4143,7 +4143,7 @@ Voulez-vous continuer?</translation>
     <message>
         <location filename="DlgConvert.cpp" line="461"/>
         <source>Copy to clipboard</source>
-        <translation type="unfinished"></translation>
+        <translation>Copier dans le presse-papier</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="512"/>
@@ -4203,7 +4203,7 @@ Voulez-vous continuer?</translation>
     <message>
         <location filename="DlgConvert.cpp" line="1165"/>
         <source>&amp;Convert</source>
-        <translation type="unfinished">&amp;Convertir</translation>
+        <translation>&amp;Convertir</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgConvert.cpp" line="1168"/>
@@ -4249,14 +4249,16 @@ Les paramètres actuels seront remplacés.</translation>
     <message>
         <location filename="DlgConvert.cpp" line="1402"/>
         <source>Reload preset</source>
-        <translation type="unfinished"></translation>
+        <translation>Recharger le préréglage</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1402"/>
         <source>The preset &quot;%1&quot; has been modified.
 
 Reload it and discard the changes?</source>
-        <translation type="unfinished"></translation>
+        <translation>Le préréglage « %1 » a été modifié.
+
+Charger « %2 » et ignorer les modifications&#x202f;?</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1503"/>
@@ -4291,7 +4293,7 @@ Reload it and discard the changes?</source>
     <message>
         <location filename="DlgConvert.cpp" line="2836"/>
         <source>Reload</source>
-        <translation type="unfinished">Recharger</translation>
+        <translation>Recharger</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="2837"/>
@@ -4465,7 +4467,7 @@ Les destinations ZIP, e-mail et FTP ne sont pas disponibles avec certains prér�
         <location filename="DlgConvert.cpp" line="1170"/>
         <location filename="DlgConvert.cpp" line="3623"/>
         <source>Current settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Paramètres actuels</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3500"/>
@@ -14979,52 +14981,52 @@ Voulez-vous le réaffecter ?</translation>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1238"/>
         <source>Details</source>
-        <translation type="unfinished">Détails</translation>
+        <translation>Détails</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1244"/>
         <source>Lines under the filename in Browser &gt; View &gt; View as &gt; Thumbnails + Details.</source>
-        <translation type="unfinished"></translation>
+        <translation>Lignes situées sous le nom du fichier dans Navigateur &gt; Affichage &gt; Afficher sous forme de &gt; Miniatures + détails.</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1256"/>
         <source>Filter</source>
-        <translation type="unfinished">Filtre</translation>
+        <translation>Filtre</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1266"/>
         <source>Use \t for a tabulation</source>
-        <translation type="unfinished"></translation>
+        <translation>Utilisez \t pour insérer une tabulation</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1310"/>
         <source>Insert the selected field in the selected cell</source>
-        <translation type="unfinished"></translation>
+        <translation>Insérer le champ sélectionné dans la cellule sélectionnée</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1349"/>
         <source>Add a line</source>
-        <translation type="unfinished"></translation>
+        <translation>Ajouter une ligne</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1356"/>
         <source>Remove the selected line</source>
-        <translation type="unfinished"></translation>
+        <translation>Supprimer la ligne sélectionnée</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1367"/>
         <source>Move up</source>
-        <translation type="unfinished">Remonter</translation>
+        <translation>Remonter</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1377"/>
         <source>Move down</source>
-        <translation type="unfinished">Descendre</translation>
+        <translation>Descendre</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1400"/>
         <source>Default</source>
-        <translation type="unfinished">Défaut</translation>
+        <translation>Défaut</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1412"/>
@@ -18095,7 +18097,7 @@ Voulez-vous effacer le favori &quot;%1&quot;?</translation>
     <message>
         <location filename="ItemModel.cpp" line="1050"/>
         <source>Comment, annotation</source>
-        <translation type="unfinished"></translation>
+        <translation>Commentaire, annotation</translation>
     </message>
     <message>
         <location filename="ItemModel.cpp" line="1064"/>
@@ -24000,13 +24002,15 @@ Voulez-vous continuer ?</translation>
         <location filename="MyHistogram.cpp" line="277"/>
         <source>Displays values on a linear scale, allowing extremely high peaks to be clipped (Photoshop-style). 
 Best for most images.</source>
-        <translation type="unfinished"></translation>
+        <translation>Affiche les valeurs sur une échelle linéaire, ce qui permet de « couper » les pics extrêmement élevés (à la manière de Photoshop). 
+Idéal pour la plupart des images.</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="278"/>
         <source>Compresses high peaks to keep them within the scale, making lower values more visible (asinh stretching). 
 Best for astrophotography and HDR images.</source>
-        <translation type="unfinished"></translation>
+        <translation>Compresse les pics élevés pour les maintenir dans les limites de l&apos;échelle, ce qui rend les valeurs plus faibles plus visibles (étirement asinh). 
+Idéal pour l&apos;astrophotographie et les images HDR.</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="279"/>
