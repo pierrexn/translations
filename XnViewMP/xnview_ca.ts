@@ -4,132 +4,132 @@
 <context>
     <name>@default</name>
     <message>
-        <location filename="MyThumbSettings.cpp" line="882"/>
+        <location filename="MyThumbSettings.cpp" line="976"/>
         <source>Uncolored</source>
         <translation>Sense color</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="888"/>
+        <location filename="MyThumbSettings.cpp" line="982"/>
         <source>Important</source>
         <translation>Important</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="888"/>
+        <location filename="MyThumbSettings.cpp" line="982"/>
         <source>Red</source>
         <translation>Vermell</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="888"/>
+        <location filename="MyThumbSettings.cpp" line="982"/>
         <source>Select</source>
         <translation>Tria</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="889"/>
+        <location filename="MyThumbSettings.cpp" line="983"/>
         <source>Work</source>
         <translation>Treball</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="889"/>
+        <location filename="MyThumbSettings.cpp" line="983"/>
         <source>Yellow</source>
         <translation>Groc</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="889"/>
+        <location filename="MyThumbSettings.cpp" line="983"/>
         <source>Second</source>
         <translation>Segon</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="890"/>
+        <location filename="MyThumbSettings.cpp" line="984"/>
         <source>Personal</source>
         <translation>Personal</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="890"/>
+        <location filename="MyThumbSettings.cpp" line="984"/>
         <source>Green</source>
         <translation>Verd</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="890"/>
+        <location filename="MyThumbSettings.cpp" line="984"/>
         <source>Approved</source>
         <translation>Aprovat</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="891"/>
+        <location filename="MyThumbSettings.cpp" line="985"/>
         <source>To do</source>
         <translation>Per fer</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="891"/>
+        <location filename="MyThumbSettings.cpp" line="985"/>
         <source>Blue</source>
         <translation>Blau</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="891"/>
+        <location filename="MyThumbSettings.cpp" line="985"/>
         <source>Review</source>
         <translation>Revisió</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="892"/>
+        <location filename="MyThumbSettings.cpp" line="986"/>
         <source>Later</source>
         <translation>Més tard</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="892"/>
+        <location filename="MyThumbSettings.cpp" line="986"/>
         <source>Purple</source>
         <translation>Morat</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="892"/>
+        <location filename="MyThumbSettings.cpp" line="986"/>
         <source>To Do</source>
         <translation>Per fer</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="893"/>
+        <location filename="MyThumbSettings.cpp" line="987"/>
         <source>Orange</source>
         <translation>Taronja</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="894"/>
+        <location filename="MyThumbSettings.cpp" line="988"/>
         <source>Grey</source>
         <translation>Gris</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="895"/>
+        <location filename="MyThumbSettings.cpp" line="989"/>
         <source>Black</source>
         <translation>Negre</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="896"/>
+        <location filename="MyThumbSettings.cpp" line="990"/>
         <source>White</source>
         <translation>Blanc</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="762"/>
+        <location filename="MyThumbSettings.cpp" line="856"/>
         <source>Unrated</source>
         <translation>Sense valorar</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="763"/>
+        <location filename="MyThumbSettings.cpp" line="857"/>
         <source>Poor</source>
         <translation>Mediocre</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="764"/>
+        <location filename="MyThumbSettings.cpp" line="858"/>
         <source>Fair</source>
         <translation>Regular</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="765"/>
+        <location filename="MyThumbSettings.cpp" line="859"/>
         <source>Average</source>
         <translation>Normal</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="766"/>
+        <location filename="MyThumbSettings.cpp" line="860"/>
         <source>Good</source>
         <translation>Bo</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="767"/>
+        <location filename="MyThumbSettings.cpp" line="861"/>
         <source>Excellent</source>
         <translation>Excel·lent</translation>
     </message>
@@ -284,9 +284,9 @@
         <translation>Personalitza barra d&apos;eines...</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="2459"/>
         <location filename="ViewWindow.cpp" line="2465"/>
-        <location filename="ViewWindow.cpp" line="2469"/>
+        <location filename="ViewWindow.cpp" line="2471"/>
+        <location filename="ViewWindow.cpp" line="2475"/>
         <source>Delete items</source>
         <translation>Supressió d&apos;objectes</translation>
     </message>
@@ -332,13 +332,13 @@
         <translation>&lt;Buit&gt;</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3175"/>
-        <location filename="ViewWindow.cpp" line="3185"/>
+        <location filename="ViewWindow.cpp" line="3181"/>
+        <location filename="ViewWindow.cpp" line="3194"/>
         <source>Save</source>
         <translation>Desa-ho</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="2459"/>
+        <location filename="ViewWindow.cpp" line="2465"/>
         <source>Would you like to discard your edits and delete 
 &quot;%1&quot;?</source>
         <translation>Voleu descartar i anular les vostres edicions
@@ -350,86 +350,86 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="2465"/>
+        <location filename="ViewWindow.cpp" line="2471"/>
         <source>Are you sure to delete 
 &quot;%1&quot;?</source>
         <translation>Esteu segur d&apos;esborrar 
 &quot;%1&quot;?</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="2469"/>
+        <location filename="ViewWindow.cpp" line="2475"/>
         <source>Are you sure to delete 
 &quot;%1&quot; (%2 items)?</source>
         <translation>Esteu segur d&apos;esborrar 
 &quot;%1&quot;(%2 Items)?</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3175"/>
+        <location filename="ViewWindow.cpp" line="3181"/>
         <source>Image will be converted to 24-bit RGB (8bits per channel)</source>
         <translation>La imatge es convertirà a RGB de 24-bit (8 bits per canal)</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3185"/>
+        <location filename="ViewWindow.cpp" line="3194"/>
         <source>The file &lt;%1&gt; is read-only. Please choose another file name.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3193"/>
+        <location filename="ViewWindow.cpp" line="3202"/>
         <source>Confirm Save</source>
         <translation>Confirmeu Desa</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3194"/>
+        <location filename="ViewWindow.cpp" line="3203"/>
         <source>&lt;%1&gt; already exists!</source>
         <translation>&lt;%1&gt; ja existeix!</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3194"/>
+        <location filename="ViewWindow.cpp" line="3203"/>
         <source>Do you want to overwrite it?</source>
         <translation>El voleu sobrescriure?</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3218"/>
-        <location filename="ViewWindow.cpp" line="3349"/>
-        <location filename="ViewWindow.cpp" line="3400"/>
+        <location filename="ViewWindow.cpp" line="3227"/>
+        <location filename="ViewWindow.cpp" line="3363"/>
+        <location filename="ViewWindow.cpp" line="3414"/>
         <source>Saving image...</source>
         <oldsource>Saving picture...</oldsource>
         <translation>Desant la imatge...</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3220"/>
-        <location filename="ViewWindow.cpp" line="3402"/>
+        <location filename="ViewWindow.cpp" line="3229"/>
+        <location filename="ViewWindow.cpp" line="3416"/>
         <source>Error</source>
         <translation>Error</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3220"/>
-        <location filename="ViewWindow.cpp" line="3402"/>
+        <location filename="ViewWindow.cpp" line="3229"/>
+        <location filename="ViewWindow.cpp" line="3416"/>
         <source>An error occurred during saving!</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3492"/>
+        <location filename="ViewWindow.cpp" line="3506"/>
         <source>Properties</source>
         <translation>Propietats</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="4288"/>
+        <location filename="ViewWindow.cpp" line="4302"/>
         <source>Expand canvas</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="4288"/>
+        <location filename="ViewWindow.cpp" line="4302"/>
         <source>Do you want to expand the canvas?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="4715"/>
+        <location filename="ViewWindow.cpp" line="4729"/>
         <source>Colors count</source>
         <translation>Recompte de colors</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="4715"/>
+        <location filename="ViewWindow.cpp" line="4729"/>
         <source>Number of unique colors: %1</source>
         <translation>Nombre de colors únics: %1</translation>
     </message>
@@ -509,30 +509,30 @@
 <context>
     <name>BaseViewWindow</name>
     <message>
-        <location filename="ViewWindow.cpp" line="3972"/>
-        <location filename="ViewWindow.cpp" line="5226"/>
+        <location filename="ViewWindow.cpp" line="3986"/>
+        <location filename="ViewWindow.cpp" line="5240"/>
         <source>Error</source>
         <translation>Error</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3972"/>
-        <location filename="ViewWindow.cpp" line="5217"/>
-        <location filename="ViewWindow.cpp" line="5226"/>
+        <location filename="ViewWindow.cpp" line="3986"/>
+        <location filename="ViewWindow.cpp" line="5231"/>
+        <location filename="ViewWindow.cpp" line="5240"/>
         <source>File can&apos;t be loaded!</source>
         <translation>No es pot carregar el fitxer!</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="5217"/>
+        <location filename="ViewWindow.cpp" line="5231"/>
         <source>For viewing and converting PDF/PS/EPS/AI files, XnView MP requires Ghostscript %1 to be installed on your system.</source>
         <translation>Per veure i convertir els fitxers PDF/PS/EPS/AI, XnView MP necessita Ghostscript %1 instal·lat en el vostre sistema.</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="5218"/>
+        <location filename="ViewWindow.cpp" line="5232"/>
         <source>Please visit the %1 for more information.</source>
         <translation>Sisplau, visiteu la %1 per més informació.</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="5230"/>
+        <location filename="ViewWindow.cpp" line="5244"/>
         <source>&lt; Empty &gt;</source>
         <translation>&lt;Buit&gt;</translation>
     </message>
@@ -1140,97 +1140,107 @@ Voleu suprimir el favorit &quot;% 1&quot;?</translation>
 <context>
     <name>CompareWidget</name>
     <message>
-        <location filename="CompareWidget.cpp" line="46"/>
+        <location filename="CompareWidget.cpp" line="48"/>
         <source>Grid</source>
         <translation>Graella</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="48"/>
+        <location filename="CompareWidget.cpp" line="50"/>
         <source>Info</source>
         <translation>Informació</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="50"/>
+        <location filename="CompareWidget.cpp" line="52"/>
         <source>CRC</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="52"/>
+        <location filename="CompareWidget.cpp" line="54"/>
         <source>Histogram</source>
         <translation>Histograma</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="54"/>
+        <location filename="CompareWidget.cpp" line="56"/>
         <source>Navigator</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="56"/>
+        <location filename="CompareWidget.cpp" line="58"/>
         <source>Clipping</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="583"/>
+        <location filename="CompareWidget.cpp" line="610"/>
+        <source>Previous file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="CompareWidget.cpp" line="614"/>
+        <source>Next file</source>
+        <translation type="unfinished">Fitxer següent</translation>
+    </message>
+    <message>
+        <location filename="CompareWidget.cpp" line="620"/>
         <source>Zoom out</source>
         <translation>Redueix</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="586"/>
+        <location filename="CompareWidget.cpp" line="623"/>
         <source>Zoom in</source>
         <translation>Augmenta</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="589"/>
+        <location filename="CompareWidget.cpp" line="626"/>
         <source>Zoom 100%</source>
         <translation>Zoom 100%</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="592"/>
+        <location filename="CompareWidget.cpp" line="629"/>
         <source>Best fit</source>
         <translation>Ajust òptim</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="616"/>
+        <location filename="CompareWidget.cpp" line="653"/>
         <source>Close</source>
         <translation>Tanca</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="1235"/>
+        <location filename="CompareWidget.cpp" line="1352"/>
         <source>Delete file</source>
         <translation>Esborra el fitxer</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="1235"/>
+        <location filename="CompareWidget.cpp" line="1352"/>
         <source>Do you want to delete this file?</source>
         <translation>Voleu esborrar aquest fitxer?</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="598"/>
+        <location filename="CompareWidget.cpp" line="635"/>
         <source>Copy to</source>
         <translation>Copia a</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="44"/>
+        <location filename="CompareWidget.cpp" line="46"/>
         <source>Auto fit</source>
         <translation>Auto-encaixa</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="77"/>
+        <location filename="CompareWidget.cpp" line="79"/>
         <source>Normal</source>
         <translation>Normal</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="80"/>
+        <location filename="CompareWidget.cpp" line="82"/>
         <source>Tabs</source>
         <translation>Pestanyes</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="603"/>
+        <location filename="CompareWidget.cpp" line="640"/>
         <source>Move to</source>
         <translation>Mou a</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="609"/>
+        <location filename="CompareWidget.cpp" line="646"/>
         <source>Delete</source>
         <translation>Suprimeix</translation>
     </message>
@@ -1238,27 +1248,27 @@ Voleu suprimir el favorit &quot;% 1&quot;?</translation>
 <context>
     <name>CompareWindow</name>
     <message>
-        <location filename="CompareWindow.cpp" line="35"/>
+        <location filename="CompareWindow.cpp" line="52"/>
         <source>None</source>
         <translation>Cap</translation>
     </message>
     <message>
-        <location filename="CompareWindow.cpp" line="35"/>
+        <location filename="CompareWindow.cpp" line="52"/>
         <source>Bottom</source>
         <translation>Al peu</translation>
     </message>
     <message>
-        <location filename="CompareWindow.cpp" line="35"/>
+        <location filename="CompareWindow.cpp" line="52"/>
         <source>Right</source>
         <translation>Dreta</translation>
     </message>
     <message>
-        <location filename="CompareWindow.cpp" line="41"/>
+        <location filename="CompareWindow.cpp" line="58"/>
         <source>Thumbnails</source>
         <translation>Miniatures</translation>
     </message>
     <message>
-        <location filename="CompareWindow.cpp" line="130"/>
+        <location filename="CompareWindow.cpp" line="158"/>
         <source>Compare</source>
         <translation>Compara</translation>
     </message>
@@ -1326,7 +1336,7 @@ Voleu suprimir el favorit &quot;% 1&quot;?</translation>
         <translation>Modifica el nombre de colors</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2644"/>
+        <location filename="DlgConvert.cpp" line="2683"/>
         <location filename="DlgConvertProcess.h" line="375"/>
         <source>Adjust</source>
         <translation>Ajusta</translation>
@@ -1704,268 +1714,268 @@ Voleu suprimir el favorit &quot;% 1&quot;?</translation>
         <translation>Dreta</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="751"/>
+        <location filename="DlgConvert.cpp" line="770"/>
         <source>Automatic levels</source>
         <translation>Nivells automàtics</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="752"/>
+        <location filename="DlgConvert.cpp" line="771"/>
         <source>Automatic contrast</source>
         <translation>Contrast automàtic</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="753"/>
+        <location filename="DlgConvert.cpp" line="772"/>
         <source>Negative</source>
         <translation>Negatiu</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="754"/>
+        <location filename="DlgConvert.cpp" line="773"/>
         <source>Desaturate</source>
         <translation>Dessatura</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="757"/>
+        <location filename="DlgConvert.cpp" line="776"/>
         <source>Logarithmic LUT</source>
         <oldsource>Logarithmic lut</oldsource>
         <translation>LUT logarítmic</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="759"/>
+        <location filename="DlgConvert.cpp" line="778"/>
         <source>Normalize</source>
         <translation>Normalitza</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="763"/>
+        <location filename="DlgConvert.cpp" line="782"/>
         <source>Equalize</source>
         <translation>Iguala</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="764"/>
+        <location filename="DlgConvert.cpp" line="783"/>
         <location filename="Dlg1SliderPanel.h" line="87"/>
         <source>Sepia</source>
         <translation>Sèpia</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="765"/>
+        <location filename="DlgConvert.cpp" line="784"/>
         <location filename="Dlg1SliderPanel.h" line="69"/>
         <source>Solarize</source>
         <translation>Solaritza</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="774"/>
+        <location filename="DlgConvert.cpp" line="793"/>
         <source>Exposure</source>
         <translation type="unfinished">Exposició</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="782"/>
+        <location filename="DlgConvert.cpp" line="801"/>
         <location filename="DlgFilter.cpp" line="47"/>
         <source>Enhance detail</source>
         <translation>Accentua els detalls</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="783"/>
+        <location filename="DlgConvert.cpp" line="802"/>
         <location filename="DlgFilter.cpp" line="48"/>
         <source>Enhance focus</source>
         <translation>Reenfoca</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="784"/>
+        <location filename="DlgConvert.cpp" line="803"/>
         <location filename="DlgFilter.cpp" line="49"/>
         <source>Enhance edges</source>
         <translation>Accentua les vores</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="785"/>
+        <location filename="DlgConvert.cpp" line="804"/>
         <location filename="DlgFilter.cpp" line="50"/>
         <source>Focus restoration</source>
         <translation>Restaura l&apos;enfoc</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="787"/>
+        <location filename="DlgConvert.cpp" line="806"/>
         <location filename="DlgFilter.cpp" line="57"/>
         <source>Emboss</source>
         <translation>Repuja</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="788"/>
+        <location filename="DlgConvert.cpp" line="807"/>
         <location filename="DlgFilter.cpp" line="58"/>
         <source>Emboss more</source>
         <translation>Repuja més</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="789"/>
+        <location filename="DlgConvert.cpp" line="808"/>
         <location filename="DlgFilter.cpp" line="41"/>
         <source>Average</source>
         <translation>Promig</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="790"/>
-        <location filename="DlgConvert.cpp" line="2645"/>
+        <location filename="DlgConvert.cpp" line="809"/>
+        <location filename="DlgConvert.cpp" line="2684"/>
         <location filename="DlgFilter.cpp" line="42"/>
         <source>Blur</source>
         <translation>Desenfoca</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="791"/>
+        <location filename="DlgConvert.cpp" line="810"/>
         <location filename="DlgFilter.cpp" line="43"/>
         <source>Soften</source>
         <translation>Suavitza</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="792"/>
+        <location filename="DlgConvert.cpp" line="811"/>
         <location filename="DlgFilter.cpp" line="44"/>
         <source>Gaussian blur</source>
         <translation>Desenfoc gaussià</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="793"/>
+        <location filename="DlgConvert.cpp" line="812"/>
         <location filename="DlgFilter.cpp" line="59"/>
         <source>Maximum</source>
         <translation>Màxim</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="794"/>
+        <location filename="DlgConvert.cpp" line="813"/>
         <location filename="DlgFilter.cpp" line="60"/>
         <source>Minimum</source>
         <translation>Mínim</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="795"/>
+        <location filename="DlgConvert.cpp" line="814"/>
         <location filename="DlgFilter.cpp" line="61"/>
         <source>Median box</source>
         <translation>Quadrat mitjà</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="796"/>
+        <location filename="DlgConvert.cpp" line="815"/>
         <location filename="DlgFilter.cpp" line="62"/>
         <source>Median cross</source>
         <translation>Creu mitjana</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="797"/>
+        <location filename="DlgConvert.cpp" line="816"/>
         <location filename="DlgFilter.cpp" line="56"/>
         <source>Sharpen</source>
         <translation>Aguditza</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="799"/>
+        <location filename="DlgConvert.cpp" line="818"/>
         <location filename="DlgFilter.cpp" line="64"/>
         <source>Reduce noise</source>
         <translation>Redueix el soroll</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="808"/>
+        <location filename="DlgConvert.cpp" line="827"/>
         <location filename="DlgFilter.cpp" line="73"/>
         <source>Mosaic</source>
         <translation>Mosaic</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="809"/>
+        <location filename="DlgConvert.cpp" line="828"/>
         <location filename="DlgFilter.cpp" line="74"/>
         <source>Slice</source>
         <translation>Talla</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="810"/>
+        <location filename="DlgConvert.cpp" line="829"/>
         <location filename="DlgFilter.cpp" line="75"/>
         <source>Tile</source>
         <translation>Damer</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="811"/>
+        <location filename="DlgConvert.cpp" line="830"/>
         <location filename="DlgFilter.cpp" line="76"/>
         <source>Shear</source>
         <translation>Tisora</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="812"/>
+        <location filename="DlgConvert.cpp" line="831"/>
         <location filename="DlgFilter.cpp" line="77"/>
         <source>Oil painting</source>
         <translation>Pintura oli</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="813"/>
+        <location filename="DlgConvert.cpp" line="832"/>
         <location filename="DlgFilter.cpp" line="78"/>
         <source>Oil painting 2</source>
         <translation>Pintura a l&apos;oli 2</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="814"/>
+        <location filename="DlgConvert.cpp" line="833"/>
         <location filename="DlgFilter.cpp" line="79"/>
         <source>Swirl</source>
         <translation>Espiral</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="815"/>
+        <location filename="DlgConvert.cpp" line="834"/>
         <location filename="DlgFilter.cpp" line="80"/>
         <source>Spread</source>
         <translation>Escampa</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="816"/>
+        <location filename="DlgConvert.cpp" line="835"/>
         <location filename="DlgFilter.cpp" line="81"/>
         <source>Lens</source>
         <translation>Lent</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="819"/>
+        <location filename="DlgConvert.cpp" line="838"/>
         <location filename="DlgFilter.cpp" line="84"/>
         <source>Band</source>
         <translation>Franja</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="832"/>
+        <location filename="DlgConvert.cpp" line="851"/>
         <location filename="DlgFilter.cpp" line="97"/>
         <source>Pointillize</source>
         <translation>Puntejat</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2643"/>
+        <location filename="DlgConvert.cpp" line="2682"/>
         <source>Add</source>
         <translation type="unfinished">Afegeix</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2646"/>
+        <location filename="DlgConvert.cpp" line="2685"/>
         <source>Channel</source>
         <translation>Canal</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2647"/>
+        <location filename="DlgConvert.cpp" line="2686"/>
         <source>Enhance</source>
         <translation>Aguditza</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2648"/>
+        <location filename="DlgConvert.cpp" line="2687"/>
         <source>Frame</source>
         <translation>Marc</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2649"/>
+        <location filename="DlgConvert.cpp" line="2688"/>
         <source>Metadata</source>
         <translation>Metadades</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2650"/>
+        <location filename="DlgConvert.cpp" line="2689"/>
         <source>Noise</source>
         <translation>Soroll</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2651"/>
+        <location filename="DlgConvert.cpp" line="2690"/>
         <source>Pixelate</source>
         <translation>Pixel.lat</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2652"/>
+        <location filename="DlgConvert.cpp" line="2691"/>
         <source>Stylize</source>
         <translation>Estilitza</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2653"/>
+        <location filename="DlgConvert.cpp" line="2692"/>
         <source>Transform</source>
         <translation>Transforma</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2654"/>
+        <location filename="DlgConvert.cpp" line="2693"/>
         <source>Video</source>
         <translation type="unfinished">Vídeo</translation>
     </message>
@@ -1990,7 +2000,7 @@ Voleu suprimir el favorit &quot;% 1&quot;?</translation>
         <translation>Fes més borròs</translation>
     </message>
     <message>
-        <location filename="DlgFilter.cpp" line="323"/>
+        <location filename="DlgFilter.cpp" line="331"/>
         <source>Effect</source>
         <translation>Efecte</translation>
     </message>
@@ -3818,29 +3828,29 @@ Do you want to overwrite it?</oldsource>
 <context>
     <name>DlgConvert</name>
     <message>
-        <location filename="DlgConvert.cpp" line="1548"/>
+        <location filename="DlgConvert.cpp" line="1587"/>
         <source>_result</source>
         <translation>_resultat</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1998"/>
+        <location filename="DlgConvert.cpp" line="2037"/>
         <source>&lt;br&gt;XnConvert is provided as freeware for private (non commercial), or educational use, including non-profit organization. &lt;br&gt;Company must purchase licenses to be able to use it.&lt;br&gt;&lt;br&gt;You are granted the right to use and to make an unlimited number of copies of these software.&lt;br&gt;&lt;br&gt;These software are provided &quot;as-is&quot;.&lt;br&gt;No warranty of any kind is expressed or implied.&lt;br&gt;The author will not be liable for data loss, damages, loss of profits or any other kind of loss while using or misusing this software.&lt;br&gt;&lt;br&gt;Any suggestions, feedback and comments are welcome. </source>
         <oldsource>&lt;br&gt;XnConvert is provided as freeware&lt;br&gt;&lt;br&gt;You are granted the right to use and to make an unlimited number of copies of these software.&lt;br&gt;&lt;br&gt;These software are provided &quot;as-is&quot;.&lt;br&gt;No warranty of any kind is expressed or implied.&lt;br&gt;The author will not be liable for data loss, damages, loss of profits or any other kind of loss while using or misusing this software.&lt;br&gt;&lt;br&gt;Any suggestions, feedback and comments are welcome. </oldsource>
         <translation>&lt;br&gt;XnConvert is provided as freeware for private (non commercial), or educational use, including non-profit organization. &lt;br&gt;Company must purchase licenses to be able to use it.&lt;br&gt;&lt;br&gt;You are granted the right to use and to make an unlimited number of copies of these software.&lt;br&gt;&lt;br&gt;These software are provided &quot;as-is&quot;.&lt;br&gt;No warranty of any kind is expressed or implied.&lt;br&gt;The author will not be liable for data loss, damages, loss of profits or any other kind of loss while using or misusing this software.&lt;br&gt;&lt;br&gt;Any suggestions, feedback and comments are welcome. </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2182"/>
+        <location filename="DlgConvert.cpp" line="2221"/>
         <source>Please restart application.</source>
         <oldsource>Please restart XnConvert</oldsource>
         <translation>Sisplau torneu a engegar l&apos;aplicació</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2204"/>
+        <location filename="DlgConvert.cpp" line="2243"/>
         <source>New version</source>
         <translation>Versió nova</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2205"/>
+        <location filename="DlgConvert.cpp" line="2244"/>
         <source>The %1 version of XnConvert is available. 
 
 Do you want to go on the download page?</source>
@@ -3850,44 +3860,44 @@ Do you want to go on the download page?</source>
 Voleu anar a la pàgina de descàrrega?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2364"/>
-        <location filename="DlgConvert.cpp" line="2373"/>
+        <location filename="DlgConvert.cpp" line="2403"/>
+        <location filename="DlgConvert.cpp" line="2412"/>
         <source>Actions</source>
         <translation>Accions</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2488"/>
+        <location filename="DlgConvert.cpp" line="2527"/>
         <source>Load image...</source>
         <translation>Carrega una imatge...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2494"/>
+        <location filename="DlgConvert.cpp" line="2533"/>
         <source>Remove file from filelist</source>
         <translation>Treu el fitxer de la llista</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2501"/>
+        <location filename="DlgConvert.cpp" line="2540"/>
         <source>Use image from input files</source>
         <translation>Usa imatge dels fitxers d&apos;entrada</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2533"/>
+        <location filename="DlgConvert.cpp" line="2572"/>
         <source>Export script</source>
         <translation>Exporta l&apos; script</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2539"/>
+        <location filename="DlgConvert.cpp" line="2578"/>
         <source>Would you like to export filenames, too?</source>
         <translation>Voleu exportar els noms de fitxers també?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2947"/>
-        <location filename="DlgConvert.cpp" line="2951"/>
+        <location filename="DlgConvert.cpp" line="2988"/>
+        <location filename="DlgConvert.cpp" line="2992"/>
         <source>Parameters</source>
         <translation>Paràmetres</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="2985"/>
+        <location filename="DlgConvert.cpp" line="3026"/>
         <source>Input: %n file(s)</source>
         <translation>
             <numerusform></numerusform>
@@ -3895,52 +3905,52 @@ Voleu anar a la pàgina de descàrrega?</translation>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3035"/>
+        <location filename="DlgConvert.cpp" line="3076"/>
         <source>Choose ZIP filename</source>
         <translation>Trieu un nom d&apos;arxiu ZIP</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3092"/>
+        <location filename="DlgConvert.cpp" line="3133"/>
         <source>Cancel batch processing</source>
         <translation>Anul.la procés per lots</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3092"/>
+        <location filename="DlgConvert.cpp" line="3133"/>
         <source>Do you want to cancel current batch processing?</source>
         <translation>Voleu cancel.lar l&apos;actual procés per lots?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4418"/>
+        <location filename="DlgConvert.cpp" line="4461"/>
         <source>Loading error(s):</source>
         <translation>Error(s) de càrrega:</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4426"/>
+        <location filename="DlgConvert.cpp" line="4469"/>
         <source>Saving error(s):</source>
         <translation>Error(s) en desar:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="476"/>
+        <location filename="ConvertLogModel.cpp" line="492"/>
         <source>Total input file size:</source>
         <translation>Mida total del fitxer d&apos;entrada:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="476"/>
+        <location filename="ConvertLogModel.cpp" line="492"/>
         <source>Total output file size:</source>
         <translation>Mida total del fitxer de sortida</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="477"/>
+        <location filename="ConvertLogModel.cpp" line="493"/>
         <source>File size ratio:</source>
         <translation>Ratio de la mida del fitxer:</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3235"/>
+        <location filename="DlgConvert.cpp" line="3277"/>
         <source>Overwrite</source>
         <translation>Sobrescriu</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3236"/>
+        <location filename="DlgConvert.cpp" line="3278"/>
         <source>Output file already exist. 
 
 Do you want to overwrite it?</source>
@@ -3948,29 +3958,29 @@ Do you want to overwrite it?</source>
         <translation>El fitxer destí ja existeix. El voleu sobreescriure?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3247"/>
+        <location filename="DlgConvert.cpp" line="3289"/>
         <source>: saved</source>
         <translation>: desat</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3273"/>
+        <location filename="DlgConvert.cpp" line="3315"/>
         <source>Uploading image(s) to server...</source>
         <translation>Telecàrrega d&apos;imatge(s) al servidor...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3317"/>
-        <location filename="DlgConvert.cpp" line="3319"/>
+        <location filename="DlgConvert.cpp" line="3358"/>
+        <location filename="DlgConvert.cpp" line="3360"/>
         <source>[Finished]</source>
         <translation>[Acabat]</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="443"/>
-        <location filename="DlgConvert.cpp" line="4359"/>
+        <location filename="ConvertLogModel.cpp" line="459"/>
+        <location filename="DlgConvert.cpp" line="4402"/>
         <source>copied</source>
         <translation>copiat</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3494"/>
+        <location filename="DlgConvert.cpp" line="3535"/>
         <source>%n second(s) remaining</source>
         <translation>
             <numerusform>%n segon(s) restants</numerusform>
@@ -3978,8 +3988,8 @@ Do you want to overwrite it?</source>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3497"/>
-        <location filename="DlgConvert.cpp" line="3501"/>
+        <location filename="DlgConvert.cpp" line="3538"/>
+        <location filename="DlgConvert.cpp" line="3542"/>
         <source>%n minute(s) remaining</source>
         <translation>
             <numerusform>%n minut(s) restants</numerusform>
@@ -3987,7 +3997,7 @@ Do you want to overwrite it?</source>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3650"/>
+        <location filename="DlgConvert.cpp" line="3692"/>
         <source>You have the option &apos;keep original file if result is larger&apos; and some actions. 
 
 Do you want to continue?</source>
@@ -3996,7 +4006,7 @@ Do you want to continue?</source>
 Vols continuar?</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3501"/>
+        <location filename="DlgConvert.cpp" line="3542"/>
         <source>%n hour(s) and </source>
         <translation>
             <numerusform>%n hores i </numerusform>
@@ -4004,88 +4014,89 @@ Vols continuar?</translation>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="409"/>
-        <location filename="DlgConvert.cpp" line="1102"/>
+        <location filename="DlgConvert.cpp" line="411"/>
+        <location filename="DlgConvert.cpp" line="1121"/>
         <source>Same as original</source>
         <translation>Com l&apos;original</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="935"/>
+        <location filename="DlgConvert.cpp" line="954"/>
         <source>Convert with XnConvert</source>
         <translation>Converteix-ho amb XnConvert</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="452"/>
+        <location filename="DlgConvert.cpp" line="462"/>
         <source>Save log as...</source>
         <translation>Desa sessió com...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="973"/>
+        <location filename="DlgConvert.cpp" line="992"/>
         <source>Export log</source>
         <translation>Exporta sessió</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3628"/>
+        <location filename="DlgConvert.cpp" line="1170"/>
+        <location filename="DlgConvert.cpp" line="3623"/>
+        <source>Current settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgConvert.cpp" line="3669"/>
         <source>Output filename</source>
         <translation>Nom del fitxer de sortida</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="124"/>
-        <source>Loading</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="ConvertLogModel.cpp" line="125"/>
-        <location filename="ConvertLogModel.cpp" line="424"/>
-        <location filename="ConvertLogModel.cpp" line="435"/>
+        <location filename="ConvertLogModel.cpp" line="126"/>
+        <location filename="ConvertLogModel.cpp" line="440"/>
+        <location filename="ConvertLogModel.cpp" line="451"/>
         <source>Page %1</source>
         <translation type="unfinished">Pàgina %1</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="146"/>
-        <location filename="ConvertLogModel.cpp" line="390"/>
+        <location filename="ConvertLogModel.cpp" line="147"/>
+        <location filename="ConvertLogModel.cpp" line="406"/>
         <source>Errors</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="177"/>
-        <location filename="ConvertLogModel.cpp" line="553"/>
+        <location filename="ConvertLogModel.cpp" line="181"/>
+        <location filename="ConvertLogModel.cpp" line="569"/>
         <source>Original</source>
         <translation type="unfinished">Original</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="357"/>
+        <location filename="ConvertLogModel.cpp" line="361"/>
         <source>File</source>
         <translation type="unfinished">Fitxer</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="357"/>
+        <location filename="ConvertLogModel.cpp" line="361"/>
         <source>Output</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="357"/>
+        <location filename="ConvertLogModel.cpp" line="361"/>
         <source>Size</source>
         <translation type="unfinished">Mida</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="357"/>
+        <location filename="ConvertLogModel.cpp" line="361"/>
         <source>Ratio</source>
         <translation type="unfinished">Ràtio</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="357"/>
+        <location filename="ConvertLogModel.cpp" line="361"/>
         <source>Details</source>
         <translation type="unfinished">Detalls</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="378"/>
+        <location filename="ConvertLogModel.cpp" line="400"/>
         <source>Summary</source>
         <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
-        <location filename="ConvertLogModel.cpp" line="392"/>
-        <location filename="DlgConvert.cpp" line="3524"/>
+        <location filename="ConvertLogModel.cpp" line="408"/>
+        <location filename="DlgConvert.cpp" line="3565"/>
         <source>%n error(s)</source>
         <translation type="unfinished">
             <numerusform></numerusform>
@@ -4093,9 +4104,9 @@ Vols continuar?</translation>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="ConvertLogModel.cpp" line="427"/>
-        <location filename="ConvertLogModel.cpp" line="538"/>
-        <location filename="DlgConvert.cpp" line="3521"/>
+        <location filename="ConvertLogModel.cpp" line="443"/>
+        <location filename="ConvertLogModel.cpp" line="554"/>
+        <location filename="DlgConvert.cpp" line="3562"/>
         <source>%n file(s)</source>
         <translation type="unfinished">
             <numerusform>%n fitxer(s)</numerusform>
@@ -4103,165 +4114,170 @@ Vols continuar?</translation>
         </translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="446"/>
+        <location filename="ConvertLogModel.cpp" line="462"/>
         <source>Waiting</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="475"/>
-        <location filename="DlgConvert.cpp" line="4437"/>
+        <location filename="ConvertLogModel.cpp" line="491"/>
+        <location filename="DlgConvert.cpp" line="4480"/>
         <source>Input files:</source>
         <translation>Fitxers d&apos;entrada:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="475"/>
-        <location filename="DlgConvert.cpp" line="4438"/>
+        <location filename="ConvertLogModel.cpp" line="491"/>
+        <location filename="DlgConvert.cpp" line="4481"/>
         <source>Extracted pages:</source>
         <translation>Pàgines extractades:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="475"/>
-        <location filename="DlgConvert.cpp" line="4441"/>
+        <location filename="ConvertLogModel.cpp" line="491"/>
+        <location filename="DlgConvert.cpp" line="4484"/>
         <source>New files:</source>
         <translation>Fitxers nous:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="475"/>
-        <location filename="DlgConvert.cpp" line="4443"/>
+        <location filename="ConvertLogModel.cpp" line="491"/>
+        <location filename="DlgConvert.cpp" line="4486"/>
         <source>Overwritten:</source>
         <translation>Sobrescrits:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="476"/>
-        <location filename="DlgConvert.cpp" line="4445"/>
+        <location filename="ConvertLogModel.cpp" line="492"/>
+        <location filename="DlgConvert.cpp" line="4488"/>
         <source>Skipped:</source>
         <translation>Omès:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="476"/>
+        <location filename="ConvertLogModel.cpp" line="492"/>
         <source>Errors:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="477"/>
+        <location filename="ConvertLogModel.cpp" line="493"/>
         <source>Total Duration:</source>
         <translation>Durada total:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="523"/>
+        <location filename="ConvertLogModel.cpp" line="539"/>
         <source>Loading...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="524"/>
+        <location filename="ConvertLogModel.cpp" line="540"/>
         <source>Processing...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="525"/>
+        <location filename="ConvertLogModel.cpp" line="541"/>
         <source>Saving...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="527"/>
-        <location filename="DlgConvert.cpp" line="3519"/>
+        <location filename="ConvertLogModel.cpp" line="543"/>
+        <location filename="DlgConvert.cpp" line="3560"/>
         <source>Stopped</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="555"/>
+        <location filename="ConvertLogModel.cpp" line="571"/>
         <source>Deleted: %1, kept: %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="568"/>
+        <location filename="ConvertLogModel.cpp" line="584"/>
         <source>Deleted</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="568"/>
+        <location filename="ConvertLogModel.cpp" line="584"/>
         <source>Kept</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3364"/>
+        <location filename="DlgConvert.cpp" line="3405"/>
         <source>uploaded</source>
         <translation>telecarregat</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3372"/>
+        <location filename="DlgConvert.cpp" line="3413"/>
         <source>not an image</source>
         <oldsource>not a picture</oldsource>
         <translation>no és una imatge</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3375"/>
+        <location filename="DlgConvert.cpp" line="3416"/>
         <source>open error</source>
         <translation>error d&apos;obertura</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3378"/>
+        <location filename="DlgConvert.cpp" line="3419"/>
         <source>create error</source>
         <translation>error de creació</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3381"/>
+        <location filename="DlgConvert.cpp" line="3422"/>
         <source>has read-only attribute, and can&apos;t be overwritten!</source>
         <translation>té atribut de sols lectura i no el puc sobrescriure!</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3384"/>
+        <location filename="DlgConvert.cpp" line="3425"/>
         <source>skipped, file already exists!</source>
         <translation>ignorat,el fitxer ja existeix!</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3386"/>
+        <location filename="DlgConvert.cpp" line="3427"/>
         <source>failed</source>
         <translation>ha fallat</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4318"/>
+        <location filename="DlgConvert.cpp" line="4361"/>
         <source>loading</source>
         <translation>Carregant</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4333"/>
+        <location filename="DlgConvert.cpp" line="4376"/>
         <source>loaded</source>
         <translation>carregat</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4363"/>
+        <location filename="DlgConvert.cpp" line="4406"/>
         <source>saved</source>
         <translation>desat</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3458"/>
+        <location filename="DlgConvert.cpp" line="3499"/>
         <source>Overwrite file</source>
         <oldsource>Overwrite file?</oldsource>
         <translation>Sobrescric el fitxer</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="494"/>
+        <location filename="DlgConvert.cpp" line="461"/>
+        <source>Copy to clipboard</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgConvert.cpp" line="512"/>
         <source>Hide presets</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="502"/>
+        <location filename="DlgConvert.cpp" line="520"/>
         <source>Show presets</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1090"/>
+        <location filename="DlgConvert.cpp" line="1109"/>
         <source>Unreadable preset</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1100"/>
+        <location filename="DlgConvert.cpp" line="1119"/>
         <source>no action</source>
         <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="1100"/>
+        <location filename="DlgConvert.cpp" line="1119"/>
         <source>%n action(s)</source>
         <translation type="unfinished">
             <numerusform></numerusform>
@@ -4269,39 +4285,39 @@ Vols continuar?</translation>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1111"/>
+        <location filename="DlgConvert.cpp" line="1130"/>
         <source>Source folder</source>
         <translation type="unfinished">Carpeta origen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1119"/>
+        <location filename="DlgConvert.cpp" line="1138"/>
         <source>ZIP: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1121"/>
+        <location filename="DlgConvert.cpp" line="1140"/>
         <source>Email: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1123"/>
+        <location filename="DlgConvert.cpp" line="1142"/>
         <source>FTP: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1135"/>
-        <location filename="DlgConvert.cpp" line="3574"/>
-        <location filename="DlgConvert.cpp" line="3607"/>
+        <location filename="DlgConvert.cpp" line="1154"/>
+        <location filename="DlgConvert.cpp" line="3615"/>
+        <location filename="DlgConvert.cpp" line="3648"/>
         <source>Presets</source>
         <translation type="unfinished">Prereglatges</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1144"/>
+        <location filename="DlgConvert.cpp" line="1165"/>
         <source>&amp;Convert</source>
         <translation type="unfinished">&amp;Converteix</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="1147"/>
+        <location filename="DlgConvert.cpp" line="1168"/>
         <source>%n preset(s)</source>
         <translation type="unfinished">
             <numerusform></numerusform>
@@ -4309,84 +4325,95 @@ Vols continuar?</translation>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1149"/>
-        <location filename="DlgConvert.cpp" line="3582"/>
-        <source>current settings</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="DlgConvert.cpp" line="1311"/>
-        <location filename="DlgConvert.cpp" line="1361"/>
-        <location filename="DlgConvert.cpp" line="2835"/>
-        <location filename="DlgConvert.cpp" line="2854"/>
+        <location filename="DlgConvert.cpp" line="1332"/>
+        <location filename="DlgConvert.cpp" line="1382"/>
+        <location filename="DlgConvert.cpp" line="2876"/>
+        <location filename="DlgConvert.cpp" line="2895"/>
         <source>Load preset</source>
         <translation type="unfinished">Carrega prereglatge</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1311"/>
+        <location filename="DlgConvert.cpp" line="1332"/>
         <source>Unable to read the preset:
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1358"/>
+        <location filename="DlgConvert.cpp" line="1379"/>
         <source>The preset &quot;%1&quot; has been modified.
 
 Load &quot;%2&quot; and discard the changes?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1359"/>
+        <location filename="DlgConvert.cpp" line="1380"/>
         <source>Load the preset &quot;%1&quot;?
 
 The current settings will be replaced.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1464"/>
+        <location filename="DlgConvert.cpp" line="1402"/>
+        <source>Reload preset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgConvert.cpp" line="1402"/>
+        <source>The preset &quot;%1&quot; has been modified.
+
+Reload it and discard the changes?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgConvert.cpp" line="1503"/>
         <source>Load preset...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1466"/>
+        <location filename="DlgConvert.cpp" line="1505"/>
         <source>Export for NConvert...</source>
         <translation type="unfinished">Exporta per a NConvert...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1468"/>
+        <location filename="DlgConvert.cpp" line="1507"/>
         <source>Sort by name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2796"/>
+        <location filename="DlgConvert.cpp" line="2836"/>
         <source>Load</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2798"/>
+        <location filename="DlgConvert.cpp" line="2836"/>
+        <source>Reload</source>
+        <translation type="unfinished">Recarrega</translation>
+    </message>
+    <message>
+        <location filename="DlgConvert.cpp" line="2837"/>
         <source>Remove from list</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2835"/>
+        <location filename="DlgConvert.cpp" line="2876"/>
         <source>This file is not a valid preset:
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2874"/>
-        <location filename="DlgConvert.cpp" line="2908"/>
+        <location filename="DlgConvert.cpp" line="2915"/>
+        <location filename="DlgConvert.cpp" line="2949"/>
         <source>Save preset</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2874"/>
+        <location filename="DlgConvert.cpp" line="2915"/>
         <source>Unable to write the file:
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3459"/>
+        <location filename="DlgConvert.cpp" line="3500"/>
         <source>Destination already has a file named: 
 %1
 
@@ -4396,74 +4423,74 @@ Do you want to overwrite it?</oldsource>
         <translation>Un fitxer anomenat %1 ja existeix. Sobreescric el fitxer?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3461"/>
+        <location filename="DlgConvert.cpp" line="3502"/>
         <source>Yes to &amp;all</source>
         <translation>Sí a &amp;tot</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3462"/>
+        <location filename="DlgConvert.cpp" line="3503"/>
         <source>&amp;Yes</source>
         <translation>&amp;Sí</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3463"/>
+        <location filename="DlgConvert.cpp" line="3504"/>
         <source>&amp;No</source>
         <translation>&amp;No</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3464"/>
+        <location filename="DlgConvert.cpp" line="3505"/>
         <source>&amp;Rename</source>
         <translation>&amp;Reanomena</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3465"/>
+        <location filename="DlgConvert.cpp" line="3506"/>
         <source>&amp;Cancel</source>
         <translation>&amp;Anul·la</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3519"/>
+        <location filename="DlgConvert.cpp" line="3560"/>
         <source>%1 / %2 files</source>
         <translation type="unfinished">%1 / %2 fitxers</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3529"/>
+        <location filename="DlgConvert.cpp" line="3570"/>
         <source>Started %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3529"/>
+        <location filename="DlgConvert.cpp" line="3570"/>
         <source>%1 elapsed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3531"/>
+        <location filename="DlgConvert.cpp" line="3572"/>
         <source>%1 remaining (end %2)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3565"/>
+        <location filename="DlgConvert.cpp" line="3606"/>
         <source>%1: may replace the original files, also read by the other presets</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3570"/>
+        <location filename="DlgConvert.cpp" line="3611"/>
         <source>%1 and %2: same folder, filename and format</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3574"/>
+        <location filename="DlgConvert.cpp" line="3615"/>
         <source>Do you want to continue?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3607"/>
+        <location filename="DlgConvert.cpp" line="3648"/>
         <source>The preset &apos;%1&apos; can&apos;t be read, or its output is not a folder.
 
 ZIP, email and FTP outputs are not possible with several presets.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3618"/>
+        <location filename="DlgConvert.cpp" line="3659"/>
         <source>The &apos;Delete original&apos; option is enabled
 
 Do you want to continue?</source>
@@ -4472,7 +4499,7 @@ Do you want to continue?</source>
 Vols continuar?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3628"/>
+        <location filename="DlgConvert.cpp" line="3669"/>
         <source>Output filename will be the same for all converted files. 
 
 Do you want to continue?</source>
@@ -4481,12 +4508,12 @@ Do you want to continue?</source>
 Voleu continuar?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3636"/>
+        <location filename="DlgConvert.cpp" line="3677"/>
         <source>Choose output pathname</source>
         <translation>Trieu el directori de sortida</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3797"/>
+        <location filename="DlgConvert.cpp" line="3840"/>
         <source>The &apos;Use multiple CPU Cores&apos; setting was disabled. This setting can&apos;t be combined with &apos;Ask&apos; mode or multipage PDF files.</source>
         <oldsource>The &apos;Use CPU Cores&apos; setting was disabled. This setting can&apos;t be combined with &apos;Ask&apos; mode or multipage PDF files.</oldsource>
         <translation>La configuració del nucli de la CPU està desactivada. Aquesta opció no es pot usar en el mode&apos;Pregunta&apos; o en fitxers multipàgina PDF.</translation>
@@ -5258,7 +5285,7 @@ Voleu continuar?</translation>
         <translation>Obre l&apos;explorador de fitxers</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1673"/>
+        <location filename="DlgConvert.ui" line="1680"/>
         <source>Use color based on file format</source>
         <translation>Usa color basat en el format de fitxer</translation>
     </message>
@@ -5273,40 +5300,40 @@ Voleu continuar?</translation>
         <translation>Desa el prereglatge</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1781"/>
+        <location filename="DlgConvert.ui" line="1788"/>
         <source>&amp;Convert</source>
         <translation>&amp;Converteix</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1718"/>
+        <location filename="DlgConvert.ui" line="1725"/>
         <location filename="DlgConvert-old.ui" line="1763"/>
         <source>About</source>
         <translation>A propòsit</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1427"/>
+        <location filename="DlgConvert.ui" line="1434"/>
         <location filename="DlgConvert-old.ui" line="1798"/>
         <source>Language</source>
         <translation>Idioma</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1552"/>
+        <location filename="DlgConvert.ui" line="1559"/>
         <location filename="DlgConvert-old.ui" line="1825"/>
         <source>Load last script used at startup</source>
         <translation>Carrega el darrer script usat a l&apos;engegar</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1620"/>
+        <location filename="DlgConvert.ui" line="1627"/>
         <source>Preview background color</source>
         <translation>Color de fons de la vista prèvia</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1659"/>
+        <location filename="DlgConvert.ui" line="1666"/>
         <source>Restore previous input file list</source>
         <translation>Restaura la llista anterior de fitxers</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1608"/>
+        <location filename="DlgConvert.ui" line="1615"/>
         <source>Registration...</source>
         <translation>Registre...</translation>
     </message>
@@ -5326,7 +5353,7 @@ Voleu continuar?</translation>
         <translation>Exporta per a NConvert...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1774"/>
+        <location filename="DlgConvert.ui" line="1781"/>
         <location filename="DlgConvert-old.ui" line="1943"/>
         <source>Stop</source>
         <translation>Atura</translation>
@@ -5337,7 +5364,7 @@ Voleu continuar?</translation>
         <translation>Cancel·la</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1792"/>
+        <location filename="DlgConvert.ui" line="1799"/>
         <source>Close</source>
         <translation>Tanca</translation>
     </message>
@@ -5428,7 +5455,7 @@ Voleu continuar?</translation>
         <translation>Afegeix carpeta...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1682"/>
+        <location filename="DlgConvert.ui" line="1689"/>
         <location filename="DlgConvert-old.ui" line="101"/>
         <source>Load format settings...</source>
         <translation>Paràmetres de lectura dels formats...</translation>
@@ -5683,82 +5710,82 @@ Voleu continuar?</translation>
         <translation type="unfinished">Obre l&apos;explorador de fitxers</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1405"/>
+        <location filename="DlgConvert.ui" line="1412"/>
         <source>Settings</source>
         <translation>Paràmetres</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1458"/>
+        <location filename="DlgConvert.ui" line="1465"/>
         <source>Theme</source>
         <translation>Tema</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1466"/>
+        <location filename="DlgConvert.ui" line="1473"/>
         <source>Default</source>
         <translation>Per defecte</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1471"/>
+        <location filename="DlgConvert.ui" line="1478"/>
         <source>Light</source>
         <translation>Lleugera</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1476"/>
+        <location filename="DlgConvert.ui" line="1483"/>
         <source>Dark</source>
         <translation>Fosc</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1481"/>
+        <location filename="DlgConvert.ui" line="1488"/>
         <source>Black</source>
         <translation type="unfinished">Negre</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1506"/>
+        <location filename="DlgConvert.ui" line="1513"/>
         <source>Check for program updates</source>
         <translation>Comprova actualitzacions del programa</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1514"/>
+        <location filename="DlgConvert.ui" line="1521"/>
         <source>Never</source>
         <translation>Mai</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1519"/>
+        <location filename="DlgConvert.ui" line="1526"/>
         <source>Daily</source>
         <translation>Diàriament</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1524"/>
+        <location filename="DlgConvert.ui" line="1531"/>
         <source>Weekly</source>
         <translation>Setmanalment</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1529"/>
+        <location filename="DlgConvert.ui" line="1536"/>
         <source>Monthly</source>
         <translation>Mensualment</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1559"/>
+        <location filename="DlgConvert.ui" line="1566"/>
         <source>Add &apos;Convert with XnConvert&apos; to context menu</source>
         <translation>Afegeix &apos;Converteix amb XnConvert&apos; al menú contextual</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1584"/>
+        <location filename="DlgConvert.ui" line="1591"/>
         <source>Note: You need to start with admin rights to be able to change this setting</source>
         <translation>Nota: Us cal començar com administrador per poder canviar aquesta configuració</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1645"/>
+        <location filename="DlgConvert.ui" line="1652"/>
         <source>Save actions list at exiting</source>
         <translation>Desa la llista d&apos;accions en sortir</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1652"/>
+        <location filename="DlgConvert.ui" line="1659"/>
         <source>Clear filename field at startup</source>
         <translation>Neteja el camp del nom de fitxer al començar</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1666"/>
+        <location filename="DlgConvert.ui" line="1673"/>
         <source>Rotate images according to EXIF orientation tag</source>
         <translation>Gira les imatges d&apos;acord amb l&apos;orientació de l&apos;EXIF</translation>
     </message>
@@ -12249,7 +12276,7 @@ Voleu suprimir-los?</translation>
         <translation>Metadades</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.h" line="14"/>
+        <location filename="DlgSettingsThumbnail.h" line="15"/>
         <source>Thumbnail</source>
         <translation>Miniatura</translation>
     </message>
@@ -12282,42 +12309,42 @@ Voleu suprimir-los?</translation>
 <context>
     <name>DlgSettingsBrowser</name>
     <message>
-        <location filename="DlgSettingsBrowser.cpp" line="378"/>
+        <location filename="DlgSettingsBrowser.cpp" line="379"/>
         <source>Clear All</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.cpp" line="378"/>
+        <location filename="DlgSettingsBrowser.cpp" line="379"/>
         <source>Remove all items from the list?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.cpp" line="397"/>
+        <location filename="DlgSettingsBrowser.cpp" line="398"/>
         <source>Default</source>
         <translation type="unfinished">Per defecte</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.cpp" line="397"/>
+        <location filename="DlgSettingsBrowser.cpp" line="398"/>
         <source>Reset list to default?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.cpp" line="587"/>
+        <location filename="DlgSettingsBrowser.cpp" line="589"/>
         <source>Expand All</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.cpp" line="592"/>
+        <location filename="DlgSettingsBrowser.cpp" line="594"/>
         <source>Collapse All</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.cpp" line="912"/>
+        <location filename="DlgSettingsBrowser.cpp" line="933"/>
         <source>Save Preset</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.cpp" line="912"/>
+        <location filename="DlgSettingsBrowser.cpp" line="933"/>
         <source>Preset name:</source>
         <translation type="unfinished"></translation>
     </message>
@@ -14855,7 +14882,7 @@ Vols reassignar?</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="404"/>
-        <location filename="DlgSettingsThumbnail.ui" line="1164"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1163"/>
         <source>Background</source>
         <translation>Fons</translation>
     </message>
@@ -14891,6 +14918,7 @@ Vols reassignar?</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="526"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1282"/>
         <source>Left</source>
         <translation>Esquerra</translation>
     </message>
@@ -14925,37 +14953,87 @@ Vols reassignar?</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1239"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1238"/>
+        <source>Details</source>
+        <translation type="unfinished">Detalls</translation>
+    </message>
+    <message>
+        <location filename="DlgSettingsThumbnail.ui" line="1244"/>
+        <source>Lines under the filename in Browser &gt; View &gt; View as &gt; Thumbnails + Details.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgSettingsThumbnail.ui" line="1256"/>
+        <source>Filter</source>
+        <translation type="unfinished">Filtre</translation>
+    </message>
+    <message>
+        <location filename="DlgSettingsThumbnail.ui" line="1266"/>
+        <source>Use \t for a tabulation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgSettingsThumbnail.ui" line="1310"/>
+        <source>Insert the selected field in the selected cell</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgSettingsThumbnail.ui" line="1349"/>
+        <source>Add a line</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgSettingsThumbnail.ui" line="1356"/>
+        <source>Remove the selected line</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgSettingsThumbnail.ui" line="1367"/>
+        <source>Move up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgSettingsThumbnail.ui" line="1377"/>
+        <source>Move down</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgSettingsThumbnail.ui" line="1400"/>
+        <source>Default</source>
+        <translation type="unfinished">Per defecte</translation>
+    </message>
+    <message>
+        <location filename="DlgSettingsThumbnail.ui" line="1412"/>
         <source>Label colors</source>
         <translation>Colors etiqueta</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1245"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1418"/>
         <source>Use color based on file format</source>
         <translation type="unfinished">Usa color basat en el format de fitxer</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1258"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1431"/>
         <source>Enter an extension:</source>
         <translation type="unfinished">Entreu una extensió:</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1268"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1441"/>
         <source>or choose a format:</source>
         <translation type="unfinished">o trieu un format:</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1314"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1487"/>
         <source>New</source>
         <translation type="unfinished">Nou</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1324"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1497"/>
         <source>Remove</source>
         <translation>Elimina</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1348"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1521"/>
         <source>Default color</source>
         <translation type="unfinished">Color per defecte</translation>
     </message>
@@ -14967,6 +15045,7 @@ Vols reassignar?</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="536"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1287"/>
         <source>Right</source>
         <translation>Dreta</translation>
     </message>
@@ -14981,12 +15060,12 @@ Vols reassignar?</translation>
         <translation type="unfinished">Company</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1126"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1125"/>
         <source>Color</source>
         <translation>Color</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1134"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1133"/>
         <source>Text</source>
         <translation>Text</translation>
     </message>
@@ -15067,17 +15146,17 @@ Vols reassignar?</translation>
         <translation>Etiquetes</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1198"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1197"/>
         <source>Reset color</source>
         <translation>Reinicialitza el color</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1098"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1097"/>
         <source>Custom label</source>
         <translation>Etiqueta personalitzada</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="986"/>
+        <location filename="DlgSettingsThumbnail.ui" line="985"/>
         <source>Browser › View › View as › Thumbnails + Labels</source>
         <oldsource>Browser - Thumbnail</oldsource>
         <translation type="unfinished">Navegador - Miniatura</translation>
@@ -17985,26 +18064,31 @@ Voleu suprimir el favorit &quot;% 1&quot;?</translation>
 <context>
     <name>Info</name>
     <message>
-        <location filename="ItemModel.cpp" line="1041"/>
+        <location filename="ItemModel.cpp" line="1044"/>
         <source>Check</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1059"/>
+        <location filename="ItemModel.cpp" line="1050"/>
+        <source>Comment, annotation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ItemModel.cpp" line="1064"/>
         <location filename="SearchField.cpp" line="37"/>
-        <location filename="TemplateData.cpp" line="2850"/>
+        <location filename="TemplateData.cpp" line="2851"/>
         <source>Categories</source>
         <translation>Categories</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1061"/>
+        <location filename="ItemModel.cpp" line="1066"/>
         <source>Bits</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1037"/>
+        <location filename="ItemModel.cpp" line="1040"/>
         <location filename="SearchField.cpp" line="38"/>
-        <location filename="TemplateData.cpp" line="2846"/>
+        <location filename="TemplateData.cpp" line="2847"/>
         <source>Rating</source>
         <translation>Valoració</translation>
     </message>
@@ -18055,7 +18139,7 @@ Voleu suprimir el favorit &quot;% 1&quot;?</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="39"/>
-        <location filename="TemplateData.cpp" line="2848"/>
+        <location filename="TemplateData.cpp" line="2849"/>
         <source>Color label</source>
         <translation>Etiqueta de color</translation>
     </message>
@@ -18070,7 +18154,7 @@ Voleu suprimir el favorit &quot;% 1&quot;?</translation>
         <location filename="InfoPropertiesView.cpp" line="520"/>
         <location filename="InfoPropertiesView.cpp" line="539"/>
         <location filename="SearchField.cpp" line="44"/>
-        <location filename="TemplateData.cpp" line="2635"/>
+        <location filename="TemplateData.cpp" line="2636"/>
         <source>Format</source>
         <translation>Format</translation>
     </message>
@@ -18078,9 +18162,9 @@ Voleu suprimir el favorit &quot;% 1&quot;?</translation>
         <location filename="EditXMPWidget.cpp" line="374"/>
         <location filename="IptcEditBase.cpp" line="83"/>
         <location filename="IptcEditBase.cpp" line="115"/>
-        <location filename="ItemModel.cpp" line="1045"/>
+        <location filename="ItemModel.cpp" line="1048"/>
         <location filename="SearchField.cpp" line="49"/>
-        <location filename="TemplateData.cpp" line="2872"/>
+        <location filename="TemplateData.cpp" line="2873"/>
         <source>Annotation</source>
         <translation>Anotació</translation>
     </message>
@@ -18102,7 +18186,7 @@ Voleu suprimir el favorit &quot;% 1&quot;?</translation>
         <location filename="EditXMPWidget.cpp" line="370"/>
         <location filename="IptcEditBase.cpp" line="79"/>
         <location filename="SearchField.cpp" line="41"/>
-        <location filename="TemplateData.cpp" line="2867"/>
+        <location filename="TemplateData.cpp" line="2868"/>
         <source>Modified date</source>
         <translation>Data de modificació</translation>
     </message>
@@ -18113,57 +18197,57 @@ Voleu suprimir el favorit &quot;% 1&quot;?</translation>
         <translation>Comentari integrat</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1031"/>
+        <location filename="ItemModel.cpp" line="1034"/>
         <source>Properties</source>
         <translation>Propietats</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="93"/>
-        <location filename="ItemModel.cpp" line="1033"/>
+        <location filename="ItemModel.cpp" line="1036"/>
         <source>Print size</source>
         <translation>Mida d&apos;impressió</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1039"/>
+        <location filename="ItemModel.cpp" line="1042"/>
         <source>Colour label</source>
         <translation>Etiqueta de color</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1047"/>
+        <location filename="ItemModel.cpp" line="1052"/>
         <source>Path</source>
         <translation>Camí</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="517"/>
         <location filename="InfoPropertiesView.cpp" line="557"/>
-        <location filename="ItemModel.cpp" line="1043"/>
+        <location filename="ItemModel.cpp" line="1046"/>
         <location filename="SearchField.cpp" line="50"/>
-        <location filename="TemplateData.cpp" line="2641"/>
+        <location filename="TemplateData.cpp" line="2642"/>
         <source>Comment</source>
         <translation>Comentari</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1057"/>
+        <location filename="ItemModel.cpp" line="1062"/>
         <source>Extension</source>
         <translation>Extensió</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="67"/>
         <location filename="InfoPropertiesView.cpp" line="505"/>
-        <location filename="ItemModel.cpp" line="1051"/>
+        <location filename="ItemModel.cpp" line="1056"/>
         <location filename="SearchField.cpp" line="45"/>
-        <location filename="TemplateData.cpp" line="2638"/>
-        <location filename="TemplateData.cpp" line="2661"/>
+        <location filename="TemplateData.cpp" line="2639"/>
+        <location filename="TemplateData.cpp" line="2662"/>
         <source>Width</source>
         <translation>Amplada</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="68"/>
         <location filename="InfoPropertiesView.cpp" line="506"/>
-        <location filename="ItemModel.cpp" line="1053"/>
+        <location filename="ItemModel.cpp" line="1058"/>
         <location filename="SearchField.cpp" line="46"/>
-        <location filename="TemplateData.cpp" line="2639"/>
-        <location filename="TemplateData.cpp" line="2662"/>
+        <location filename="TemplateData.cpp" line="2640"/>
+        <location filename="TemplateData.cpp" line="2663"/>
         <source>Height</source>
         <translation>Altura</translation>
     </message>
@@ -18188,7 +18272,7 @@ Voleu suprimir el favorit &quot;% 1&quot;?</translation>
         <location filename="InfoPropertiesView.cpp" line="80"/>
         <location filename="InfoPropertiesView.cpp" line="82"/>
         <location filename="InfoPropertiesView.cpp" line="84"/>
-        <location filename="TemplateData.cpp" line="2636"/>
+        <location filename="TemplateData.cpp" line="2637"/>
         <source>Color model</source>
         <translation>Model color</translation>
     </message>
@@ -18214,16 +18298,16 @@ Voleu suprimir el favorit &quot;% 1&quot;?</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="88"/>
-        <location filename="ItemModel.cpp" line="1055"/>
-        <location filename="TemplateData.cpp" line="2642"/>
-        <location filename="TemplateData.cpp" line="2664"/>
+        <location filename="ItemModel.cpp" line="1060"/>
+        <location filename="TemplateData.cpp" line="2643"/>
+        <location filename="TemplateData.cpp" line="2665"/>
         <source>DPI</source>
         <translation>PPP</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="96"/>
         <location filename="InfoPropertiesView.cpp" line="101"/>
-        <location filename="TemplateData.cpp" line="2637"/>
+        <location filename="TemplateData.cpp" line="2638"/>
         <source>Compression</source>
         <translation>Compressió</translation>
     </message>
@@ -18410,121 +18494,121 @@ Voleu suprimir el favorit &quot;% 1&quot;?</translation>
         <translation>Data enregistrada</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2640"/>
-        <location filename="TemplateData.cpp" line="2663"/>
+        <location filename="TemplateData.cpp" line="2641"/>
+        <location filename="TemplateData.cpp" line="2664"/>
         <source>BPP</source>
         <translation>BPP</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2643"/>
+        <location filename="TemplateData.cpp" line="2644"/>
         <source>DPI-X</source>
         <translation>DPI-X</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2644"/>
+        <location filename="TemplateData.cpp" line="2645"/>
         <source>DPI-Y</source>
         <translation>DPI-Y</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2645"/>
-        <location filename="TemplateData.cpp" line="2665"/>
+        <location filename="TemplateData.cpp" line="2646"/>
+        <location filename="TemplateData.cpp" line="2666"/>
         <source>Width (inch)</source>
         <translation>Amplada (polzades)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2646"/>
-        <location filename="TemplateData.cpp" line="2666"/>
+        <location filename="TemplateData.cpp" line="2647"/>
+        <location filename="TemplateData.cpp" line="2667"/>
         <source>Height (inch)</source>
         <translation>Altura (polzades)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2647"/>
-        <location filename="TemplateData.cpp" line="2667"/>
+        <location filename="TemplateData.cpp" line="2648"/>
+        <location filename="TemplateData.cpp" line="2668"/>
         <source>Width (cm)</source>
         <translation>Amplada (cm)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2648"/>
-        <location filename="TemplateData.cpp" line="2668"/>
+        <location filename="TemplateData.cpp" line="2649"/>
+        <location filename="TemplateData.cpp" line="2669"/>
         <source>Height (cm)</source>
         <translation>Altura (cm)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2649"/>
+        <location filename="TemplateData.cpp" line="2650"/>
         <source>Width (mm)</source>
         <translation>Ample (mm)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2650"/>
+        <location filename="TemplateData.cpp" line="2651"/>
         <source>Height (mm)</source>
         <translation>Alt (mm)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2652"/>
+        <location filename="TemplateData.cpp" line="2653"/>
         <source>Ratio Decimal</source>
         <translation>Ràtio decimal</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2653"/>
+        <location filename="TemplateData.cpp" line="2654"/>
         <source>Width/Height Ratio</source>
         <oldsource>Ratio Width/Height</oldsource>
         <translation>Ràtio amplada/alçada</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2654"/>
+        <location filename="TemplateData.cpp" line="2655"/>
         <source>Height/Width Ratio</source>
         <oldsource>Ratio Height/Width</oldsource>
         <translation>Ràtio alçada/amplada</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2655"/>
+        <location filename="TemplateData.cpp" line="2656"/>
         <source>MPixels</source>
         <translation>MPíxels</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2840"/>
+        <location filename="TemplateData.cpp" line="2841"/>
         <source>Create date</source>
         <translation>Crea data</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2841"/>
+        <location filename="TemplateData.cpp" line="2842"/>
         <source>Modify date</source>
         <translation>Canvia data</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2845"/>
+        <location filename="TemplateData.cpp" line="2846"/>
         <source>Check status</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2851"/>
+        <location filename="TemplateData.cpp" line="2852"/>
         <source>Frame index</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2852"/>
+        <location filename="TemplateData.cpp" line="2853"/>
         <source>Frame count</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="33"/>
-        <location filename="TemplateData.cpp" line="2861"/>
+        <location filename="TemplateData.cpp" line="2862"/>
         <source>Filename (with extension)</source>
         <translation>Nom del fitxer (amb extensió)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2871"/>
+        <location filename="TemplateData.cpp" line="2872"/>
         <source>Type</source>
         <translation>Tipus</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2873"/>
+        <location filename="TemplateData.cpp" line="2874"/>
         <source>Output filename</source>
         <oldsource>Output filename without extension</oldsource>
         <translation>Nom del fitxer de sortida</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2874"/>
+        <location filename="TemplateData.cpp" line="2875"/>
         <source>Output filename (with extension)</source>
         <translation>Nom del fitxer de sortida (amb extensió)</translation>
     </message>
@@ -18534,7 +18618,7 @@ Voleu suprimir el favorit &quot;% 1&quot;?</translation>
         <location filename="IptcEditBase.cpp" line="73"/>
         <location filename="IptcEditBase.cpp" line="111"/>
         <location filename="SearchField.cpp" line="32"/>
-        <location filename="TemplateData.cpp" line="2860"/>
+        <location filename="TemplateData.cpp" line="2861"/>
         <source>Filename</source>
         <translation>Nom de fitxer</translation>
     </message>
@@ -18547,14 +18631,14 @@ Voleu suprimir el favorit &quot;% 1&quot;?</translation>
     <message>
         <location filename="EditXMPWidget.cpp" line="365"/>
         <location filename="IptcEditBase.cpp" line="74"/>
-        <location filename="TemplateData.cpp" line="2862"/>
+        <location filename="TemplateData.cpp" line="2863"/>
         <source>Filename (last number)</source>
         <translation>Nom del fitxer (darrer nombre)</translation>
     </message>
     <message>
         <location filename="EditXMPWidget.cpp" line="366"/>
         <location filename="IptcEditBase.cpp" line="75"/>
-        <location filename="TemplateData.cpp" line="2863"/>
+        <location filename="TemplateData.cpp" line="2864"/>
         <source>Folder</source>
         <translation>Carpeta</translation>
     </message>
@@ -18562,7 +18646,7 @@ Voleu suprimir el favorit &quot;% 1&quot;?</translation>
         <location filename="EditXMPWidget.cpp" line="367"/>
         <location filename="IptcEditBase.cpp" line="76"/>
         <location filename="SearchField.cpp" line="35"/>
-        <location filename="TemplateData.cpp" line="2864"/>
+        <location filename="TemplateData.cpp" line="2865"/>
         <source>Folder name</source>
         <translation>Nom de la carpeta</translation>
     </message>
@@ -18570,7 +18654,7 @@ Voleu suprimir el favorit &quot;% 1&quot;?</translation>
         <location filename="EditXMPWidget.cpp" line="368"/>
         <location filename="IptcEditBase.cpp" line="77"/>
         <location filename="SearchField.cpp" line="43"/>
-        <location filename="TemplateData.cpp" line="2865"/>
+        <location filename="TemplateData.cpp" line="2866"/>
         <source>Accessed date</source>
         <translation>Data d&apos;accés</translation>
     </message>
@@ -18578,37 +18662,37 @@ Voleu suprimir el favorit &quot;% 1&quot;?</translation>
         <location filename="EditXMPWidget.cpp" line="369"/>
         <location filename="IptcEditBase.cpp" line="78"/>
         <location filename="SearchField.cpp" line="42"/>
-        <location filename="TemplateData.cpp" line="2866"/>
+        <location filename="TemplateData.cpp" line="2867"/>
         <source>Creation date</source>
         <translation>Data de creació</translation>
     </message>
     <message>
         <location filename="EditXMPWidget.cpp" line="373"/>
         <location filename="IptcEditBase.cpp" line="82"/>
-        <location filename="TemplateData.cpp" line="2870"/>
+        <location filename="TemplateData.cpp" line="2871"/>
         <source>Size (kB)</source>
         <oldsource>Size (KB)</oldsource>
         <translation type="unfinished">Mida (Kb)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2842"/>
+        <location filename="TemplateData.cpp" line="2843"/>
         <source>File index</source>
         <translation>Índex del fitxer</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2843"/>
+        <location filename="TemplateData.cpp" line="2844"/>
         <source>Zoom</source>
         <translation>Zoom</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2844"/>
+        <location filename="TemplateData.cpp" line="2845"/>
         <source>Current date</source>
         <translation>Data actual</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1049"/>
+        <location filename="ItemModel.cpp" line="1054"/>
         <location filename="SearchField.cpp" line="48"/>
-        <location filename="TemplateData.cpp" line="2651"/>
+        <location filename="TemplateData.cpp" line="2652"/>
         <source>Ratio</source>
         <translation>Ràtio</translation>
     </message>
@@ -18625,24 +18709,24 @@ Voleu suprimir el favorit &quot;% 1&quot;?</translation>
     <message>
         <location filename="EditXMPWidget.cpp" line="371"/>
         <location filename="IptcEditBase.cpp" line="80"/>
-        <location filename="TemplateData.cpp" line="2868"/>
+        <location filename="TemplateData.cpp" line="2869"/>
         <source>Size (Auto)</source>
         <translation>Mida (Auto)</translation>
     </message>
     <message>
         <location filename="EditXMPWidget.cpp" line="372"/>
         <location filename="IptcEditBase.cpp" line="81"/>
-        <location filename="TemplateData.cpp" line="2869"/>
+        <location filename="TemplateData.cpp" line="2870"/>
         <source>Size (Bytes)</source>
         <translation>Mida (bytes)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2847"/>
+        <location filename="TemplateData.cpp" line="2848"/>
         <source>Rating (number)</source>
         <translation>Valoració (número)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2849"/>
+        <location filename="TemplateData.cpp" line="2850"/>
         <source>Color label (number)</source>
         <translation>Etiqueta de color (número)</translation>
     </message>
@@ -18909,14 +18993,14 @@ Do you want to continue?</source>
     <message>
         <location filename="DBFilterModel.cpp" line="2554"/>
         <location filename="SearchField.cpp" line="87"/>
-        <location filename="TemplateData.cpp" line="2673"/>
+        <location filename="TemplateData.cpp" line="2674"/>
         <source>Maker</source>
         <translation>Fabricant</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2558"/>
         <location filename="SearchField.cpp" line="88"/>
-        <location filename="TemplateData.cpp" line="2674"/>
+        <location filename="TemplateData.cpp" line="2675"/>
         <source>Model</source>
         <translation>Model</translation>
     </message>
@@ -18991,22 +19075,22 @@ Do you want to continue?</source>
         <translation>Longitud focal</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2712"/>
+        <location filename="TemplateData.cpp" line="2713"/>
         <source>Aperture</source>
         <translation>Obertura</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2717"/>
+        <location filename="TemplateData.cpp" line="2718"/>
         <source>Subject Distance Range</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2760"/>
+        <location filename="TemplateData.cpp" line="2761"/>
         <source>Latitude</source>
         <translation>Latitud</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2763"/>
+        <location filename="TemplateData.cpp" line="2764"/>
         <source>Longitude</source>
         <translation>Longitud</translation>
     </message>
@@ -19042,26 +19126,26 @@ Do you want to continue?</source>
     </message>
     <message>
         <location filename="SearchField.cpp" line="90"/>
-        <location filename="TemplateData.cpp" line="2686"/>
+        <location filename="TemplateData.cpp" line="2687"/>
         <source>Software</source>
         <translation>Programari</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="89"/>
-        <location filename="TemplateData.cpp" line="2675"/>
+        <location filename="TemplateData.cpp" line="2676"/>
         <source>Artist</source>
         <translation>Artista</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="91"/>
-        <location filename="TemplateData.cpp" line="2699"/>
+        <location filename="TemplateData.cpp" line="2700"/>
         <source>User comment</source>
         <translation>Comentari de l&apos;usuari</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2574"/>
         <location filename="SearchField.cpp" line="97"/>
-        <location filename="TemplateData.cpp" line="2707"/>
+        <location filename="TemplateData.cpp" line="2708"/>
         <source>F-Number</source>
         <translation>Número-F</translation>
     </message>
@@ -19071,398 +19155,398 @@ Do you want to continue?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2676"/>
+        <location filename="TemplateData.cpp" line="2677"/>
         <source>Copyright</source>
         <translation>Copyright</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="92"/>
-        <location filename="TemplateData.cpp" line="2677"/>
+        <location filename="TemplateData.cpp" line="2678"/>
         <source>Date/time modified</source>
         <translation>Data/Hora de modificació</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2546"/>
-        <location filename="TemplateData.cpp" line="2678"/>
+        <location filename="TemplateData.cpp" line="2679"/>
         <source>Orientation</source>
         <translation>Orientació</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2679"/>
+        <location filename="TemplateData.cpp" line="2680"/>
         <source>X-Resolution</source>
         <translation>Resolució en X</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2680"/>
+        <location filename="TemplateData.cpp" line="2681"/>
         <source>Y-Resolution</source>
         <translation>Resolució en Y</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2681"/>
+        <location filename="TemplateData.cpp" line="2682"/>
         <source>Resolution unit</source>
         <translation>Unitat per a la resolució</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2682"/>
+        <location filename="TemplateData.cpp" line="2683"/>
         <source>Primary chromaticities</source>
         <translation>Crominàncies primàries</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2683"/>
+        <location filename="TemplateData.cpp" line="2684"/>
         <source>YCbCr-Coefficients</source>
         <translation>Coeficients YCbCr</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2684"/>
+        <location filename="TemplateData.cpp" line="2685"/>
         <source>YCbCr-Positioning</source>
         <translation>Posicionament YCbCr</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2685"/>
+        <location filename="TemplateData.cpp" line="2686"/>
         <source>Ref. black/white</source>
         <translation>Referència blanc/negre</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2688"/>
+        <location filename="TemplateData.cpp" line="2689"/>
         <source>LensID</source>
         <translation>Lent.ID</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="101"/>
-        <location filename="TemplateData.cpp" line="2690"/>
+        <location filename="TemplateData.cpp" line="2691"/>
         <source>XP Title</source>
         <translation>Títol XP</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="102"/>
-        <location filename="TemplateData.cpp" line="2691"/>
+        <location filename="TemplateData.cpp" line="2692"/>
         <source>XP Comment</source>
         <translation>Comentari XP</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="103"/>
-        <location filename="TemplateData.cpp" line="2692"/>
+        <location filename="TemplateData.cpp" line="2693"/>
         <source>XP Author</source>
         <translation>Autor XP</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2693"/>
+        <location filename="TemplateData.cpp" line="2694"/>
         <source>XP Keywords</source>
         <translation>Mots clau XP</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="104"/>
-        <location filename="TemplateData.cpp" line="2694"/>
+        <location filename="TemplateData.cpp" line="2695"/>
         <source>XP Subject</source>
         <translation>Tema XP</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="93"/>
-        <location filename="TemplateData.cpp" line="2700"/>
+        <location filename="TemplateData.cpp" line="2701"/>
         <source>Date taken</source>
         <translation>Data de presa</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="94"/>
-        <location filename="TemplateData.cpp" line="2701"/>
+        <location filename="TemplateData.cpp" line="2702"/>
         <source>Date digitized</source>
         <translation>Data de digitalització</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2702"/>
+        <location filename="TemplateData.cpp" line="2703"/>
         <source>Exposure Time (s)</source>
         <oldsource>Exposure Time [s]</oldsource>
         <translation>Temps d&apos;exposició (s)</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2582"/>
-        <location filename="TemplateData.cpp" line="2703"/>
+        <location filename="TemplateData.cpp" line="2704"/>
         <source>Exposure Program</source>
         <translation>Programa d&apos;exposició</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2704"/>
+        <location filename="TemplateData.cpp" line="2705"/>
         <source>Exposure Mode</source>
         <translation>Mode exposició</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2705"/>
+        <location filename="TemplateData.cpp" line="2706"/>
         <source>Exposure Bias</source>
         <translation>Compensació exposició</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2706"/>
+        <location filename="TemplateData.cpp" line="2707"/>
         <source>Exposure Index</source>
         <translation>Índex d&apos;exposició</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="96"/>
-        <location filename="TemplateData.cpp" line="2708"/>
+        <location filename="TemplateData.cpp" line="2709"/>
         <source>Focal length (mm)</source>
         <oldsource>Focal length [mm]</oldsource>
         <translation>Longitud focal (mm)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2709"/>
+        <location filename="TemplateData.cpp" line="2710"/>
         <source>35mm Focal length</source>
         <translation>Longitud focal en 35mm</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="95"/>
-        <location filename="TemplateData.cpp" line="2710"/>
+        <location filename="TemplateData.cpp" line="2711"/>
         <source>ISO Value</source>
         <translation>Valor ISO</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2711"/>
+        <location filename="TemplateData.cpp" line="2712"/>
         <source>Shutter speed (s)</source>
         <oldsource>Shutter speed [s]</oldsource>
         <translation>Velocitat d&apos;obturació (s)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2713"/>
+        <location filename="TemplateData.cpp" line="2714"/>
         <source>Max. aperture</source>
         <translation>Obertura màxima</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2714"/>
+        <location filename="TemplateData.cpp" line="2715"/>
         <source>Colour space</source>
         <translation>Espai de color</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2715"/>
+        <location filename="TemplateData.cpp" line="2716"/>
         <source>Digital zoom</source>
         <translation>Zoom digital</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2716"/>
+        <location filename="TemplateData.cpp" line="2717"/>
         <source>Subject Distance (m)</source>
         <translation>Distància al subjecte (m)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2718"/>
+        <location filename="TemplateData.cpp" line="2719"/>
         <source>Subject location</source>
         <translation>Lloc del subjecte</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="99"/>
-        <location filename="TemplateData.cpp" line="2719"/>
+        <location filename="TemplateData.cpp" line="2720"/>
         <source>Flash</source>
         <translation>Flaix</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2720"/>
+        <location filename="TemplateData.cpp" line="2721"/>
         <source>Flash energy</source>
         <translation>Potència flaix</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2721"/>
+        <location filename="TemplateData.cpp" line="2722"/>
         <source>Metering mode</source>
         <translation>Mètode de mesura</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2722"/>
+        <location filename="TemplateData.cpp" line="2723"/>
         <source>Gain control</source>
         <translation>Control ganància</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2723"/>
+        <location filename="TemplateData.cpp" line="2724"/>
         <source>Light source</source>
         <translation>Font il·luminació</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2724"/>
+        <location filename="TemplateData.cpp" line="2725"/>
         <source>White balance</source>
         <translation>Balanç dels blancs</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2725"/>
+        <location filename="TemplateData.cpp" line="2726"/>
         <source>Contrast</source>
         <translation>Contrast</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2726"/>
+        <location filename="TemplateData.cpp" line="2727"/>
         <source>Saturation</source>
         <translation>Saturació</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2727"/>
+        <location filename="TemplateData.cpp" line="2728"/>
         <source>Sharpness</source>
         <translation>Nitidesa</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2728"/>
+        <location filename="TemplateData.cpp" line="2729"/>
         <source>Brightness</source>
         <translation>Lluminositat</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2729"/>
+        <location filename="TemplateData.cpp" line="2730"/>
         <source>Spectral sensitivity</source>
         <translation>Sensibilitat espectral</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2730"/>
+        <location filename="TemplateData.cpp" line="2731"/>
         <source>Spatial freq. response</source>
         <translation>Resposta freq. espacial</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2731"/>
+        <location filename="TemplateData.cpp" line="2732"/>
         <source>Sensing method</source>
         <translation>Mètode sensor</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2732"/>
+        <location filename="TemplateData.cpp" line="2733"/>
         <source>File source</source>
         <translation>Origen del fitxer</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2733"/>
+        <location filename="TemplateData.cpp" line="2734"/>
         <source>CFA pattern</source>
         <translation>Model CFA</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2734"/>
+        <location filename="TemplateData.cpp" line="2735"/>
         <source>Custom rendered</source>
         <translation>Establert personalment</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2735"/>
+        <location filename="TemplateData.cpp" line="2736"/>
         <source>Device settings desc.</source>
         <translation>Descripció paràmetres.</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2736"/>
+        <location filename="TemplateData.cpp" line="2737"/>
         <source>Scene type</source>
         <translation>Tipus d&apos;escena</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2737"/>
+        <location filename="TemplateData.cpp" line="2738"/>
         <source>Scene capture type</source>
         <translation>Tipus captura d&apos;escena</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2738"/>
+        <location filename="TemplateData.cpp" line="2739"/>
         <source>Image-ID</source>
         <translation>ID-Imatge</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2739"/>
+        <location filename="TemplateData.cpp" line="2740"/>
         <source>Image width</source>
         <translation>Amplada imatge</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2740"/>
+        <location filename="TemplateData.cpp" line="2741"/>
         <source>Image height</source>
         <translation>Altura imatge</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2741"/>
+        <location filename="TemplateData.cpp" line="2742"/>
         <source>Image description</source>
         <translation>Descripció imatge</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2742"/>
+        <location filename="TemplateData.cpp" line="2743"/>
         <source>Components configuration</source>
         <translation>Configuració dels components</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2743"/>
+        <location filename="TemplateData.cpp" line="2744"/>
         <source>Photometric interpretation</source>
         <translation>Interpretació fotomètrica</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2744"/>
+        <location filename="TemplateData.cpp" line="2745"/>
         <source>Focal Plane X-Resolution</source>
         <translation>Resolució pla focal X</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2745"/>
+        <location filename="TemplateData.cpp" line="2746"/>
         <source>Focal Plane Y-Resolution</source>
         <translation>Resolució pla focal Y</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2746"/>
+        <location filename="TemplateData.cpp" line="2747"/>
         <source>Focal Plane Res. Unit</source>
         <translation>Unitat resolució pla focal</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2747"/>
+        <location filename="TemplateData.cpp" line="2748"/>
         <source>EXIF Version</source>
         <translation>Versió EXIF</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2748"/>
+        <location filename="TemplateData.cpp" line="2749"/>
         <source>White point</source>
         <translation>Punt blanc</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2749"/>
+        <location filename="TemplateData.cpp" line="2750"/>
         <source>Lens Make</source>
         <translation>Fabricant de la lent</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="100"/>
-        <location filename="TemplateData.cpp" line="2750"/>
+        <location filename="TemplateData.cpp" line="2751"/>
         <source>Lens Model</source>
         <translation>Model de lent</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2751"/>
+        <location filename="TemplateData.cpp" line="2752"/>
         <source>SubSecTime</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2752"/>
+        <location filename="TemplateData.cpp" line="2753"/>
         <source>SubSecTime Original</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2753"/>
+        <location filename="TemplateData.cpp" line="2754"/>
         <source>SubSecTime Digitized</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2759"/>
+        <location filename="TemplateData.cpp" line="2760"/>
         <source>Latitude ref.</source>
         <translation>Ref. Latitud.</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2761"/>
+        <location filename="TemplateData.cpp" line="2762"/>
         <source>Latitude (value)</source>
         <translation>Valor de latitud</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2762"/>
+        <location filename="TemplateData.cpp" line="2763"/>
         <source>Longitude ref.</source>
         <translation>Ref. Longitud.</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2764"/>
+        <location filename="TemplateData.cpp" line="2765"/>
         <source>Longitude (value)</source>
         <translation>Valor de longitud</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2765"/>
+        <location filename="TemplateData.cpp" line="2766"/>
         <source>Altitude ref.</source>
         <translation>Ref. Altitud.</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2766"/>
+        <location filename="TemplateData.cpp" line="2767"/>
         <source>Altitude</source>
         <translation>Altitud</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2767"/>
+        <location filename="TemplateData.cpp" line="2768"/>
         <source>Direction ref.</source>
         <translation>Ref. direcció.</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2768"/>
+        <location filename="TemplateData.cpp" line="2769"/>
         <source>Direction</source>
         <translation>Direcció</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2769"/>
+        <location filename="TemplateData.cpp" line="2770"/>
         <source>Location Code</source>
         <translation>Codi de localitat</translation>
     </message>
@@ -19519,7 +19603,7 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="25"/>
         <location filename="IptcHelper.cpp" line="16"/>
         <location filename="SearchField.cpp" line="56"/>
-        <location filename="TemplateData.cpp" line="2774"/>
+        <location filename="TemplateData.cpp" line="2775"/>
         <source>Caption</source>
         <translation>Llegenda</translation>
     </message>
@@ -19529,8 +19613,8 @@ Do you want to continue?</source>
         <location filename="IptcHelper.cpp" line="18"/>
         <location filename="SearchField.cpp" line="57"/>
         <location filename="SearchField.cpp" line="114"/>
-        <location filename="TemplateData.cpp" line="2775"/>
-        <location filename="TemplateData.cpp" line="2828"/>
+        <location filename="TemplateData.cpp" line="2776"/>
+        <location filename="TemplateData.cpp" line="2829"/>
         <source>Caption writer</source>
         <translation>Autor</translation>
     </message>
@@ -19540,8 +19624,8 @@ Do you want to continue?</source>
         <location filename="IptcHelper.cpp" line="19"/>
         <location filename="SearchField.cpp" line="58"/>
         <location filename="SearchField.cpp" line="118"/>
-        <location filename="TemplateData.cpp" line="2776"/>
-        <location filename="TemplateData.cpp" line="2832"/>
+        <location filename="TemplateData.cpp" line="2777"/>
+        <location filename="TemplateData.cpp" line="2833"/>
         <source>Headline</source>
         <translation>Títol</translation>
     </message>
@@ -19550,7 +19634,7 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="34"/>
         <location filename="IptcHelper.cpp" line="22"/>
         <location filename="SearchField.cpp" line="60"/>
-        <location filename="TemplateData.cpp" line="2782"/>
+        <location filename="TemplateData.cpp" line="2783"/>
         <source>Keywords</source>
         <translation>Mots clau</translation>
     </message>
@@ -19573,7 +19657,7 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="66"/>
         <location filename="IptcHelper.cpp" line="49"/>
         <location filename="SearchField.cpp" line="81"/>
-        <location filename="TemplateData.cpp" line="2815"/>
+        <location filename="TemplateData.cpp" line="2816"/>
         <source>Original transmission reference</source>
         <translation>Referència transmissió original</translation>
     </message>
@@ -19581,7 +19665,7 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="42"/>
         <location filename="IptcHelper.cpp" line="26"/>
         <location filename="SearchField.cpp" line="64"/>
-        <location filename="TemplateData.cpp" line="2790"/>
+        <location filename="TemplateData.cpp" line="2791"/>
         <source>Byline</source>
         <translation>Creador</translation>
     </message>
@@ -19589,7 +19673,7 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="43"/>
         <location filename="IptcHelper.cpp" line="27"/>
         <location filename="SearchField.cpp" line="65"/>
-        <location filename="TemplateData.cpp" line="2791"/>
+        <location filename="TemplateData.cpp" line="2792"/>
         <source>Byline title</source>
         <translation>Títol del creador</translation>
     </message>
@@ -19597,8 +19681,8 @@ Do you want to continue?</source>
         <location filename="EditXMPWidget.cpp" line="135"/>
         <location filename="SearchField.cpp" line="66"/>
         <location filename="SearchField.cpp" line="117"/>
-        <location filename="TemplateData.cpp" line="2792"/>
-        <location filename="TemplateData.cpp" line="2831"/>
+        <location filename="TemplateData.cpp" line="2793"/>
+        <location filename="TemplateData.cpp" line="2832"/>
         <source>Credit</source>
         <translation>Crèdit</translation>
     </message>
@@ -19608,8 +19692,8 @@ Do you want to continue?</source>
         <location filename="IptcHelper.cpp" line="29"/>
         <location filename="SearchField.cpp" line="67"/>
         <location filename="SearchField.cpp" line="120"/>
-        <location filename="TemplateData.cpp" line="2793"/>
-        <location filename="TemplateData.cpp" line="2834"/>
+        <location filename="TemplateData.cpp" line="2794"/>
+        <location filename="TemplateData.cpp" line="2835"/>
         <source>Source</source>
         <translation>Font</translation>
     </message>
@@ -19618,8 +19702,8 @@ Do you want to continue?</source>
         <location filename="IptcHelper.cpp" line="30"/>
         <location filename="SearchField.cpp" line="63"/>
         <location filename="SearchField.cpp" line="110"/>
-        <location filename="TemplateData.cpp" line="2789"/>
-        <location filename="TemplateData.cpp" line="2824"/>
+        <location filename="TemplateData.cpp" line="2790"/>
+        <location filename="TemplateData.cpp" line="2825"/>
         <source>Copyright</source>
         <translation>Copyright</translation>
     </message>
@@ -19627,7 +19711,7 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="51"/>
         <location filename="IptcHelper.cpp" line="36"/>
         <location filename="SearchField.cpp" line="71"/>
-        <location filename="TemplateData.cpp" line="2801"/>
+        <location filename="TemplateData.cpp" line="2802"/>
         <source>Fixture ID</source>
         <translation type="unfinished"></translation>
     </message>
@@ -19645,7 +19729,7 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="73"/>
         <location filename="IptcHelper.cpp" line="31"/>
         <location filename="SearchField.cpp" line="82"/>
-        <location filename="TemplateData.cpp" line="2816"/>
+        <location filename="TemplateData.cpp" line="2817"/>
         <source>Contact</source>
         <translation>Contacte</translation>
     </message>
@@ -19658,15 +19742,15 @@ Do you want to continue?</source>
         <location filename="SearchField.cpp" line="76"/>
         <location filename="SearchField.cpp" line="115"/>
         <location filename="SearchField.cpp" line="130"/>
-        <location filename="TemplateData.cpp" line="2810"/>
-        <location filename="TemplateData.cpp" line="2829"/>
+        <location filename="TemplateData.cpp" line="2811"/>
+        <location filename="TemplateData.cpp" line="2830"/>
         <source>City</source>
         <translation>Ciutat</translation>
     </message>
     <message>
         <location filename="InfoIPTCView.cpp" line="74"/>
         <location filename="SearchField.cpp" line="83"/>
-        <location filename="TemplateData.cpp" line="2817"/>
+        <location filename="TemplateData.cpp" line="2818"/>
         <source>Content location</source>
         <translation>Codi lloc contingut</translation>
     </message>
@@ -19677,8 +19761,8 @@ Do you want to continue?</source>
         <location filename="SearchField.cpp" line="78"/>
         <location filename="SearchField.cpp" line="121"/>
         <location filename="SearchField.cpp" line="131"/>
-        <location filename="TemplateData.cpp" line="2812"/>
-        <location filename="TemplateData.cpp" line="2835"/>
+        <location filename="TemplateData.cpp" line="2813"/>
+        <location filename="TemplateData.cpp" line="2836"/>
         <source>State</source>
         <translation>Estat</translation>
     </message>
@@ -19691,8 +19775,8 @@ Do you want to continue?</source>
         <location filename="SearchField.cpp" line="79"/>
         <location filename="SearchField.cpp" line="116"/>
         <location filename="SearchField.cpp" line="133"/>
-        <location filename="TemplateData.cpp" line="2813"/>
-        <location filename="TemplateData.cpp" line="2830"/>
+        <location filename="TemplateData.cpp" line="2814"/>
+        <location filename="TemplateData.cpp" line="2831"/>
         <source>Country</source>
         <translation>País</translation>
     </message>
@@ -19706,14 +19790,14 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="29"/>
         <location filename="IptcHelper.cpp" line="20"/>
         <location filename="SearchField.cpp" line="59"/>
-        <location filename="TemplateData.cpp" line="2777"/>
+        <location filename="TemplateData.cpp" line="2778"/>
         <source>Special instructions</source>
         <translation>Instruccions especials</translation>
     </message>
     <message>
         <location filename="InfoIPTCView.cpp" line="35"/>
         <location filename="SearchField.cpp" line="61"/>
-        <location filename="TemplateData.cpp" line="2783"/>
+        <location filename="TemplateData.cpp" line="2784"/>
         <source>Category</source>
         <translation>Categoria</translation>
     </message>
@@ -19721,7 +19805,7 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="36"/>
         <location filename="IptcHelper.cpp" line="24"/>
         <location filename="SearchField.cpp" line="62"/>
-        <location filename="TemplateData.cpp" line="2784"/>
+        <location filename="TemplateData.cpp" line="2785"/>
         <source>Supplemental categories</source>
         <translation>Categories suplementàries</translation>
     </message>
@@ -19735,7 +19819,7 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="50"/>
         <location filename="IptcHelper.cpp" line="33"/>
         <location filename="SearchField.cpp" line="68"/>
-        <location filename="TemplateData.cpp" line="2798"/>
+        <location filename="TemplateData.cpp" line="2799"/>
         <source>Edit status</source>
         <translation>Status editorial</translation>
     </message>
@@ -19743,7 +19827,7 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="52"/>
         <location filename="IptcHelper.cpp" line="37"/>
         <location filename="SearchField.cpp" line="72"/>
-        <location filename="TemplateData.cpp" line="2802"/>
+        <location filename="TemplateData.cpp" line="2803"/>
         <source>Program</source>
         <translation>Programa</translation>
     </message>
@@ -19757,7 +19841,7 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="54"/>
         <location filename="IptcHelper.cpp" line="34"/>
         <location filename="SearchField.cpp" line="69"/>
-        <location filename="TemplateData.cpp" line="2799"/>
+        <location filename="TemplateData.cpp" line="2800"/>
         <source>Priority</source>
         <translation>Prioritat</translation>
     </message>
@@ -19778,14 +19862,14 @@ Do you want to continue?</source>
         <location filename="IptcHelper.cpp" line="46"/>
         <location filename="SearchField.cpp" line="80"/>
         <location filename="SearchField.cpp" line="128"/>
-        <location filename="TemplateData.cpp" line="2814"/>
+        <location filename="TemplateData.cpp" line="2815"/>
         <source>Country code</source>
         <translation>Codi país</translation>
     </message>
     <message>
         <location filename="InfoIPTCView.cpp" line="67"/>
         <location filename="SearchField.cpp" line="74"/>
-        <location filename="TemplateData.cpp" line="2808"/>
+        <location filename="TemplateData.cpp" line="2809"/>
         <source>Created date</source>
         <translation>Data de creació</translation>
     </message>
@@ -19797,7 +19881,7 @@ Do you want to continue?</source>
     <message>
         <location filename="InfoIPTCView.cpp" line="69"/>
         <location filename="SearchField.cpp" line="75"/>
-        <location filename="TemplateData.cpp" line="2809"/>
+        <location filename="TemplateData.cpp" line="2810"/>
         <source>Released date</source>
         <translation>Data d&apos;edició</translation>
     </message>
@@ -19812,7 +19896,7 @@ Do you want to continue?</source>
         <location filename="IptcHelper.cpp" line="43"/>
         <location filename="SearchField.cpp" line="77"/>
         <location filename="SearchField.cpp" line="127"/>
-        <location filename="TemplateData.cpp" line="2811"/>
+        <location filename="TemplateData.cpp" line="2812"/>
         <source>Location</source>
         <translation>Localitat</translation>
     </message>
@@ -19823,13 +19907,13 @@ Do you want to continue?</source>
     </message>
     <message>
         <location filename="SearchField.cpp" line="70"/>
-        <location filename="TemplateData.cpp" line="2800"/>
+        <location filename="TemplateData.cpp" line="2801"/>
         <source>Cycle</source>
         <translation>Cicle</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="108"/>
-        <location filename="TemplateData.cpp" line="2822"/>
+        <location filename="TemplateData.cpp" line="2823"/>
         <source>Creator</source>
         <translation>Creador</translation>
     </message>
@@ -19901,33 +19985,33 @@ Do you want to continue?</source>
     <message>
         <location filename="EditXMPWidget.cpp" line="119"/>
         <location filename="SearchField.cpp" line="109"/>
-        <location filename="TemplateData.cpp" line="2823"/>
+        <location filename="TemplateData.cpp" line="2824"/>
         <source>Description</source>
         <translation>Descripció</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="111"/>
-        <location filename="TemplateData.cpp" line="2825"/>
+        <location filename="TemplateData.cpp" line="2826"/>
         <source>Subject</source>
         <translation>Tema</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="112"/>
-        <location filename="TemplateData.cpp" line="2826"/>
+        <location filename="TemplateData.cpp" line="2827"/>
         <source>Title</source>
         <translation>Títol</translation>
     </message>
     <message>
         <location filename="EditXMPWidget.cpp" line="118"/>
         <location filename="SearchField.cpp" line="113"/>
-        <location filename="TemplateData.cpp" line="2827"/>
+        <location filename="TemplateData.cpp" line="2828"/>
         <source>Authors position</source>
         <translation>Posició autors</translation>
     </message>
     <message>
         <location filename="EditXMPWidget.cpp" line="138"/>
         <location filename="SearchField.cpp" line="119"/>
-        <location filename="TemplateData.cpp" line="2833"/>
+        <location filename="TemplateData.cpp" line="2834"/>
         <source>Instructions</source>
         <translation>Instruccions</translation>
     </message>
@@ -19936,7 +20020,7 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="60"/>
         <location filename="IptcHelper.cpp" line="48"/>
         <location filename="SearchField.cpp" line="73"/>
-        <location filename="TemplateData.cpp" line="2807"/>
+        <location filename="TemplateData.cpp" line="2808"/>
         <source>Document title</source>
         <translation>Tíitol del document</translation>
     </message>
@@ -20284,52 +20368,52 @@ Do you want to continue?</source>
 <context>
     <name>ItemModel</name>
     <message>
-        <location filename="ItemModel.cpp" line="1015"/>
+        <location filename="ItemModel.cpp" line="1018"/>
         <source>No.</source>
         <translation>Núm.</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1017"/>
+        <location filename="ItemModel.cpp" line="1020"/>
         <source>Name</source>
         <translation>Nom</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1019"/>
+        <location filename="ItemModel.cpp" line="1022"/>
         <source>Size</source>
         <translation>Mida</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1021"/>
+        <location filename="ItemModel.cpp" line="1024"/>
         <source>Info</source>
         <translation>Info</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1023"/>
+        <location filename="ItemModel.cpp" line="1026"/>
         <source>Modified date</source>
         <translation>Data de modificació</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1025"/>
+        <location filename="ItemModel.cpp" line="1028"/>
         <source>Created date</source>
         <translation>Data de creació</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1027"/>
+        <location filename="ItemModel.cpp" line="1030"/>
         <source>EXIF Date Taken</source>
         <translation>Data EXIF de presa</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1029"/>
+        <location filename="ItemModel.cpp" line="1032"/>
         <source>EXIF Date Modified</source>
         <translation>EXIF: Data de modificació</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1035"/>
+        <location filename="ItemModel.cpp" line="1038"/>
         <source>Type</source>
         <translation>Tipus</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="5156"/>
+        <location filename="ItemModel.cpp" line="5161"/>
         <source>New Folder %1</source>
         <translation>Carpeta nova %1</translation>
     </message>
@@ -21209,12 +21293,12 @@ Vols continuar?</translation>
         <translation>Adquireix (TWAIN)</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="492"/>
+        <location filename="CompareWidget.cpp" line="517"/>
         <source>Fair</source>
         <translation>Regular</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="489"/>
+        <location filename="CompareWidget.cpp" line="514"/>
         <source>Poor</source>
         <translation>Mediocre</translation>
     </message>
@@ -21463,27 +21547,27 @@ Vols continuar?</translation>
         <translation>Personalitzat</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="501"/>
+        <location filename="CompareWidget.cpp" line="526"/>
         <source>Excellent</source>
         <translation>Excel·lent</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="498"/>
+        <location filename="CompareWidget.cpp" line="523"/>
         <source>Good</source>
         <translation>Bo</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="495"/>
+        <location filename="CompareWidget.cpp" line="520"/>
         <source>Average</source>
         <translation>Normal</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="486"/>
+        <location filename="CompareWidget.cpp" line="511"/>
         <source>Unrated</source>
         <translation>No valorat</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="506"/>
+        <location filename="CompareWidget.cpp" line="531"/>
         <source>Uncolored</source>
         <translation>Sense color</translation>
     </message>
@@ -21934,7 +22018,7 @@ Vols continuar?</translation>
         <translation>Pàgina</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="482"/>
+        <location filename="CompareWidget.cpp" line="507"/>
         <source>Check/Uncheck current</source>
         <oldsource>Tag/Untag current</oldsource>
         <translation type="unfinished">Marca/Desmarca l&apos;actual</translation>
@@ -22318,134 +22402,134 @@ Vols continuar?</translation>
 <context>
     <name>MenuTemplate</name>
     <message>
-        <location filename="TemplateData.cpp" line="2858"/>
+        <location filename="TemplateData.cpp" line="2859"/>
         <source>Date format variables</source>
         <translation>Variables per al format de les dades</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2614"/>
+        <location filename="TemplateData.cpp" line="2615"/>
         <source>Y - Year</source>
         <translation>Y - Any</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2615"/>
+        <location filename="TemplateData.cpp" line="2616"/>
         <source>y - Year without century (00-99)</source>
         <translation>y - Any sense el segle (00-99)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2616"/>
+        <location filename="TemplateData.cpp" line="2617"/>
         <source>m - Month as decimal (01-12)</source>
         <translation>m - Mes en xifra (01-12)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2617"/>
+        <location filename="TemplateData.cpp" line="2618"/>
         <source>d - Day as decimal (01-31)</source>
         <translation>d - Dia en xifra (01-31)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2619"/>
+        <location filename="TemplateData.cpp" line="2620"/>
         <source>H - Hour (01-24)</source>
         <translation>H - Hora (01-24)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2620"/>
+        <location filename="TemplateData.cpp" line="2621"/>
         <source>h - Hour (01-12)</source>
         <oldsource>h - Hour (01-21)</oldsource>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2621"/>
+        <location filename="TemplateData.cpp" line="2622"/>
         <source>M - Minute (00-59)</source>
         <translation>M - Minut (00-59)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2622"/>
+        <location filename="TemplateData.cpp" line="2623"/>
         <source>S - Second (00-59)</source>
         <translation>S - Segon (00-59)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2624"/>
+        <location filename="TemplateData.cpp" line="2625"/>
         <source>B - Month name (eg. february)</source>
         <translation>B - Nom del mes (ex. febrer)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2625"/>
+        <location filename="TemplateData.cpp" line="2626"/>
         <source>b - Abbreviated month name (eg. feb)</source>
         <translation>b - Nom del mes abreujat (ex. feb)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2626"/>
+        <location filename="TemplateData.cpp" line="2627"/>
         <source>A - Weekday name (eg. wednesday)</source>
         <translation>A - Nom del dia (ex. dimecres)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2627"/>
+        <location filename="TemplateData.cpp" line="2628"/>
         <source>a - Abbreviated weekday name (eg. wed)</source>
         <translation>a - Nom del dia abreujat (ex. dx)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2875"/>
+        <location filename="TemplateData.cpp" line="2876"/>
         <source>Extra</source>
         <translation>Extra</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2883"/>
+        <location filename="TemplateData.cpp" line="2884"/>
         <source>IPTC - Keywords&amp;&amp;Categories</source>
         <translation>IPTC - Mots clau &amp;&amp;Categories</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2887"/>
+        <location filename="TemplateData.cpp" line="2888"/>
         <source>XMP</source>
         <translation>XMP</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2857"/>
+        <location filename="TemplateData.cpp" line="2858"/>
         <source># - Numeric enumerator</source>
         <oldsource>#: Numeric enumerator</oldsource>
         <translation># - Enumerador numèric</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2877"/>
+        <location filename="TemplateData.cpp" line="2878"/>
         <source>Image</source>
         <translation>Imatge</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2878"/>
+        <location filename="TemplateData.cpp" line="2879"/>
         <source>Saved Image</source>
         <translation>Imatge desada</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2879"/>
+        <location filename="TemplateData.cpp" line="2880"/>
         <source>EXIF - Camera</source>
         <translation>EXIF - Càmera</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2880"/>
+        <location filename="TemplateData.cpp" line="2881"/>
         <source>EXIF - Image</source>
         <translation>EXIF - Imatge</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2881"/>
+        <location filename="TemplateData.cpp" line="2882"/>
         <source>EXIF - GPS</source>
         <translation>EXIF - GPS</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2882"/>
+        <location filename="TemplateData.cpp" line="2883"/>
         <source>IPTC - Caption</source>
         <translation>IPTC - Llegenda</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2884"/>
+        <location filename="TemplateData.cpp" line="2885"/>
         <source>IPTC - Credits</source>
         <translation>IPTC - Crèdits</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2885"/>
+        <location filename="TemplateData.cpp" line="2886"/>
         <source>IPTC - Status</source>
         <translation>IPTC - Status</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2886"/>
+        <location filename="TemplateData.cpp" line="2887"/>
         <source>IPTC - Origin</source>
         <translation>IPTC - Origen</translation>
     </message>
@@ -23887,23 +23971,25 @@ Vols continuar?</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="MyHistogram.cpp" line="277"/>
+        <source>Displays values on a linear scale, allowing extremely high peaks to be clipped (Photoshop-style). 
+Best for most images.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="MyHistogram.cpp" line="278"/>
+        <source>Compresses high peaks to keep them within the scale, making lower values more visible (asinh stretching). 
+Best for astrophotography and HDR images.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="MyHistogram.cpp" line="279"/>
         <source>Logarithmic scale</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="MyHistogram.cpp" line="277"/>
-        <source>A linear scale that allows extremely high peaks to clip; Photoshop-style; Best for most images</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="MyHistogram.cpp" line="278"/>
         <source>Non-linear adaptive scale</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="MyHistogram.cpp" line="278"/>
-        <source>Compresses high peaks to keep them on the scale (uses asinh stretching); Low values will appear higher; Best for astrophotography and HDR images</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -24060,7 +24146,7 @@ Vols continuar?</translation>
 <context>
     <name>MyThumbView</name>
     <message>
-        <location filename="MyThumbView.cpp" line="649"/>
+        <location filename="MyThumbView.cpp" line="651"/>
         <source>Size of cached thumbnails is smaller than chosen one. 
 You can change it in Settings › Catalog.</source>
         <oldsource>Size of cached thumbnails is smaller than choosen one. 
@@ -24069,19 +24155,19 @@ You can change it in Settings › Catalog.</oldsource>
 Podeu canviar-la en Opcions › Catàleg</translation>
     </message>
     <message>
-        <location filename="MyThumbView.cpp" line="785"/>
+        <location filename="MyThumbView.cpp" line="787"/>
         <source>Updating catalog, please wait...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="MyThumbView.cpp" line="803"/>
+        <location filename="MyThumbView.cpp" line="805"/>
         <source>Updating files, please wait...</source>
         <oldsource>Updating files, please wait... </oldsource>
         <translation>Actualització dels fitxers, sisplau espereu... </translation>
     </message>
     <message numerus="yes">
-        <location filename="MyThumbView.cpp" line="1397"/>
-        <location filename="MyThumbView.cpp" line="1410"/>
+        <location filename="MyThumbView.cpp" line="1399"/>
+        <location filename="MyThumbView.cpp" line="1412"/>
         <source>%n object(s)</source>
         <translation>
             <numerusform></numerusform>
@@ -24089,7 +24175,7 @@ Podeu canviar-la en Opcions › Catàleg</translation>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="MyThumbView.cpp" line="1397"/>
+        <location filename="MyThumbView.cpp" line="1399"/>
         <source>%n object(s) selected [%3 %4]</source>
         <translation>
             <numerusform></numerusform>
@@ -24097,7 +24183,7 @@ Podeu canviar-la en Opcions › Catàleg</translation>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="MyThumbView.cpp" line="1408"/>
+        <location filename="MyThumbView.cpp" line="1410"/>
         <source>%n object(s) [%2 %3]</source>
         <oldsource>%1 object(s)</oldsource>
         <translation>
@@ -24106,12 +24192,12 @@ Podeu canviar-la en Opcions › Catàleg</translation>
         </translation>
     </message>
     <message>
-        <location filename="MyThumbView.cpp" line="1450"/>
+        <location filename="MyThumbView.cpp" line="1452"/>
         <source>[Free disk space: %1 %2]</source>
         <translation>[Espai de disc lliure: %1 %2]</translation>
     </message>
     <message>
-        <location filename="MyThumbView.cpp" line="1748"/>
+        <location filename="MyThumbView.cpp" line="1750"/>
         <source>Customize columns...</source>
         <translation type="unfinished"></translation>
     </message>
@@ -24650,11 +24736,6 @@ Podeu canviar-la en Opcions › Catàleg</translation>
     <message>
         <location filename="PromoBanner.h" line="56"/>
         <source>XnView Gallery, our photo gallery for Android, is available on Google Play.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="PromoBanner.h" line="58"/>
-        <source>Google Play</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -25237,7 +25318,7 @@ Podeu canviar-la en Opcions › Catàleg</translation>
 <context>
     <name>Rename</name>
     <message>
-        <location filename="ItemModel.cpp" line="4749"/>
+        <location filename="ItemModel.cpp" line="4754"/>
         <source>An error has occurred during renaming!</source>
         <oldsource>An error occured during renaming!</oldsource>
         <translation>Error en reanomenar!</translation>
@@ -25246,138 +25327,138 @@ Podeu canviar-la en Opcions › Catàleg</translation>
 <context>
     <name>SearchDlg</name>
     <message>
-        <location filename="SearchField.cpp" line="526"/>
-        <location filename="SearchField.cpp" line="849"/>
-        <location filename="SearchField.cpp" line="1487"/>
+        <location filename="SearchField.cpp" line="528"/>
+        <location filename="SearchField.cpp" line="855"/>
+        <location filename="SearchField.cpp" line="1493"/>
         <source>is</source>
         <translation>és</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="527"/>
-        <location filename="SearchField.cpp" line="1488"/>
+        <location filename="SearchField.cpp" line="529"/>
+        <location filename="SearchField.cpp" line="1494"/>
         <source>is not</source>
         <translation>no és</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="528"/>
-        <location filename="SearchField.cpp" line="747"/>
+        <location filename="SearchField.cpp" line="530"/>
+        <location filename="SearchField.cpp" line="753"/>
         <source>is any of</source>
         <translation>és un de</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="529"/>
-        <location filename="SearchField.cpp" line="748"/>
-        <location filename="SearchField.cpp" line="847"/>
+        <location filename="SearchField.cpp" line="531"/>
+        <location filename="SearchField.cpp" line="754"/>
+        <location filename="SearchField.cpp" line="853"/>
         <source>contains</source>
         <translation>conté</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="530"/>
-        <location filename="SearchField.cpp" line="848"/>
+        <location filename="SearchField.cpp" line="532"/>
+        <location filename="SearchField.cpp" line="854"/>
         <source>does not contain</source>
         <oldsource>does not contains</oldsource>
         <translation>no conté</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="531"/>
+        <location filename="SearchField.cpp" line="533"/>
         <source>starts with</source>
         <translation>comença amb</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="993"/>
+        <location filename="SearchField.cpp" line="999"/>
         <source>and</source>
         <translation>i</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1089"/>
+        <location filename="SearchField.cpp" line="1095"/>
         <source>is before</source>
         <translation>està abans</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1090"/>
+        <location filename="SearchField.cpp" line="1096"/>
         <source>is after</source>
         <translation>està després</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1091"/>
+        <location filename="SearchField.cpp" line="1097"/>
         <source>is between</source>
         <translation>està entre</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1092"/>
+        <location filename="SearchField.cpp" line="1098"/>
         <source>is between (today)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1093"/>
+        <location filename="SearchField.cpp" line="1099"/>
         <source>is within the last</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1182"/>
-        <location filename="SearchField.cpp" line="1317"/>
-        <location filename="SearchField.cpp" line="1376"/>
-        <location filename="SearchField.cpp" line="1445"/>
+        <location filename="SearchField.cpp" line="1188"/>
+        <location filename="SearchField.cpp" line="1323"/>
+        <location filename="SearchField.cpp" line="1382"/>
+        <location filename="SearchField.cpp" line="1451"/>
         <source>is less than</source>
         <translation>és menys que</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1183"/>
-        <location filename="SearchField.cpp" line="1318"/>
-        <location filename="SearchField.cpp" line="1377"/>
-        <location filename="SearchField.cpp" line="1446"/>
+        <location filename="SearchField.cpp" line="1189"/>
+        <location filename="SearchField.cpp" line="1324"/>
+        <location filename="SearchField.cpp" line="1383"/>
+        <location filename="SearchField.cpp" line="1452"/>
         <source>is less than or equal to</source>
         <translation>és menys o igual que</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1184"/>
-        <location filename="SearchField.cpp" line="1319"/>
-        <location filename="SearchField.cpp" line="1378"/>
-        <location filename="SearchField.cpp" line="1447"/>
+        <location filename="SearchField.cpp" line="1190"/>
+        <location filename="SearchField.cpp" line="1325"/>
+        <location filename="SearchField.cpp" line="1384"/>
+        <location filename="SearchField.cpp" line="1453"/>
         <source>equal to</source>
         <translation>igual que</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1185"/>
-        <location filename="SearchField.cpp" line="1320"/>
-        <location filename="SearchField.cpp" line="1379"/>
-        <location filename="SearchField.cpp" line="1448"/>
+        <location filename="SearchField.cpp" line="1191"/>
+        <location filename="SearchField.cpp" line="1326"/>
+        <location filename="SearchField.cpp" line="1385"/>
+        <location filename="SearchField.cpp" line="1454"/>
         <source>is greater than</source>
         <translation>és més gran que</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1186"/>
-        <location filename="SearchField.cpp" line="1321"/>
-        <location filename="SearchField.cpp" line="1380"/>
-        <location filename="SearchField.cpp" line="1449"/>
+        <location filename="SearchField.cpp" line="1192"/>
+        <location filename="SearchField.cpp" line="1327"/>
+        <location filename="SearchField.cpp" line="1386"/>
+        <location filename="SearchField.cpp" line="1455"/>
         <source>is greater than or equal to</source>
         <translation>és més gran o igual que</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1187"/>
-        <location filename="SearchField.cpp" line="1322"/>
-        <location filename="SearchField.cpp" line="1381"/>
-        <location filename="SearchField.cpp" line="1450"/>
+        <location filename="SearchField.cpp" line="1193"/>
+        <location filename="SearchField.cpp" line="1328"/>
+        <location filename="SearchField.cpp" line="1387"/>
+        <location filename="SearchField.cpp" line="1456"/>
         <source>between</source>
         <translation>entre</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1247"/>
+        <location filename="SearchField.cpp" line="1253"/>
         <source>bytes</source>
         <translation>bytes</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1248"/>
+        <location filename="SearchField.cpp" line="1254"/>
         <source>KiB</source>
         <translation>Kb</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1249"/>
+        <location filename="SearchField.cpp" line="1255"/>
         <source>MiB</source>
         <translation>Mb</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1250"/>
+        <location filename="SearchField.cpp" line="1256"/>
         <source>GiB</source>
         <translation>Gb</translation>
     </message>
@@ -25385,12 +25466,12 @@ Podeu canviar-la en Opcions › Catàleg</translation>
 <context>
     <name>SearchFieldRangeDate</name>
     <message>
-        <location filename="SearchField.cpp" line="1085"/>
+        <location filename="SearchField.cpp" line="1091"/>
         <source>day(s)</source>
         <translation type="unfinished">dies</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1086"/>
+        <location filename="SearchField.cpp" line="1092"/>
         <source>TODAY</source>
         <translation type="unfinished"></translation>
     </message>

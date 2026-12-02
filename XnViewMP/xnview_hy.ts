@@ -974,6 +974,14 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <source>Clipping</source>
         <translation>Դրվագում</translation>
     </message>
+    <message>
+        <source>Previous file</source>
+        <translation type="unfinished">Նախորդ ֆայլը</translation>
+    </message>
+    <message>
+        <source>Next file</source>
+        <translation type="unfinished">Հաջորդ ֆայլը</translation>
+    </message>
 </context>
 <context>
     <name>CompareWindow</name>
@@ -3264,10 +3272,6 @@ Do you want to overwrite it?</source>
         <translation>Հեռացնել ֆայլը ֆայլերի ցանկից</translation>
     </message>
     <message>
-        <source>Loading</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Page %1</source>
         <translation type="unfinished">Էջը՝ %1</translation>
     </message>
@@ -3408,10 +3412,6 @@ Do you want to overwrite it?</source>
         </translation>
     </message>
     <message>
-        <source>current settings</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Load preset</source>
         <translation type="unfinished">Բեռնել նախակայում</translation>
     </message>
@@ -3499,6 +3499,28 @@ The current settings will be replaced.</source>
 
 ZIP, email and FTP outputs are not possible with several presets.</source>
         <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Copy to clipboard</source>
+        <translation type="unfinished">Պատճենել մեկուսաշրջույթ</translation>
+    </message>
+    <message>
+        <source>Current settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reload preset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The preset &quot;%1&quot; has been modified.
+
+Reload it and discard the changes?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reload</source>
+        <translation type="unfinished">Կրկին բեռնել</translation>
     </message>
 </context>
 <context>
@@ -11653,6 +11675,46 @@ Do you want to reassign?</source>
         <source>Show fast-rating overlay on thumbnails</source>
         <translation>Մանրապատկերների վրա ցուցադրել արագ գնահատման շերտը</translation>
     </message>
+    <message>
+        <source>Details</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Lines under the filename in Browser &gt; View &gt; View as &gt; Thumbnails + Details.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Filter</source>
+        <translation type="unfinished">Զտիչ</translation>
+    </message>
+    <message>
+        <source>Use \t for a tabulation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Insert the selected field in the selected cell</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Add a line</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Remove the selected line</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Move up</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Move down</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Default</source>
+        <translation type="unfinished">Սկզբնադիր</translation>
+    </message>
 </context>
 <context>
     <name>DlgSettingsView</name>
@@ -14382,6 +14444,10 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     </message>
     <message>
         <source>Geolocation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Comment, annotation</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -18359,19 +18425,21 @@ Do you want to continue?</source>
         <translation type="unfinished">Ադապտիվ սանդղակ՝ կտրված ստվերներն ու լուսավոր հատվածները չեն հարթեցնում հիստոգրամի մնացած մասը։</translation>
     </message>
     <message>
-        <source>A linear scale that allows extremely high peaks to clip; Photoshop-style; Best for most images</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Non-linear adaptive scale</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Compresses high peaks to keep them on the scale (uses asinh stretching); Low values will appear higher; Best for astrophotography and HDR images</source>
+        <source>Useful for very high dynamic range images that have detail in extremely low and high value </source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <source>Useful for very high dynamic range images that have detail in extremely low and high value </source>
+        <source>Displays values on a linear scale, allowing extremely high peaks to be clipped (Photoshop-style). 
+Best for most images.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Compresses high peaks to keep them within the scale, making lower values more visible (asinh stretching). 
+Best for astrophotography and HDR images.</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -18908,10 +18976,6 @@ You can change it in Settings › Catalog.</source>
     <message>
         <source>XnView Gallery, our photo gallery for Android, is available on Google Play.</source>
         <translation>XnView Gallery, մեր Android-ի համար նախատեսված լուսանկարների պատկերասրահը, հասանելի է Google Play-ում։</translation>
-    </message>
-    <message>
-        <source>Google Play</source>
-        <translation>Google Play</translation>
     </message>
     <message>
         <source>QR code</source>

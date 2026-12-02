@@ -976,6 +976,14 @@ Vrei să ștergi favoritul „%1”?</translation>
         <source>Clipping</source>
         <translation>Trunchiere</translation>
     </message>
+    <message>
+        <source>Previous file</source>
+        <translation type="unfinished">Fișierul anterior</translation>
+    </message>
+    <message>
+        <source>Next file</source>
+        <translation type="unfinished">Următorul fișier</translation>
+    </message>
 </context>
 <context>
     <name>CompareWindow</name>
@@ -3278,10 +3286,6 @@ Do you want to continue?</source>
 Vrei să continui?</translation>
     </message>
     <message>
-        <source>Loading</source>
-        <translation>Se încarcă</translation>
-    </message>
-    <message>
         <source>Page %1</source>
         <translation>Pagina %1</translation>
     </message>
@@ -3426,10 +3430,6 @@ Vrei să continui?</translation>
         </translation>
     </message>
     <message>
-        <source>current settings</source>
-        <translation>setările curente</translation>
-    </message>
-    <message>
         <source>Load preset</source>
         <translation>Încarcă presetarea</translation>
     </message>
@@ -3526,6 +3526,28 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
         <translation>Presetarea „%1” nu poate fi citită, sau rezultatul acesteia nu este un folder (un dosar).
 
 Ieșirile pentru codul poștal (codul ZIP), adresa email sau adresa FTP nu sunt posibile cu multe presetări.</translation>
+    </message>
+    <message>
+        <source>Copy to clipboard</source>
+        <translation type="unfinished">Copiază în clipboard</translation>
+    </message>
+    <message>
+        <source>Current settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reload preset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>The preset &quot;%1&quot; has been modified.
+
+Reload it and discard the changes?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reload</source>
+        <translation type="unfinished">Reîncarcă</translation>
     </message>
 </context>
 <context>
@@ -11688,6 +11710,46 @@ Dorești să-l reatribui?</translation>
         <source>Show fast-rating overlay on thumbnails</source>
         <translation>Afișează suprapunerea pentru evaluare rapidă pe miniaturi</translation>
     </message>
+    <message>
+        <source>Details</source>
+        <translation type="unfinished">Detalii</translation>
+    </message>
+    <message>
+        <source>Lines under the filename in Browser &gt; View &gt; View as &gt; Thumbnails + Details.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Filter</source>
+        <translation type="unfinished">Filtru</translation>
+    </message>
+    <message>
+        <source>Use \t for a tabulation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Insert the selected field in the selected cell</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Add a line</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Remove the selected line</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Move up</source>
+        <translation type="unfinished">Mută în sus</translation>
+    </message>
+    <message>
+        <source>Move down</source>
+        <translation type="unfinished">Mută în jos</translation>
+    </message>
+    <message>
+        <source>Default</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>DlgSettingsView</name>
@@ -14418,6 +14480,10 @@ Dorești să ștergi favoritul „%1”?</translation>
     <message>
         <source>Geolocation</source>
         <translation>Geolocație</translation>
+    </message>
+    <message>
+        <source>Comment, annotation</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -18394,20 +18460,22 @@ Vrei să continui?</translation>
         <translation>Scalare adaptivă: umbrele și zonele luminoase tăiate nu aplatizează restul histogramei</translation>
     </message>
     <message>
-        <source>A linear scale that allows extremely high peaks to clip; Photoshop-style; Best for most images</source>
-        <translation>O scară liniară care permite tăierea (clipirea) vârfurilor extrem de înalte; în stil Photoshop; ideală pentru majoritatea imaginilor</translation>
-    </message>
-    <message>
         <source>Non-linear adaptive scale</source>
         <translation>Scară adaptivă neliniară</translation>
     </message>
     <message>
-        <source>Compresses high peaks to keep them on the scale (uses asinh stretching); Low values will appear higher; Best for astrophotography and HDR images</source>
-        <translation>Comprimă vârfurile înalte pentru a le menține în limitele scalei (scării) (folosește extensia asinh); valorile scăzute vor apărea mai ridicate; ideal pentru astrofotografie și imagini HDR</translation>
-    </message>
-    <message>
         <source>Useful for very high dynamic range images that have detail in extremely low and high value </source>
         <translation>Util pentru imagini cu o gamă dinamică foarte largă, care conțin detalii atât în zonele cu valori extrem de scăzute, cât și în cele cu valori extrem de ridicate </translation>
+    </message>
+    <message>
+        <source>Displays values on a linear scale, allowing extremely high peaks to be clipped (Photoshop-style). 
+Best for most images.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Compresses high peaks to keep them within the scale, making lower values more visible (asinh stretching). 
+Best for astrophotography and HDR images.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -18946,10 +19014,6 @@ O poți schimba în Setări › Catalog.</translation>
     <message>
         <source>XnView Gallery, our photo gallery for Android, is available on Google Play.</source>
         <translation>Galeria XnView (XnView Gallery), galeria noastră foto pentru Android, este disponibilă pe Google Play.</translation>
-    </message>
-    <message>
-        <source>Google Play</source>
-        <translation>Google Play</translation>
     </message>
     <message>
         <source>QR code</source>

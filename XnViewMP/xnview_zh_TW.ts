@@ -4,132 +4,132 @@
 <context>
     <name>@default</name>
     <message>
-        <location filename="MyThumbSettings.cpp" line="882"/>
+        <location filename="MyThumbSettings.cpp" line="976"/>
         <source>Uncolored</source>
         <translation>無顏色標籤</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="888"/>
+        <location filename="MyThumbSettings.cpp" line="982"/>
         <source>Important</source>
         <translation>重要</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="888"/>
+        <location filename="MyThumbSettings.cpp" line="982"/>
         <source>Red</source>
         <translation>紅</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="888"/>
+        <location filename="MyThumbSettings.cpp" line="982"/>
         <source>Select</source>
         <translation>選取</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="889"/>
+        <location filename="MyThumbSettings.cpp" line="983"/>
         <source>Work</source>
         <translation>工作</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="889"/>
+        <location filename="MyThumbSettings.cpp" line="983"/>
         <source>Yellow</source>
         <translation>黃</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="889"/>
+        <location filename="MyThumbSettings.cpp" line="983"/>
         <source>Second</source>
         <translation>秒</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="890"/>
+        <location filename="MyThumbSettings.cpp" line="984"/>
         <source>Personal</source>
         <translation>個人</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="890"/>
+        <location filename="MyThumbSettings.cpp" line="984"/>
         <source>Green</source>
         <translation>綠</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="890"/>
+        <location filename="MyThumbSettings.cpp" line="984"/>
         <source>Approved</source>
         <translation>認可</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="891"/>
+        <location filename="MyThumbSettings.cpp" line="985"/>
         <source>To do</source>
         <translation>待辦</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="891"/>
+        <location filename="MyThumbSettings.cpp" line="985"/>
         <source>Blue</source>
         <translation>藍</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="891"/>
+        <location filename="MyThumbSettings.cpp" line="985"/>
         <source>Review</source>
         <translation>審閱</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="892"/>
+        <location filename="MyThumbSettings.cpp" line="986"/>
         <source>Later</source>
         <translation>稍後</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="892"/>
+        <location filename="MyThumbSettings.cpp" line="986"/>
         <source>Purple</source>
         <translation>紫</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="892"/>
+        <location filename="MyThumbSettings.cpp" line="986"/>
         <source>To Do</source>
         <translation>待辦</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="893"/>
+        <location filename="MyThumbSettings.cpp" line="987"/>
         <source>Orange</source>
         <translation>橘</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="894"/>
+        <location filename="MyThumbSettings.cpp" line="988"/>
         <source>Grey</source>
         <translation>灰</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="895"/>
+        <location filename="MyThumbSettings.cpp" line="989"/>
         <source>Black</source>
         <translation>黑</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="896"/>
+        <location filename="MyThumbSettings.cpp" line="990"/>
         <source>White</source>
         <translation>白</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="762"/>
+        <location filename="MyThumbSettings.cpp" line="856"/>
         <source>Unrated</source>
         <translation>無評分標籤</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="763"/>
+        <location filename="MyThumbSettings.cpp" line="857"/>
         <source>Poor</source>
         <translation>較差</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="764"/>
+        <location filename="MyThumbSettings.cpp" line="858"/>
         <source>Fair</source>
         <translation>尚可</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="765"/>
+        <location filename="MyThumbSettings.cpp" line="859"/>
         <source>Average</source>
         <translation>普通</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="766"/>
+        <location filename="MyThumbSettings.cpp" line="860"/>
         <source>Good</source>
         <translation>良好</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="767"/>
+        <location filename="MyThumbSettings.cpp" line="861"/>
         <source>Excellent</source>
         <translation>極佳</translation>
     </message>
@@ -284,55 +284,55 @@
         <translation>自訂工具列...</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="2459"/>
         <location filename="ViewWindow.cpp" line="2465"/>
-        <location filename="ViewWindow.cpp" line="2469"/>
+        <location filename="ViewWindow.cpp" line="2471"/>
+        <location filename="ViewWindow.cpp" line="2475"/>
         <source>Delete items</source>
         <translation>刪除項目</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="2459"/>
+        <location filename="ViewWindow.cpp" line="2465"/>
         <source>Would you like to discard your edits and delete 
 &quot;%1&quot;?</source>
         <translation>您確定要放棄您的編輯並刪除
 &quot;%1&quot;？</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="2465"/>
+        <location filename="ViewWindow.cpp" line="2471"/>
         <source>Are you sure to delete 
 &quot;%1&quot;?</source>
         <translation>您確定要刪除 
 &quot;%1&quot;？</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="2469"/>
+        <location filename="ViewWindow.cpp" line="2475"/>
         <source>Are you sure to delete 
 &quot;%1&quot; (%2 items)?</source>
         <translation>您確定要刪除
 &quot;%1&quot; (%2 項)？</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3185"/>
+        <location filename="ViewWindow.cpp" line="3194"/>
         <source>The file &lt;%1&gt; is read-only. Please choose another file name.</source>
         <translation>檔案 &lt;%1&gt; 具唯獨屬性, 故請選擇其它檔名.</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3193"/>
+        <location filename="ViewWindow.cpp" line="3202"/>
         <source>Confirm Save</source>
         <translation>確認儲存</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3194"/>
+        <location filename="ViewWindow.cpp" line="3203"/>
         <source>&lt;%1&gt; already exists!</source>
         <translation>&lt;%1&gt; 已存在！</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3194"/>
+        <location filename="ViewWindow.cpp" line="3203"/>
         <source>Do you want to overwrite it?</source>
         <translation>您確定要覆寫？</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="4715"/>
+        <location filename="ViewWindow.cpp" line="4729"/>
         <source>Number of unique colors: %1</source>
         <translation>獨特顏色數量: %1</translation>
     </message>
@@ -383,53 +383,53 @@
         <translation>&lt; 空白 &gt;</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3175"/>
-        <location filename="ViewWindow.cpp" line="3185"/>
+        <location filename="ViewWindow.cpp" line="3181"/>
+        <location filename="ViewWindow.cpp" line="3194"/>
         <source>Save</source>
         <translation>儲存</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3175"/>
+        <location filename="ViewWindow.cpp" line="3181"/>
         <source>Image will be converted to 24-bit RGB (8bits per channel)</source>
         <translation>影像將轉換為 24-bit RGB (8bits 每色版)</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3218"/>
-        <location filename="ViewWindow.cpp" line="3349"/>
-        <location filename="ViewWindow.cpp" line="3400"/>
+        <location filename="ViewWindow.cpp" line="3227"/>
+        <location filename="ViewWindow.cpp" line="3363"/>
+        <location filename="ViewWindow.cpp" line="3414"/>
         <source>Saving image...</source>
         <oldsource>Saving picture...</oldsource>
         <translation>儲存影像...</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3220"/>
-        <location filename="ViewWindow.cpp" line="3402"/>
+        <location filename="ViewWindow.cpp" line="3229"/>
+        <location filename="ViewWindow.cpp" line="3416"/>
         <source>Error</source>
         <translation>錯誤</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3220"/>
-        <location filename="ViewWindow.cpp" line="3402"/>
+        <location filename="ViewWindow.cpp" line="3229"/>
+        <location filename="ViewWindow.cpp" line="3416"/>
         <source>An error occurred during saving!</source>
         <translation>儲存時發生錯誤！</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3492"/>
+        <location filename="ViewWindow.cpp" line="3506"/>
         <source>Properties</source>
         <translation>屬性</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="4288"/>
+        <location filename="ViewWindow.cpp" line="4302"/>
         <source>Expand canvas</source>
         <translation>展開畫布</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="4288"/>
+        <location filename="ViewWindow.cpp" line="4302"/>
         <source>Do you want to expand the canvas?</source>
         <translation>您想要展開畫布嗎？</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="4715"/>
+        <location filename="ViewWindow.cpp" line="4729"/>
         <source>Colors count</source>
         <translation>顏色數目</translation>
     </message>
@@ -509,30 +509,30 @@
 <context>
     <name>BaseViewWindow</name>
     <message>
-        <location filename="ViewWindow.cpp" line="3972"/>
-        <location filename="ViewWindow.cpp" line="5226"/>
+        <location filename="ViewWindow.cpp" line="3986"/>
+        <location filename="ViewWindow.cpp" line="5240"/>
         <source>Error</source>
         <translation>錯誤</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3972"/>
-        <location filename="ViewWindow.cpp" line="5217"/>
-        <location filename="ViewWindow.cpp" line="5226"/>
+        <location filename="ViewWindow.cpp" line="3986"/>
+        <location filename="ViewWindow.cpp" line="5231"/>
+        <location filename="ViewWindow.cpp" line="5240"/>
         <source>File can&apos;t be loaded!</source>
         <translation>無法載入檔案！</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="5217"/>
+        <location filename="ViewWindow.cpp" line="5231"/>
         <source>For viewing and converting PDF/PS/EPS/AI files, XnView MP requires Ghostscript %1 to be installed on your system.</source>
         <translation>您的系統需要安裝 Ghostscript %1, XnViewMP 才能觀看和轉換 PDF/PS/EPS/AI 檔.</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="5218"/>
+        <location filename="ViewWindow.cpp" line="5232"/>
         <source>Please visit the %1 for more information.</source>
         <translation>更多資訊請拜訪 %1 .</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="5230"/>
+        <location filename="ViewWindow.cpp" line="5244"/>
         <source>&lt; Empty &gt;</source>
         <translation>&lt; 空白 &gt;</translation>
     </message>
@@ -1138,97 +1138,107 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
 <context>
     <name>CompareWidget</name>
     <message>
-        <location filename="CompareWidget.cpp" line="46"/>
+        <location filename="CompareWidget.cpp" line="48"/>
         <source>Grid</source>
         <translation>網格</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="48"/>
+        <location filename="CompareWidget.cpp" line="50"/>
         <source>Info</source>
         <translation>資訊</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="50"/>
+        <location filename="CompareWidget.cpp" line="52"/>
         <source>CRC</source>
         <translation>CRC校驗</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="52"/>
+        <location filename="CompareWidget.cpp" line="54"/>
         <source>Histogram</source>
         <translation>直方圖</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="54"/>
+        <location filename="CompareWidget.cpp" line="56"/>
         <source>Navigator</source>
         <translation>導覽器</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="56"/>
+        <location filename="CompareWidget.cpp" line="58"/>
         <source>Clipping</source>
         <translation>裁平削波</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="583"/>
+        <location filename="CompareWidget.cpp" line="610"/>
+        <source>Previous file</source>
+        <translation type="unfinished">上個檔</translation>
+    </message>
+    <message>
+        <location filename="CompareWidget.cpp" line="614"/>
+        <source>Next file</source>
+        <translation type="unfinished">下個檔</translation>
+    </message>
+    <message>
+        <location filename="CompareWidget.cpp" line="620"/>
         <source>Zoom out</source>
         <translation>縮小</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="586"/>
+        <location filename="CompareWidget.cpp" line="623"/>
         <source>Zoom in</source>
         <translation>放大</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="589"/>
+        <location filename="CompareWidget.cpp" line="626"/>
         <source>Zoom 100%</source>
         <translation>100% 像素大小檢視</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="592"/>
+        <location filename="CompareWidget.cpp" line="629"/>
         <source>Best fit</source>
         <translation>最適大小</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="616"/>
+        <location filename="CompareWidget.cpp" line="653"/>
         <source>Close</source>
         <translation>關閉</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="1235"/>
+        <location filename="CompareWidget.cpp" line="1352"/>
         <source>Delete file</source>
         <translation>刪除檔案</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="1235"/>
+        <location filename="CompareWidget.cpp" line="1352"/>
         <source>Do you want to delete this file?</source>
         <translation>您確定要刪除這個檔案嗎？</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="598"/>
+        <location filename="CompareWidget.cpp" line="635"/>
         <source>Copy to</source>
         <translation>複製到</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="44"/>
+        <location filename="CompareWidget.cpp" line="46"/>
         <source>Auto fit</source>
         <translation>自動適配</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="77"/>
+        <location filename="CompareWidget.cpp" line="79"/>
         <source>Normal</source>
         <translation>正常</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="80"/>
+        <location filename="CompareWidget.cpp" line="82"/>
         <source>Tabs</source>
         <translation>頁籤</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="603"/>
+        <location filename="CompareWidget.cpp" line="640"/>
         <source>Move to</source>
         <translation>移動到</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="609"/>
+        <location filename="CompareWidget.cpp" line="646"/>
         <source>Delete</source>
         <translation>刪除</translation>
     </message>
@@ -1236,27 +1246,27 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
 <context>
     <name>CompareWindow</name>
     <message>
-        <location filename="CompareWindow.cpp" line="35"/>
+        <location filename="CompareWindow.cpp" line="52"/>
         <source>None</source>
         <translation>無</translation>
     </message>
     <message>
-        <location filename="CompareWindow.cpp" line="35"/>
+        <location filename="CompareWindow.cpp" line="52"/>
         <source>Bottom</source>
         <translation>下</translation>
     </message>
     <message>
-        <location filename="CompareWindow.cpp" line="35"/>
+        <location filename="CompareWindow.cpp" line="52"/>
         <source>Right</source>
         <translation>右</translation>
     </message>
     <message>
-        <location filename="CompareWindow.cpp" line="41"/>
+        <location filename="CompareWindow.cpp" line="58"/>
         <source>Thumbnails</source>
         <translation>縮圖</translation>
     </message>
     <message>
-        <location filename="CompareWindow.cpp" line="130"/>
+        <location filename="CompareWindow.cpp" line="158"/>
         <source>Compare</source>
         <translation>比對</translation>
     </message>
@@ -1324,7 +1334,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>變更顏色深度</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2644"/>
+        <location filename="DlgConvert.cpp" line="2683"/>
         <location filename="DlgConvertProcess.h" line="375"/>
         <source>Adjust</source>
         <translation>調整</translation>
@@ -1702,268 +1712,268 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>右</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="751"/>
+        <location filename="DlgConvert.cpp" line="770"/>
         <source>Automatic levels</source>
         <translation>自動色階</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="752"/>
+        <location filename="DlgConvert.cpp" line="771"/>
         <source>Automatic contrast</source>
         <translation>自動對比</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="753"/>
+        <location filename="DlgConvert.cpp" line="772"/>
         <source>Negative</source>
         <translation>負片</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="754"/>
+        <location filename="DlgConvert.cpp" line="773"/>
         <source>Desaturate</source>
         <translation>去除飽和度</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="757"/>
+        <location filename="DlgConvert.cpp" line="776"/>
         <source>Logarithmic LUT</source>
         <oldsource>Logarithmic lut</oldsource>
         <translation>Log LUT/對數查找表</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="759"/>
+        <location filename="DlgConvert.cpp" line="778"/>
         <source>Normalize</source>
         <translation>標準化</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="763"/>
+        <location filename="DlgConvert.cpp" line="782"/>
         <source>Equalize</source>
         <translation>直方圖均衡化</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="764"/>
+        <location filename="DlgConvert.cpp" line="783"/>
         <location filename="Dlg1SliderPanel.h" line="87"/>
         <source>Sepia</source>
         <translation>棕褐色/烏賊色 (復古)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="765"/>
+        <location filename="DlgConvert.cpp" line="784"/>
         <location filename="Dlg1SliderPanel.h" line="69"/>
         <source>Solarize</source>
         <translation>中途曝光</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="774"/>
+        <location filename="DlgConvert.cpp" line="793"/>
         <source>Exposure</source>
         <translation>曝光</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="782"/>
+        <location filename="DlgConvert.cpp" line="801"/>
         <location filename="DlgFilter.cpp" line="47"/>
         <source>Enhance detail</source>
         <translation>增強細節</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="783"/>
+        <location filename="DlgConvert.cpp" line="802"/>
         <location filename="DlgFilter.cpp" line="48"/>
         <source>Enhance focus</source>
         <translation>增強對焦</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="784"/>
+        <location filename="DlgConvert.cpp" line="803"/>
         <location filename="DlgFilter.cpp" line="49"/>
         <source>Enhance edges</source>
         <translation>增強邊緣</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="785"/>
+        <location filename="DlgConvert.cpp" line="804"/>
         <location filename="DlgFilter.cpp" line="50"/>
         <source>Focus restoration</source>
         <translation>對焦修復</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="787"/>
+        <location filename="DlgConvert.cpp" line="806"/>
         <location filename="DlgFilter.cpp" line="57"/>
         <source>Emboss</source>
         <translation>浮雕</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="788"/>
+        <location filename="DlgConvert.cpp" line="807"/>
         <location filename="DlgFilter.cpp" line="58"/>
         <source>Emboss more</source>
         <translation>更加浮雕</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="789"/>
+        <location filename="DlgConvert.cpp" line="808"/>
         <location filename="DlgFilter.cpp" line="41"/>
         <source>Average</source>
         <translation>均勻</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="790"/>
-        <location filename="DlgConvert.cpp" line="2645"/>
+        <location filename="DlgConvert.cpp" line="809"/>
+        <location filename="DlgConvert.cpp" line="2684"/>
         <location filename="DlgFilter.cpp" line="42"/>
         <source>Blur</source>
         <translation>模糊</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="791"/>
+        <location filename="DlgConvert.cpp" line="810"/>
         <location filename="DlgFilter.cpp" line="43"/>
         <source>Soften</source>
         <translation>柔化</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="792"/>
+        <location filename="DlgConvert.cpp" line="811"/>
         <location filename="DlgFilter.cpp" line="44"/>
         <source>Gaussian blur</source>
         <translation>高斯模糊</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="793"/>
+        <location filename="DlgConvert.cpp" line="812"/>
         <location filename="DlgFilter.cpp" line="59"/>
         <source>Maximum</source>
         <translation>最大化</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="794"/>
+        <location filename="DlgConvert.cpp" line="813"/>
         <location filename="DlgFilter.cpp" line="60"/>
         <source>Minimum</source>
         <translation>最小化</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="795"/>
+        <location filename="DlgConvert.cpp" line="814"/>
         <location filename="DlgFilter.cpp" line="61"/>
         <source>Median box</source>
         <translation>方框中值</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="796"/>
+        <location filename="DlgConvert.cpp" line="815"/>
         <location filename="DlgFilter.cpp" line="62"/>
         <source>Median cross</source>
         <translation>交叉中值</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="797"/>
+        <location filename="DlgConvert.cpp" line="816"/>
         <location filename="DlgFilter.cpp" line="56"/>
         <source>Sharpen</source>
         <translation>銳化</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="799"/>
+        <location filename="DlgConvert.cpp" line="818"/>
         <location filename="DlgFilter.cpp" line="64"/>
         <source>Reduce noise</source>
         <translation>減少雜訊</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="808"/>
+        <location filename="DlgConvert.cpp" line="827"/>
         <location filename="DlgFilter.cpp" line="73"/>
         <source>Mosaic</source>
         <translation>馬賽克</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="809"/>
+        <location filename="DlgConvert.cpp" line="828"/>
         <location filename="DlgFilter.cpp" line="74"/>
         <source>Slice</source>
         <translation>切片</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="810"/>
+        <location filename="DlgConvert.cpp" line="829"/>
         <location filename="DlgFilter.cpp" line="75"/>
         <source>Tile</source>
         <translation>鋪排</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="811"/>
+        <location filename="DlgConvert.cpp" line="830"/>
         <location filename="DlgFilter.cpp" line="76"/>
         <source>Shear</source>
         <translation>推移/錯切</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="812"/>
+        <location filename="DlgConvert.cpp" line="831"/>
         <location filename="DlgFilter.cpp" line="77"/>
         <source>Oil painting</source>
         <translation>油畫</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="813"/>
+        <location filename="DlgConvert.cpp" line="832"/>
         <location filename="DlgFilter.cpp" line="78"/>
         <source>Oil painting 2</source>
         <translation>油畫 2</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="814"/>
+        <location filename="DlgConvert.cpp" line="833"/>
         <location filename="DlgFilter.cpp" line="79"/>
         <source>Swirl</source>
         <translation>漩渦</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="815"/>
+        <location filename="DlgConvert.cpp" line="834"/>
         <location filename="DlgFilter.cpp" line="80"/>
         <source>Spread</source>
         <translation>擴散</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="816"/>
+        <location filename="DlgConvert.cpp" line="835"/>
         <location filename="DlgFilter.cpp" line="81"/>
         <source>Lens</source>
         <translation>鏡頭</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="819"/>
+        <location filename="DlgConvert.cpp" line="838"/>
         <location filename="DlgFilter.cpp" line="84"/>
         <source>Band</source>
         <translation>波段</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="832"/>
+        <location filename="DlgConvert.cpp" line="851"/>
         <location filename="DlgFilter.cpp" line="97"/>
         <source>Pointillize</source>
         <translation>點繪</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2643"/>
+        <location filename="DlgConvert.cpp" line="2682"/>
         <source>Add</source>
         <translation>加入</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2646"/>
+        <location filename="DlgConvert.cpp" line="2685"/>
         <source>Channel</source>
         <translation>色版</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2647"/>
+        <location filename="DlgConvert.cpp" line="2686"/>
         <source>Enhance</source>
         <translation>增強</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2648"/>
+        <location filename="DlgConvert.cpp" line="2687"/>
         <source>Frame</source>
         <translation>框格</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2649"/>
+        <location filename="DlgConvert.cpp" line="2688"/>
         <source>Metadata</source>
         <translation>後製資料</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2650"/>
+        <location filename="DlgConvert.cpp" line="2689"/>
         <source>Noise</source>
         <translation>雜訊</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2651"/>
+        <location filename="DlgConvert.cpp" line="2690"/>
         <source>Pixelate</source>
         <translation>像素化</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2652"/>
+        <location filename="DlgConvert.cpp" line="2691"/>
         <source>Stylize</source>
         <translation>風格化</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2653"/>
+        <location filename="DlgConvert.cpp" line="2692"/>
         <source>Transform</source>
         <translation>轉換</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2654"/>
+        <location filename="DlgConvert.cpp" line="2693"/>
         <source>Video</source>
         <translation>影片</translation>
     </message>
@@ -1988,7 +1998,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>加強模糊程度</translation>
     </message>
     <message>
-        <location filename="DlgFilter.cpp" line="323"/>
+        <location filename="DlgFilter.cpp" line="331"/>
         <source>Effect</source>
         <translation>特效</translation>
     </message>
@@ -3811,29 +3821,29 @@ Do you want to overwrite it?</oldsource>
 <context>
     <name>DlgConvert</name>
     <message>
-        <location filename="DlgConvert.cpp" line="1548"/>
+        <location filename="DlgConvert.cpp" line="1587"/>
         <source>_result</source>
         <translation>_結果</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1998"/>
+        <location filename="DlgConvert.cpp" line="2037"/>
         <source>&lt;br&gt;XnConvert is provided as freeware for private (non commercial), or educational use, including non-profit organization. &lt;br&gt;Company must purchase licenses to be able to use it.&lt;br&gt;&lt;br&gt;You are granted the right to use and to make an unlimited number of copies of these software.&lt;br&gt;&lt;br&gt;These software are provided &quot;as-is&quot;.&lt;br&gt;No warranty of any kind is expressed or implied.&lt;br&gt;The author will not be liable for data loss, damages, loss of profits or any other kind of loss while using or misusing this software.&lt;br&gt;&lt;br&gt;Any suggestions, feedback and comments are welcome. </source>
         <oldsource>&lt;br&gt;XnConvert is provided as freeware&lt;br&gt;&lt;br&gt;You are granted the right to use and to make an unlimited number of copies of these software.&lt;br&gt;&lt;br&gt;These software are provided &quot;as-is&quot;.&lt;br&gt;No warranty of any kind is expressed or implied.&lt;br&gt;The author will not be liable for data loss, damages, loss of profits or any other kind of loss while using or misusing this software.&lt;br&gt;&lt;br&gt;Any suggestions, feedback and comments are welcome. </oldsource>
         <translation>&lt;br&gt;XnConvert是以免費軟體(Freeware)方式提供給私人(非商業性質)或教育使用，包括非營利組織。 &lt;br&gt;一般公司必須購買授權才可使用。&lt;br&gt;&lt;br&gt;您被給予可使用及不限套數複製這些軟體的權利。&lt;br&gt;&lt;br&gt;這些軟體如原樣提供。&lt;br&gt;不做任何明示或暗示的保證。&lt;br&gt;作者不承擔使用或誤用此軟體所導致資料的遺失損壞、利潤損失或任何種類的損失。&lt;br&gt;&lt;br&gt;歡迎任何建議、回饋和意見。 </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2182"/>
+        <location filename="DlgConvert.cpp" line="2221"/>
         <source>Please restart application.</source>
         <oldsource>Please restart XnConvert</oldsource>
         <translation>請重新啟動應用程式.</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2204"/>
+        <location filename="DlgConvert.cpp" line="2243"/>
         <source>New version</source>
         <translation>新版本</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2205"/>
+        <location filename="DlgConvert.cpp" line="2244"/>
         <source>The %1 version of XnConvert is available. 
 
 Do you want to go on the download page?</source>
@@ -3843,90 +3853,90 @@ Do you want to go on the download page?</source>
 您要前往下載頁面嗎？</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2533"/>
+        <location filename="DlgConvert.cpp" line="2572"/>
         <source>Export script</source>
         <translation>匯出指令碼</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2539"/>
+        <location filename="DlgConvert.cpp" line="2578"/>
         <source>Would you like to export filenames, too?</source>
         <translation>您也想匯出檔名嗎？</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2947"/>
-        <location filename="DlgConvert.cpp" line="2951"/>
+        <location filename="DlgConvert.cpp" line="2988"/>
+        <location filename="DlgConvert.cpp" line="2992"/>
         <source>Parameters</source>
         <translation>參數</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="2985"/>
+        <location filename="DlgConvert.cpp" line="3026"/>
         <source>Input: %n file(s)</source>
         <translation>
             <numerusform>輸入: %n 檔案</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3035"/>
+        <location filename="DlgConvert.cpp" line="3076"/>
         <source>Choose ZIP filename</source>
         <translation>選擇 ZIP 壓縮檔名</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3092"/>
+        <location filename="DlgConvert.cpp" line="3133"/>
         <source>Cancel batch processing</source>
         <translation>取消批次處理</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3092"/>
+        <location filename="DlgConvert.cpp" line="3133"/>
         <source>Do you want to cancel current batch processing?</source>
         <translation>您確定要取消目前的批次處理？</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4418"/>
+        <location filename="DlgConvert.cpp" line="4461"/>
         <source>Loading error(s):</source>
         <translation>載入錯誤:</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4426"/>
+        <location filename="DlgConvert.cpp" line="4469"/>
         <source>Saving error(s):</source>
         <translation>儲存錯誤:</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3235"/>
+        <location filename="DlgConvert.cpp" line="3277"/>
         <source>Overwrite</source>
         <translation>覆寫</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2796"/>
+        <location filename="DlgConvert.cpp" line="2836"/>
         <source>Load</source>
         <translation>載入</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2798"/>
+        <location filename="DlgConvert.cpp" line="2837"/>
         <source>Remove from list</source>
         <translation>從列表中移除</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2835"/>
+        <location filename="DlgConvert.cpp" line="2876"/>
         <source>This file is not a valid preset:
 %1</source>
         <translation>此檔案不是有效的預設合集:
 %1</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2874"/>
-        <location filename="DlgConvert.cpp" line="2908"/>
+        <location filename="DlgConvert.cpp" line="2915"/>
+        <location filename="DlgConvert.cpp" line="2949"/>
         <source>Save preset</source>
         <translation>儲存預設合集</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2874"/>
+        <location filename="DlgConvert.cpp" line="2915"/>
         <source>Unable to write the file:
 %1</source>
         <translation>無法寫入檔案:
 %1</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3236"/>
+        <location filename="DlgConvert.cpp" line="3278"/>
         <source>Output file already exist. 
 
 Do you want to overwrite it?</source>
@@ -3936,153 +3946,147 @@ Do you want to overwrite it?</source>
 您要覆寫嗎？</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3247"/>
+        <location filename="DlgConvert.cpp" line="3289"/>
         <source>: saved</source>
         <translation>: 已儲存</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3273"/>
+        <location filename="DlgConvert.cpp" line="3315"/>
         <source>Uploading image(s) to server...</source>
         <translation>上傳影像到伺服器...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3317"/>
-        <location filename="DlgConvert.cpp" line="3319"/>
+        <location filename="DlgConvert.cpp" line="3358"/>
+        <location filename="DlgConvert.cpp" line="3360"/>
         <source>[Finished]</source>
         <translation>[完成]</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3494"/>
+        <location filename="DlgConvert.cpp" line="3535"/>
         <source>%n second(s) remaining</source>
         <translation>
             <numerusform>剩餘 %n 秒</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3497"/>
-        <location filename="DlgConvert.cpp" line="3501"/>
+        <location filename="DlgConvert.cpp" line="3538"/>
+        <location filename="DlgConvert.cpp" line="3542"/>
         <source>%n minute(s) remaining</source>
         <translation>
             <numerusform>剩餘 %n 分</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3501"/>
+        <location filename="DlgConvert.cpp" line="3542"/>
         <source>%n hour(s) and </source>
         <translation>
             <numerusform>%n 小時又 </numerusform>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="409"/>
-        <location filename="DlgConvert.cpp" line="1102"/>
+        <location filename="DlgConvert.cpp" line="411"/>
+        <location filename="DlgConvert.cpp" line="1121"/>
         <source>Same as original</source>
         <translation>同原始</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="935"/>
+        <location filename="DlgConvert.cpp" line="954"/>
         <source>Convert with XnConvert</source>
         <translation>使用 XnConvert 轉換</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="452"/>
+        <location filename="DlgConvert.cpp" line="462"/>
         <source>Save log as...</source>
         <translation>另存日誌為...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="494"/>
+        <location filename="DlgConvert.cpp" line="512"/>
         <source>Hide presets</source>
         <translation>隱藏預設合集</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="502"/>
+        <location filename="DlgConvert.cpp" line="520"/>
         <source>Show presets</source>
         <translation>顯示預設合集</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="973"/>
+        <location filename="DlgConvert.cpp" line="992"/>
         <source>Export log</source>
         <translation>匯出日誌</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1090"/>
+        <location filename="DlgConvert.cpp" line="1109"/>
         <source>Unreadable preset</source>
         <translation>無法讀取的預設合集</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1100"/>
+        <location filename="DlgConvert.cpp" line="1119"/>
         <source>no action</source>
         <translation type="unfinished">(無動作)</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="1100"/>
+        <location filename="DlgConvert.cpp" line="1119"/>
         <source>%n action(s)</source>
         <translation>
             <numerusform>%n 動作</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1111"/>
+        <location filename="DlgConvert.cpp" line="1130"/>
         <source>Source folder</source>
         <translation>來源資料夾</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1119"/>
+        <location filename="DlgConvert.cpp" line="1138"/>
         <source>ZIP: %1</source>
         <translation>ZIP: %1</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1121"/>
+        <location filename="DlgConvert.cpp" line="1140"/>
         <source>Email: %1</source>
         <translation>電子信箱: %1</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1123"/>
+        <location filename="DlgConvert.cpp" line="1142"/>
         <source>FTP: %1</source>
         <translation>FTP: %1</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1135"/>
-        <location filename="DlgConvert.cpp" line="3574"/>
-        <location filename="DlgConvert.cpp" line="3607"/>
+        <location filename="DlgConvert.cpp" line="1154"/>
+        <location filename="DlgConvert.cpp" line="3615"/>
+        <location filename="DlgConvert.cpp" line="3648"/>
         <source>Presets</source>
         <translation>預設合集</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1144"/>
+        <location filename="DlgConvert.cpp" line="1165"/>
         <source>&amp;Convert</source>
         <translation>轉換(&amp;C)</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="1147"/>
+        <location filename="DlgConvert.cpp" line="1168"/>
         <source>%n preset(s)</source>
         <translation>
             <numerusform>%n 預設合集</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1149"/>
-        <location filename="DlgConvert.cpp" line="3582"/>
-        <source>current settings</source>
-        <translation>目前設定</translation>
-    </message>
-    <message>
-        <location filename="DlgConvert.cpp" line="1311"/>
-        <location filename="DlgConvert.cpp" line="1361"/>
-        <location filename="DlgConvert.cpp" line="2835"/>
-        <location filename="DlgConvert.cpp" line="2854"/>
+        <location filename="DlgConvert.cpp" line="1332"/>
+        <location filename="DlgConvert.cpp" line="1382"/>
+        <location filename="DlgConvert.cpp" line="2876"/>
+        <location filename="DlgConvert.cpp" line="2895"/>
         <source>Load preset</source>
         <translation>載入預設合集</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1311"/>
+        <location filename="DlgConvert.cpp" line="1332"/>
         <source>Unable to read the preset:
 %1</source>
         <translation>無法讀取預設合集:
 %1</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1358"/>
+        <location filename="DlgConvert.cpp" line="1379"/>
         <source>The preset &quot;%1&quot; has been modified.
 
 Load &quot;%2&quot; and discard the changes?</source>
@@ -4091,7 +4095,7 @@ Load &quot;%2&quot; and discard the changes?</source>
 要載入 &quot;%2&quot; 並捨棄變更嗎?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1359"/>
+        <location filename="DlgConvert.cpp" line="1380"/>
         <source>Load the preset &quot;%1&quot;?
 
 The current settings will be replaced.</source>
@@ -4100,273 +4104,296 @@ The current settings will be replaced.</source>
 目前的設定將會被取代.</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1464"/>
+        <location filename="DlgConvert.cpp" line="1503"/>
         <source>Load preset...</source>
         <translation>載入預設合集...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1466"/>
+        <location filename="DlgConvert.cpp" line="1505"/>
         <source>Export for NConvert...</source>
         <translation>匯出供 NConvert 使用...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1468"/>
+        <location filename="DlgConvert.cpp" line="1507"/>
         <source>Sort by name</source>
         <translation>依名稱排序</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2364"/>
-        <location filename="DlgConvert.cpp" line="2373"/>
+        <location filename="DlgConvert.cpp" line="2403"/>
+        <location filename="DlgConvert.cpp" line="2412"/>
         <source>Actions</source>
         <translation>動作</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2488"/>
+        <location filename="DlgConvert.cpp" line="2527"/>
         <source>Load image...</source>
         <translation>載入影像...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2494"/>
+        <location filename="DlgConvert.cpp" line="2533"/>
         <source>Remove file from filelist</source>
         <translation>從檔案列表中移除檔案</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2501"/>
+        <location filename="DlgConvert.cpp" line="2540"/>
         <source>Use image from input files</source>
         <translation>使用輸入檔案的影像</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="124"/>
-        <source>Loading</source>
-        <translation>載入中</translation>
-    </message>
-    <message>
-        <location filename="ConvertLogModel.cpp" line="125"/>
-        <location filename="ConvertLogModel.cpp" line="424"/>
-        <location filename="ConvertLogModel.cpp" line="435"/>
+        <location filename="ConvertLogModel.cpp" line="126"/>
+        <location filename="ConvertLogModel.cpp" line="440"/>
+        <location filename="ConvertLogModel.cpp" line="451"/>
         <source>Page %1</source>
         <translation>頁 %1</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="146"/>
-        <location filename="ConvertLogModel.cpp" line="390"/>
+        <location filename="ConvertLogModel.cpp" line="147"/>
+        <location filename="ConvertLogModel.cpp" line="406"/>
         <source>Errors</source>
         <translation>錯誤</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="177"/>
-        <location filename="ConvertLogModel.cpp" line="553"/>
+        <location filename="ConvertLogModel.cpp" line="181"/>
+        <location filename="ConvertLogModel.cpp" line="569"/>
         <source>Original</source>
         <translation>原始</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="357"/>
+        <location filename="ConvertLogModel.cpp" line="361"/>
         <source>File</source>
         <translation>檔案</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="357"/>
+        <location filename="ConvertLogModel.cpp" line="361"/>
         <source>Output</source>
         <translation>輸出</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="357"/>
+        <location filename="ConvertLogModel.cpp" line="361"/>
         <source>Size</source>
         <translation>大小</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="357"/>
+        <location filename="ConvertLogModel.cpp" line="361"/>
         <source>Ratio</source>
         <translation>比例</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="357"/>
+        <location filename="ConvertLogModel.cpp" line="361"/>
         <source>Details</source>
         <translation>詳細資料</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="378"/>
+        <location filename="ConvertLogModel.cpp" line="400"/>
         <source>Summary</source>
         <translation>摘要</translation>
     </message>
     <message numerus="yes">
-        <location filename="ConvertLogModel.cpp" line="392"/>
-        <location filename="DlgConvert.cpp" line="3524"/>
+        <location filename="ConvertLogModel.cpp" line="408"/>
+        <location filename="DlgConvert.cpp" line="3565"/>
         <source>%n error(s)</source>
         <translation>
             <numerusform>%n 錯誤</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="ConvertLogModel.cpp" line="427"/>
-        <location filename="ConvertLogModel.cpp" line="538"/>
-        <location filename="DlgConvert.cpp" line="3521"/>
+        <location filename="ConvertLogModel.cpp" line="443"/>
+        <location filename="ConvertLogModel.cpp" line="554"/>
+        <location filename="DlgConvert.cpp" line="3562"/>
         <source>%n file(s)</source>
         <translation>
             <numerusform>%n 檔案</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="446"/>
+        <location filename="ConvertLogModel.cpp" line="462"/>
         <source>Waiting</source>
         <translation>等待中</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="475"/>
-        <location filename="DlgConvert.cpp" line="4437"/>
+        <location filename="ConvertLogModel.cpp" line="491"/>
+        <location filename="DlgConvert.cpp" line="4480"/>
         <source>Input files:</source>
         <translation>輸入檔案:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="475"/>
-        <location filename="DlgConvert.cpp" line="4438"/>
+        <location filename="ConvertLogModel.cpp" line="491"/>
+        <location filename="DlgConvert.cpp" line="4481"/>
         <source>Extracted pages:</source>
         <translation>取出的頁:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="475"/>
-        <location filename="DlgConvert.cpp" line="4441"/>
+        <location filename="ConvertLogModel.cpp" line="491"/>
+        <location filename="DlgConvert.cpp" line="4484"/>
         <source>New files:</source>
         <translation>新檔案:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="475"/>
-        <location filename="DlgConvert.cpp" line="4443"/>
+        <location filename="ConvertLogModel.cpp" line="491"/>
+        <location filename="DlgConvert.cpp" line="4486"/>
         <source>Overwritten:</source>
         <translation>已覆寫:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="476"/>
-        <location filename="DlgConvert.cpp" line="4445"/>
+        <location filename="ConvertLogModel.cpp" line="492"/>
+        <location filename="DlgConvert.cpp" line="4488"/>
         <source>Skipped:</source>
         <translation>已跳過:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="476"/>
+        <location filename="ConvertLogModel.cpp" line="492"/>
         <source>Total input file size:</source>
         <translation>總輸入檔案大小:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="476"/>
+        <location filename="ConvertLogModel.cpp" line="492"/>
         <source>Total output file size:</source>
         <translation>總輸出檔案大小:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="476"/>
+        <location filename="ConvertLogModel.cpp" line="492"/>
         <source>Errors:</source>
         <translation>錯誤:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="477"/>
+        <location filename="ConvertLogModel.cpp" line="493"/>
         <source>File size ratio:</source>
         <translation>檔案大小比例:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="477"/>
+        <location filename="ConvertLogModel.cpp" line="493"/>
         <source>Total Duration:</source>
         <translation>全部持續時間:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="523"/>
+        <location filename="ConvertLogModel.cpp" line="539"/>
         <source>Loading...</source>
         <translation>載入中...</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="524"/>
+        <location filename="ConvertLogModel.cpp" line="540"/>
         <source>Processing...</source>
         <translation>處理中...</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="525"/>
+        <location filename="ConvertLogModel.cpp" line="541"/>
         <source>Saving...</source>
         <translation>儲存中...</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="527"/>
-        <location filename="DlgConvert.cpp" line="3519"/>
+        <location filename="ConvertLogModel.cpp" line="543"/>
+        <location filename="DlgConvert.cpp" line="3560"/>
         <source>Stopped</source>
         <translation>已停止</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="555"/>
+        <location filename="ConvertLogModel.cpp" line="571"/>
         <source>Deleted: %1, kept: %2</source>
         <translation>已刪除: %1, 已保留: %2</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="568"/>
+        <location filename="ConvertLogModel.cpp" line="584"/>
         <source>Deleted</source>
         <translation>已刪除</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="568"/>
+        <location filename="ConvertLogModel.cpp" line="584"/>
         <source>Kept</source>
         <translation>已保留</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3364"/>
+        <location filename="DlgConvert.cpp" line="3405"/>
         <source>uploaded</source>
         <translation>已上傳</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3372"/>
+        <location filename="DlgConvert.cpp" line="3413"/>
         <source>not an image</source>
         <oldsource>not a picture</oldsource>
         <translation>不是影像</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3375"/>
+        <location filename="DlgConvert.cpp" line="3416"/>
         <source>open error</source>
         <translation>開啟錯誤</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3378"/>
+        <location filename="DlgConvert.cpp" line="3419"/>
         <source>create error</source>
         <translation>建立錯誤</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3381"/>
+        <location filename="DlgConvert.cpp" line="3422"/>
         <source>has read-only attribute, and can&apos;t be overwritten!</source>
         <translation>具唯獨屬性, 故無法覆寫！</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3384"/>
+        <location filename="DlgConvert.cpp" line="3425"/>
         <source>skipped, file already exists!</source>
         <translation>已跳過, 因檔案已存在！</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3386"/>
+        <location filename="DlgConvert.cpp" line="3427"/>
         <source>failed</source>
         <translation>失敗</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4318"/>
+        <location filename="DlgConvert.cpp" line="4361"/>
         <source>loading</source>
         <translation>載入中</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4333"/>
+        <location filename="DlgConvert.cpp" line="4376"/>
         <source>loaded</source>
         <translation>已載入</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="443"/>
-        <location filename="DlgConvert.cpp" line="4359"/>
+        <location filename="ConvertLogModel.cpp" line="459"/>
+        <location filename="DlgConvert.cpp" line="4402"/>
         <source>copied</source>
         <translation>已複製</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4363"/>
+        <location filename="DlgConvert.cpp" line="4406"/>
         <source>saved</source>
         <translation>已儲存</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3458"/>
+        <location filename="DlgConvert.cpp" line="3499"/>
         <source>Overwrite file</source>
         <oldsource>Overwrite file?</oldsource>
         <translation>覆寫檔案</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3459"/>
+        <location filename="DlgConvert.cpp" line="461"/>
+        <source>Copy to clipboard</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgConvert.cpp" line="1170"/>
+        <location filename="DlgConvert.cpp" line="3623"/>
+        <source>Current settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgConvert.cpp" line="1402"/>
+        <source>Reload preset</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgConvert.cpp" line="1402"/>
+        <source>The preset &quot;%1&quot; has been modified.
+
+Reload it and discard the changes?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgConvert.cpp" line="2836"/>
+        <source>Reload</source>
+        <translation type="unfinished">重新載入</translation>
+    </message>
+    <message>
+        <location filename="DlgConvert.cpp" line="3500"/>
         <source>Destination already has a file named: 
 %1
 
@@ -4379,67 +4406,67 @@ Do you want to overwrite it?</oldsource>
 您要覆寫嗎？</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3461"/>
+        <location filename="DlgConvert.cpp" line="3502"/>
         <source>Yes to &amp;all</source>
         <translation>全都確定(&amp;A)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3462"/>
+        <location filename="DlgConvert.cpp" line="3503"/>
         <source>&amp;Yes</source>
         <translation>是(&amp;Y)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3463"/>
+        <location filename="DlgConvert.cpp" line="3504"/>
         <source>&amp;No</source>
         <translation>否(&amp;N)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3464"/>
+        <location filename="DlgConvert.cpp" line="3505"/>
         <source>&amp;Rename</source>
         <translation>重新命名(&amp;R)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3465"/>
+        <location filename="DlgConvert.cpp" line="3506"/>
         <source>&amp;Cancel</source>
         <translation>取消(&amp;C)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3519"/>
+        <location filename="DlgConvert.cpp" line="3560"/>
         <source>%1 / %2 files</source>
         <translation>%1 / %2 檔案</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3529"/>
+        <location filename="DlgConvert.cpp" line="3570"/>
         <source>Started %1</source>
         <translation>已啟動 %1</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3529"/>
+        <location filename="DlgConvert.cpp" line="3570"/>
         <source>%1 elapsed</source>
         <translation type="unfinished">%1 已運行</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3531"/>
+        <location filename="DlgConvert.cpp" line="3572"/>
         <source>%1 remaining (end %2)</source>
         <translation type="unfinished">剩餘 %1 (結束於 %2)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3565"/>
+        <location filename="DlgConvert.cpp" line="3606"/>
         <source>%1: may replace the original files, also read by the other presets</source>
         <translation>%1: 可能會取代原始檔案, 且會被其他預設合集讀取</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3570"/>
+        <location filename="DlgConvert.cpp" line="3611"/>
         <source>%1 and %2: same folder, filename and format</source>
         <translation>%1 與 %2: 相同的資料夾、檔名、格式</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3574"/>
+        <location filename="DlgConvert.cpp" line="3615"/>
         <source>Do you want to continue?</source>
         <translation>您想繼續嗎?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3607"/>
+        <location filename="DlgConvert.cpp" line="3648"/>
         <source>The preset &apos;%1&apos; can&apos;t be read, or its output is not a folder.
 
 ZIP, email and FTP outputs are not possible with several presets.</source>
@@ -4448,7 +4475,7 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
 部分預設合集無法使用 ZIP、電子郵件或 FTP 輸出.</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3618"/>
+        <location filename="DlgConvert.cpp" line="3659"/>
         <source>The &apos;Delete original&apos; option is enabled
 
 Do you want to continue?</source>
@@ -4457,12 +4484,12 @@ Do you want to continue?</source>
 您要繼續嗎？</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3628"/>
+        <location filename="DlgConvert.cpp" line="3669"/>
         <source>Output filename</source>
         <translation>輸出檔名</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3628"/>
+        <location filename="DlgConvert.cpp" line="3669"/>
         <source>Output filename will be the same for all converted files. 
 
 Do you want to continue?</source>
@@ -4471,7 +4498,7 @@ Do you want to continue?</source>
 您要繼續嗎？</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3650"/>
+        <location filename="DlgConvert.cpp" line="3692"/>
         <source>You have the option &apos;keep original file if result is larger&apos; and some actions. 
 
 Do you want to continue?</source>
@@ -4480,12 +4507,12 @@ Do you want to continue?</source>
 您是否要繼續？</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3636"/>
+        <location filename="DlgConvert.cpp" line="3677"/>
         <source>Choose output pathname</source>
         <translation>選擇輸出路徑名</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3797"/>
+        <location filename="DlgConvert.cpp" line="3840"/>
         <source>The &apos;Use multiple CPU Cores&apos; setting was disabled. This setting can&apos;t be combined with &apos;Ask&apos; mode or multipage PDF files.</source>
         <oldsource>The &apos;Use CPU Cores&apos; setting was disabled. This setting can&apos;t be combined with &apos;Ask&apos; mode or multipage PDF files.</oldsource>
         <translation>&apos;使用多CPU內核&apos; 被禁用 此設置不能與 &apos;詢問&apos; 模式或多頁 PDF 檔合併使用.</translation>
@@ -5275,7 +5302,7 @@ Do you want to continue?</source>
         <translation>開啟檔案總管</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1673"/>
+        <location filename="DlgConvert.ui" line="1680"/>
         <source>Use color based on file format</source>
         <translation>基於檔案格式使用色彩</translation>
     </message>
@@ -5290,40 +5317,40 @@ Do you want to continue?</source>
         <translation>儲存預設合集</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1781"/>
+        <location filename="DlgConvert.ui" line="1788"/>
         <source>&amp;Convert</source>
         <translation>轉換(&amp;C)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1718"/>
+        <location filename="DlgConvert.ui" line="1725"/>
         <location filename="DlgConvert-old.ui" line="1763"/>
         <source>About</source>
         <translation>關於</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1427"/>
+        <location filename="DlgConvert.ui" line="1434"/>
         <location filename="DlgConvert-old.ui" line="1798"/>
         <source>Language</source>
         <translation>語系</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1552"/>
+        <location filename="DlgConvert.ui" line="1559"/>
         <location filename="DlgConvert-old.ui" line="1825"/>
         <source>Load last script used at startup</source>
         <translation>啟動時載入上次使用的指令碼</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1620"/>
+        <location filename="DlgConvert.ui" line="1627"/>
         <source>Preview background color</source>
         <translation>預覽背景色</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1659"/>
+        <location filename="DlgConvert.ui" line="1666"/>
         <source>Restore previous input file list</source>
         <translation>還原前次輸入檔案列表</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1608"/>
+        <location filename="DlgConvert.ui" line="1615"/>
         <source>Registration...</source>
         <translation>註冊...</translation>
     </message>
@@ -5343,7 +5370,7 @@ Do you want to continue?</source>
         <translation>匯出供 NConvert 使用...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1774"/>
+        <location filename="DlgConvert.ui" line="1781"/>
         <location filename="DlgConvert-old.ui" line="1943"/>
         <source>Stop</source>
         <translation>停止</translation>
@@ -5354,7 +5381,7 @@ Do you want to continue?</source>
         <translation>取消</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1792"/>
+        <location filename="DlgConvert.ui" line="1799"/>
         <source>Close</source>
         <translation>關閉</translation>
     </message>
@@ -5481,77 +5508,77 @@ Do you want to continue?</source>
         <translation>清空 &apos;輸入&apos; 的檔案</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1405"/>
+        <location filename="DlgConvert.ui" line="1412"/>
         <source>Settings</source>
         <translation>設定</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1458"/>
+        <location filename="DlgConvert.ui" line="1465"/>
         <source>Theme</source>
         <translation>主題</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1466"/>
+        <location filename="DlgConvert.ui" line="1473"/>
         <source>Default</source>
         <translation>預設</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1471"/>
+        <location filename="DlgConvert.ui" line="1478"/>
         <source>Light</source>
         <translation>淺色</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1476"/>
+        <location filename="DlgConvert.ui" line="1483"/>
         <source>Dark</source>
         <translation>深色</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1481"/>
+        <location filename="DlgConvert.ui" line="1488"/>
         <source>Black</source>
         <translation>黑色</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1506"/>
+        <location filename="DlgConvert.ui" line="1513"/>
         <source>Check for program updates</source>
         <translation>檢查程式更新</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1514"/>
+        <location filename="DlgConvert.ui" line="1521"/>
         <source>Never</source>
         <translation>從不</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1519"/>
+        <location filename="DlgConvert.ui" line="1526"/>
         <source>Daily</source>
         <translation>每日</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1524"/>
+        <location filename="DlgConvert.ui" line="1531"/>
         <source>Weekly</source>
         <translation>每週</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1529"/>
+        <location filename="DlgConvert.ui" line="1536"/>
         <source>Monthly</source>
         <translation>每月</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1559"/>
+        <location filename="DlgConvert.ui" line="1566"/>
         <source>Add &apos;Convert with XnConvert&apos; to context menu</source>
         <translation>加入 &apos;使用 XnConvert 轉換&apos; 到右鍵選單</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1584"/>
+        <location filename="DlgConvert.ui" line="1591"/>
         <source>Note: You need to start with admin rights to be able to change this setting</source>
         <translation>註: 您需要管理員權限方可變更這個設定</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1652"/>
+        <location filename="DlgConvert.ui" line="1659"/>
         <source>Clear filename field at startup</source>
         <translation>啟動時清空檔名欄位</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1682"/>
+        <location filename="DlgConvert.ui" line="1689"/>
         <location filename="DlgConvert-old.ui" line="101"/>
         <source>Load format settings...</source>
         <translation>載入格式設定...</translation>
@@ -5750,12 +5777,12 @@ Do you want to continue?</source>
         <translation>錯誤:</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1645"/>
+        <location filename="DlgConvert.ui" line="1652"/>
         <source>Save actions list at exiting</source>
         <translation>離開時先儲存動作列表</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1666"/>
+        <location filename="DlgConvert.ui" line="1673"/>
         <source>Rotate images according to EXIF orientation tag</source>
         <translation>依據 EXIF 方向標籤旋轉影像</translation>
     </message>
@@ -12239,7 +12266,7 @@ Do you want to remove them?</source>
         <translation>後製資料</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.h" line="14"/>
+        <location filename="DlgSettingsThumbnail.h" line="15"/>
         <source>Thumbnail</source>
         <translation>縮圖</translation>
     </message>
@@ -12272,42 +12299,42 @@ Do you want to remove them?</source>
 <context>
     <name>DlgSettingsBrowser</name>
     <message>
-        <location filename="DlgSettingsBrowser.cpp" line="378"/>
+        <location filename="DlgSettingsBrowser.cpp" line="379"/>
         <source>Clear All</source>
         <translation>全部清空</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.cpp" line="378"/>
+        <location filename="DlgSettingsBrowser.cpp" line="379"/>
         <source>Remove all items from the list?</source>
         <translation>移除列表中的所有項目？</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.cpp" line="397"/>
+        <location filename="DlgSettingsBrowser.cpp" line="398"/>
         <source>Default</source>
         <translation>預設</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.cpp" line="397"/>
+        <location filename="DlgSettingsBrowser.cpp" line="398"/>
         <source>Reset list to default?</source>
         <translation>是否將列表重置回預設狀態？</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.cpp" line="587"/>
+        <location filename="DlgSettingsBrowser.cpp" line="589"/>
         <source>Expand All</source>
         <translation>全部展開</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.cpp" line="592"/>
+        <location filename="DlgSettingsBrowser.cpp" line="594"/>
         <source>Collapse All</source>
         <translation>收合所有樹狀結構</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.cpp" line="912"/>
+        <location filename="DlgSettingsBrowser.cpp" line="933"/>
         <source>Save Preset</source>
         <translation>儲存預設合集</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.cpp" line="912"/>
+        <location filename="DlgSettingsBrowser.cpp" line="933"/>
         <source>Preset name:</source>
         <translation>預設合集名稱:</translation>
     </message>
@@ -14867,47 +14894,97 @@ Do you want to reassign?</source>
         <translation>在縮圖上顯示 &apos;快速評分&apos; 功能</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1126"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1125"/>
         <source>Color</source>
         <translation>顏色</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1134"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1133"/>
         <source>Text</source>
         <translation>文字</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1239"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1238"/>
+        <source>Details</source>
+        <translation type="unfinished">詳細資料</translation>
+    </message>
+    <message>
+        <location filename="DlgSettingsThumbnail.ui" line="1244"/>
+        <source>Lines under the filename in Browser &gt; View &gt; View as &gt; Thumbnails + Details.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgSettingsThumbnail.ui" line="1256"/>
+        <source>Filter</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgSettingsThumbnail.ui" line="1266"/>
+        <source>Use \t for a tabulation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgSettingsThumbnail.ui" line="1310"/>
+        <source>Insert the selected field in the selected cell</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgSettingsThumbnail.ui" line="1349"/>
+        <source>Add a line</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgSettingsThumbnail.ui" line="1356"/>
+        <source>Remove the selected line</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgSettingsThumbnail.ui" line="1367"/>
+        <source>Move up</source>
+        <translation type="unfinished">向上移動</translation>
+    </message>
+    <message>
+        <location filename="DlgSettingsThumbnail.ui" line="1377"/>
+        <source>Move down</source>
+        <translation type="unfinished">向下移動</translation>
+    </message>
+    <message>
+        <location filename="DlgSettingsThumbnail.ui" line="1400"/>
+        <source>Default</source>
+        <translation type="unfinished">預設</translation>
+    </message>
+    <message>
+        <location filename="DlgSettingsThumbnail.ui" line="1412"/>
         <source>Label colors</source>
         <translation>標籤底色</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1245"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1418"/>
         <source>Use color based on file format</source>
         <translation>基於檔案格式使用色彩</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1258"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1431"/>
         <source>Enter an extension:</source>
         <translation>輸入副檔名:</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1268"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1441"/>
         <source>or choose a format:</source>
         <translation>或選擇一種格式:</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1314"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1487"/>
         <source>New</source>
         <translation>新增</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1324"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1497"/>
         <source>Remove</source>
         <translation>移除</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1348"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1521"/>
         <source>Default color</source>
         <translation>預設底色</translation>
     </message>
@@ -14948,7 +15025,7 @@ Do you want to reassign?</source>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="404"/>
-        <location filename="DlgSettingsThumbnail.ui" line="1164"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1163"/>
         <source>Background</source>
         <translation>背景</translation>
     </message>
@@ -15000,6 +15077,7 @@ Do you want to reassign?</source>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="526"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1282"/>
         <source>Left</source>
         <translation>左</translation>
     </message>
@@ -15011,6 +15089,7 @@ Do you want to reassign?</source>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="536"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1287"/>
         <source>Right</source>
         <translation>右</translation>
     </message>
@@ -15065,17 +15144,17 @@ Do you want to reassign?</source>
         <translation>標籤</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1198"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1197"/>
         <source>Reset color</source>
         <translation>重設顏色</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1098"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1097"/>
         <source>Custom label</source>
         <translation>自訂標籤</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="986"/>
+        <location filename="DlgSettingsThumbnail.ui" line="985"/>
         <source>Browser › View › View as › Thumbnails + Labels</source>
         <oldsource>Browser - Thumbnail</oldsource>
         <translation>此設定將顯示於 &apos;瀏覽器 › (選單列 › 顯示 ›) 列表檢視 › 縮圖 + 標籤&apos;</translation>
@@ -17988,27 +18067,27 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <location filename="InfoPropertiesView.cpp" line="520"/>
         <location filename="InfoPropertiesView.cpp" line="539"/>
         <location filename="SearchField.cpp" line="44"/>
-        <location filename="TemplateData.cpp" line="2635"/>
+        <location filename="TemplateData.cpp" line="2636"/>
         <source>Format</source>
         <translation>格式</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="67"/>
         <location filename="InfoPropertiesView.cpp" line="505"/>
-        <location filename="ItemModel.cpp" line="1051"/>
+        <location filename="ItemModel.cpp" line="1056"/>
         <location filename="SearchField.cpp" line="45"/>
-        <location filename="TemplateData.cpp" line="2638"/>
-        <location filename="TemplateData.cpp" line="2661"/>
+        <location filename="TemplateData.cpp" line="2639"/>
+        <location filename="TemplateData.cpp" line="2662"/>
         <source>Width</source>
         <translation>寬度</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="68"/>
         <location filename="InfoPropertiesView.cpp" line="506"/>
-        <location filename="ItemModel.cpp" line="1053"/>
+        <location filename="ItemModel.cpp" line="1058"/>
         <location filename="SearchField.cpp" line="46"/>
-        <location filename="TemplateData.cpp" line="2639"/>
-        <location filename="TemplateData.cpp" line="2662"/>
+        <location filename="TemplateData.cpp" line="2640"/>
+        <location filename="TemplateData.cpp" line="2663"/>
         <source>Height</source>
         <translation>高度</translation>
     </message>
@@ -18033,7 +18112,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <location filename="InfoPropertiesView.cpp" line="80"/>
         <location filename="InfoPropertiesView.cpp" line="82"/>
         <location filename="InfoPropertiesView.cpp" line="84"/>
-        <location filename="TemplateData.cpp" line="2636"/>
+        <location filename="TemplateData.cpp" line="2637"/>
         <source>Color model</source>
         <translation>色彩模式</translation>
     </message>
@@ -18059,22 +18138,22 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="88"/>
-        <location filename="ItemModel.cpp" line="1055"/>
-        <location filename="TemplateData.cpp" line="2642"/>
-        <location filename="TemplateData.cpp" line="2664"/>
+        <location filename="ItemModel.cpp" line="1060"/>
+        <location filename="TemplateData.cpp" line="2643"/>
+        <location filename="TemplateData.cpp" line="2665"/>
         <source>DPI</source>
         <translation>DPI (每英吋像素數)</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="93"/>
-        <location filename="ItemModel.cpp" line="1033"/>
+        <location filename="ItemModel.cpp" line="1036"/>
         <source>Print size</source>
         <translation>列印尺寸</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="96"/>
         <location filename="InfoPropertiesView.cpp" line="101"/>
-        <location filename="TemplateData.cpp" line="2637"/>
+        <location filename="TemplateData.cpp" line="2638"/>
         <source>Compression</source>
         <translation>壓縮</translation>
     </message>
@@ -18281,50 +18360,55 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>版權</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1031"/>
+        <location filename="ItemModel.cpp" line="1034"/>
         <source>Properties</source>
         <translation>屬性</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1037"/>
+        <location filename="ItemModel.cpp" line="1040"/>
         <location filename="SearchField.cpp" line="38"/>
-        <location filename="TemplateData.cpp" line="2846"/>
+        <location filename="TemplateData.cpp" line="2847"/>
         <source>Rating</source>
         <translation>評分標籤</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1039"/>
+        <location filename="ItemModel.cpp" line="1042"/>
         <source>Colour label</source>
         <translation>顏色標籤</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1041"/>
+        <location filename="ItemModel.cpp" line="1044"/>
         <source>Check</source>
         <translation>勾選</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1047"/>
+        <location filename="ItemModel.cpp" line="1050"/>
+        <source>Comment, annotation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ItemModel.cpp" line="1052"/>
         <source>Path</source>
         <translation>路徑</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1061"/>
+        <location filename="ItemModel.cpp" line="1066"/>
         <source>Bits</source>
         <translation>Bits (位元)</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="517"/>
         <location filename="InfoPropertiesView.cpp" line="557"/>
-        <location filename="ItemModel.cpp" line="1043"/>
+        <location filename="ItemModel.cpp" line="1046"/>
         <location filename="SearchField.cpp" line="50"/>
-        <location filename="TemplateData.cpp" line="2641"/>
+        <location filename="TemplateData.cpp" line="2642"/>
         <source>Comment</source>
         <translation>評論</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1049"/>
+        <location filename="ItemModel.cpp" line="1054"/>
         <location filename="SearchField.cpp" line="48"/>
-        <location filename="TemplateData.cpp" line="2651"/>
+        <location filename="TemplateData.cpp" line="2652"/>
         <source>Ratio</source>
         <translation>比例</translation>
     </message>
@@ -18339,7 +18423,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>檔案類型</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1057"/>
+        <location filename="ItemModel.cpp" line="1062"/>
         <source>Extension</source>
         <translation>副檔名</translation>
     </message>
@@ -18389,15 +18473,15 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>欄位 (數值)</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1059"/>
+        <location filename="ItemModel.cpp" line="1064"/>
         <location filename="SearchField.cpp" line="37"/>
-        <location filename="TemplateData.cpp" line="2850"/>
+        <location filename="TemplateData.cpp" line="2851"/>
         <source>Categories</source>
         <translation>類別</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="39"/>
-        <location filename="TemplateData.cpp" line="2848"/>
+        <location filename="TemplateData.cpp" line="2849"/>
         <source>Color label</source>
         <translation>顏色標籤</translation>
     </message>
@@ -18410,9 +18494,9 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <location filename="EditXMPWidget.cpp" line="374"/>
         <location filename="IptcEditBase.cpp" line="83"/>
         <location filename="IptcEditBase.cpp" line="115"/>
-        <location filename="ItemModel.cpp" line="1045"/>
+        <location filename="ItemModel.cpp" line="1048"/>
         <location filename="SearchField.cpp" line="49"/>
-        <location filename="TemplateData.cpp" line="2872"/>
+        <location filename="TemplateData.cpp" line="2873"/>
         <source>Annotation</source>
         <translation>註釋</translation>
     </message>
@@ -18424,32 +18508,32 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>全部欄位</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2640"/>
-        <location filename="TemplateData.cpp" line="2663"/>
+        <location filename="TemplateData.cpp" line="2641"/>
+        <location filename="TemplateData.cpp" line="2664"/>
         <source>BPP</source>
         <translation>BPP (每像素位元數)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2645"/>
-        <location filename="TemplateData.cpp" line="2665"/>
+        <location filename="TemplateData.cpp" line="2646"/>
+        <location filename="TemplateData.cpp" line="2666"/>
         <source>Width (inch)</source>
         <translation>寬度 (英吋)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2646"/>
-        <location filename="TemplateData.cpp" line="2666"/>
+        <location filename="TemplateData.cpp" line="2647"/>
+        <location filename="TemplateData.cpp" line="2667"/>
         <source>Height (inch)</source>
         <translation>高度 (英吋)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2647"/>
-        <location filename="TemplateData.cpp" line="2667"/>
+        <location filename="TemplateData.cpp" line="2648"/>
+        <location filename="TemplateData.cpp" line="2668"/>
         <source>Width (cm)</source>
         <translation>寬度 (cm)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2648"/>
-        <location filename="TemplateData.cpp" line="2668"/>
+        <location filename="TemplateData.cpp" line="2649"/>
+        <location filename="TemplateData.cpp" line="2669"/>
         <source>Height (cm)</source>
         <translation>高度 (cm)</translation>
     </message>
@@ -18459,7 +18543,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <location filename="IptcEditBase.cpp" line="73"/>
         <location filename="IptcEditBase.cpp" line="111"/>
         <location filename="SearchField.cpp" line="32"/>
-        <location filename="TemplateData.cpp" line="2860"/>
+        <location filename="TemplateData.cpp" line="2861"/>
         <source>Filename</source>
         <translation>檔名</translation>
     </message>
@@ -18472,14 +18556,14 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="EditXMPWidget.cpp" line="365"/>
         <location filename="IptcEditBase.cpp" line="74"/>
-        <location filename="TemplateData.cpp" line="2862"/>
+        <location filename="TemplateData.cpp" line="2863"/>
         <source>Filename (last number)</source>
         <translation>檔名 (最後一個數字)</translation>
     </message>
     <message>
         <location filename="EditXMPWidget.cpp" line="366"/>
         <location filename="IptcEditBase.cpp" line="75"/>
-        <location filename="TemplateData.cpp" line="2863"/>
+        <location filename="TemplateData.cpp" line="2864"/>
         <source>Folder</source>
         <translation>資料夾</translation>
     </message>
@@ -18487,7 +18571,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <location filename="EditXMPWidget.cpp" line="367"/>
         <location filename="IptcEditBase.cpp" line="76"/>
         <location filename="SearchField.cpp" line="35"/>
-        <location filename="TemplateData.cpp" line="2864"/>
+        <location filename="TemplateData.cpp" line="2865"/>
         <source>Folder name</source>
         <translation>資料夾名稱</translation>
     </message>
@@ -18495,7 +18579,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <location filename="EditXMPWidget.cpp" line="368"/>
         <location filename="IptcEditBase.cpp" line="77"/>
         <location filename="SearchField.cpp" line="43"/>
-        <location filename="TemplateData.cpp" line="2865"/>
+        <location filename="TemplateData.cpp" line="2866"/>
         <source>Accessed date</source>
         <translation>存取日期</translation>
     </message>
@@ -18503,7 +18587,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <location filename="EditXMPWidget.cpp" line="369"/>
         <location filename="IptcEditBase.cpp" line="78"/>
         <location filename="SearchField.cpp" line="42"/>
-        <location filename="TemplateData.cpp" line="2866"/>
+        <location filename="TemplateData.cpp" line="2867"/>
         <source>Creation date</source>
         <translation>建立日期</translation>
     </message>
@@ -18512,143 +18596,143 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <location filename="EditXMPWidget.cpp" line="370"/>
         <location filename="IptcEditBase.cpp" line="79"/>
         <location filename="SearchField.cpp" line="41"/>
-        <location filename="TemplateData.cpp" line="2867"/>
+        <location filename="TemplateData.cpp" line="2868"/>
         <source>Modified date</source>
         <translation>修改日期</translation>
     </message>
     <message>
         <location filename="EditXMPWidget.cpp" line="371"/>
         <location filename="IptcEditBase.cpp" line="80"/>
-        <location filename="TemplateData.cpp" line="2868"/>
+        <location filename="TemplateData.cpp" line="2869"/>
         <source>Size (Auto)</source>
         <translation>大小 (自動)</translation>
     </message>
     <message>
         <location filename="EditXMPWidget.cpp" line="372"/>
         <location filename="IptcEditBase.cpp" line="81"/>
-        <location filename="TemplateData.cpp" line="2869"/>
+        <location filename="TemplateData.cpp" line="2870"/>
         <source>Size (Bytes)</source>
         <translation>大小 (B)</translation>
     </message>
     <message>
         <location filename="EditXMPWidget.cpp" line="373"/>
         <location filename="IptcEditBase.cpp" line="82"/>
-        <location filename="TemplateData.cpp" line="2870"/>
+        <location filename="TemplateData.cpp" line="2871"/>
         <source>Size (kB)</source>
         <oldsource>Size (KB)</oldsource>
         <translation>大小 (kB)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2649"/>
+        <location filename="TemplateData.cpp" line="2650"/>
         <source>Width (mm)</source>
         <translation>寬度 (mm)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2650"/>
+        <location filename="TemplateData.cpp" line="2651"/>
         <source>Height (mm)</source>
         <translation>高度 (mm)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2652"/>
+        <location filename="TemplateData.cpp" line="2653"/>
         <source>Ratio Decimal</source>
         <translation>十進位比率</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2653"/>
+        <location filename="TemplateData.cpp" line="2654"/>
         <source>Width/Height Ratio</source>
         <oldsource>Ratio Width/Height</oldsource>
         <translation>寬/高 比</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2654"/>
+        <location filename="TemplateData.cpp" line="2655"/>
         <source>Height/Width Ratio</source>
         <oldsource>Ratio Height/Width</oldsource>
         <translation>高/寬 比</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2655"/>
+        <location filename="TemplateData.cpp" line="2656"/>
         <source>MPixels</source>
         <translation>百萬像素 (Mpixels)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2840"/>
+        <location filename="TemplateData.cpp" line="2841"/>
         <source>Create date</source>
         <translation>建立日期</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2841"/>
+        <location filename="TemplateData.cpp" line="2842"/>
         <source>Modify date</source>
         <translation>修改日期</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2845"/>
+        <location filename="TemplateData.cpp" line="2846"/>
         <source>Check status</source>
         <translation>勾選狀態</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2851"/>
+        <location filename="TemplateData.cpp" line="2852"/>
         <source>Frame index</source>
         <translation>影格(幀)索引</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2852"/>
+        <location filename="TemplateData.cpp" line="2853"/>
         <source>Frame count</source>
         <translation>總影格(幀)數</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="33"/>
-        <location filename="TemplateData.cpp" line="2861"/>
+        <location filename="TemplateData.cpp" line="2862"/>
         <source>Filename (with extension)</source>
         <translation>檔名 (含副檔名)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2871"/>
+        <location filename="TemplateData.cpp" line="2872"/>
         <source>Type</source>
         <translation>類型</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2873"/>
+        <location filename="TemplateData.cpp" line="2874"/>
         <source>Output filename</source>
         <oldsource>Output filename without extension</oldsource>
         <translation>輸出檔名</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2874"/>
+        <location filename="TemplateData.cpp" line="2875"/>
         <source>Output filename (with extension)</source>
         <translation>輸出檔名 (含副檔名)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2842"/>
+        <location filename="TemplateData.cpp" line="2843"/>
         <source>File index</source>
         <translation>檔案索引</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2643"/>
+        <location filename="TemplateData.cpp" line="2644"/>
         <source>DPI-X</source>
         <translation>DPI-X</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2644"/>
+        <location filename="TemplateData.cpp" line="2645"/>
         <source>DPI-Y</source>
         <translation>DPI-Y</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2843"/>
+        <location filename="TemplateData.cpp" line="2844"/>
         <source>Zoom</source>
         <translation>縮放</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2844"/>
+        <location filename="TemplateData.cpp" line="2845"/>
         <source>Current date</source>
         <translation>目前日期</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2847"/>
+        <location filename="TemplateData.cpp" line="2848"/>
         <source>Rating (number)</source>
         <translation>評分標籤 (數值)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2849"/>
+        <location filename="TemplateData.cpp" line="2850"/>
         <source>Color label (number)</source>
         <translation>顏色標籤 (數值)</translation>
     </message>
@@ -18941,14 +19025,14 @@ Do you want to continue?</source>
     <message>
         <location filename="DBFilterModel.cpp" line="2554"/>
         <location filename="SearchField.cpp" line="87"/>
-        <location filename="TemplateData.cpp" line="2673"/>
+        <location filename="TemplateData.cpp" line="2674"/>
         <source>Maker</source>
         <translation>製造商</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2558"/>
         <location filename="SearchField.cpp" line="88"/>
-        <location filename="TemplateData.cpp" line="2674"/>
+        <location filename="TemplateData.cpp" line="2675"/>
         <source>Model</source>
         <translation>機型</translation>
     </message>
@@ -19023,47 +19107,47 @@ Do you want to continue?</source>
         <translation>焦距</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2712"/>
+        <location filename="TemplateData.cpp" line="2713"/>
         <source>Aperture</source>
         <translation>光圈</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2717"/>
+        <location filename="TemplateData.cpp" line="2718"/>
         <source>Subject Distance Range</source>
         <translation>主體距離範圍/對焦距離範圍</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2760"/>
+        <location filename="TemplateData.cpp" line="2761"/>
         <source>Latitude</source>
         <translation>緯度</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2763"/>
+        <location filename="TemplateData.cpp" line="2764"/>
         <source>Longitude</source>
         <translation>經度</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="90"/>
-        <location filename="TemplateData.cpp" line="2686"/>
+        <location filename="TemplateData.cpp" line="2687"/>
         <source>Software</source>
         <translation>軟體</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="89"/>
-        <location filename="TemplateData.cpp" line="2675"/>
+        <location filename="TemplateData.cpp" line="2676"/>
         <source>Artist</source>
         <translation>拍攝者</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="91"/>
-        <location filename="TemplateData.cpp" line="2699"/>
+        <location filename="TemplateData.cpp" line="2700"/>
         <source>User comment</source>
         <translation>使用者評論</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2574"/>
         <location filename="SearchField.cpp" line="97"/>
-        <location filename="TemplateData.cpp" line="2707"/>
+        <location filename="TemplateData.cpp" line="2708"/>
         <source>F-Number</source>
         <translation>F值/光圈值</translation>
     </message>
@@ -19073,398 +19157,398 @@ Do you want to continue?</source>
         <translation>曝光時間 (秒)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2676"/>
+        <location filename="TemplateData.cpp" line="2677"/>
         <source>Copyright</source>
         <translation>版權</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="92"/>
-        <location filename="TemplateData.cpp" line="2677"/>
+        <location filename="TemplateData.cpp" line="2678"/>
         <source>Date/time modified</source>
         <translation>修改日期/時間</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2546"/>
-        <location filename="TemplateData.cpp" line="2678"/>
+        <location filename="TemplateData.cpp" line="2679"/>
         <source>Orientation</source>
         <translation>方向</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2679"/>
+        <location filename="TemplateData.cpp" line="2680"/>
         <source>X-Resolution</source>
         <translation>水平解析度</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2680"/>
+        <location filename="TemplateData.cpp" line="2681"/>
         <source>Y-Resolution</source>
         <translation>垂直解析度</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2681"/>
+        <location filename="TemplateData.cpp" line="2682"/>
         <source>Resolution unit</source>
         <translation>解析度單位</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2682"/>
+        <location filename="TemplateData.cpp" line="2683"/>
         <source>Primary chromaticities</source>
         <translation>原色色度/原色座標</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2683"/>
+        <location filename="TemplateData.cpp" line="2684"/>
         <source>YCbCr-Coefficients</source>
         <translation>YCbCr-色彩轉換係數</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2684"/>
+        <location filename="TemplateData.cpp" line="2685"/>
         <source>YCbCr-Positioning</source>
         <translation>YCbCr-色彩壓縮定位</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2685"/>
+        <location filename="TemplateData.cpp" line="2686"/>
         <source>Ref. black/white</source>
         <translation>黑白參考值 /黑白對照值</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2688"/>
+        <location filename="TemplateData.cpp" line="2689"/>
         <source>LensID</source>
         <translation>鏡頭識別碼</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="101"/>
-        <location filename="TemplateData.cpp" line="2690"/>
+        <location filename="TemplateData.cpp" line="2691"/>
         <source>XP Title</source>
         <translation>Windows 標題</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="102"/>
-        <location filename="TemplateData.cpp" line="2691"/>
+        <location filename="TemplateData.cpp" line="2692"/>
         <source>XP Comment</source>
         <translation>Windows 評論</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="103"/>
-        <location filename="TemplateData.cpp" line="2692"/>
+        <location filename="TemplateData.cpp" line="2693"/>
         <source>XP Author</source>
         <translation>Windows 作者</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2693"/>
+        <location filename="TemplateData.cpp" line="2694"/>
         <source>XP Keywords</source>
         <translation>Windows 關鍵字</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="104"/>
-        <location filename="TemplateData.cpp" line="2694"/>
+        <location filename="TemplateData.cpp" line="2695"/>
         <source>XP Subject</source>
         <translation>Windows 主題</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="93"/>
-        <location filename="TemplateData.cpp" line="2700"/>
+        <location filename="TemplateData.cpp" line="2701"/>
         <source>Date taken</source>
         <translation>拍攝日期</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="94"/>
-        <location filename="TemplateData.cpp" line="2701"/>
+        <location filename="TemplateData.cpp" line="2702"/>
         <source>Date digitized</source>
         <translation>數位化日期</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2702"/>
+        <location filename="TemplateData.cpp" line="2703"/>
         <source>Exposure Time (s)</source>
         <oldsource>Exposure Time [s]</oldsource>
         <translation>曝光時間 (秒)</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2582"/>
-        <location filename="TemplateData.cpp" line="2703"/>
+        <location filename="TemplateData.cpp" line="2704"/>
         <source>Exposure Program</source>
         <translation>曝光程序</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2704"/>
+        <location filename="TemplateData.cpp" line="2705"/>
         <source>Exposure Mode</source>
         <translation>曝光模式</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2705"/>
+        <location filename="TemplateData.cpp" line="2706"/>
         <source>Exposure Bias</source>
         <translation>EV/曝光補償</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2706"/>
+        <location filename="TemplateData.cpp" line="2707"/>
         <source>Exposure Index</source>
         <translation>曝光指數/EI</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="96"/>
-        <location filename="TemplateData.cpp" line="2708"/>
+        <location filename="TemplateData.cpp" line="2709"/>
         <source>Focal length (mm)</source>
         <oldsource>Focal length [mm]</oldsource>
         <translation>焦距 (mm)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2709"/>
+        <location filename="TemplateData.cpp" line="2710"/>
         <source>35mm Focal length</source>
         <translation>35mm焦距</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="95"/>
-        <location filename="TemplateData.cpp" line="2710"/>
+        <location filename="TemplateData.cpp" line="2711"/>
         <source>ISO Value</source>
         <translation>ISO值/感光度</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2711"/>
+        <location filename="TemplateData.cpp" line="2712"/>
         <source>Shutter speed (s)</source>
         <oldsource>Shutter speed [s]</oldsource>
         <translation>快門速度 (秒)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2713"/>
+        <location filename="TemplateData.cpp" line="2714"/>
         <source>Max. aperture</source>
         <translation>最大物理光圈值</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2714"/>
+        <location filename="TemplateData.cpp" line="2715"/>
         <source>Colour space</source>
         <translation>色彩空間</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2715"/>
+        <location filename="TemplateData.cpp" line="2716"/>
         <source>Digital zoom</source>
         <translation>數位變焦</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2716"/>
+        <location filename="TemplateData.cpp" line="2717"/>
         <source>Subject Distance (m)</source>
         <translation>主體距離 (m)/對焦距離 (m)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2718"/>
+        <location filename="TemplateData.cpp" line="2719"/>
         <source>Subject location</source>
         <translation>主體位置/對焦位置</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="99"/>
-        <location filename="TemplateData.cpp" line="2719"/>
+        <location filename="TemplateData.cpp" line="2720"/>
         <source>Flash</source>
         <translation>閃光燈</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2720"/>
+        <location filename="TemplateData.cpp" line="2721"/>
         <source>Flash energy</source>
         <translation>閃光強度</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2721"/>
+        <location filename="TemplateData.cpp" line="2722"/>
         <source>Metering mode</source>
         <translation>測光模式</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2722"/>
+        <location filename="TemplateData.cpp" line="2723"/>
         <source>Gain control</source>
         <translation>增益控制</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2723"/>
+        <location filename="TemplateData.cpp" line="2724"/>
         <source>Light source</source>
         <translation>光源</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2724"/>
+        <location filename="TemplateData.cpp" line="2725"/>
         <source>White balance</source>
         <translation>白平衡</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2725"/>
+        <location filename="TemplateData.cpp" line="2726"/>
         <source>Contrast</source>
         <translation>對比</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2726"/>
+        <location filename="TemplateData.cpp" line="2727"/>
         <source>Saturation</source>
         <translation>飽和度</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2727"/>
+        <location filename="TemplateData.cpp" line="2728"/>
         <source>Sharpness</source>
         <translation>銳利度</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2728"/>
+        <location filename="TemplateData.cpp" line="2729"/>
         <source>Brightness</source>
         <translation>亮度</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2729"/>
+        <location filename="TemplateData.cpp" line="2730"/>
         <source>Spectral sensitivity</source>
         <translation>光譜靈敏度</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2730"/>
+        <location filename="TemplateData.cpp" line="2731"/>
         <source>Spatial freq. response</source>
         <translation>空間頻率響應/SFR</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2731"/>
+        <location filename="TemplateData.cpp" line="2732"/>
         <source>Sensing method</source>
         <translation>感測方法</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2732"/>
+        <location filename="TemplateData.cpp" line="2733"/>
         <source>File source</source>
         <translation>檔案來源</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2733"/>
+        <location filename="TemplateData.cpp" line="2734"/>
         <source>CFA pattern</source>
         <translation>色彩濾波矩陣</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2734"/>
+        <location filename="TemplateData.cpp" line="2735"/>
         <source>Custom rendered</source>
         <translation>自訂顯像</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2735"/>
+        <location filename="TemplateData.cpp" line="2736"/>
         <source>Device settings desc.</source>
         <translation>裝置設定描述</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2736"/>
+        <location filename="TemplateData.cpp" line="2737"/>
         <source>Scene type</source>
         <translation>取景方式/場景類型</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2737"/>
+        <location filename="TemplateData.cpp" line="2738"/>
         <source>Scene capture type</source>
         <translation>場景拍攝模式</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2738"/>
+        <location filename="TemplateData.cpp" line="2739"/>
         <source>Image-ID</source>
         <translation>影像識別碼</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2739"/>
+        <location filename="TemplateData.cpp" line="2740"/>
         <source>Image width</source>
         <translation>影像寬度</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2740"/>
+        <location filename="TemplateData.cpp" line="2741"/>
         <source>Image height</source>
         <translation>影像高度</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2741"/>
+        <location filename="TemplateData.cpp" line="2742"/>
         <source>Image description</source>
         <translation>影像描述</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2742"/>
+        <location filename="TemplateData.cpp" line="2743"/>
         <source>Components configuration</source>
         <translation>元件配置</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2743"/>
+        <location filename="TemplateData.cpp" line="2744"/>
         <source>Photometric interpretation</source>
         <translation>光度學解釋</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2744"/>
+        <location filename="TemplateData.cpp" line="2745"/>
         <source>Focal Plane X-Resolution</source>
         <translation>焦平面水平解析度</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2745"/>
+        <location filename="TemplateData.cpp" line="2746"/>
         <source>Focal Plane Y-Resolution</source>
         <translation>焦平面垂直解析度</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2746"/>
+        <location filename="TemplateData.cpp" line="2747"/>
         <source>Focal Plane Res. Unit</source>
         <translation>焦平面解析度單位</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2747"/>
+        <location filename="TemplateData.cpp" line="2748"/>
         <source>EXIF Version</source>
         <translation>EXIF 版本</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2748"/>
+        <location filename="TemplateData.cpp" line="2749"/>
         <source>White point</source>
         <translation>白點</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2749"/>
+        <location filename="TemplateData.cpp" line="2750"/>
         <source>Lens Make</source>
         <translation>鏡頭製造商</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="100"/>
-        <location filename="TemplateData.cpp" line="2750"/>
+        <location filename="TemplateData.cpp" line="2751"/>
         <source>Lens Model</source>
         <translation>鏡頭型號</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2751"/>
+        <location filename="TemplateData.cpp" line="2752"/>
         <source>SubSecTime</source>
         <translation>子秒數</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2752"/>
+        <location filename="TemplateData.cpp" line="2753"/>
         <source>SubSecTime Original</source>
         <translation>原始子秒數</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2753"/>
+        <location filename="TemplateData.cpp" line="2754"/>
         <source>SubSecTime Digitized</source>
         <translation>數位化子秒數</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2759"/>
+        <location filename="TemplateData.cpp" line="2760"/>
         <source>Latitude ref.</source>
         <translation>緯度基準 (北緯 N 或 南緯 S)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2761"/>
+        <location filename="TemplateData.cpp" line="2762"/>
         <source>Latitude (value)</source>
         <translation>緯度 (值)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2762"/>
+        <location filename="TemplateData.cpp" line="2763"/>
         <source>Longitude ref.</source>
         <translation>經度基準 (東經 E 或 西經 W)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2764"/>
+        <location filename="TemplateData.cpp" line="2765"/>
         <source>Longitude (value)</source>
         <translation>經度 (值)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2765"/>
+        <location filename="TemplateData.cpp" line="2766"/>
         <source>Altitude ref.</source>
         <translation>海拔高度基準</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2766"/>
+        <location filename="TemplateData.cpp" line="2767"/>
         <source>Altitude</source>
         <translation>海拔高度</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2767"/>
+        <location filename="TemplateData.cpp" line="2768"/>
         <source>Direction ref.</source>
         <translation>方向基準</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2768"/>
+        <location filename="TemplateData.cpp" line="2769"/>
         <source>Direction</source>
         <translation>方向</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2769"/>
+        <location filename="TemplateData.cpp" line="2770"/>
         <source>Location Code</source>
         <translation>位置碼</translation>
     </message>
@@ -19521,7 +19605,7 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="25"/>
         <location filename="IptcHelper.cpp" line="16"/>
         <location filename="SearchField.cpp" line="56"/>
-        <location filename="TemplateData.cpp" line="2774"/>
+        <location filename="TemplateData.cpp" line="2775"/>
         <source>Caption</source>
         <translation>影像說明</translation>
     </message>
@@ -19531,8 +19615,8 @@ Do you want to continue?</source>
         <location filename="IptcHelper.cpp" line="18"/>
         <location filename="SearchField.cpp" line="57"/>
         <location filename="SearchField.cpp" line="114"/>
-        <location filename="TemplateData.cpp" line="2775"/>
-        <location filename="TemplateData.cpp" line="2828"/>
+        <location filename="TemplateData.cpp" line="2776"/>
+        <location filename="TemplateData.cpp" line="2829"/>
         <source>Caption writer</source>
         <translation>影像說明撰寫人</translation>
     </message>
@@ -19542,8 +19626,8 @@ Do you want to continue?</source>
         <location filename="IptcHelper.cpp" line="19"/>
         <location filename="SearchField.cpp" line="58"/>
         <location filename="SearchField.cpp" line="118"/>
-        <location filename="TemplateData.cpp" line="2776"/>
-        <location filename="TemplateData.cpp" line="2832"/>
+        <location filename="TemplateData.cpp" line="2777"/>
+        <location filename="TemplateData.cpp" line="2833"/>
         <source>Headline</source>
         <translation>主標題</translation>
     </message>
@@ -19551,7 +19635,7 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="29"/>
         <location filename="IptcHelper.cpp" line="20"/>
         <location filename="SearchField.cpp" line="59"/>
-        <location filename="TemplateData.cpp" line="2777"/>
+        <location filename="TemplateData.cpp" line="2778"/>
         <source>Special instructions</source>
         <translation>特別指引說明</translation>
     </message>
@@ -19560,14 +19644,14 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="34"/>
         <location filename="IptcHelper.cpp" line="22"/>
         <location filename="SearchField.cpp" line="60"/>
-        <location filename="TemplateData.cpp" line="2782"/>
+        <location filename="TemplateData.cpp" line="2783"/>
         <source>Keywords</source>
         <translation>關鍵字</translation>
     </message>
     <message>
         <location filename="InfoIPTCView.cpp" line="35"/>
         <location filename="SearchField.cpp" line="61"/>
-        <location filename="TemplateData.cpp" line="2783"/>
+        <location filename="TemplateData.cpp" line="2784"/>
         <source>Category</source>
         <translation>類別</translation>
     </message>
@@ -19575,7 +19659,7 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="36"/>
         <location filename="IptcHelper.cpp" line="24"/>
         <location filename="SearchField.cpp" line="62"/>
-        <location filename="TemplateData.cpp" line="2784"/>
+        <location filename="TemplateData.cpp" line="2785"/>
         <source>Supplemental categories</source>
         <translation>補充類別</translation>
     </message>
@@ -19584,8 +19668,8 @@ Do you want to continue?</source>
         <location filename="IptcHelper.cpp" line="30"/>
         <location filename="SearchField.cpp" line="63"/>
         <location filename="SearchField.cpp" line="110"/>
-        <location filename="TemplateData.cpp" line="2789"/>
-        <location filename="TemplateData.cpp" line="2824"/>
+        <location filename="TemplateData.cpp" line="2790"/>
+        <location filename="TemplateData.cpp" line="2825"/>
         <source>Copyright</source>
         <translation>版權</translation>
     </message>
@@ -19593,7 +19677,7 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="42"/>
         <location filename="IptcHelper.cpp" line="26"/>
         <location filename="SearchField.cpp" line="64"/>
-        <location filename="TemplateData.cpp" line="2790"/>
+        <location filename="TemplateData.cpp" line="2791"/>
         <source>Byline</source>
         <translation>署名/作者</translation>
     </message>
@@ -19601,7 +19685,7 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="43"/>
         <location filename="IptcHelper.cpp" line="27"/>
         <location filename="SearchField.cpp" line="65"/>
-        <location filename="TemplateData.cpp" line="2791"/>
+        <location filename="TemplateData.cpp" line="2792"/>
         <source>Byline title</source>
         <translation>署名頭銜/作者職稱</translation>
     </message>
@@ -19617,8 +19701,8 @@ Do you want to continue?</source>
         <location filename="IptcHelper.cpp" line="29"/>
         <location filename="SearchField.cpp" line="67"/>
         <location filename="SearchField.cpp" line="120"/>
-        <location filename="TemplateData.cpp" line="2793"/>
-        <location filename="TemplateData.cpp" line="2834"/>
+        <location filename="TemplateData.cpp" line="2794"/>
+        <location filename="TemplateData.cpp" line="2835"/>
         <source>Source</source>
         <translation>來源</translation>
     </message>
@@ -19626,7 +19710,7 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="50"/>
         <location filename="IptcHelper.cpp" line="33"/>
         <location filename="SearchField.cpp" line="68"/>
-        <location filename="TemplateData.cpp" line="2798"/>
+        <location filename="TemplateData.cpp" line="2799"/>
         <source>Edit status</source>
         <translation>編輯狀態</translation>
     </message>
@@ -19634,7 +19718,7 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="52"/>
         <location filename="IptcHelper.cpp" line="37"/>
         <location filename="SearchField.cpp" line="72"/>
-        <location filename="TemplateData.cpp" line="2802"/>
+        <location filename="TemplateData.cpp" line="2803"/>
         <source>Program</source>
         <translation>程式</translation>
     </message>
@@ -19648,7 +19732,7 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="54"/>
         <location filename="IptcHelper.cpp" line="34"/>
         <location filename="SearchField.cpp" line="69"/>
-        <location filename="TemplateData.cpp" line="2799"/>
+        <location filename="TemplateData.cpp" line="2800"/>
         <source>Priority</source>
         <translation>優先權</translation>
     </message>
@@ -19667,15 +19751,15 @@ Do you want to continue?</source>
         <location filename="SearchField.cpp" line="76"/>
         <location filename="SearchField.cpp" line="115"/>
         <location filename="SearchField.cpp" line="130"/>
-        <location filename="TemplateData.cpp" line="2810"/>
-        <location filename="TemplateData.cpp" line="2829"/>
+        <location filename="TemplateData.cpp" line="2811"/>
+        <location filename="TemplateData.cpp" line="2830"/>
         <source>City</source>
         <translation>城市</translation>
     </message>
     <message>
         <location filename="InfoIPTCView.cpp" line="74"/>
         <location filename="SearchField.cpp" line="83"/>
-        <location filename="TemplateData.cpp" line="2817"/>
+        <location filename="TemplateData.cpp" line="2818"/>
         <source>Content location</source>
         <translation>內容地點</translation>
     </message>
@@ -19694,8 +19778,8 @@ Do you want to continue?</source>
         <location filename="SearchField.cpp" line="79"/>
         <location filename="SearchField.cpp" line="116"/>
         <location filename="SearchField.cpp" line="133"/>
-        <location filename="TemplateData.cpp" line="2813"/>
-        <location filename="TemplateData.cpp" line="2830"/>
+        <location filename="TemplateData.cpp" line="2814"/>
+        <location filename="TemplateData.cpp" line="2831"/>
         <source>Country</source>
         <translation>國家/地區</translation>
     </message>
@@ -19709,7 +19793,7 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="51"/>
         <location filename="IptcHelper.cpp" line="36"/>
         <location filename="SearchField.cpp" line="71"/>
-        <location filename="TemplateData.cpp" line="2801"/>
+        <location filename="TemplateData.cpp" line="2802"/>
         <source>Fixture ID</source>
         <translation>賽事/節目識別碼</translation>
     </message>
@@ -19718,7 +19802,7 @@ Do you want to continue?</source>
         <location filename="IptcHelper.cpp" line="46"/>
         <location filename="SearchField.cpp" line="80"/>
         <location filename="SearchField.cpp" line="128"/>
-        <location filename="TemplateData.cpp" line="2814"/>
+        <location filename="TemplateData.cpp" line="2815"/>
         <source>Country code</source>
         <translation>國碼</translation>
     </message>
@@ -19726,7 +19810,7 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="66"/>
         <location filename="IptcHelper.cpp" line="49"/>
         <location filename="SearchField.cpp" line="81"/>
-        <location filename="TemplateData.cpp" line="2815"/>
+        <location filename="TemplateData.cpp" line="2816"/>
         <source>Original transmission reference</source>
         <oldsource>Original tr. ref.</oldsource>
         <translation>工作識別碼/傳輸參考代碼</translation>
@@ -19734,7 +19818,7 @@ Do you want to continue?</source>
     <message>
         <location filename="InfoIPTCView.cpp" line="67"/>
         <location filename="SearchField.cpp" line="74"/>
-        <location filename="TemplateData.cpp" line="2808"/>
+        <location filename="TemplateData.cpp" line="2809"/>
         <source>Created date</source>
         <translation>建立日期</translation>
     </message>
@@ -19746,7 +19830,7 @@ Do you want to continue?</source>
     <message>
         <location filename="InfoIPTCView.cpp" line="69"/>
         <location filename="SearchField.cpp" line="75"/>
-        <location filename="TemplateData.cpp" line="2809"/>
+        <location filename="TemplateData.cpp" line="2810"/>
         <source>Released date</source>
         <translation>發布日期</translation>
     </message>
@@ -19769,7 +19853,7 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="73"/>
         <location filename="IptcHelper.cpp" line="31"/>
         <location filename="SearchField.cpp" line="82"/>
-        <location filename="TemplateData.cpp" line="2816"/>
+        <location filename="TemplateData.cpp" line="2817"/>
         <source>Contact</source>
         <translation>聯絡人</translation>
     </message>
@@ -19779,7 +19863,7 @@ Do you want to continue?</source>
         <location filename="IptcHelper.cpp" line="43"/>
         <location filename="SearchField.cpp" line="77"/>
         <location filename="SearchField.cpp" line="127"/>
-        <location filename="TemplateData.cpp" line="2811"/>
+        <location filename="TemplateData.cpp" line="2812"/>
         <source>Location</source>
         <translation>地點</translation>
     </message>
@@ -19807,8 +19891,8 @@ Do you want to continue?</source>
         <location filename="EditXMPWidget.cpp" line="135"/>
         <location filename="SearchField.cpp" line="66"/>
         <location filename="SearchField.cpp" line="117"/>
-        <location filename="TemplateData.cpp" line="2792"/>
-        <location filename="TemplateData.cpp" line="2831"/>
+        <location filename="TemplateData.cpp" line="2793"/>
+        <location filename="TemplateData.cpp" line="2832"/>
         <source>Credit</source>
         <translation>致謝</translation>
     </message>
@@ -19819,20 +19903,20 @@ Do you want to continue?</source>
         <location filename="SearchField.cpp" line="78"/>
         <location filename="SearchField.cpp" line="121"/>
         <location filename="SearchField.cpp" line="131"/>
-        <location filename="TemplateData.cpp" line="2812"/>
-        <location filename="TemplateData.cpp" line="2835"/>
+        <location filename="TemplateData.cpp" line="2813"/>
+        <location filename="TemplateData.cpp" line="2836"/>
         <source>State</source>
         <translation>州</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="70"/>
-        <location filename="TemplateData.cpp" line="2800"/>
+        <location filename="TemplateData.cpp" line="2801"/>
         <source>Cycle</source>
         <translation>週期</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="108"/>
-        <location filename="TemplateData.cpp" line="2822"/>
+        <location filename="TemplateData.cpp" line="2823"/>
         <source>Creator</source>
         <translation>建立者</translation>
     </message>
@@ -19904,33 +19988,33 @@ Do you want to continue?</source>
     <message>
         <location filename="EditXMPWidget.cpp" line="119"/>
         <location filename="SearchField.cpp" line="109"/>
-        <location filename="TemplateData.cpp" line="2823"/>
+        <location filename="TemplateData.cpp" line="2824"/>
         <source>Description</source>
         <translation>描述</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="111"/>
-        <location filename="TemplateData.cpp" line="2825"/>
+        <location filename="TemplateData.cpp" line="2826"/>
         <source>Subject</source>
         <translation>主題</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="112"/>
-        <location filename="TemplateData.cpp" line="2826"/>
+        <location filename="TemplateData.cpp" line="2827"/>
         <source>Title</source>
         <translation>標題</translation>
     </message>
     <message>
         <location filename="EditXMPWidget.cpp" line="118"/>
         <location filename="SearchField.cpp" line="113"/>
-        <location filename="TemplateData.cpp" line="2827"/>
+        <location filename="TemplateData.cpp" line="2828"/>
         <source>Authors position</source>
         <translation>作者位置</translation>
     </message>
     <message>
         <location filename="EditXMPWidget.cpp" line="138"/>
         <location filename="SearchField.cpp" line="119"/>
-        <location filename="TemplateData.cpp" line="2833"/>
+        <location filename="TemplateData.cpp" line="2834"/>
         <source>Instructions</source>
         <translation>指示</translation>
     </message>
@@ -19939,7 +20023,7 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="60"/>
         <location filename="IptcHelper.cpp" line="48"/>
         <location filename="SearchField.cpp" line="73"/>
-        <location filename="TemplateData.cpp" line="2807"/>
+        <location filename="TemplateData.cpp" line="2808"/>
         <source>Document title</source>
         <translation>文件標題</translation>
     </message>
@@ -20287,52 +20371,52 @@ Do you want to continue?</source>
 <context>
     <name>ItemModel</name>
     <message>
-        <location filename="ItemModel.cpp" line="1015"/>
+        <location filename="ItemModel.cpp" line="1018"/>
         <source>No.</source>
         <translation>序號</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1017"/>
+        <location filename="ItemModel.cpp" line="1020"/>
         <source>Name</source>
         <translation>名稱</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1019"/>
+        <location filename="ItemModel.cpp" line="1022"/>
         <source>Size</source>
         <translation>大小</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1021"/>
+        <location filename="ItemModel.cpp" line="1024"/>
         <source>Info</source>
         <translation>資訊</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1023"/>
+        <location filename="ItemModel.cpp" line="1026"/>
         <source>Modified date</source>
         <translation>修改日期</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1025"/>
+        <location filename="ItemModel.cpp" line="1028"/>
         <source>Created date</source>
         <translation>建立日期</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1027"/>
+        <location filename="ItemModel.cpp" line="1030"/>
         <source>EXIF Date Taken</source>
         <translation>EXIF 拍攝日期</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1029"/>
+        <location filename="ItemModel.cpp" line="1032"/>
         <source>EXIF Date Modified</source>
         <translation>EXIF 修改日期</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1035"/>
+        <location filename="ItemModel.cpp" line="1038"/>
         <source>Type</source>
         <translation>類型</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="5156"/>
+        <location filename="ItemModel.cpp" line="5161"/>
         <source>New Folder %1</source>
         <translation>新增資料夾 %1</translation>
     </message>
@@ -21112,17 +21196,17 @@ Do you want to continue?</oldsource>
         <translation>擷取影像 (透過 TWAIN 協定, 直接從掃描器、相機等裝置擷取影像)</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="501"/>
+        <location filename="CompareWidget.cpp" line="526"/>
         <source>Excellent</source>
         <translation>極佳</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="498"/>
+        <location filename="CompareWidget.cpp" line="523"/>
         <source>Good</source>
         <translation>良好</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="495"/>
+        <location filename="CompareWidget.cpp" line="520"/>
         <source>Average</source>
         <translation>普通</translation>
     </message>
@@ -21172,12 +21256,12 @@ Do you want to continue?</oldsource>
         <translation>重置 EXIF 方向欄位</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="486"/>
+        <location filename="CompareWidget.cpp" line="511"/>
         <source>Unrated</source>
         <translation>無評分標籤</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="506"/>
+        <location filename="CompareWidget.cpp" line="531"/>
         <source>Uncolored</source>
         <translation>無顏色標籤</translation>
     </message>
@@ -21459,12 +21543,12 @@ Do you want to continue?</oldsource>
         <translation>深色</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="492"/>
+        <location filename="CompareWidget.cpp" line="517"/>
         <source>Fair</source>
         <translation>尚可</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="489"/>
+        <location filename="CompareWidget.cpp" line="514"/>
         <source>Poor</source>
         <translation>較差</translation>
     </message>
@@ -21638,7 +21722,7 @@ Do you want to continue?</oldsource>
         <translation>顯示 &apos;詳細資料列表&apos; 之表頭</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="482"/>
+        <location filename="CompareWidget.cpp" line="507"/>
         <source>Check/Uncheck current</source>
         <oldsource>Tag/Untag current</oldsource>
         <translation>勾選/無勾選 (目前的檔案)</translation>
@@ -22316,134 +22400,134 @@ Do you want to continue?</oldsource>
 <context>
     <name>MenuTemplate</name>
     <message>
-        <location filename="TemplateData.cpp" line="2858"/>
+        <location filename="TemplateData.cpp" line="2859"/>
         <source>Date format variables</source>
         <translation>日期格式變數</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2614"/>
+        <location filename="TemplateData.cpp" line="2615"/>
         <source>Y - Year</source>
         <translation>Y - 西元年</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2615"/>
+        <location filename="TemplateData.cpp" line="2616"/>
         <source>y - Year without century (00-99)</source>
         <translation>y - 西元年不含紀元 (00-99)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2616"/>
+        <location filename="TemplateData.cpp" line="2617"/>
         <source>m - Month as decimal (01-12)</source>
         <translation>m - 月 (01-12)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2617"/>
+        <location filename="TemplateData.cpp" line="2618"/>
         <source>d - Day as decimal (01-31)</source>
         <translation>d - 日 (01-31)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2619"/>
+        <location filename="TemplateData.cpp" line="2620"/>
         <source>H - Hour (01-24)</source>
         <translation>H - 時 (01-24)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2620"/>
+        <location filename="TemplateData.cpp" line="2621"/>
         <source>h - Hour (01-12)</source>
         <oldsource>h - Hour (01-21)</oldsource>
         <translation>h - 時 (01-12)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2621"/>
+        <location filename="TemplateData.cpp" line="2622"/>
         <source>M - Minute (00-59)</source>
         <translation>M - 分 (00-59)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2622"/>
+        <location filename="TemplateData.cpp" line="2623"/>
         <source>S - Second (00-59)</source>
         <translation>S - 秒 (00-59)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2624"/>
+        <location filename="TemplateData.cpp" line="2625"/>
         <source>B - Month name (eg. february)</source>
         <translation>B - 月份完整名稱 (例: february)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2625"/>
+        <location filename="TemplateData.cpp" line="2626"/>
         <source>b - Abbreviated month name (eg. feb)</source>
         <translation>b - 月份縮寫名稱 (例: feb)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2626"/>
+        <location filename="TemplateData.cpp" line="2627"/>
         <source>A - Weekday name (eg. wednesday)</source>
         <translation>A - 星期完整名稱 (例: wednesday)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2627"/>
+        <location filename="TemplateData.cpp" line="2628"/>
         <source>a - Abbreviated weekday name (eg. wed)</source>
         <translation>a - 星期縮寫名稱 (例: wed)</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2857"/>
+        <location filename="TemplateData.cpp" line="2858"/>
         <source># - Numeric enumerator</source>
         <oldsource>#: Numeric enumerator</oldsource>
         <translation># - 數值列舉元</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2875"/>
+        <location filename="TemplateData.cpp" line="2876"/>
         <source>Extra</source>
         <translation>額外</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2877"/>
+        <location filename="TemplateData.cpp" line="2878"/>
         <source>Image</source>
         <translation>影像</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2878"/>
+        <location filename="TemplateData.cpp" line="2879"/>
         <source>Saved Image</source>
         <translation>儲存影像</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2879"/>
+        <location filename="TemplateData.cpp" line="2880"/>
         <source>EXIF - Camera</source>
         <translation>EXIF - 相機</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2880"/>
+        <location filename="TemplateData.cpp" line="2881"/>
         <source>EXIF - Image</source>
         <translation>EXIF - 影像</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2881"/>
+        <location filename="TemplateData.cpp" line="2882"/>
         <source>EXIF - GPS</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2882"/>
+        <location filename="TemplateData.cpp" line="2883"/>
         <source>IPTC - Caption</source>
         <translation>IPTC - 影像說明</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2883"/>
+        <location filename="TemplateData.cpp" line="2884"/>
         <source>IPTC - Keywords&amp;&amp;Categories</source>
         <translation>IPTC - 關鍵字和類別</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2887"/>
+        <location filename="TemplateData.cpp" line="2888"/>
         <source>XMP</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2884"/>
+        <location filename="TemplateData.cpp" line="2885"/>
         <source>IPTC - Credits</source>
         <translation>EXIF - 致謝</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2885"/>
+        <location filename="TemplateData.cpp" line="2886"/>
         <source>IPTC - Status</source>
         <translation>EXIF - 狀態</translation>
     </message>
     <message>
-        <location filename="TemplateData.cpp" line="2886"/>
+        <location filename="TemplateData.cpp" line="2887"/>
         <source>IPTC - Origin</source>
         <translation>EXIF - 來源</translation>
     </message>
@@ -23883,24 +23967,26 @@ Do you want to continue?</oldsource>
         <translation type="unfinished">自適應縮放比例尺</translation>
     </message>
     <message>
+        <location filename="MyHistogram.cpp" line="277"/>
+        <source>Displays values on a linear scale, allowing extremely high peaks to be clipped (Photoshop-style). 
+Best for most images.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="MyHistogram.cpp" line="278"/>
+        <source>Compresses high peaks to keep them within the scale, making lower values more visible (asinh stretching). 
+Best for astrophotography and HDR images.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="MyHistogram.cpp" line="279"/>
         <source>Logarithmic scale</source>
         <translation type="unfinished">對數縮放比例尺</translation>
     </message>
     <message>
-        <location filename="MyHistogram.cpp" line="277"/>
-        <source>A linear scale that allows extremely high peaks to clip; Photoshop-style; Best for most images</source>
-        <translation type="unfinished">採用線性比例尺, 允許對超高的峰值進行 &apos;裁平削波&apos;; 類似 Photoshop 風格; 最適合於大多數影像</translation>
-    </message>
-    <message>
         <location filename="MyHistogram.cpp" line="278"/>
         <source>Non-linear adaptive scale</source>
         <translation type="unfinished">非線性自適應縮放比例尺</translation>
-    </message>
-    <message>
-        <location filename="MyHistogram.cpp" line="278"/>
-        <source>Compresses high peaks to keep them on the scale (uses asinh stretching); Low values will appear higher; Best for astrophotography and HDR images</source>
-        <translation type="unfinished">壓縮峰值使其保持在比例尺範圍內 (使用 asinh 伸縮); 低值會顯得更高; 最適合於天文攝影和 HDR 影像</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="279"/>
@@ -24056,7 +24142,7 @@ Do you want to continue?</oldsource>
 <context>
     <name>MyThumbView</name>
     <message>
-        <location filename="MyThumbView.cpp" line="649"/>
+        <location filename="MyThumbView.cpp" line="651"/>
         <source>Size of cached thumbnails is smaller than chosen one. 
 You can change it in Settings › Catalog.</source>
         <oldsource>Size of cached thumbnails is smaller than choosen one. 
@@ -24065,33 +24151,33 @@ You can change it in Settings › Catalog.</oldsource>
 您可以在 &apos;設定 &gt; 資料庫&apos; 中變更此設定.</translation>
     </message>
     <message>
-        <location filename="MyThumbView.cpp" line="785"/>
+        <location filename="MyThumbView.cpp" line="787"/>
         <source>Updating catalog, please wait...</source>
         <translation>更新資料庫中, 請稍候…</translation>
     </message>
     <message>
-        <location filename="MyThumbView.cpp" line="803"/>
+        <location filename="MyThumbView.cpp" line="805"/>
         <source>Updating files, please wait...</source>
         <oldsource>Updating files, please wait... </oldsource>
         <translation>更新檔案中, 請稍候...</translation>
     </message>
     <message numerus="yes">
-        <location filename="MyThumbView.cpp" line="1397"/>
-        <location filename="MyThumbView.cpp" line="1410"/>
+        <location filename="MyThumbView.cpp" line="1399"/>
+        <location filename="MyThumbView.cpp" line="1412"/>
         <source>%n object(s)</source>
         <translation>
             <numerusform>%n 物件</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="MyThumbView.cpp" line="1397"/>
+        <location filename="MyThumbView.cpp" line="1399"/>
         <source>%n object(s) selected [%3 %4]</source>
         <translation>
             <numerusform>%n 物件已選取 [%3 %4]</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="MyThumbView.cpp" line="1408"/>
+        <location filename="MyThumbView.cpp" line="1410"/>
         <source>%n object(s) [%2 %3]</source>
         <oldsource>%1 object(s)</oldsource>
         <translation>
@@ -24099,12 +24185,12 @@ You can change it in Settings › Catalog.</oldsource>
         </translation>
     </message>
     <message>
-        <location filename="MyThumbView.cpp" line="1450"/>
+        <location filename="MyThumbView.cpp" line="1452"/>
         <source>[Free disk space: %1 %2]</source>
         <translation>[可用磁碟空間: %1 %2]</translation>
     </message>
     <message>
-        <location filename="MyThumbView.cpp" line="1748"/>
+        <location filename="MyThumbView.cpp" line="1750"/>
         <source>Customize columns...</source>
         <translation>自訂欄位...</translation>
     </message>
@@ -24644,11 +24730,6 @@ You can change it in Settings › Catalog.</oldsource>
         <location filename="PromoBanner.h" line="56"/>
         <source>XnView Gallery, our photo gallery for Android, is available on Google Play.</source>
         <translation>XnView Gallery (XnView 圖庫: 我們為 Android 平台打造的照片圖庫應用程式) 現已在 Google Play 商店上架.</translation>
-    </message>
-    <message>
-        <location filename="PromoBanner.h" line="58"/>
-        <source>Google Play</source>
-        <translation>Google Play 商店</translation>
     </message>
     <message>
         <location filename="PromoBanner.h" line="61"/>
@@ -25230,7 +25311,7 @@ You can change it in Settings › Catalog.</oldsource>
 <context>
     <name>Rename</name>
     <message>
-        <location filename="ItemModel.cpp" line="4749"/>
+        <location filename="ItemModel.cpp" line="4754"/>
         <source>An error has occurred during renaming!</source>
         <oldsource>An error occured during renaming!</oldsource>
         <translation>重新命名時發生錯誤！</translation>
@@ -25239,138 +25320,138 @@ You can change it in Settings › Catalog.</oldsource>
 <context>
     <name>SearchDlg</name>
     <message>
-        <location filename="SearchField.cpp" line="526"/>
-        <location filename="SearchField.cpp" line="849"/>
-        <location filename="SearchField.cpp" line="1487"/>
+        <location filename="SearchField.cpp" line="528"/>
+        <location filename="SearchField.cpp" line="855"/>
+        <location filename="SearchField.cpp" line="1493"/>
         <source>is</source>
         <translation>是</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="527"/>
-        <location filename="SearchField.cpp" line="1488"/>
+        <location filename="SearchField.cpp" line="529"/>
+        <location filename="SearchField.cpp" line="1494"/>
         <source>is not</source>
         <translation>不是</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="528"/>
-        <location filename="SearchField.cpp" line="747"/>
+        <location filename="SearchField.cpp" line="530"/>
+        <location filename="SearchField.cpp" line="753"/>
         <source>is any of</source>
         <translation>是 (任一個)</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="529"/>
-        <location filename="SearchField.cpp" line="748"/>
-        <location filename="SearchField.cpp" line="847"/>
+        <location filename="SearchField.cpp" line="531"/>
+        <location filename="SearchField.cpp" line="754"/>
+        <location filename="SearchField.cpp" line="853"/>
         <source>contains</source>
         <translation>包含</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="530"/>
-        <location filename="SearchField.cpp" line="848"/>
+        <location filename="SearchField.cpp" line="532"/>
+        <location filename="SearchField.cpp" line="854"/>
         <source>does not contain</source>
         <oldsource>does not contains</oldsource>
         <translation>不包含</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="531"/>
+        <location filename="SearchField.cpp" line="533"/>
         <source>starts with</source>
         <translation>開始於</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="993"/>
+        <location filename="SearchField.cpp" line="999"/>
         <source>and</source>
         <translation>和</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1089"/>
+        <location filename="SearchField.cpp" line="1095"/>
         <source>is before</source>
         <translation>在..之前</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1090"/>
+        <location filename="SearchField.cpp" line="1096"/>
         <source>is after</source>
         <translation>在...之後</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1091"/>
+        <location filename="SearchField.cpp" line="1097"/>
         <source>is between</source>
         <translation>介於</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1092"/>
+        <location filename="SearchField.cpp" line="1098"/>
         <source>is between (today)</source>
         <translation>在...和今天之間</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1093"/>
+        <location filename="SearchField.cpp" line="1099"/>
         <source>is within the last</source>
         <translation>在過去...天內</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1182"/>
-        <location filename="SearchField.cpp" line="1317"/>
-        <location filename="SearchField.cpp" line="1376"/>
-        <location filename="SearchField.cpp" line="1445"/>
+        <location filename="SearchField.cpp" line="1188"/>
+        <location filename="SearchField.cpp" line="1323"/>
+        <location filename="SearchField.cpp" line="1382"/>
+        <location filename="SearchField.cpp" line="1451"/>
         <source>is less than</source>
         <translation>小於</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1183"/>
-        <location filename="SearchField.cpp" line="1318"/>
-        <location filename="SearchField.cpp" line="1377"/>
-        <location filename="SearchField.cpp" line="1446"/>
+        <location filename="SearchField.cpp" line="1189"/>
+        <location filename="SearchField.cpp" line="1324"/>
+        <location filename="SearchField.cpp" line="1383"/>
+        <location filename="SearchField.cpp" line="1452"/>
         <source>is less than or equal to</source>
         <translation>小於等於</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1184"/>
-        <location filename="SearchField.cpp" line="1319"/>
-        <location filename="SearchField.cpp" line="1378"/>
-        <location filename="SearchField.cpp" line="1447"/>
+        <location filename="SearchField.cpp" line="1190"/>
+        <location filename="SearchField.cpp" line="1325"/>
+        <location filename="SearchField.cpp" line="1384"/>
+        <location filename="SearchField.cpp" line="1453"/>
         <source>equal to</source>
         <translation>等於</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1185"/>
-        <location filename="SearchField.cpp" line="1320"/>
-        <location filename="SearchField.cpp" line="1379"/>
-        <location filename="SearchField.cpp" line="1448"/>
+        <location filename="SearchField.cpp" line="1191"/>
+        <location filename="SearchField.cpp" line="1326"/>
+        <location filename="SearchField.cpp" line="1385"/>
+        <location filename="SearchField.cpp" line="1454"/>
         <source>is greater than</source>
         <translation>大於</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1186"/>
-        <location filename="SearchField.cpp" line="1321"/>
-        <location filename="SearchField.cpp" line="1380"/>
-        <location filename="SearchField.cpp" line="1449"/>
+        <location filename="SearchField.cpp" line="1192"/>
+        <location filename="SearchField.cpp" line="1327"/>
+        <location filename="SearchField.cpp" line="1386"/>
+        <location filename="SearchField.cpp" line="1455"/>
         <source>is greater than or equal to</source>
         <translation>大於等於</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1187"/>
-        <location filename="SearchField.cpp" line="1322"/>
-        <location filename="SearchField.cpp" line="1381"/>
-        <location filename="SearchField.cpp" line="1450"/>
+        <location filename="SearchField.cpp" line="1193"/>
+        <location filename="SearchField.cpp" line="1328"/>
+        <location filename="SearchField.cpp" line="1387"/>
+        <location filename="SearchField.cpp" line="1456"/>
         <source>between</source>
         <translation>介於</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1247"/>
+        <location filename="SearchField.cpp" line="1253"/>
         <source>bytes</source>
         <translation>B</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1248"/>
+        <location filename="SearchField.cpp" line="1254"/>
         <source>KiB</source>
         <translation>KiB</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1249"/>
+        <location filename="SearchField.cpp" line="1255"/>
         <source>MiB</source>
         <translation>MiB</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1250"/>
+        <location filename="SearchField.cpp" line="1256"/>
         <source>GiB</source>
         <translation>GiB</translation>
     </message>
@@ -25378,12 +25459,12 @@ You can change it in Settings › Catalog.</oldsource>
 <context>
     <name>SearchFieldRangeDate</name>
     <message>
-        <location filename="SearchField.cpp" line="1085"/>
+        <location filename="SearchField.cpp" line="1091"/>
         <source>day(s)</source>
         <translation>天</translation>
     </message>
     <message>
-        <location filename="SearchField.cpp" line="1086"/>
+        <location filename="SearchField.cpp" line="1092"/>
         <source>TODAY</source>
         <translation>今天</translation>
     </message>
