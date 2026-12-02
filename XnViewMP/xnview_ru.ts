@@ -1184,12 +1184,12 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="CompareWidget.cpp" line="610"/>
         <source>Previous file</source>
-        <translation type="unfinished">Предыдущий файл</translation>
+        <translation>Предыдущий файл</translation>
     </message>
     <message>
         <location filename="CompareWidget.cpp" line="614"/>
         <source>Next file</source>
-        <translation type="unfinished">Следующий файл</translation>
+        <translation>Следующий файл</translation>
     </message>
     <message>
         <location filename="CompareWidget.cpp" line="620"/>
@@ -4425,30 +4425,32 @@ The current settings will be replaced.</source>
     <message>
         <location filename="DlgConvert.cpp" line="461"/>
         <source>Copy to clipboard</source>
-        <translation type="unfinished">Копировать в буфер обмена</translation>
+        <translation>Копировать в буфер обмена</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1170"/>
         <location filename="DlgConvert.cpp" line="3623"/>
         <source>Current settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Текущие настройки</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1402"/>
         <source>Reload preset</source>
-        <translation type="unfinished"></translation>
+        <translation>Перезагрузить предустановку</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1402"/>
         <source>The preset &quot;%1&quot; has been modified.
 
 Reload it and discard the changes?</source>
-        <translation type="unfinished"></translation>
+        <translation>Предустановка «%1» была изменена.
+
+Перезагрузить ее и отменить изменения?</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="2836"/>
         <source>Reload</source>
-        <translation type="unfinished">Перезагрузить</translation>
+        <translation>Перезагрузить</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3500"/>
@@ -15023,52 +15025,52 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1238"/>
         <source>Details</source>
-        <translation type="unfinished"></translation>
+        <translation>Эскизы+Таблица</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1244"/>
         <source>Lines under the filename in Browser &gt; View &gt; View as &gt; Thumbnails + Details.</source>
-        <translation type="unfinished"></translation>
+        <translation>Обозреватель › Вид › Вид › Эскизы + Таблица</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1256"/>
         <source>Filter</source>
-        <translation type="unfinished">Фильтр</translation>
+        <translation>Фильтр</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1266"/>
         <source>Use \t for a tabulation</source>
-        <translation type="unfinished"></translation>
+        <translation>Для вставки табуляции используйте \t</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1310"/>
         <source>Insert the selected field in the selected cell</source>
-        <translation type="unfinished"></translation>
+        <translation>Вставить выбранное поле в выбранную ячейку</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1349"/>
         <source>Add a line</source>
-        <translation type="unfinished"></translation>
+        <translation>Добавить строку</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1356"/>
         <source>Remove the selected line</source>
-        <translation type="unfinished"></translation>
+        <translation>Удалить выделенную строку</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1367"/>
         <source>Move up</source>
-        <translation type="unfinished">Переместить вверх</translation>
+        <translation>Переместить вверх</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1377"/>
         <source>Move down</source>
-        <translation type="unfinished">Переместить вниз</translation>
+        <translation>Переместить вниз</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1400"/>
         <source>Default</source>
-        <translation type="unfinished">По умолчанию</translation>
+        <translation>По умолчанию</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1412"/>
@@ -15260,7 +15262,7 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="972"/>
         <source>Labels</source>
-        <translation>Подписи эскиза</translation>
+        <translation>Эскизы+Подписи</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1197"/>
@@ -18511,7 +18513,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="ItemModel.cpp" line="1050"/>
         <source>Comment, annotation</source>
-        <translation type="unfinished"></translation>
+        <translation>Комментарий, примечание</translation>
     </message>
     <message>
         <location filename="ItemModel.cpp" line="1052"/>
@@ -24115,13 +24117,15 @@ Do you want to continue?</oldsource>
         <location filename="MyHistogram.cpp" line="277"/>
         <source>Displays values on a linear scale, allowing extremely high peaks to be clipped (Photoshop-style). 
 Best for most images.</source>
-        <translation type="unfinished"></translation>
+        <translation>Отображает значения по линейной шкале, допуская обрезку очень высоких пиков (как в Photoshop).
+Оптимально для большинства изображений.</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="278"/>
         <source>Compresses high peaks to keep them within the scale, making lower values more visible (asinh stretching). 
 Best for astrophotography and HDR images.</source>
-        <translation type="unfinished"></translation>
+        <translation>Сжимает высокие пики, чтобы они оставались в пределах шкалы, делая менее высокие значения более различимыми (растяжение по функции asinh).
+Оптимально для астрофотографии и HDR-изображений.</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="279"/>
