@@ -1169,12 +1169,12 @@ Möchten Sie den Favoriten &quot;%1&quot; löschen?</translation>
     <message>
         <location filename="CompareWidget.cpp" line="610"/>
         <source>Previous file</source>
-        <translation type="unfinished">Vorherige Datei</translation>
+        <translation>Vorherige Datei</translation>
     </message>
     <message>
         <location filename="CompareWidget.cpp" line="614"/>
         <source>Next file</source>
-        <translation type="unfinished">Nächste Datei</translation>
+        <translation>Nächste Datei</translation>
     </message>
     <message>
         <location filename="CompareWidget.cpp" line="620"/>
@@ -3296,7 +3296,7 @@ Wollen Sie die Datei überschreiben?</translation>
         <location filename="DlgCapture.ui" line="238"/>
         <source>Copy to clipboard</source>
         <oldsource>Copy in clipboard</oldsource>
-        <translation>In die Zwischenablage kopieren</translation>
+        <translation>In Zwischenablage kopieren</translation>
     </message>
 </context>
 <context>
@@ -4122,7 +4122,7 @@ Möchten Sie fortfahren?</translation>
     <message>
         <location filename="DlgConvert.cpp" line="461"/>
         <source>Copy to clipboard</source>
-        <translation type="unfinished">In die Zwischenablage kopieren</translation>
+        <translation>In Zwischenablage kopieren</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="512"/>
@@ -4233,14 +4233,16 @@ Die aktuellen Einstellungen werden überschrieben.</translation>
     <message>
         <location filename="DlgConvert.cpp" line="1402"/>
         <source>Reload preset</source>
-        <translation type="unfinished"></translation>
+        <translation>Voreinstellung wiederherstellen</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1402"/>
         <source>The preset &quot;%1&quot; has been modified.
 
 Reload it and discard the changes?</source>
-        <translation type="unfinished"></translation>
+        <translation>Die Voreinstellung &quot;%1&quot; wurde geändert.
+
+Wiederherstellen und die Änderungen verwerfen?</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1503"/>
@@ -4286,7 +4288,7 @@ Reload it and discard the changes?</source>
     <message>
         <location filename="DlgConvert.cpp" line="2836"/>
         <source>Reload</source>
-        <translation type="unfinished">Wiederherstellen</translation>
+        <translation>Wiederherstellen</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="2837"/>
@@ -4460,7 +4462,7 @@ Ausgaben per ZIP, E-Mail oder FTP sind bei bestimmten Voreinstellungen nicht mö
         <location filename="DlgConvert.cpp" line="1170"/>
         <location filename="DlgConvert.cpp" line="3623"/>
         <source>Current settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktuelle Einstellungen</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3500"/>
@@ -9101,7 +9103,7 @@ Bitte versuchen Sie, mit Administratorrechten zu starten.</translation>
     <message>
         <location filename="DlgFileListing.cpp" line="130"/>
         <source>Copy to Clipboard</source>
-        <translation>In die Zwischenablage kopieren</translation>
+        <translation>In Zwischenablage kopieren</translation>
     </message>
     <message>
         <location filename="DlgFileListing.cpp" line="133"/>
@@ -14996,52 +14998,52 @@ Möchten Sie neu zuweisen?</translation>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1238"/>
         <source>Details</source>
-        <translation type="unfinished">Details</translation>
+        <translation>Details</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1244"/>
         <source>Lines under the filename in Browser &gt; View &gt; View as &gt; Thumbnails + Details.</source>
-        <translation type="unfinished"></translation>
+        <translation>Zeilen unter dem Dateinamen unter Browser &gt; Ansicht &gt; Anzeigen als &gt; Miniaturbilder mit Details</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1256"/>
         <source>Filter</source>
-        <translation type="unfinished">Filter</translation>
+        <translation>Filter</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1266"/>
         <source>Use \t for a tabulation</source>
-        <translation type="unfinished"></translation>
+        <translation>Verwenden Sie \t für einen Tabulator</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1310"/>
         <source>Insert the selected field in the selected cell</source>
-        <translation type="unfinished"></translation>
+        <translation>Fügen Sie das ausgewählte Feld in die ausgewählte Zelle ein</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1349"/>
         <source>Add a line</source>
-        <translation type="unfinished"></translation>
+        <translation>Eine Zeile hinzufügen</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1356"/>
         <source>Remove the selected line</source>
-        <translation type="unfinished"></translation>
+        <translation>Die ausgewählte Zeile entfernen</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1367"/>
         <source>Move up</source>
-        <translation type="unfinished">Nach oben bewegen</translation>
+        <translation>Nach oben bewegen</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1377"/>
         <source>Move down</source>
-        <translation type="unfinished">Nach unten bewegen</translation>
+        <translation>Nach unten bewegen</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1400"/>
         <source>Default</source>
-        <translation type="unfinished">Standard</translation>
+        <translation>Standard</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1412"/>
@@ -17870,7 +17872,7 @@ Möchten Sie den Favoriten &quot;%1&quot; löschen?</translation>
     <message>
         <location filename="FileListViewEx.cpp" line="269"/>
         <source>Paste filenames</source>
-        <translation>Dateien aus Zwischenablage einfügen</translation>
+        <translation>Dateinamen aus Zwischenablage einfügen</translation>
     </message>
 </context>
 <context>
@@ -18395,7 +18397,7 @@ Möchten Sie den Favoriten &quot;%1&quot; löschen?</translation>
     <message>
         <location filename="ItemModel.cpp" line="1050"/>
         <source>Comment, annotation</source>
-        <translation type="unfinished"></translation>
+        <translation>Kommentar, Anmerkung</translation>
     </message>
     <message>
         <location filename="ItemModel.cpp" line="1052"/>
@@ -22282,7 +22284,7 @@ Möchten Sie fortfahren?</translation>
     <message>
         <location filename="BrowserMenu.h" line="666"/>
         <source>Copy to clipboard</source>
-        <translation>In die Zwischenablage kopieren</translation>
+        <translation>In Zwischenablage kopieren</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="675"/>
@@ -23394,7 +23396,7 @@ Möchten Sie fortfahren?</translation>
     <message>
         <location filename="ViewMenu.h" line="541"/>
         <source>Copy to clipboard</source>
-        <translation>In die Zwischenablage kopieren</translation>
+        <translation>In Zwischenablage kopieren</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="542"/>
@@ -23979,13 +23981,15 @@ Möchten Sie fortfahren?</translation>
         <location filename="MyHistogram.cpp" line="277"/>
         <source>Displays values on a linear scale, allowing extremely high peaks to be clipped (Photoshop-style). 
 Best for most images.</source>
-        <translation type="unfinished"></translation>
+        <translation>Stellt Werte auf einer linearen Skala dar, wobei extrem hohe Spitzen abgeschnitten werden können (nach Art von Photoshop).
+Für die meisten Bilder am besten geeignet.</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="278"/>
         <source>Compresses high peaks to keep them within the scale, making lower values more visible (asinh stretching). 
 Best for astrophotography and HDR images.</source>
-        <translation type="unfinished"></translation>
+        <translation>Komprimiert hohe Spitzenwerte, um sie innerhalb des Skalenbereichs zu halten, wodurch niedrigere Werte besser sichtbar werden (asinh-Streckung).
+Besonders geeignet für Astrofotografie und HDR-Bilder.</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="279"/>
