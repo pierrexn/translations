@@ -6736,7 +6736,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertResize.ui" line="127"/>
         <source>Fit</source>
-        <translation>符合</translation>
+        <translation>適配</translation>
     </message>
     <message>
         <location filename="DlgConvertResize.ui" line="132"/>
@@ -7379,7 +7379,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertWatermark.ui" line="141"/>
         <source>Fit</source>
-        <translation>符合</translation>
+        <translation>適配</translation>
     </message>
     <message>
         <location filename="DlgConvertWatermark.ui" line="165"/>
@@ -10580,7 +10580,7 @@ Please make sure that files are not read-only!</oldsource>
     <message>
         <location filename="DlgPrint.ui" line="42"/>
         <source>Single - Best fit to page</source>
-        <translation>單頁 - 適應頁面大小</translation>
+        <translation>單頁 - 適配頁面大小</translation>
     </message>
     <message>
         <location filename="DlgPrint.ui" line="47"/>
@@ -16784,7 +16784,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgUserFilter.ui" line="489"/>
         <source>Bias</source>
-        <translation>EV/曝光補償</translation>
+        <translation type="unfinished">EV/曝光補償</translation>
     </message>
     <message>
         <location filename="DlgUserFilter.ui" line="482"/>
