@@ -1170,12 +1170,12 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="CompareWidget.cpp" line="610"/>
         <source>Previous file</source>
-        <translation type="unfinished">上個檔</translation>
+        <translation>上個檔</translation>
     </message>
     <message>
         <location filename="CompareWidget.cpp" line="614"/>
         <source>Next file</source>
-        <translation type="unfinished">下個檔</translation>
+        <translation>下個檔</translation>
     </message>
     <message>
         <location filename="CompareWidget.cpp" line="620"/>
@@ -4022,7 +4022,7 @@ Do you want to overwrite it?</source>
     <message>
         <location filename="DlgConvert.cpp" line="1119"/>
         <source>no action</source>
-        <translation type="unfinished">(無動作)</translation>
+        <translation>(無動作)</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgConvert.cpp" line="1119"/>
@@ -4390,7 +4390,7 @@ Reload it and discard the changes?</source>
     <message>
         <location filename="DlgConvert.cpp" line="2836"/>
         <source>Reload</source>
-        <translation type="unfinished">重新載入</translation>
+        <translation>重新載入</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3500"/>
@@ -4443,12 +4443,12 @@ Do you want to overwrite it?</oldsource>
     <message>
         <location filename="DlgConvert.cpp" line="3570"/>
         <source>%1 elapsed</source>
-        <translation type="unfinished">%1 已運行</translation>
+        <translation>%1 已運行</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3572"/>
         <source>%1 remaining (end %2)</source>
-        <translation type="unfinished">剩餘 %1 (結束於 %2)</translation>
+        <translation>剩餘 %1 (結束於 %2)</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3606"/>
@@ -9030,7 +9030,7 @@ Please try to start with admin rights.</source>
     <message>
         <location filename="DlgFileListing.ui" line="14"/>
         <source>File listing</source>
-        <translation>檔案資訊文件</translation>
+        <translation>檔案列表(純文字)</translation>
     </message>
     <message>
         <location filename="DlgFileListing.ui" line="22"/>
@@ -9070,7 +9070,7 @@ Please try to start with admin rights.</source>
     <message>
         <location filename="DlgFileListing.ui" line="193"/>
         <source>Append to file</source>
-        <translation>將 &apos;新建的列表文字&apos; 附加到 &apos;現有的檔案內容&apos; 結尾處</translation>
+        <translation>將新建立的檔案列表(純文字), 附加到 &apos;純文字檔案內容&apos; 的尾端處</translation>
     </message>
     <message>
         <location filename="DlgFileListing.cpp" line="36"/>
@@ -9095,7 +9095,7 @@ Please try to start with admin rights.</source>
     <message>
         <location filename="DlgFileListing.cpp" line="179"/>
         <source>Export file listing</source>
-        <translation>匯出 &apos;檔案資訊文件&apos;</translation>
+        <translation>匯出檔案列表(純文字)</translation>
     </message>
     <message>
         <location filename="ListingLine.h" line="28"/>
@@ -9842,12 +9842,12 @@ Subfolders will be created. </source>
         <location filename="DlgImport.cpp" line="353"/>
         <source>Write to embedded metadata (JPEG/TIFF/PNG) and create XMP sidecar (others)</source>
         <oldsource>Update embedded metadata (JPEG/TIFF/PNG) and sidecar (others)</oldsource>
-        <translation>寫入內嵌的後製資料 (JPEG/TIFF/PNG)、並建立 XMP 並行檔案 (其它)</translation>
+        <translation>寫入內嵌的後製資料 (JPEG/TIFF/PNG)、並建立 XMP並行檔案 (其它)</translation>
     </message>
     <message>
         <location filename="DlgImport.cpp" line="356"/>
         <source>Create XMP sidecar for all files</source>
-        <translation>為所有檔案建立 XMP 並行檔案</translation>
+        <translation>為所有檔案建立 XMP並行檔案</translation>
     </message>
 </context>
 <context>
@@ -12607,7 +12607,7 @@ Do you want to remove them?</source>
     <message>
         <location filename="DlgSettingsCache.cpp" line="167"/>
         <source>Database [catalog: %1 %2 - metadata: %5 %6 - thumbnails: %3 %4]</source>
-        <translation>資料庫 [檔案路徑+後製資料: %1 %2 - EXIF: %5 %6 - 縮圖: %3 %4]</translation>
+        <translation>資料庫 [資料夾路徑+檔案名稱+後製資料: %1 %2 - EXIF: %5 %6 - 縮圖: %3 %4]</translation>
     </message>
     <message>
         <location filename="DlgSettingsCache.cpp" line="272"/>
@@ -12710,7 +12710,7 @@ Do you want to remove entries assigned to a Category?</source>
 Do you want to remove entries assigned to a category?</oldsource>
         <translation>注意！此動作將會移除 &apos;資料庫&apos; 中已指派有 &apos;類別、評分標籤、顏色標籤&apos; 的紀錄.
 
-若相關資訊已有匯出到 &apos;主檔案內嵌&apos; 或 &apos;XMP 並行檔案內&apos; 的後製資料中, 
+若相關資訊已有匯出到 &apos;主檔案內嵌&apos; 或 &apos;XMP並行檔案 裡&apos; 的後製資料中, 
 您便可以之後再由檔案重新匯入它們.
 
 您確定要移除 &apos;已指派且儲存在資料庫裡的&apos; 項目紀錄嗎？</translation>
@@ -12806,13 +12806,13 @@ Do you want to remove entries assigned to a category?</oldsource>
         <location filename="DlgSettingsCache.ui" line="384"/>
         <location filename="DlgSettingsCache.ui" line="568"/>
         <source>Delete</source>
-        <translation>刪除</translation>
+        <translation>刪除路徑</translation>
     </message>
     <message>
         <location filename="DlgSettingsCache.ui" line="391"/>
         <location filename="DlgSettingsCache.ui" line="575"/>
         <source>Delete all</source>
-        <translation>全部刪除</translation>
+        <translation>刪除全部路徑</translation>
     </message>
     <message>
         <location filename="DlgSettingsCache.ui" line="430"/>
@@ -12827,13 +12827,13 @@ Do you want to remove entries assigned to a category?</oldsource>
     <message>
         <location filename="DlgSettingsCache.ui" line="471"/>
         <source>Rebuild thumbnails</source>
-        <translation>重建 &apos;資料庫&apos; 裡的縮圖</translation>
+        <translation>由 &apos;列表裡全部或已選取之路徑&apos; 重建 &apos;資料庫&apos; 裡的縮圖</translation>
     </message>
     <message>
         <location filename="DlgSettingsCache.ui" line="485"/>
         <source>Update metadata</source>
         <oldsource>Update metadata...</oldsource>
-        <translation>由 &apos;(資料夾路徑列表之) 檔案系統&apos; 更新 &apos;資料庫&apos; 裡的後製資料</translation>
+        <translation>由 &apos;列表裡全部或已選取之路徑&apos; 更新 &apos;資料庫&apos; 裡的後製資料</translation>
     </message>
     <message>
         <location filename="DlgSettingsCache.ui" line="542"/>
@@ -12860,7 +12860,7 @@ Do you want to remove entries assigned to a category?</oldsource>
         <location filename="DlgSettingsCache.ui" line="478"/>
         <source>Synchronize Folders...</source>
         <oldsource>Check folders...</oldsource>
-        <translation>同步 &apos;(資料夾路徑列表之) 檔案系統&apos; 及 &apos;資料庫&apos; 裡的後製資料...</translation>
+        <translation>同步 &apos;列表裡全部或已選取之路徑&apos; 及 &apos;資料庫&apos; 裡的後製資料...</translation>
     </message>
     <message>
         <location filename="DlgSettingsCache.ui" line="502"/>
@@ -13129,7 +13129,7 @@ Thumbnail</source>
         <location filename="DlgSettingsFilelist.ui" line="260"/>
         <source>Used by Filter › Custom</source>
         <oldsource>Used by Filter&gt;Custom</oldsource>
-        <translation>在 &apos;瀏覽器 › (選單列 › 顯示 ›) 列表篩選 › 自訂&apos; 被選取時, 將執行此設定</translation>
+        <translation>在 &apos;瀏覽器 &gt; (選單列 &gt; 顯示 &gt;) 列表篩選 &gt; 自訂&apos; 被選取時, 將執行此設定</translation>
     </message>
 </context>
 <context>
@@ -14617,7 +14617,7 @@ Do you want to reassign?</source>
         <location filename="DlgSettingsKeywords.ui" line="370"/>
         <source>Create or update XMP Sidecar</source>
         <oldsource>Update or create XMP Sidecar</oldsource>
-        <translation>建立或更新 &apos;XMP 並行檔案&apos;</translation>
+        <translation>建立或更新 XMP並行檔案</translation>
     </message>
     <message>
         <location filename="DlgSettingsKeywords.ui" line="407"/>
@@ -14670,7 +14670,7 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsKeywords.ui" line="364"/>
         <source>Sidecar</source>
-        <translation>XMP 並行檔案</translation>
+        <translation>XMP並行檔案</translation>
     </message>
     <message>
         <location filename="DlgSettingsKeywords.ui" line="398"/>
@@ -14906,7 +14906,7 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1238"/>
         <source>Details</source>
-        <translation type="unfinished">詳細資料</translation>
+        <translation>詳細資料</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1244"/>
@@ -14941,17 +14941,17 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1367"/>
         <source>Move up</source>
-        <translation type="unfinished">向上移動</translation>
+        <translation>向上移動</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1377"/>
         <source>Move down</source>
-        <translation type="unfinished">向下移動</translation>
+        <translation>向下移動</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1400"/>
         <source>Default</source>
-        <translation type="unfinished">預設</translation>
+        <translation>預設</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1412"/>
@@ -15136,7 +15136,7 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="825"/>
         <source>Sidecar</source>
-        <translation>XMP 並行檔案</translation>
+        <translation>XMP並行檔案</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="972"/>
@@ -15157,7 +15157,7 @@ Do you want to reassign?</source>
         <location filename="DlgSettingsThumbnail.ui" line="985"/>
         <source>Browser › View › View as › Thumbnails + Labels</source>
         <oldsource>Browser - Thumbnail</oldsource>
-        <translation>此設定將顯示於 &apos;瀏覽器 › (選單列 › 顯示 ›) 列表檢視 › 縮圖 + 標籤&apos;</translation>
+        <translation>此設定將顯示於 &apos;瀏覽器 &gt; (選單列 &gt; 顯示 &gt;) 列表檢視 &gt; 縮圖 + 標籤&apos;</translation>
     </message>
 </context>
 <context>
@@ -15279,7 +15279,7 @@ Do you want to reassign?</source>
         <location filename="DlgSettingsView.ui" line="898"/>
         <source>(From Settings › File list › Custom Filter)</source>
         <oldsource>(From Settings&gt;File list&gt;Custom Filter)</oldsource>
-        <translation>上列項目之細項設定: 套用自瀏覽器的自訂設定 ( &apos;設定 › 檔案列表 › 列表篩選-自訂&apos; )</translation>
+        <translation>上列項目之細項設定: 套用自瀏覽器的自訂設定 ( &apos;設定 &gt; 檔案列表 &gt; 列表篩選-自訂&apos; )</translation>
     </message>
     <message>
         <location filename="DlgSettingsView.ui" line="739"/>
@@ -16863,7 +16863,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgUserFilter.ui" line="489"/>
         <source>Bias</source>
-        <translation type="unfinished">EV/曝光補償</translation>
+        <translation>偏差</translation>
     </message>
     <message>
         <location filename="DlgUserFilter.ui" line="482"/>
@@ -19274,7 +19274,7 @@ Do you want to continue?</source>
     <message>
         <location filename="TemplateData.cpp" line="2706"/>
         <source>Exposure Bias</source>
-        <translation>EV/曝光補償</translation>
+        <translation>曝光偏差</translation>
     </message>
     <message>
         <location filename="TemplateData.cpp" line="2707"/>
@@ -21273,7 +21273,7 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="BrowserMenu.h" line="547"/>
         <source>Update files from catalog</source>
-        <translation>由資料庫更新檔案 (螢幕前列表裡全部或已選取的檔案)</translation>
+        <translation>由 &apos;資料庫&apos; 更新 &apos;螢幕前列表裡全部或已選取之檔案&apos; 裡的後製資料</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="578"/>
@@ -21391,7 +21391,7 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="BrowserMenu.h" line="428"/>
         <source>Open file list...</source>
-        <translation>開啟檔案列表...</translation>
+        <translation>開啟檔案列表(純文字)...</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="434"/>
@@ -21867,12 +21867,12 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="BrowserMenu.h" line="545"/>
         <source>Update catalog from files</source>
-        <translation>由檔案更新資料庫 (螢幕前列表裡全部或已選取的檔案)</translation>
+        <translation>由 &apos;螢幕前列表裡全部或已選取之檔案&apos; 更新 &apos;資料庫&apos; 裡的後製資料</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="546"/>
         <source>Update catalog from files (+options)...</source>
-        <translation>由檔案更新資料庫... (螢幕前列表裡全部或已選取的檔案)...</translation>
+        <translation>由 &apos;螢幕前列表裡全部或已選取之檔案&apos; 更新 &apos;資料庫&apos; 裡的後製資料...</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="548"/>
@@ -22068,7 +22068,7 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="BrowserMenu.h" line="622"/>
         <source>File listing...</source>
-        <translation>檔案資訊文件...</translation>
+        <translation>檔案列表(純文字)...</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="623"/>
@@ -24059,7 +24059,7 @@ Best for astrophotography and HDR images.</source>
     <message>
         <location filename="MyLittleToolBar.h" line="722"/>
         <source>Toggle slider: thumbnail size / thumbnails per row</source>
-        <translation>&lt;b&gt;點擊左圖示, 可切換滑桿的 2 種模式:&lt;/b&gt;&lt;br&gt;&amp;bull; 調整縮圖固定 &apos;像素尺寸&apos;&lt;br&gt;&amp;bull; ﻿﻿調整縮圖固定 &apos;每列數量&apos;</translation>
+        <translation>&lt;b&gt;點擊左圖示, 可切換滑桿的 2 種模式:&lt;/b&gt;&lt;br&gt;&amp;bull; 調整縮圖的固定 &apos;像素尺寸&apos;&lt;br&gt;&amp;bull; ﻿﻿調整縮圖的固定 &apos;每列數量&apos;</translation>
     </message>
 </context>
 <context>
@@ -24067,7 +24067,7 @@ Best for astrophotography and HDR images.</source>
     <message>
         <location filename="MyLittleToolBar.h" line="353"/>
         <source>Toggle slider: thumbnail size / thumbnails per row</source>
-        <translation>&lt;b&gt;點擊左圖示, 可切換滑桿的 2 種模式:&lt;/b&gt;&lt;br&gt;&amp;bull; 調整縮圖固定 &apos;像素尺寸&apos;&lt;br&gt;&amp;bull; ﻿﻿調整縮圖固定 &apos;每列數量&apos;</translation>
+        <translation>&lt;b&gt;點擊左圖示, 可切換滑桿的 2 種模式:&lt;/b&gt;&lt;br&gt;&amp;bull; 調整縮圖的固定 &apos;像素尺寸&apos;&lt;br&gt;&amp;bull; ﻿﻿調整縮圖的固定 &apos;每列數量&apos;</translation>
     </message>
 </context>
 <context>
@@ -24229,7 +24229,7 @@ You can change it in Settings › Catalog.</oldsource>
     <message>
         <location filename="WebUploader.cpp" line="554"/>
         <source>This service is not configured in this build (missing client identifier).</source>
-        <translation type="unfinished">此程式版本未配置本服務 (缺少用戶端識別碼).</translation>
+        <translation>此程式版本未配置本服務 (缺少用戶端識別碼).</translation>
     </message>
 </context>
 <context>
@@ -25789,7 +25789,7 @@ You can change it in Settings › Catalog.</oldsource>
     <message>
         <location filename="ViewWatermarkAction.cpp" line="255"/>
         <source>Angle</source>
-        <translation type="unfinished">角度</translation>
+        <translation>角度</translation>
     </message>
     <message>
         <location filename="ViewWatermarkAction.cpp" line="264"/>
@@ -25970,7 +25970,7 @@ Do you want to keep the thumbnails?
     <message>
         <location filename="xnview.cpp" line="501"/>
         <source>You need to update the catalog (Settings&gt;Catalog&gt;Update metadatas) if you want to use new node in &apos;Catalog Filter&apos;. </source>
-        <translation>若您想要使用 &apos;資料庫篩選器&apos; 中的新增項目, 則您需要先更新資料庫 (設定 &gt; 資料庫 &gt; 由 &apos;資料夾路徑列表&apos; 更新 &apos;資料庫&apos;). </translation>
+        <translation>若您想要使用 &apos;資料庫篩選器&apos; 中的新增項目, 則您需要先更新資料庫 (設定 &gt; 資料庫 &gt; 維護 &gt; 由 &apos;列表裡全部或已選取之路徑&apos; 更新 &apos;資料庫&apos; 裡的後製資料). </translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="897"/>
