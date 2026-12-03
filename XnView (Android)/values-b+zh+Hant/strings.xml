@@ -4,6 +4,7 @@
     <string name="app_title">XnView Mobile</string>
     <!-- AppBar actions -->
     <string name="cd_filter">篩選</string>
+    <string name="cd_play_video">播放影片</string>
     <string name="menu_search">搜尋</string>
     <string name="menu_select_all">Select all</string>
     <string name="menu_settings">Settings</string>
@@ -29,7 +30,7 @@
     <string name="cd_selection_deselect_all">Deselect all</string>
     <string name="action_rename">重新命名</string>
     <string name="action_compare">比對</string>
-    <string name="action_convert_resize">轉換/調整大小</string>
+    <string name="action_convert_resize">轉換 / 調整大小</string>
     <string name="action_resize">調整大小</string>
     <string name="action_tag">標記</string>
     <string name="action_delete">Delete</string>
@@ -417,6 +418,7 @@
     <string name="folder_picker_up">父資料夾</string>
     <string name="folder_picker_empty">無子資料夾</string>
     <string name="folder_picker_shortcuts">捷徑</string>
+    <string name="folder_pick_no_picker">此裝置上沒有可用來選擇資料夾的應用程式</string>
     <!-- Convert outcome toasts -->
     <string name="convert_result_success">%1$d converted</string>
     <string name="convert_result_partial">%1$d converted, %2$d failed</string>
