@@ -9842,7 +9842,7 @@ Subfolders will be created. </source>
         <location filename="DlgImport.cpp" line="353"/>
         <source>Write to embedded metadata (JPEG/TIFF/PNG) and create XMP sidecar (others)</source>
         <oldsource>Update embedded metadata (JPEG/TIFF/PNG) and sidecar (others)</oldsource>
-        <translation>寫入內嵌的後製資料 (JPEG/TIFF/PNG)、並建立 XMP並行檔案 (其它)</translation>
+        <translation>寫入 &apos;JPEG/TIFF/PNG&apos; 格式檔案內嵌的後製資料、並為 &apos;其它&apos; 格式檔案建立 XMP並行檔案</translation>
     </message>
     <message>
         <location filename="DlgImport.cpp" line="356"/>
@@ -14617,7 +14617,7 @@ Do you want to reassign?</source>
         <location filename="DlgSettingsKeywords.ui" line="370"/>
         <source>Create or update XMP Sidecar</source>
         <oldsource>Update or create XMP Sidecar</oldsource>
-        <translation>建立或更新 XMP並行檔案</translation>
+        <translation>建立或更新 &apos;XMP並行檔案&apos;</translation>
     </message>
     <message>
         <location filename="DlgSettingsKeywords.ui" line="407"/>
@@ -17473,12 +17473,12 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgWriteWebP.ui" line="37"/>
         <source>Picture</source>
-        <translation>圖片</translation>
+        <translation>視覺圖</translation>
     </message>
     <message>
         <location filename="DlgWriteWebP.ui" line="42"/>
         <source>Drawing</source>
-        <translation>繪製</translation>
+        <translation>線條繪製圖</translation>
     </message>
     <message>
         <location filename="DlgWriteWebP.ui" line="47"/>
@@ -25991,7 +25991,7 @@ Do you want to keep the thumbnails?
     <message>
         <location filename="xnview.cpp" line="2631"/>
         <source>At least 2 images must be opened in tabs.</source>
-        <translation>在頁籤中必須至少開啟 2 張圖片.</translation>
+        <translation>在頁籤中必須至少開啟 2 張影像.</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="2685"/>
