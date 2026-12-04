@@ -227,7 +227,7 @@
     <string name="field_label_iso">ISO 感光度</string>
     <string name="field_label_focal_length">Focal length</string>
     <string name="field_label_exposure_time">曝光時間/快門速度</string>
-    <string name="field_label_exposure_bias">EV/曝光補償</string>
+    <string name="field_label_exposure_bias">曝光偏差</string>
     <string name="field_label_caption">Caption</string>
     <string name="field_label_caption_writer">Caption writer</string>
     <string name="field_label_headline">標題</string>
@@ -926,7 +926,7 @@
     <string name="viewer_tap_details">照片詳情</string>
     <string name="viewer_tap_back">Close the viewer</string>
     <string name="settings_advance_after_rating">評分後移至下張影像</string>
-    <string name="settings_advance_after_rating_summary">套用至快速動作列上的星號; 點擊後, 星號會顯示在圖片上方</string>
+    <string name="settings_advance_after_rating_summary">套用至快速動作列上的星號; 點擊後, 星號會顯示在影像上方</string>
     <!-- Fullscreen quick actions bar: what a screen reader says for each value. -->
     <string name="quick_rating_remove">移除評分</string>
     <string name="quick_rating_toggle">Show or hide the quick actions bar</string>
@@ -1343,21 +1343,21 @@
     <string name="transfer_import_recovered">已還原先前中斷的 \'設定匯入\' 作業</string>
     <!-- XMP sidecars (forum t=51630) -->
     <string name="settings_read_xmp_sidecars">Read XMP sidecars</string>
-    <string name="settings_read_xmp_sidecars_hint">在資料夾中 \'影像檔案\' 旁邊的 \'photo.xmp 或 photo.jpg.xmp 檔案\' 的 \'評分、標籤、影像說明\' 將被其覆蓋; 而這些影像檔案將變成唯讀狀態</string>
-    <string name="badge_xmp_sidecar">從 XMP 並行檔案讀取的後製資料</string>
-    <string name="metadata_write_sidecar_read_only">此後製資料讀取自 XMP 並行檔案, 且為唯讀狀態</string>
+    <string name="settings_read_xmp_sidecars_hint">在資料夾中 \'照片\' 旁邊的 \'photo.xmp 或 photo.jpg.xmp\' 檔案將被其 \'評分、標籤、影像說明\' 覆寫替代; 且這些照片將變成唯讀狀態</string>
+    <string name="badge_xmp_sidecar">從 XMP並行檔案 讀取的後製資料</string>
+    <string name="metadata_write_sidecar_read_only">此後製資料讀取自 XMP並行檔案, 且為唯讀狀態</string>
     <plurals name="metadata_write_sidecar_skipped">
-        <item quantity="other">已跳過 %1$d 檔案 (唯讀的 \'XMP 並行檔案\' )</item>
+        <item quantity="other">已跳過 %1$d 檔案 (唯讀的 XMP並行檔案)</item>
     </plurals>
     <string name="viewer_label_xmp_sidecar">XMP sidecar</string>
     <plurals name="fileop_sidecars_not_followed">
-        <item quantity="other">%1$d 個 XMP 並行檔案無法對應至其 影像檔案/主檔案</item>
+        <item quantity="other">%1$d 個 XMP並行檔案 無法對應至其 主檔案(影像檔案)</item>
     </plurals>
     <!-- Comic books (CBZ/CBR/CB7/CBT) opened in the viewer -->
     <string name="comic_page_unreadable">This page could not be read.</string>
     <string name="comic_page_too_large">This page is larger than %1$d MB.</string>
     <string name="comic_open_unreadable">%1$s could not be opened.</string>
     <string name="comic_open_encrypted">%1$s is password-protected.</string>
-    <string name="comic_open_no_pages">%1$s 不包含圖片.</string>
+    <string name="comic_open_no_pages">%1$s 不包含影像.</string>
     <string name="comic_opening">Opening %1$s…</string>
 </resources>
