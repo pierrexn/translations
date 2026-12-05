@@ -218,7 +218,7 @@
     <string name="field_label_model">相機型號</string>
     <string name="field_label_lens">Lens</string>
     <string name="field_label_software">Software</string>
-    <string name="field_label_user_comment">User comment</string>
+    <string name="field_label_user_comment">使用者評論</string>
     <string name="field_label_date_taken">拍攝日期</string>
     <string name="field_label_date_digitized">數位化日期</string>
     <string name="field_label_date_modified">修改日期</string>
