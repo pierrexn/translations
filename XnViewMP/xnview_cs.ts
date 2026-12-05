@@ -8139,7 +8139,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="DlgEditEXIF.ui" line="78"/>
         <source>Document name</source>
-        <translation type="unfinished"></translation>
+        <translation>Název dokumentu</translation>
     </message>
     <message>
         <location filename="DlgEditEXIF.ui" line="92"/>
@@ -9109,7 +9109,7 @@ Zkuste prosím spustit program XnView s právy administrátora.</translation>
     <message>
         <location filename="DlgFileListing.ui" line="36"/>
         <source>Columns presets:</source>
-        <translation type="unfinished"></translation>
+        <translation>Předvolby sloupců:</translation>
     </message>
     <message>
         <location filename="DlgFileListing.ui" line="87"/>
@@ -11500,7 +11500,7 @@ Chcete je odstranit?</translation>
     <message>
         <location filename="DlgRename.cpp" line="1405"/>
         <source>Delete preset</source>
-        <translation type="unfinished"></translation>
+        <translation>Smazat předvolbu</translation>
     </message>
     <message>
         <location filename="DlgRename.cpp" line="1406"/>
@@ -11595,7 +11595,7 @@ Chcete je odstranit?</translation>
     <message>
         <location filename="DlgRename.ui" line="490"/>
         <source>Presets:</source>
-        <translation type="unfinished">Předvolby:</translation>
+        <translation>Předvolby:</translation>
     </message>
     <message>
         <location filename="DlgRename.ui" line="507"/>
@@ -12454,7 +12454,7 @@ Chcete je odstranit?</translation>
     <message>
         <location filename="DlgSettingsBrowser.ui" line="118"/>
         <source>Show &apos;Desktop&apos; in folder tree</source>
-        <translation type="unfinished"></translation>
+        <translation>Zobrazit „Plocha“ ve stromu složek</translation>
     </message>
     <message>
         <location filename="DlgSettingsBrowser.ui" line="207"/>
@@ -12636,7 +12636,7 @@ Chcete je odstranit?</translation>
     <message>
         <location filename="DlgSettingsBrowser.ui" line="430"/>
         <source>Check</source>
-        <translation type="unfinished">Zkontrolovat</translation>
+        <translation>Zkontrolovat</translation>
     </message>
     <message>
         <location filename="DlgSettingsBrowser.ui" line="85"/>
@@ -12745,7 +12745,7 @@ Skutečně chcete pokračovat?</translation>
     <message>
         <location filename="DlgSettingsCache.cpp" line="635"/>
         <source>Updating database, please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>Probíhá aktualizace databáze, prosím čekejte...</translation>
     </message>
     <message>
         <location filename="DlgSettingsCache.cpp" line="652"/>
@@ -13383,7 +13383,7 @@ Náhled</translation>
         <location filename="DlgSettingsGeneral.ui" line="117"/>
         <source>Custom</source>
         <comment>theme</comment>
-        <translation type="unfinished">Vlastní</translation>
+        <translation>Vlastní</translation>
     </message>
     <message>
         <location filename="DlgSettingsGeneral.ui" line="193"/>
@@ -13685,7 +13685,7 @@ Náhled</translation>
         <location filename="DlgSettingsGeneral.ui" line="1002"/>
         <source>Custom</source>
         <comment>icc</comment>
-        <translation type="unfinished">Vlastní</translation>
+        <translation>Vlastní</translation>
     </message>
     <message>
         <location filename="DlgSettingsGeneral.ui" line="886"/>
@@ -13849,7 +13849,7 @@ Náhled</translation>
         <location filename="DlgSettingsIntegration.ui" line="51"/>
         <source>Add &apos;Browse with XnViewMP&apos; to context menu</source>
         <oldsource>Add &apos;Browse with XnViewMP&apos; to context menu (requires admin rights)</oldsource>
-        <translation type="unfinished">Přidat &apos;Procházet programem XnViewMP&apos; do kontextové nabídky (vyžaduje práva správce)</translation>
+        <translation>Přidat &apos;Procházet pomocí XnViewMP&apos; do kontextové nabídky</translation>
     </message>
     <message>
         <location filename="DlgSettingsIntegration.ui" line="58"/>
@@ -13930,7 +13930,7 @@ Náhled</translation>
     <message>
         <location filename="DlgSettingsIntegration.ui" line="403"/>
         <source>Custom</source>
-        <translation type="unfinished">Vlastní</translation>
+        <translation>Vlastní</translation>
     </message>
     <message>
         <location filename="DlgSettingsIntegration.ui" line="445"/>
@@ -14973,17 +14973,17 @@ Chcete znovu přiřadit?</translation>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="916"/>
         <source>Icon spacing:</source>
-        <translation type="unfinished"></translation>
+        <translation>Rozestupy mezi ikonami:</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="948"/>
         <source>When the mouse is over a thumbnail, the colour labels are shown on its top and the rating stars on its bottom: a single click sets them. Replaces the rating/label popup menus.</source>
-        <translation type="unfinished"></translation>
+        <translation>Při umístění kurzoru myši nachází nad miniaturu se v horní části se zobrazí barevné popisky a ve spodní části hvězdičky pro hodnocení: stačí na ně jednou kliknout. Nahrazuje rozbalovací nabídky pro hodnocení a popisky.</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="951"/>
         <source>Show fast-rating overlay on thumbnails</source>
-        <translation type="unfinished"></translation>
+        <translation>Zobrazovat na miniaturách možnost rychlého hodnocení</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1125"/>
@@ -15457,7 +15457,7 @@ Chcete znovu přiřadit?</translation>
     <message>
         <location filename="DlgSettingsView.ui" line="782"/>
         <source>Auto-play audio companion files</source>
-        <translation type="unfinished"></translation>
+        <translation>Automatické přehrávání doprovodných zvukových souborů</translation>
     </message>
     <message>
         <location filename="DlgSettingsView.ui" line="709"/>
@@ -15502,7 +15502,7 @@ Chcete znovu přiřadit?</translation>
     <message>
         <location filename="DlgSettingsView.ui" line="215"/>
         <source>Shadows</source>
-        <translation type="unfinished"></translation>
+        <translation>Stíny</translation>
     </message>
     <message>
         <location filename="DlgSettingsView.ui" line="208"/>
@@ -15522,7 +15522,7 @@ Chcete znovu přiřadit?</translation>
     <message>
         <location filename="DlgSettingsView.ui" line="176"/>
         <source>Highlight the selection area</source>
-        <translation type="unfinished"></translation>
+        <translation>Zvýraznit vybranou oblast</translation>
     </message>
     <message>
         <location filename="DlgSettingsView.ui" line="291"/>
@@ -16246,7 +16246,7 @@ Chcete znovu přiřadit?</translation>
     <message>
         <location filename="DlgStartupWizard.ui" line="97"/>
         <source>Local machine</source>
-        <translation type="unfinished">Místní počítač</translation>
+        <translation>Místní počítač</translation>
     </message>
     <message>
         <location filename="DlgStartupWizard.ui" line="102"/>
@@ -16272,17 +16272,17 @@ Chcete znovu přiřadit?</translation>
     <message>
         <location filename="DlgStartupWizard.ui" line="128"/>
         <source>Windows Explorer</source>
-        <translation type="unfinished"></translation>
+        <translation>Průzkumník Windows</translation>
     </message>
     <message>
         <location filename="DlgStartupWizard.ui" line="141"/>
         <source>Add shell extension to context menu</source>
-        <translation type="unfinished"></translation>
+        <translation>Přidat rozšíření shellu do kontextového menu</translation>
     </message>
     <message>
         <location filename="DlgStartupWizard.ui" line="151"/>
         <source>File Association</source>
-        <translation type="unfinished"></translation>
+        <translation>Asociace souborů</translation>
     </message>
     <message>
         <location filename="DlgStartupWizard.ui" line="157"/>
@@ -16292,7 +16292,7 @@ Chcete znovu přiřadit?</translation>
     <message>
         <location filename="DlgStartupWizard.ui" line="164"/>
         <source>Open &apos;Default Apps&apos;</source>
-        <translation type="unfinished"></translation>
+        <translation>Otevřít „Výchozí aplikace“</translation>
     </message>
     <message>
         <location filename="DlgStartupWizard.ui" line="183"/>
@@ -16539,7 +16539,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="DlgTimestamp.cpp" line="563"/>
         <source>An error occurred when updating these files:</source>
-        <translation type="unfinished"></translation>
+        <translation>Při aktualizaci těchto souborů došlo k chybě:</translation>
     </message>
 </context>
 <context>
@@ -16652,7 +16652,7 @@ Chcete pokračovat?</translation>
         <location filename="DlgTransfer.ui" line="14"/>
         <source>Add/Replace metadata</source>
         <oldsource>Edit Metadata</oldsource>
-        <translation type="unfinished">Přenos metadat</translation>
+        <translation>Přidat/nahradit metadata</translation>
     </message>
     <message>
         <location filename="DlgTransfer.ui" line="22"/>
@@ -16668,7 +16668,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="DlgTransfer.cpp" line="260"/>
         <source>Write</source>
-        <translation type="unfinished"></translation>
+        <translation>Zapsat</translation>
     </message>
 </context>
 <context>
@@ -16782,17 +16782,17 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="DlgUpdateDatabase.ui" line="42"/>
         <source>Master files only</source>
-        <translation type="unfinished"></translation>
+        <translation>Pouze hlavní soubory</translation>
     </message>
     <message>
         <location filename="DlgUpdateDatabase.ui" line="64"/>
         <source>Use modified files only</source>
-        <translation type="unfinished"></translation>
+        <translation>Použít pouze upravené soubory</translation>
     </message>
     <message>
         <location filename="DlgUpdateDatabase.cpp" line="20"/>
         <source>Update</source>
-        <translation type="unfinished">Aktualizovat</translation>
+        <translation>Aktualizace</translation>
     </message>
     <message>
         <location filename="DlgUpdateDatabase.cpp" line="21"/>
@@ -16802,22 +16802,22 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="DlgUpdateDatabase.cpp" line="51"/>
         <source>%1 file(s) to process</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 soubor(ů) ke zpracování</translation>
     </message>
     <message>
         <location filename="DlgUpdateDatabase.cpp" line="125"/>
         <source>Update cancelled</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktualizace byla zrušena</translation>
     </message>
     <message>
         <location filename="DlgUpdateDatabase.cpp" line="125"/>
         <source>Update completed</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktualizace dokončena</translation>
     </message>
     <message>
         <location filename="DlgUpdateDatabase.cpp" line="147"/>
         <source>Stopping...</source>
-        <translation type="unfinished"></translation>
+        <translation>Zastavuje se...</translation>
     </message>
 </context>
 <context>
@@ -16834,17 +16834,17 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="DlgUpload.cpp" line="71"/>
         <source>Not signed in</source>
-        <translation type="unfinished"></translation>
+        <translation>Nejste přihlášeni</translation>
     </message>
     <message>
         <location filename="DlgUpload.cpp" line="73"/>
         <source>Waiting for the authorization in the web browser...</source>
-        <translation type="unfinished"></translation>
+        <translation>Čekání na autorizaci ve webovém prohlížeči...</translation>
     </message>
     <message>
         <location filename="DlgUpload.cpp" line="76"/>
         <source>Signed in</source>
-        <translation type="unfinished"></translation>
+        <translation>Přihlášen</translation>
     </message>
     <message>
         <location filename="DlgUpload.cpp" line="78"/>
@@ -16855,12 +16855,12 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="DlgUpload.cpp" line="78"/>
         <source>Sign out</source>
-        <translation type="unfinished"></translation>
+        <translation>Odhlásit se</translation>
     </message>
     <message>
         <location filename="DlgUpload.cpp" line="78"/>
         <source>Sign in...</source>
-        <translation type="unfinished"></translation>
+        <translation>Přihlásit se...</translation>
     </message>
     <message>
         <location filename="DlgUpload.cpp" line="196"/>
@@ -16909,17 +16909,17 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="DlgUpload.ui" line="122"/>
         <source>Account</source>
-        <translation type="unfinished"></translation>
+        <translation>Účet</translation>
     </message>
     <message>
         <location filename="DlgUpload.ui" line="128"/>
         <source>Not signed in</source>
-        <translation type="unfinished"></translation>
+        <translation>Nejste přihlášeni</translation>
     </message>
     <message>
         <location filename="DlgUpload.ui" line="138"/>
         <source>Sign in...</source>
-        <translation type="unfinished"></translation>
+        <translation>Přihlásit se...</translation>
     </message>
     <message>
         <location filename="DlgUpload.ui" line="165"/>
@@ -17255,7 +17255,7 @@ Chcete pokračovat?</translation>
         <location filename="DlgWriteJP2K.ui" line="138"/>
         <source>File size (kB)</source>
         <oldsource>File size (kbytes)</oldsource>
-        <translation type="unfinished">Velikost souboru (KB)</translation>
+        <translation>Velikost souboru (KB)</translation>
     </message>
 </context>
 <context>
@@ -17643,12 +17643,12 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="DropboxUploader.cpp" line="66"/>
         <source>The file is too large to be uploaded (150 MB maximum).</source>
-        <translation type="unfinished">Soubor pro nahrání je příliš velký (maximum je 50 MB). {150 ?}</translation>
+        <translation>Soubor pro nahrání je příliš velký (maximum je 150 MB).</translation>
     </message>
     <message>
         <location filename="DropboxUploader.cpp" line="116"/>
         <source>Unable to create a shared link.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nelze vytvořit sdílený odkaz.</translation>
     </message>
 </context>
 <context>
@@ -17747,7 +17747,7 @@ Chcete pokračovat?</translation>
         <location filename="EditXMPWidget.ui" line="643"/>
         <source>XMP and IPTC-IIM</source>
         <oldsource>XMP, update or create IPTC-IIM</oldsource>
-        <translation type="unfinished">XMP, aktualizovat nebo vytvořit IPTC-IIM</translation>
+        <translation>XMP a IPTC-IIM</translation>
     </message>
     <message>
         <location filename="EditXMPWidget.ui" line="672"/>
@@ -17885,7 +17885,7 @@ Chcete smazat oblíbenou položku &quot;%1&quot;?</translation>
         <location filename="FavoritesView.cpp" line="106"/>
         <source>Show files in subfolders</source>
         <oldsource>Show files in subfolder</oldsource>
-        <translation type="unfinished">Zobrazit soubory v podsložkách</translation>
+        <translation>Zobrazit soubory v podsložkách</translation>
     </message>
     <message>
         <location filename="FavoritesView.cpp" line="114"/>
@@ -17988,7 +17988,7 @@ Chcete smazat oblíbenou položku &quot;%1&quot;?</translation>
     <message>
         <location filename="FileListWidget.cpp" line="497"/>
         <source>Do you want to add only the folder and not the filelist?</source>
-        <translation type="unfinished"></translation>
+        <translation>Chcete přidat pouze složku, ale ne seznam souborů?</translation>
     </message>
     <message>
         <location filename="FileListWidget.cpp" line="146"/>
@@ -18111,7 +18111,7 @@ Chcete smazat oblíbenou položku &quot;%1&quot;?</translation>
     <message>
         <location filename="FlickrUploader.cpp" line="43"/>
         <source>The authorization request failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Požadavek na autorizaci se nezdařil.</translation>
     </message>
 </context>
 <context>
@@ -18157,7 +18157,7 @@ Chcete smazat oblíbenou položku &quot;%1&quot;?</translation>
     <message>
         <location filename="GoogleDriveUploader.cpp" line="109"/>
         <source>Unable to create the upload session.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nelze vytvořit relaci pro nahrávání.</translation>
     </message>
 </context>
 <context>
@@ -18206,7 +18206,7 @@ Chcete smazat oblíbenou položku &quot;%1&quot;?</translation>
     <message>
         <location filename="InfoPropertiesView.cpp" line="76"/>
         <source>Bits per channel</source>
-        <translation type="unfinished"></translation>
+        <translation>Bitů na kanál</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="78"/>
@@ -18225,12 +18225,12 @@ Chcete smazat oblíbenou položku &quot;%1&quot;?</translation>
     <message>
         <location filename="InfoPropertiesView.cpp" line="80"/>
         <source>Indexed</source>
-        <translation type="unfinished"></translation>
+        <translation>Indexované</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="82"/>
         <source>Greyscale</source>
-        <translation type="unfinished">Stupně šedi</translation>
+        <translation>Stupně šedi</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="86"/>
@@ -18446,12 +18446,12 @@ Chcete smazat oblíbenou položku &quot;%1&quot;?</translation>
     <message>
         <location filename="InfoPropertiesView.cpp" line="172"/>
         <source>Exposure Time</source>
-        <translation type="unfinished"></translation>
+        <translation>Čas expozice</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="176"/>
         <source>True ISO</source>
-        <translation type="unfinished"></translation>
+        <translation>Skutečná hodnota ISO</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="233"/>
@@ -18496,7 +18496,7 @@ Chcete smazat oblíbenou položku &quot;%1&quot;?</translation>
     <message>
         <location filename="ItemModel.cpp" line="1066"/>
         <source>Bits</source>
-        <translation type="unfinished"></translation>
+        <translation>Bity</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="517"/>
@@ -18517,12 +18517,12 @@ Chcete smazat oblíbenou položku &quot;%1&quot;?</translation>
     <message>
         <location filename="DBFilterModel.cpp" line="2550"/>
         <source>Aspect Ratio</source>
-        <translation type="unfinished"></translation>
+        <translation>Poměr stran</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2586"/>
         <source>File type</source>
-        <translation type="unfinished">Typ souboru</translation>
+        <translation>Typ souboru</translation>
     </message>
     <message>
         <location filename="ItemModel.cpp" line="1062"/>
@@ -18537,7 +18537,7 @@ Chcete smazat oblíbenou položku &quot;%1&quot;?</translation>
     <message>
         <location filename="SearchField.cpp" line="36"/>
         <source>File path</source>
-        <translation type="unfinished"></translation>
+        <translation>Cesta k souboru</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="47"/>
@@ -18722,7 +18722,7 @@ Chcete smazat oblíbenou položku &quot;%1&quot;?</translation>
         <location filename="TemplateData.cpp" line="2871"/>
         <source>Size (kB)</source>
         <oldsource>Size (KB)</oldsource>
-        <translation type="unfinished">Velikost (KB)</translation>
+        <translation>Velikost (KB)</translation>
     </message>
     <message>
         <location filename="TemplateData.cpp" line="2650"/>
@@ -18769,17 +18769,17 @@ Chcete smazat oblíbenou položku &quot;%1&quot;?</translation>
     <message>
         <location filename="TemplateData.cpp" line="2846"/>
         <source>Check status</source>
-        <translation type="unfinished"></translation>
+        <translation>Zkontrolovat stav</translation>
     </message>
     <message>
         <location filename="TemplateData.cpp" line="2852"/>
         <source>Frame index</source>
-        <translation type="unfinished"></translation>
+        <translation>Číslo snímku</translation>
     </message>
     <message>
         <location filename="TemplateData.cpp" line="2853"/>
         <source>Frame count</source>
-        <translation type="unfinished"></translation>
+        <translation>Počet snímků</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="33"/>
@@ -18892,7 +18892,7 @@ Chcete smazat oblíbenou položku &quot;%1&quot;?</translation>
         <location filename="InfoCategoryView.cpp" line="1412"/>
         <location filename="InfoCategoryView.cpp" line="1483"/>
         <source>Are you sure to delete these categories?</source>
-        <translation type="unfinished">Skutečně chcete smazat tyto kategorie?</translation>
+        <translation>Skutečně chcete smazat tyto kategorie?</translation>
     </message>
     <message>
         <location filename="InfoCategoryView.cpp" line="1503"/>
@@ -18956,17 +18956,17 @@ Chcete smazat oblíbenou položku &quot;%1&quot;?</translation>
     <message>
         <location filename="InfoCategoryView.cpp" line="142"/>
         <source>Import Categories...</source>
-        <translation type="unfinished"></translation>
+        <translation>Importovat kategorie...</translation>
     </message>
     <message>
         <location filename="InfoCategoryView.cpp" line="144"/>
         <source>Import Categories (XnView Classic db)...</source>
-        <translation type="unfinished"></translation>
+        <translation>Importovat kategorie (databáze XnView Classic)...</translation>
     </message>
     <message>
         <location filename="InfoCategoryView.cpp" line="146"/>
         <source>Export Categories...</source>
-        <translation type="unfinished"></translation>
+        <translation>Exportovat kategorie...</translation>
     </message>
     <message>
         <location filename="InfoCategoryView.cpp" line="149"/>
@@ -18981,39 +18981,41 @@ Chcete smazat oblíbenou položku &quot;%1&quot;?</translation>
     <message>
         <location filename="InfoCategoryView.cpp" line="245"/>
         <source>Catalog file</source>
-        <translation type="unfinished"></translation>
+        <translation>Katalogový soubor</translation>
     </message>
     <message>
         <location filename="InfoCategoryView.cpp" line="251"/>
         <source>Catalog - Clear &amp; Import</source>
-        <translation type="unfinished"></translation>
+        <translation>Katalog – vymazat a importovat</translation>
     </message>
     <message>
         <location filename="InfoCategoryView.cpp" line="251"/>
         <source>Importing will replace all existing Catalog data.
 
 Do you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>Import nahradí všechna stávající data v katalogu.
+
+Chcete pokračovat?</translation>
     </message>
     <message>
         <location filename="InfoCategoryView.cpp" line="622"/>
         <source>Can&apos;t import XnView Classic category database</source>
-        <translation type="unfinished">Nelze importovat databázi kategorií XnView Classic</translation>
+        <translation>Nelze importovat databázi kategorií XnView Classic</translation>
     </message>
     <message>
         <location filename="InfoCategoryView.cpp" line="658"/>
         <source>Problem during database import!</source>
-        <translation type="unfinished">Problém při importu databáze!</translation>
+        <translation>Problém při importu databáze!</translation>
     </message>
     <message>
         <location filename="InfoCategoryView.cpp" line="660"/>
         <source>Category tree successfully imported into XnView categories</source>
-        <translation type="unfinished">Strom kategorií byl úspěšně naimportován do kategorií XnView</translation>
+        <translation>Strom kategorií byl úspěšně naimportován do kategorií XnView</translation>
     </message>
     <message>
         <location filename="InfoCategoryView.cpp" line="670"/>
         <source>Can&apos;t import XnView database</source>
-        <translation type="unfinished">Nelze importovat databázi XnView</translation>
+        <translation>Nelze importovat databázi XnView</translation>
     </message>
     <message>
         <location filename="InfoCategoryView.cpp" line="705"/>
@@ -19138,7 +19140,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DBFilterModel.cpp" line="2562"/>
         <source>Lens</source>
-        <translation type="unfinished">Čočka</translation>
+        <translation>Čočka</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2570"/>
@@ -19148,7 +19150,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DBFilterModel.cpp" line="2578"/>
         <source>Shutter Speed</source>
-        <translation type="unfinished">Rychlost závěrky</translation>
+        <translation>Rychlost závěrky</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2590"/>
@@ -19158,32 +19160,32 @@ Do you want to continue?</source>
     <message>
         <location filename="DBFilterModel.cpp" line="2022"/>
         <source>Not Defined</source>
-        <translation type="unfinished"></translation>
+        <translation>Není definováno</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2023"/>
         <source>Manual</source>
-        <translation type="unfinished"></translation>
+        <translation>Ručně</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2024"/>
         <source>Program AE</source>
-        <translation type="unfinished"></translation>
+        <translation>Program AE</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2025"/>
         <source>Aperture-priority AE</source>
-        <translation type="unfinished"></translation>
+        <translation>Automatická expozice s prioritou clony</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2026"/>
         <source>Shutter speed priority AE</source>
-        <translation type="unfinished"></translation>
+        <translation>Automatická expozice s prioritou rychlosti závěrky</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2027"/>
         <source>Creative</source>
-        <translation type="unfinished"></translation>
+        <translation>Kreativní</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2028"/>
@@ -19193,12 +19195,12 @@ Do you want to continue?</source>
     <message>
         <location filename="DBFilterModel.cpp" line="2029"/>
         <source>Portrait</source>
-        <translation type="unfinished">Portrét</translation>
+        <translation>Portrét</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2030"/>
         <source>Landscape</source>
-        <translation type="unfinished">Krajina</translation>
+        <translation>Krajina</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2566"/>
@@ -19253,7 +19255,7 @@ Do you want to continue?</source>
     <message>
         <location filename="SearchField.cpp" line="98"/>
         <source>Exposure time (s)</source>
-        <translation type="unfinished"></translation>
+        <translation>Čas expozice (s)</translation>
     </message>
     <message>
         <location filename="TemplateData.cpp" line="2677"/>
@@ -19596,12 +19598,12 @@ Do you want to continue?</source>
     <message>
         <location filename="TemplateData.cpp" line="2752"/>
         <source>SubSecTime</source>
-        <translation type="unfinished"></translation>
+        <translation>SubSecTime</translation>
     </message>
     <message>
         <location filename="TemplateData.cpp" line="2753"/>
         <source>SubSecTime Original</source>
-        <translation type="unfinished"></translation>
+        <translation>SubSecTime – původní</translation>
     </message>
     <message>
         <location filename="TemplateData.cpp" line="2754"/>
@@ -19659,17 +19661,17 @@ Do you want to continue?</source>
     <message>
         <location filename="InfoFavoritesView.cpp" line="19"/>
         <source>Tag</source>
-        <translation type="unfinished">Štítek</translation>
+        <translation>Štítek</translation>
     </message>
     <message>
         <location filename="InfoFavoritesView.cpp" line="19"/>
         <source>Value</source>
-        <translation type="unfinished">Hodnota</translation>
+        <translation>Hodnota</translation>
     </message>
     <message>
         <location filename="InfoFavoritesView.cpp" line="45"/>
         <source>Remove from Favorites panel</source>
-        <translation type="unfinished"></translation>
+        <translation>Odebrat z panelu Oblíbené</translation>
     </message>
 </context>
 <context>
@@ -19889,7 +19891,7 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="26"/>
         <location filename="IptcHelper.cpp" line="17"/>
         <source>Local caption</source>
-        <translation type="unfinished"></translation>
+        <translation>Místní titulek</translation>
     </message>
     <message>
         <location filename="InfoIPTCView.cpp" line="51"/>
@@ -19897,7 +19899,7 @@ Do you want to continue?</source>
         <location filename="SearchField.cpp" line="71"/>
         <location filename="TemplateData.cpp" line="2802"/>
         <source>Fixture ID</source>
-        <translation type="unfinished"></translation>
+        <translation>ID události</translation>
     </message>
     <message>
         <location filename="InfoIPTCView.cpp" line="65"/>
@@ -19916,7 +19918,7 @@ Do you want to continue?</source>
         <source>Original transmission reference</source>
         <oldsource>Original tr. ref.</oldsource>
         <translatorcomment>What is it? (Pierre: it&apos;s for original transmission definition)</translatorcomment>
-        <translation type="unfinished">Odkaz na orig. přenos</translation>
+        <translation>Odkaz na originální přenos</translation>
     </message>
     <message>
         <location filename="InfoIPTCView.cpp" line="67"/>
@@ -20026,67 +20028,67 @@ Do you want to continue?</source>
     <message>
         <location filename="SearchField.cpp" line="122"/>
         <source>Modify Date</source>
-        <translation type="unfinished"></translation>
+        <translation>Datum úpravy</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="123"/>
         <source>Create Date</source>
-        <translation type="unfinished"></translation>
+        <translation>Datum vytvoření</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="124"/>
         <source>Hierarchical Subject</source>
-        <translation type="unfinished"></translation>
+        <translation>Hierarchické téma</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="141"/>
         <source>Custom field 1</source>
-        <translation type="unfinished"></translation>
+        <translation>Vlastní pole 1</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="142"/>
         <source>Custom field 2</source>
-        <translation type="unfinished"></translation>
+        <translation>Vlastní pole 2</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="143"/>
         <source>Custom field 3</source>
-        <translation type="unfinished"></translation>
+        <translation>Vlastní pole 3</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="144"/>
         <source>Custom field 4</source>
-        <translation type="unfinished"></translation>
+        <translation>Vlastní pole 4</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="145"/>
         <source>Custom field 5</source>
-        <translation type="unfinished"></translation>
+        <translation>Vlastní pole 5</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="146"/>
         <source>Custom field 6</source>
-        <translation type="unfinished"></translation>
+        <translation>Vlastní pole 6</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="147"/>
         <source>Custom field 7</source>
-        <translation type="unfinished"></translation>
+        <translation>Vlastní pole 7</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="148"/>
         <source>Custom field 8</source>
-        <translation type="unfinished"></translation>
+        <translation>Vlastní pole 8</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="149"/>
         <source>Custom field 9</source>
-        <translation type="unfinished"></translation>
+        <translation>Vlastní pole 9</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="150"/>
         <source>Custom field 10</source>
-        <translation type="unfinished"></translation>
+        <translation>Vlastní pole 10</translation>
     </message>
     <message>
         <location filename="EditXMPWidget.cpp" line="119"/>
@@ -20185,7 +20187,7 @@ Do you want to continue?</source>
     <message>
         <location filename="EditXMPWidget.cpp" line="176"/>
         <source>Telephone number</source>
-        <translation type="unfinished"></translation>
+        <translation>Telefonní číslo</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="134"/>
@@ -20439,7 +20441,7 @@ Do you want to continue?</source>
     <message>
         <location filename="InfoPanel.cpp" line="95"/>
         <source>Add to Favorites panel</source>
-        <translation type="unfinished"></translation>
+        <translation>Přidat do panelu Oblíbené</translation>
     </message>
 </context>
 <context>
@@ -20645,7 +20647,7 @@ Chcete pokračovat?</translation>
         <location filename="ItemSelection.cpp" line="131"/>
         <source>&amp;Checked files</source>
         <oldsource>&amp;Tagged files</oldsource>
-        <translation type="unfinished">O&amp;značené soubory</translation>
+        <translation>O&amp;značené soubory</translation>
     </message>
     <message>
         <location filename="ItemSelection.cpp" line="133"/>
@@ -20878,7 +20880,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="MediaPlayer.cpp" line="367"/>
         <source>Save frame as...</source>
-        <translation type="unfinished">Uložit snímek jako...</translation>
+        <translation>Uložit snímek jako...</translation>
     </message>
     <message>
         <location filename="MediaPlayer.cpp" line="370"/>
@@ -20933,7 +20935,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="MediaPlayerMDK.cpp" line="263"/>
         <source>Open with</source>
-        <translation type="unfinished">Otevřít v</translation>
+        <translation>Otevřít v</translation>
     </message>
 </context>
 <context>
@@ -21002,7 +21004,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="BrowserMenu.h" line="23"/>
         <source>Film strip 3</source>
-        <translation type="unfinished">Proužek filmu 3</translation>
+        <translation>Proužek filmu 3</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="25"/>
@@ -21159,7 +21161,7 @@ Chcete pokračovat?</translation>
         <location filename="BrowserMenu.h" line="66"/>
         <source>Name - natural (numeric) order</source>
         <oldsource>Name - natural order</oldsource>
-        <translation type="unfinished">Jméno - číselné řazení</translation>
+        <translation>Název – přirozené (číselné) řazení</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="68"/>
@@ -21207,7 +21209,7 @@ Chcete pokračovat?</translation>
         <location filename="BrowserMenu.h" line="84"/>
         <source>Unchecked file(s)</source>
         <oldsource>Untagged file(s)</oldsource>
-        <translation type="unfinished">Soubory bez štítků</translation>
+        <translation>Nezaškrtnuté soubory</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="462"/>
@@ -21290,7 +21292,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="BrowserMenu.h" line="569"/>
         <source>Add to favorites...</source>
-        <translation type="unfinished">Přidat k oblíbeným...</translation>
+        <translation>Přidat k oblíbeným...</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="576"/>
@@ -21382,7 +21384,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="BrowserMenu.h" line="323"/>
         <source>Map</source>
-        <translation type="unfinished">Mapa</translation>
+        <translation>Mapa</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="465"/>
@@ -21488,7 +21490,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="BrowserMenu.h" line="669"/>
         <source>Channel clipping</source>
-        <translation type="unfinished"></translation>
+        <translation>Omezení kanálu</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="672"/>
@@ -21592,7 +21594,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="BrowserMenu.h" line="681"/>
         <source>Edit face tag...</source>
-        <translation type="unfinished"></translation>
+        <translation>Upravit označení obličeje...</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="685"/>
@@ -21837,7 +21839,7 @@ Chcete pokračovat?</translation>
         <location filename="BrowserMenu.h" line="445"/>
         <source>Select checked files</source>
         <oldsource>Select tagged files</oldsource>
-        <translation type="unfinished">Vybrat obrázky se štítky</translation>
+        <translation>Vybrat zaškrtnuté soubory</translation>
     </message>
     <message>
         <location filename="BrowserWindow.cpp" line="4657"/>
@@ -21932,25 +21934,25 @@ Chcete pokračovat?</translation>
         <location filename="BrowserMenu.h" line="467"/>
         <source>Uncheck all</source>
         <oldsource>Untag all</oldsource>
-        <translation type="unfinished">Odebrat štítky ze všech</translation>
+        <translation>Zrušit zaškrtnutí všech</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="468"/>
         <source>Clear all checks</source>
         <oldsource>Clear all tags</oldsource>
-        <translation type="unfinished">Odstranit všechny štítky</translation>
+        <translation>Odškrtnout vše</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="469"/>
         <source>Show checked files</source>
         <oldsource>Show tagged files</oldsource>
-        <translation type="unfinished">Zobrazit soubory se štítky</translation>
+        <translation>Zobrazit zaškrtnuté soubory</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="470"/>
         <source>Show checkbox</source>
         <oldsource>Show tag box</oldsource>
-        <translation type="unfinished">Zobrazit štítek v náhledu</translation>
+        <translation>Zobrazit zaškrtávací políčko</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="510"/>
@@ -21981,17 +21983,17 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="BrowserMenu.h" line="519"/>
         <source>Add to album</source>
-        <translation type="unfinished"></translation>
+        <translation>Přidat do alba</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="522"/>
         <source>Remove from this album</source>
-        <translation type="unfinished"></translation>
+        <translation>Odebrat z tohoto alba</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="523"/>
         <source>Remove from all albums</source>
-        <translation type="unfinished"></translation>
+        <translation>Odebrat ze všech alb</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="525"/>
@@ -22130,22 +22132,22 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="BrowserMenu.h" line="589"/>
         <source>Load...</source>
-        <translation type="unfinished">Načíst...</translation>
+        <translation>Načíst...</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="590"/>
         <source>Save...</source>
-        <translation type="unfinished">Uložit...</translation>
+        <translation>Uložit...</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="591"/>
         <source>Unload all</source>
-        <translation type="unfinished"></translation>
+        <translation>Odebrat vše</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="593"/>
         <source>Session</source>
-        <translation type="unfinished">Sezení</translation>
+        <translation>Sezení</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="594"/>
@@ -22182,12 +22184,12 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="BrowserMenu.h" line="608"/>
         <source>Edit GPS...</source>
-        <translation type="unfinished"></translation>
+        <translation>Upravit GPS...</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="609"/>
         <source>Edit EXIF...</source>
-        <translation type="unfinished"></translation>
+        <translation>Upravit EXIF...</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="610"/>
@@ -22269,7 +22271,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="BrowserMenu.h" line="631"/>
         <source>Import...</source>
-        <translation type="unfinished">Importovat...</translation>
+        <translation>Importovat...</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="632"/>
@@ -22549,7 +22551,7 @@ Chcete pokračovat?</translation>
         <location filename="TemplateData.cpp" line="2621"/>
         <source>h - Hour (01-12)</source>
         <oldsource>h - Hour (01-21)</oldsource>
-        <translation type="unfinished"></translation>
+        <translation>h – hodina (01–12)</translation>
     </message>
     <message>
         <location filename="TemplateData.cpp" line="2622"/>
@@ -22804,7 +22806,7 @@ Chcete pokračovat?</translation>
         <location filename="ViewMenu.h" line="325"/>
         <source>Open in file manager</source>
         <oldsource>Open in file explorer</oldsource>
-        <translation type="unfinished">Otevřít v průzkumníku</translation>
+        <translation>Otevřít v průzkumníku</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="326"/>
@@ -22844,7 +22846,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="ViewMenu.h" line="333"/>
         <source>Print opened images...</source>
-        <translation type="unfinished"></translation>
+        <translation>Vytisknout otevřené obrázky...</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="334"/>
@@ -22879,7 +22881,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="ViewMenu.h" line="341"/>
         <source>Paste in selection</source>
-        <translation type="unfinished"></translation>
+        <translation>Vložit výběr</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="344"/>
@@ -22999,7 +23001,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="ViewMenu.h" line="381"/>
         <source>Check/Uncheck</source>
-        <translation type="unfinished"></translation>
+        <translation>Zaškrtnout/Odškrtnout</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="422"/>
@@ -23049,7 +23051,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="ViewMenu.h" line="432"/>
         <source>Center image</source>
-        <translation type="unfinished"></translation>
+        <translation>Obrázek uprostřed</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="435"/>
@@ -23150,7 +23152,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="ViewMenu.h" line="457"/>
         <source>Grid</source>
-        <translation type="unfinished">Mřížka</translation>
+        <translation>Mřížka</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="458"/>
@@ -23489,7 +23491,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="ViewMenu.h" line="468"/>
         <source>Use transparency grid</source>
-        <translation type="unfinished"></translation>
+        <translation>Použít mřížku průhlednosti</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="469"/>
@@ -23504,7 +23506,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="ViewMenu.h" line="472"/>
         <source>Show clipping</source>
-        <translation type="unfinished"></translation>
+        <translation>Zobrazit výstřižek</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="479"/>
@@ -23620,7 +23622,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="ViewMenu.h" line="521"/>
         <source>Remove vertical strip</source>
-        <translation type="unfinished"></translation>
+        <translation>Odstranit svislý pruh</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="526"/>
@@ -23737,20 +23739,20 @@ Chcete pokračovat?</translation>
         <location filename="MyView.cpp" line="108"/>
         <location filename="ViewMenu.h" line="473"/>
         <source>Shadows</source>
-        <translation type="unfinished"></translation>
+        <translation>Stíny</translation>
     </message>
     <message>
         <location filename="MyView.cpp" line="93"/>
         <location filename="MyView.cpp" line="111"/>
         <location filename="ViewMenu.h" line="474"/>
         <source>Highlights</source>
-        <translation type="unfinished"></translation>
+        <translation>Zvýraznění</translation>
     </message>
     <message>
         <location filename="MyView.cpp" line="95"/>
         <location filename="ViewMenu.h" line="476"/>
         <source>Highlights (per channel)</source>
-        <translation type="unfinished"></translation>
+        <translation>Zvýraznění (na kanál)</translation>
     </message>
     <message>
         <location filename="MyView.cpp" line="97"/>
@@ -23762,7 +23764,7 @@ Chcete pokračovat?</translation>
         <location filename="MyView.cpp" line="106"/>
         <location filename="ViewMenu.h" line="477"/>
         <source>Clipping warning</source>
-        <translation type="unfinished"></translation>
+        <translation>Upozornění na oříznutí</translation>
     </message>
 </context>
 <context>
@@ -24111,7 +24113,7 @@ Nejvhodnější pro astrofotografii a snímky v režimu HDR.</translation>
     <message>
         <location filename="MyHistogram.cpp" line="279"/>
         <source>Useful for very high dynamic range images that have detail in extremely low and high value </source>
-        <translation type="unfinished"></translation>
+        <translation>Hodí se pro snímky s velmi vysokým dynamickým rozsahem, které zachycují detaily v extrémně nízkých i vysokých hodnotách </translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="281"/>
@@ -24126,22 +24128,22 @@ Nejvhodnější pro astrofotografii a snímky v režimu HDR.</translation>
     <message>
         <location filename="MyHistogram.cpp" line="292"/>
         <source>Show clipping</source>
-        <translation type="unfinished"></translation>
+        <translation>Zobrazit ořez</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="301"/>
         <source>Clipping mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Režim ořezávání</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="319"/>
         <source>Shadows</source>
-        <translation type="unfinished"></translation>
+        <translation>Stíny</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="320"/>
         <source>Highlights</source>
-        <translation type="unfinished"></translation>
+        <translation>Zvýraznění</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="321"/>
@@ -24233,7 +24235,7 @@ Nejvhodnější pro astrofotografii a snímky v režimu HDR.</translation>
     <message>
         <location filename="MyTabBar.cpp" line="266"/>
         <source>Compare open images</source>
-        <translation type="unfinished"></translation>
+        <translation>Porovnat otevřené obrázky</translation>
     </message>
     <message>
         <location filename="MyTabBar.cpp" line="275"/>
@@ -24252,7 +24254,7 @@ Nejvhodnější pro astrofotografii a snímky v režimu HDR.</translation>
     <message>
         <location filename="MyTemplateComboEdit.h" line="180"/>
         <source>Do you want to delete all your name templates?</source>
-        <translation type="unfinished">Chcete smazat všechny šablony?</translation>
+        <translation>Chcete smazat všechny své šablony jmen?</translation>
     </message>
     <message>
         <location filename="MyTemplateComboEdit.h" line="254"/>
@@ -24274,7 +24276,7 @@ Můžete ji změnit v nabídce Nastavení › Katalog.</translation>
     <message>
         <location filename="MyThumbView.cpp" line="787"/>
         <source>Updating catalog, please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktualizace katalogu, čekejte prosím...</translation>
     </message>
     <message>
         <location filename="MyThumbView.cpp" line="805"/>
@@ -24351,12 +24353,12 @@ Můžete ji změnit v nabídce Nastavení › Katalog.</translation>
     <message>
         <location filename="WebUploader.cpp" line="439"/>
         <source>The authorization request failed.</source>
-        <translation type="unfinished"></translation>
+        <translation>Požadavek na autorizaci se nezdařil.</translation>
     </message>
     <message>
         <location filename="WebUploader.cpp" line="554"/>
         <source>This service is not configured in this build (missing client identifier).</source>
-        <translation type="unfinished"></translation>
+        <translation>Tato služba není v této verzi nakonfigurována (chybí identifikátor klienta).</translation>
     </message>
 </context>
 <context>
@@ -24687,7 +24689,7 @@ Můžete ji změnit v nabídce Nastavení › Katalog.</translation>
     <message>
         <location filename="PaintWidget.ui" line="1481"/>
         <source>Hardness</source>
-        <translation type="unfinished"></translation>
+        <translation>Tvrdost</translation>
     </message>
     <message>
         <location filename="PaintWidget.ui" line="1533"/>
@@ -24797,7 +24799,7 @@ Můžete ji změnit v nabídce Nastavení › Katalog.</translation>
     <message>
         <location filename="PreviewInfo.cpp" line="488"/>
         <source>Favorites</source>
-        <translation type="unfinished">Oblíbené</translation>
+        <translation>Oblíbené</translation>
     </message>
     <message>
         <location filename="PreviewInfo.cpp" line="545"/>
@@ -24823,22 +24825,22 @@ Můžete ji změnit v nabídce Nastavení › Katalog.</translation>
     <message>
         <location filename="PiwigoUploader.cpp" line="28"/>
         <source>Album</source>
-        <translation type="unfinished">Album</translation>
+        <translation>Album</translation>
     </message>
     <message>
         <location filename="PiwigoUploader.cpp" line="90"/>
         <source>The Piwigo server returned an error.</source>
-        <translation type="unfinished"></translation>
+        <translation>Server Piwigo vrátil chybu.</translation>
     </message>
     <message>
         <location filename="PiwigoUploader.cpp" line="101"/>
         <source>The Piwigo gallery is not configured.</source>
-        <translation type="unfinished"></translation>
+        <translation>Galerie Piwigo není nakonfigurována.</translation>
     </message>
     <message>
         <location filename="PiwigoUploader.cpp" line="120"/>
         <source>Piwigo login failed: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Přihlášení do Piwigo se nezdařilo: %1</translation>
     </message>
 </context>
 <context>
@@ -25505,12 +25507,12 @@ Můžete ji změnit v nabídce Nastavení › Katalog.</translation>
     <message>
         <location filename="SearchField.cpp" line="1098"/>
         <source>is between (today)</source>
-        <translation type="unfinished"></translation>
+        <translation>je v rozmezí (dnes)</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="1099"/>
         <source>is within the last</source>
-        <translation type="unfinished"></translation>
+        <translation>je v rámci posledních</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="1188"/>
@@ -25587,7 +25589,7 @@ Můžete ji změnit v nabídce Nastavení › Katalog.</translation>
     <message>
         <location filename="SearchField.cpp" line="1091"/>
         <source>day(s)</source>
-        <translation type="unfinished">dní</translation>
+        <translation>dní</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="1092"/>
@@ -25600,32 +25602,32 @@ Můžete ji změnit v nabídce Nastavení › Katalog.</translation>
     <message>
         <location filename="SearchGroup.ui" line="20"/>
         <source>Form</source>
-        <translation type="unfinished"></translation>
+        <translation>Formulář</translation>
     </message>
     <message>
         <location filename="SearchGroup.ui" line="62"/>
         <source>Add &gt;&gt;</source>
-        <translation type="unfinished">Přidat &gt;&gt;</translation>
+        <translation>Přidat &gt;&gt;</translation>
     </message>
     <message>
         <location filename="SearchGroup.ui" line="72"/>
         <source>Clear all</source>
-        <translation type="unfinished">Smazat vše</translation>
+        <translation>Smazat vše</translation>
     </message>
     <message>
         <location filename="SearchGroup.ui" line="92"/>
         <source>Match inside this group</source>
-        <translation type="unfinished"></translation>
+        <translation>Shoda v této skupině</translation>
     </message>
     <message>
         <location filename="SearchGroup.ui" line="100"/>
         <source>AND</source>
-        <translation type="unfinished">A</translation>
+        <translation>A</translation>
     </message>
     <message>
         <location filename="SearchGroup.ui" line="105"/>
         <source>OR</source>
-        <translation type="unfinished">NEBO</translation>
+        <translation>NEBO</translation>
     </message>
 </context>
 <context>
@@ -25916,7 +25918,7 @@ Můžete ji změnit v nabídce Nastavení › Katalog.</translation>
     <message>
         <location filename="ViewWatermarkAction.cpp" line="255"/>
         <source>Angle</source>
-        <translation type="unfinished">Úhel</translation>
+        <translation>Úhel</translation>
     </message>
     <message>
         <location filename="ViewWatermarkAction.cpp" line="264"/>
@@ -25947,7 +25949,7 @@ Můžete ji změnit v nabídce Nastavení › Katalog.</translation>
     <message>
         <location filename="WebDavUploader.cpp" line="78"/>
         <source>The WebDAV folder is not configured.</source>
-        <translation type="unfinished"></translation>
+        <translation>Složka WebDAV není nakonfigurována.</translation>
     </message>
 </context>
 <context>
@@ -25963,37 +25965,37 @@ Můžete ji změnit v nabídce Nastavení › Katalog.</translation>
     <message>
         <location filename="WebUploader.cpp" line="163"/>
         <source>Unable to open %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nelze otevřít %1</translation>
     </message>
     <message>
         <location filename="WebUploader.cpp" line="200"/>
         <source>Authorization received, you can close this window and return to XnView.</source>
-        <translation type="unfinished"></translation>
+        <translation>Oprávnění bylo uděleno, můžete toto okno zavřít a vrátit se do XnView.</translation>
     </message>
     <message>
         <location filename="WebUploader.cpp" line="204"/>
         <source>Unable to listen on local port %1 for the authorization callback.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nelze použít lokální port %1 pro zpětné volání autorizace.</translation>
     </message>
     <message>
         <location filename="WebUploader.cpp" line="226"/>
         <source>HTTP error %1: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Chyba HTTP %1: %2</translation>
     </message>
     <message>
         <location filename="WebUploader.cpp" line="321"/>
         <source>URL</source>
-        <translation type="unfinished">URL</translation>
+        <translation>URL</translation>
     </message>
     <message>
         <location filename="WebUploader.cpp" line="322"/>
         <source>Username</source>
-        <translation type="unfinished">Uživatelské jméno</translation>
+        <translation>Uživatelské jméno</translation>
     </message>
     <message>
         <location filename="WebUploader.cpp" line="323"/>
         <source>Password</source>
-        <translation type="unfinished">Heslo</translation>
+        <translation>Heslo</translation>
     </message>
 </context>
 <context>
@@ -26093,12 +26095,12 @@ Chcete zachovat náhledy?
     <message>
         <location filename="xnview.cpp" line="501"/>
         <source>Catalog update</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktualizace katalogu</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="501"/>
         <source>You need to update the catalog (Settings&gt;Catalog&gt;Update metadatas) if you want to use new node in &apos;Catalog Filter&apos;. </source>
-        <translation type="unfinished"></translation>
+        <translation>Pokud chcete ve „Filtru katalogu“ použít nový uzel, musíte katalog aktualizovat (Nastavení &gt; Katalog &gt; Aktualizovat metadata). </translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="897"/>
@@ -26114,17 +26116,17 @@ Chcete zachovat náhledy?
     <message>
         <location filename="xnview.cpp" line="2631"/>
         <source>Compare</source>
-        <translation type="unfinished">Porovnat</translation>
+        <translation>Porovnat</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="2631"/>
         <source>At least 2 images must be opened in tabs.</source>
-        <translation type="unfinished"></translation>
+        <translation>V záložkách musí být otevřené alespoň 2 obrázky.</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="2685"/>
         <source>Tabs</source>
-        <translation type="unfinished">Záložky</translation>
+        <translation>Záložky</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="2685"/>
@@ -26136,7 +26138,9 @@ Chcete zachovat náhledy?
         <source>Catalog is disabled
 Metadata (check, ratings/colour labels and other file details)
 will not be saved to the database.</source>
-        <translation type="unfinished"></translation>
+        <translation>Katalog je deaktivován
+Metadata (zaškrtnutí, hodnocení/barevné štítky a další podrobnosti o souborech)
+se do databáze neuloží.</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="983"/>
@@ -26148,7 +26152,9 @@ will not be saved to the database.</source>
         <source>There is a problem to update Catalog:
 (Error: % 1)
 Please contact the developer.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nastal problém při aktualizaci katalogu:
+(Chyba: % 1)
+Obraťte se prosím na vývojáře.</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="983"/>
