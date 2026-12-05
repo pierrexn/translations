@@ -295,21 +295,21 @@
         <source>Would you like to discard your edits and delete 
 &quot;%1&quot;?</source>
         <translation>您確定要放棄您的編輯並刪除
-&quot;%1&quot;？</translation>
+&apos;%1&apos;？</translation>
     </message>
     <message>
         <location filename="ViewWindow.cpp" line="2471"/>
         <source>Are you sure to delete 
 &quot;%1&quot;?</source>
         <translation>您確定要刪除 
-&quot;%1&quot;？</translation>
+&apos;%1&apos;？</translation>
     </message>
     <message>
         <location filename="ViewWindow.cpp" line="2475"/>
         <source>Are you sure to delete 
 &quot;%1&quot; (%2 items)?</source>
         <translation>您確定要刪除
-&quot;%1&quot; (%2 項)？</translation>
+&apos;%1&apos; (%2 項)？</translation>
     </message>
     <message>
         <location filename="ViewWindow.cpp" line="3194"/>
@@ -349,7 +349,7 @@
 &quot;%1&quot;?
 </oldsource>
         <translation>您要將改變內容存到
-&quot;%1&quot;嗎？</translation>
+&apos;%1&apos; 嗎？</translation>
     </message>
     <message>
         <location filename="ViewWindow.cpp" line="263"/>
@@ -453,7 +453,7 @@
     <message>
         <location filename="AddressBar.cpp" line="1198"/>
         <source>Remove &quot;%1&quot; from the history?</source>
-        <translation>要從歷史記錄中移除 &quot;%1&quot; 嗎?</translation>
+        <translation>要從歷史記錄中移除 &apos;%1&apos; 嗎?</translation>
     </message>
 </context>
 <context>
@@ -559,7 +559,7 @@
 Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>此資料夾最愛項目指向一個不存在的資料夾.
 
-您是否要刪除此資料夾最愛項目 &quot;%1&quot;？</translation>
+您是否要刪除此資料夾最愛項目 &apos;%1&apos;？</translation>
     </message>
 </context>
 <context>
@@ -3452,7 +3452,7 @@ Do you want to overwrite it?</oldsource>
     <message>
         <location filename="DlgComment.ui" line="107"/>
         <source>Description (stored in descript.ion file)</source>
-        <translation>描述 (僅儲存在檔案 descript.ion 裡)</translation>
+        <translation>描述 (僅儲存至檔案 descript.ion 裡)</translation>
     </message>
     <message>
         <location filename="DlgComment.ui" line="90"/>
@@ -3469,7 +3469,7 @@ Do you want to overwrite it?</oldsource>
         <location filename="DlgComment.ui" line="138"/>
         <source>&amp;Write</source>
         <oldsource>Write</oldsource>
-        <translation>寫入目前的單一檔案(&amp;W)</translation>
+        <translation>寫入眼前的單一檔案(&amp;W)</translation>
     </message>
     <message>
         <location filename="DlgComment.ui" line="145"/>
@@ -4090,16 +4090,16 @@ Do you want to overwrite it?</source>
         <source>The preset &quot;%1&quot; has been modified.
 
 Load &quot;%2&quot; and discard the changes?</source>
-        <translation>預設合集 &quot;%1&quot; 已修改.
+        <translation>預設合集 &apos;%1&apos; 已修改.
 
-要載入 &quot;%2&quot; 並捨棄變更嗎?</translation>
+要載入 &apos;%2&apos; 並捨棄變更嗎?</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1380"/>
         <source>Load the preset &quot;%1&quot;?
 
 The current settings will be replaced.</source>
-        <translation>要載入預設合集 &quot;%1&quot; 嗎?
+        <translation>要載入預設合集 &apos;%1&apos; 嗎?
 
 目前的設定將會被取代.</translation>
     </message>
@@ -4367,25 +4367,27 @@ The current settings will be replaced.</source>
     <message>
         <location filename="DlgConvert.cpp" line="461"/>
         <source>Copy to clipboard</source>
-        <translation type="unfinished"></translation>
+        <translation>複製到剪貼簿</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1170"/>
         <location filename="DlgConvert.cpp" line="3623"/>
         <source>Current settings</source>
-        <translation type="unfinished"></translation>
+        <translation>目前的設定</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1402"/>
         <source>Reload preset</source>
-        <translation type="unfinished"></translation>
+        <translation>重新載入預設合集</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1402"/>
         <source>The preset &quot;%1&quot; has been modified.
 
 Reload it and discard the changes?</source>
-        <translation type="unfinished"></translation>
+        <translation>預設合集 &apos;%1&apos; 已被修改.
+
+是否要重新載入並捨棄變更？</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="2836"/>
@@ -5693,7 +5695,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvert.ui" line="861"/>
         <source>Recipient</source>
-        <translation type="unfinished">收件人</translation>
+        <translation>收件人</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="897"/>
@@ -5965,7 +5967,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertCrystallize.ui" line="123"/>
         <source>Scale</source>
-        <translation type="unfinished">縮放比例尺</translation>
+        <translation>縮放比例尺</translation>
     </message>
     <message>
         <location filename="DlgConvertCrystallize.ui" line="160"/>
@@ -6247,7 +6249,7 @@ Do you want to continue?</source>
         <location filename="DlgConvertIptc.ui" line="124"/>
         <source>Keep and add new value
  (Keywords and supplemental categories)</source>
-        <translation>保留並加入新值
+        <translation>保留原值, 並加入新值
 (關鍵字和補充類別)</translation>
     </message>
     <message>
@@ -6643,7 +6645,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertQRcode.ui" line="185"/>
         <source>Scale</source>
-        <translation type="unfinished">縮放比例尺</translation>
+        <translation>縮放比例尺</translation>
     </message>
     <message>
         <location filename="DlgConvertQRcode.ui" line="216"/>
@@ -7619,7 +7621,7 @@ Do you want to continue?</source>
         <location filename="DlgCulling.cpp" line="805"/>
         <location filename="DlgCulling.cpp" line="832"/>
         <source>Culling</source>
-        <translation type="unfinished">剔除條件</translation>
+        <translation>剔除條件</translation>
     </message>
     <message>
         <location filename="DlgCulling.cpp" line="146"/>
@@ -7648,7 +7650,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgCulling.cpp" line="154"/>
         <source>List the files matching the conditions in the input tab</source>
-        <translation type="unfinished">列出 &apos;輸入頁簽&apos; 中符合條件的檔案</translation>
+        <translation>列出 &apos;輸入頁簽&apos; 中符合條件的檔案</translation>
     </message>
     <message>
         <location filename="DlgCulling.cpp" line="156"/>
@@ -7673,12 +7675,12 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgCulling.cpp" line="205"/>
         <source>Save current culling</source>
-        <translation type="unfinished">儲存目前的 &apos;剔除條件&apos;</translation>
+        <translation>儲存目前的 &apos;剔除條件&apos;</translation>
     </message>
     <message>
         <location filename="DlgCulling.cpp" line="207"/>
         <source>Delete current culling</source>
-        <translation type="unfinished">刪除目前的 &apos;剔除條件&apos;</translation>
+        <translation>刪除目前的 &apos;剔除條件&apos;</translation>
     </message>
     <message>
         <location filename="DlgCulling.cpp" line="215"/>
@@ -7785,7 +7787,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgCulling.cpp" line="472"/>
         <source>Preset culling name:</source>
-        <translation type="unfinished">&apos;剔除條件&apos; 的預設合集名稱:</translation>
+        <translation>&apos;剔除條件&apos; 的預設合集名稱:</translation>
     </message>
     <message>
         <location filename="DlgCulling.cpp" line="591"/>
@@ -7893,7 +7895,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgCulling.cpp" line="881"/>
         <source>In progress</source>
-        <translation type="unfinished">載入中</translation>
+        <translation>載入中</translation>
     </message>
     <message>
         <location filename="DlgCulling.cpp" line="882"/>
@@ -8291,7 +8293,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgEditGps.ui" line="280"/>
         <source>Write</source>
-        <translation>寫入目前的單一檔案</translation>
+        <translation>寫入眼前的單一檔案</translation>
     </message>
     <message>
         <location filename="DlgEditGps.ui" line="287"/>
@@ -8341,7 +8343,7 @@ Do you want to continue?</source>
         <location filename="DlgEditXMP.ui" line="163"/>
         <source>Don&apos;t load field values</source>
         <oldsource>Don&apos;t  load field values</oldsource>
-        <translation>不載入欄位值</translation>
+        <translation>複選時, 不載入 (各別檔案的) 欄位值</translation>
     </message>
     <message>
         <location filename="DlgEditXMP.cpp" line="42"/>
@@ -8353,7 +8355,7 @@ Do you want to continue?</source>
         <location filename="DlgEditXMP.cpp" line="43"/>
         <source>&amp;Write</source>
         <oldsource>Write</oldsource>
-        <translation>寫入目前的單一檔案(&amp;W)</translation>
+        <translation>寫入眼前的單一檔案(&amp;W)</translation>
     </message>
     <message>
         <location filename="DlgEditXMP.cpp" line="44"/>
@@ -8364,7 +8366,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgEditXMP.cpp" line="142"/>
         <source>Field values are not loaded because &apos;Do not load field values&apos; is checked</source>
-        <translation>因 &apos;不載入欄位值&apos; 已勾選, 故未載入欄位值</translation>
+        <translation>因 &apos;複選時, 不載入 (各別檔案的) 欄位值&apos; 已勾選, 故未載入欄位值</translation>
     </message>
     <message>
         <location filename="DlgEditXMP.cpp" line="257"/>
@@ -9875,7 +9877,7 @@ Subfolders will be created. </source>
         <location filename="DlgIptc.cpp" line="49"/>
         <source>&amp;Write</source>
         <oldsource>Write</oldsource>
-        <translation>寫入目前的單一檔案(&amp;W)</translation>
+        <translation>寫入眼前的單一檔案(&amp;W)</translation>
     </message>
     <message>
         <location filename="DlgIptc.cpp" line="176"/>
@@ -9945,7 +9947,7 @@ Subfolders will be created. </source>
     <message>
         <location filename="DlgIptc.cpp" line="368"/>
         <source>Field values are not loaded because &apos;Do not load field values&apos; is checked</source>
-        <translation>因 &apos;不載入欄位值&apos; 已勾選, 故未載入欄位值</translation>
+        <translation>因 &apos;複選時, 不載入 (各別檔案的) 欄位值&apos; 已勾選, 故未載入欄位值</translation>
     </message>
     <message>
         <location filename="DlgIptc.cpp" line="1718"/>
@@ -10051,7 +10053,7 @@ Please make sure that files are not read-only!</oldsource>
         <location filename="DlgIptc.ui" line="889"/>
         <source>Don&apos;t load field values</source>
         <oldsource>Don&apos;t  load field values</oldsource>
-        <translation>不載入欄位值</translation>
+        <translation>複選時, 不載入 (各別檔案的) 欄位值</translation>
     </message>
     <message>
         <location filename="DlgIptc.ui" line="821"/>
@@ -10182,12 +10184,12 @@ Please make sure that files are not read-only!</oldsource>
     <message>
         <location filename="DlgIptc.ui" line="716"/>
         <source>Multiple selection</source>
-        <translation>複選</translation>
+        <translation>複選時</translation>
     </message>
     <message>
         <location filename="DlgIptc.ui" line="725"/>
         <source>Keep and add new value (Keywords and supplemental categories)</source>
-        <translation>保留並加入新值 (關鍵字和補充類別)</translation>
+        <translation>保留原值, 並加入新值 (關鍵字和補充類別)</translation>
     </message>
     <message>
         <location filename="DlgIptc.ui" line="872"/>
@@ -10197,12 +10199,12 @@ Please make sure that files are not read-only!</oldsource>
     <message>
         <location filename="DlgIptc.ui" line="732"/>
         <source>Keep original value if new value is empty</source>
-        <translation>若新值為空則保留原值</translation>
+        <translation>若新值為空時, 則保留原值</translation>
     </message>
     <message>
         <location filename="DlgIptc.ui" line="739"/>
         <source>Replace only if original value is empty</source>
-        <translation>若原值為空才替換</translation>
+        <translation>只有原值為空時, 才將原值替換成新值</translation>
     </message>
     <message>
         <location filename="DlgIptc.ui" line="664"/>
@@ -10663,12 +10665,12 @@ Please make sure that files are not read-only!</oldsource>
     <message>
         <location filename="DlgPrint.ui" line="227"/>
         <source>Y scale</source>
-        <translation type="unfinished">垂直縮放比例尺</translation>
+        <translation>垂直縮放比例尺</translation>
     </message>
     <message>
         <location filename="DlgPrint.ui" line="244"/>
         <source>X scale</source>
-        <translation type="unfinished">水平縮放比例尺</translation>
+        <translation>水平縮放比例尺</translation>
     </message>
     <message>
         <location filename="DlgPrint.ui" line="284"/>
@@ -12561,7 +12563,7 @@ Do you want to remove them?</source>
     <message>
         <location filename="DlgSettingsBrowser.ui" line="91"/>
         <source>Change EXIF orientation ONLY (if possible)</source>
-        <translation>只變更 EXIF 方向 (可能的話)</translation>
+        <translation>僅修改照片的 EXIF 方向標籤 (可能的話), 而不重新編碼或破壞原始畫質</translation>
     </message>
     <message>
         <location filename="DlgSettingsBrowser.ui" line="98"/>
@@ -12827,13 +12829,13 @@ Do you want to remove entries assigned to a category?</oldsource>
     <message>
         <location filename="DlgSettingsCache.ui" line="471"/>
         <source>Rebuild thumbnails</source>
-        <translation>由 &apos;列表裡全部或已選取之路徑&apos; 重建 &apos;資料庫&apos; 裡的縮圖</translation>
+        <translation>由 &apos;列表裡全部或已選取之路徑(及其檔案)&apos; 重建 &apos;資料庫&apos; 裡的縮圖</translation>
     </message>
     <message>
         <location filename="DlgSettingsCache.ui" line="485"/>
         <source>Update metadata</source>
         <oldsource>Update metadata...</oldsource>
-        <translation>由 &apos;列表裡全部或已選取之路徑&apos; 更新 &apos;資料庫&apos; 裡的後製資料</translation>
+        <translation>由 &apos;列表裡全部或已選取之路徑(及其檔案)&apos; 更新 &apos;資料庫&apos; 裡的後製資料</translation>
     </message>
     <message>
         <location filename="DlgSettingsCache.ui" line="542"/>
@@ -12860,7 +12862,7 @@ Do you want to remove entries assigned to a category?</oldsource>
         <location filename="DlgSettingsCache.ui" line="478"/>
         <source>Synchronize Folders...</source>
         <oldsource>Check folders...</oldsource>
-        <translation>同步 &apos;列表裡全部或已選取之路徑&apos; 及 &apos;資料庫&apos; 裡的後製資料...</translation>
+        <translation>同步 &apos;列表裡全部或已選取之路徑(及其檔案)&apos; 及 &apos;資料庫&apos; 裡的後製資料...</translation>
     </message>
     <message>
         <location filename="DlgSettingsCache.ui" line="502"/>
@@ -14896,12 +14898,12 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1125"/>
         <source>Color</source>
-        <translation>顏色</translation>
+        <translation>自訂標籤的色彩</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1133"/>
         <source>Text</source>
-        <translation>文字</translation>
+        <translation>文字色彩</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1238"/>
@@ -14911,32 +14913,32 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1244"/>
         <source>Lines under the filename in Browser &gt; View &gt; View as &gt; Thumbnails + Details.</source>
-        <translation type="unfinished"></translation>
+        <translation>選擇 &apos;瀏覽器 &gt; 檢視 &gt; 檢視方式 &gt; 縮圖 + 詳細資料&apos; 時, 顯示在檔案名稱下方的標籤列數.</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1256"/>
         <source>Filter</source>
-        <translation type="unfinished"></translation>
+        <translation>篩選</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1266"/>
         <source>Use \t for a tabulation</source>
-        <translation type="unfinished"></translation>
+        <translation>使用 (跳格字元/Tab) \t 將文字或資料排版對齊成簡單的表格或列表</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1310"/>
         <source>Insert the selected field in the selected cell</source>
-        <translation type="unfinished"></translation>
+        <translation>將 &apos;選取的欄位&apos; 插入 &apos;選取的儲存格&apos;</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1349"/>
         <source>Add a line</source>
-        <translation type="unfinished"></translation>
+        <translation>新增一列</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1356"/>
         <source>Remove the selected line</source>
-        <translation type="unfinished"></translation>
+        <translation>移除已選取的列</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1367"/>
@@ -15027,7 +15029,7 @@ Do you want to reassign?</source>
         <location filename="DlgSettingsThumbnail.ui" line="404"/>
         <location filename="DlgSettingsThumbnail.ui" line="1163"/>
         <source>Background</source>
-        <translation>背景</translation>
+        <translation>背景底色</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="451"/>
@@ -15146,7 +15148,7 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1197"/>
         <source>Reset color</source>
-        <translation>重設顏色</translation>
+        <translation>重設色彩</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1097"/>
@@ -16488,7 +16490,7 @@ Do you want to continue?</source>
         <location filename="DlgTimestamp.ui" line="262"/>
         <source>Increment at each image by</source>
         <oldsource>Increment at each images by</oldsource>
-        <translation>每張影像的值遞增</translation>
+        <translation>每張影像的時間遞增值</translation>
     </message>
     <message>
         <location filename="DlgTimestamp.ui" line="276"/>
@@ -16538,7 +16540,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgTimestamp.ui" line="548"/>
         <source>Write</source>
-        <translation>寫入目前的單一檔案</translation>
+        <translation>寫入眼前的單一檔案</translation>
     </message>
     <message>
         <location filename="DlgTimestamp.ui" line="555"/>
@@ -16677,7 +16679,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgUpdateDatabase.ui" line="35"/>
         <source>Sidecar/Master files</source>
-        <translation>XMP並行檔案/主檔案</translation>
+        <translation>&apos;XMP並行檔案/主檔案&apos;</translation>
     </message>
     <message>
         <location filename="DlgUpdateDatabase.ui" line="42"/>
@@ -17652,22 +17654,22 @@ Do you want to continue?</source>
     <message>
         <location filename="EditXMPWidget.ui" line="672"/>
         <source>Multiple selection</source>
-        <translation>複選</translation>
+        <translation>複選時</translation>
     </message>
     <message>
         <location filename="EditXMPWidget.ui" line="681"/>
         <source>Keep and add new value (Keywords)</source>
-        <translation>保留並加入新值 (關鍵字)</translation>
+        <translation>保留原值, 並加入新值 (關鍵字)</translation>
     </message>
     <message>
         <location filename="EditXMPWidget.ui" line="688"/>
         <source>Keep original value if new value is empty</source>
-        <translation>若新值為空則保留原值</translation>
+        <translation>若新值為空時, 則保留原值</translation>
     </message>
     <message>
         <location filename="EditXMPWidget.ui" line="695"/>
         <source>Replace only if original value is empty</source>
-        <translation>只有原值為空時才替換</translation>
+        <translation>只有原值為空時, 才將原值替換成新值</translation>
     </message>
     <message>
         <location filename="EditXMPWidget.ui" line="705"/>
@@ -17779,7 +17781,7 @@ Do you want to continue?</source>
 Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>此資料夾最愛項目指向一個不存在的資料夾.
 
-您是否要刪除資料夾最愛項目 &quot;%1&quot;?</translation>
+您是否要刪除資料夾最愛項目 &apos;%1&apos;?</translation>
     </message>
     <message>
         <location filename="FavoritesView.cpp" line="106"/>
@@ -18384,7 +18386,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="ItemModel.cpp" line="1050"/>
         <source>Comment, annotation</source>
-        <translation type="unfinished"></translation>
+        <translation>評論、註釋</translation>
     </message>
     <message>
         <location filename="ItemModel.cpp" line="1052"/>
@@ -19787,7 +19789,7 @@ Do you want to continue?</source>
         <location filename="InfoIPTCView.cpp" line="26"/>
         <location filename="IptcHelper.cpp" line="17"/>
         <source>Local caption</source>
-        <translation>本地端影像說明 (僅儲存在本台主機資料庫裡)</translation>
+        <translation>本地端影像說明 (僅儲存至本台主機的 XnView資料庫 裡)</translation>
     </message>
     <message>
         <location filename="InfoIPTCView.cpp" line="51"/>
@@ -21391,7 +21393,7 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="BrowserMenu.h" line="428"/>
         <source>Open file list...</source>
-        <translation>開啟檔案列表(純文字)...</translation>
+        <translation>開啟 檔案列表(純文字)...</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="434"/>
@@ -23964,29 +23966,31 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="MyHistogram.cpp" line="277"/>
         <source>Adaptive scale</source>
-        <translation type="unfinished">自適應縮放比例尺</translation>
+        <translation>自適應縮放比例尺</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="277"/>
         <source>Displays values on a linear scale, allowing extremely high peaks to be clipped (Photoshop-style). 
 Best for most images.</source>
-        <translation type="unfinished"></translation>
+        <translation>以線性縮放比例尺顯示數值, 並允許將極高的峰值截斷 (類似 Photoshop 的方式).
+最適合大多數影像.</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="278"/>
         <source>Compresses high peaks to keep them within the scale, making lower values more visible (asinh stretching). 
 Best for astrophotography and HDR images.</source>
-        <translation type="unfinished"></translation>
+        <translation>壓縮高峰值以使其維持在範圍內, 同時讓較低的數值變得更清晰可見 (asinh 延展).
+最適合天文攝影及 HDR 影像.</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="279"/>
         <source>Logarithmic scale</source>
-        <translation type="unfinished">對數縮放比例尺</translation>
+        <translation>對數縮放比例尺</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="278"/>
         <source>Non-linear adaptive scale</source>
-        <translation type="unfinished">非線性自適應縮放比例尺</translation>
+        <translation>非線性自適應縮放比例尺</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="279"/>
@@ -24001,7 +24005,7 @@ Best for astrophotography and HDR images.</source>
     <message>
         <location filename="MyHistogram.cpp" line="285"/>
         <source>Adaptive scale: clipped shadows and highlights don&apos;t flatten the rest of the histogram</source>
-        <translation type="unfinished">自適應縮放比例: 被裁平削波的暗部和高光不會導致直方圖中其餘部分變得扁平</translation>
+        <translation>自適應縮放比例: 被裁平削波的暗部和高光不會導致直方圖中其餘部分變得扁平</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="292"/>
