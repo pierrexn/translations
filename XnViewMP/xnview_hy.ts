@@ -356,7 +356,7 @@
     </message>
     <message>
         <source>Remove &quot;%1&quot; from the history?</source>
-        <translation type="unfinished"></translation>
+        <translation>Հեռացնե՞լ &quot;%1&quot;-ը պատմությունից:</translation>
     </message>
 </context>
 <context>
@@ -685,7 +685,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     </message>
     <message>
         <source>Collapse all trees</source>
-        <translation type="unfinished"></translation>
+        <translation>Կոծկել բոլոր ծառերը</translation>
     </message>
 </context>
 <context>
@@ -768,7 +768,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     </message>
     <message>
         <source>Show parent category</source>
-        <translation type="unfinished"></translation>
+        <translation>Ցուցադրել ծնող անվանակարգը</translation>
     </message>
 </context>
 <context>
@@ -3277,7 +3277,7 @@ Do you want to overwrite it?</source>
     </message>
     <message>
         <source>Errors</source>
-        <translation type="unfinished"></translation>
+        <translation>Սխալներ</translation>
     </message>
     <message>
         <source>Original</source>
@@ -3301,17 +3301,17 @@ Do you want to overwrite it?</source>
     </message>
     <message>
         <source>Details</source>
-        <translation type="unfinished"></translation>
+        <translation>Մանրամասներ</translation>
     </message>
     <message>
         <source>Summary</source>
-        <translation type="unfinished"></translation>
+        <translation>Ամփոփում</translation>
     </message>
     <message numerus="yes">
         <source>%n error(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n սխալ</numerusform>
+            <numerusform>%n սխալ</numerusform>
         </translation>
     </message>
     <message numerus="yes">
@@ -3323,61 +3323,61 @@ Do you want to overwrite it?</source>
     </message>
     <message>
         <source>Waiting</source>
-        <translation type="unfinished"></translation>
+        <translation>Սպասում</translation>
     </message>
     <message>
         <source>Errors:</source>
-        <translation type="unfinished"></translation>
+        <translation>Սխալներ.</translation>
     </message>
     <message>
         <source>Loading...</source>
-        <translation type="unfinished"></translation>
+        <translation>Բեռնում...</translation>
     </message>
     <message>
         <source>Processing...</source>
-        <translation type="unfinished"></translation>
+        <translation>Մշակում...</translation>
     </message>
     <message>
         <source>Saving...</source>
-        <translation type="unfinished"></translation>
+        <translation>Պահում...</translation>
     </message>
     <message>
         <source>Stopped</source>
-        <translation type="unfinished"></translation>
+        <translation>Ընդհատված</translation>
     </message>
     <message>
         <source>Deleted: %1, kept: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Ջնջված՝ %1, պահված՝ %2</translation>
     </message>
     <message>
         <source>Deleted</source>
-        <translation type="unfinished"></translation>
+        <translation>Ջնջված</translation>
     </message>
     <message>
         <source>Kept</source>
-        <translation type="unfinished"></translation>
+        <translation>Պահված</translation>
     </message>
     <message>
         <source>Hide presets</source>
-        <translation type="unfinished"></translation>
+        <translation>Թաքցնել նախակայումները</translation>
     </message>
     <message>
         <source>Show presets</source>
-        <translation type="unfinished"></translation>
+        <translation>Ցուցադրել նախակայումները</translation>
     </message>
     <message>
         <source>Unreadable preset</source>
-        <translation type="unfinished"></translation>
+        <translation>Անհաշվելի նախակայում</translation>
     </message>
     <message>
         <source>no action</source>
-        <translation type="unfinished"></translation>
+        <translation>չկա գործողություն</translation>
     </message>
     <message numerus="yes">
         <source>%n action(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n գործողություն</numerusform>
+            <numerusform>%n գործողություն</numerusform>
         </translation>
     </message>
     <message>
@@ -3386,15 +3386,15 @@ Do you want to overwrite it?</source>
     </message>
     <message>
         <source>ZIP: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>ZIP՝ %1</translation>
     </message>
     <message>
         <source>Email: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Էլ. փոստ՝ %1</translation>
     </message>
     <message>
         <source>FTP: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>FTP՝ %1</translation>
     </message>
     <message>
         <source>Presets</source>
@@ -3406,9 +3406,9 @@ Do you want to overwrite it?</source>
     </message>
     <message numerus="yes">
         <source>%n preset(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n նախակայում</numerusform>
+            <numerusform>%n նախակայումներ</numerusform>
         </translation>
     </message>
     <message>
@@ -3418,7 +3418,8 @@ Do you want to overwrite it?</source>
     <message>
         <source>Unable to read the preset:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Հնարավոր չէ կարդալ նախակայում՝
+%1</translation>
     </message>
     <message>
         <source>The preset &quot;%1&quot; has been modified.
@@ -18975,7 +18976,7 @@ You can change it in Settings › Catalog.</source>
     <name>PromoBanner</name>
     <message>
         <source>XnView Gallery, our photo gallery for Android, is available on Google Play.</source>
-        <translation>XnView Gallery, մեր Android-ի համար նախատեսված լուսանկարների պատկերասրահը, հասանելի է Google Play-ում։</translation>
+        <translation>XnView Gallery, Android-ի համար նախատեսված լուսանկարների մեր պատկերասրահը, հասանելի է Google Play-ում։</translation>
     </message>
     <message>
         <source>QR code</source>
