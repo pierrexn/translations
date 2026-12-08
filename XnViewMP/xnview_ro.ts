@@ -1571,6 +1571,10 @@ Vrei să ștergi favoritul „%1”?</translation>
         <source>Installed</source>
         <translation>Instalat</translation>
     </message>
+    <message>
+        <source>Update</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>DB</name>
@@ -3244,10 +3248,6 @@ Dorești să îl suprascrii?</translation>
         <translation>nu e o imagine</translation>
     </message>
     <message>
-        <source>copied</source>
-        <translation>copiat(ă)</translation>
-    </message>
-    <message>
         <source>Overwrite file</source>
         <translation>Suprascrie fișierul</translation>
     </message>
@@ -3548,6 +3548,14 @@ Reload it and discard the changes?</source>
     <message>
         <source>Reload</source>
         <translation type="unfinished">Reîncarcă</translation>
+    </message>
+    <message>
+        <source>Original kept: converted file was larger (%1)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Original kept, converted file larger:</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4427,10 +4435,6 @@ Reload it and discard the changes?</source>
         <translation>Negru</translation>
     </message>
     <message>
-        <source>&lt;</source>
-        <translation>&lt;</translation>
-    </message>
-    <message>
         <source>Save</source>
         <translation>Salvează</translation>
     </message>
@@ -4505,6 +4509,10 @@ Reload it and discard the changes?</source>
     <message>
         <source>Exit</source>
         <translation>Ieșire</translation>
+    </message>
+    <message>
+        <source>Use this output for all active presets</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -5672,6 +5680,30 @@ Reload it and discard the changes?</source>
         <source>Bottom-Right</source>
         <translation>În dreapta jos</translation>
     </message>
+    <message>
+        <source>Repeat</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Tile</source>
+        <translation type="unfinished">Dală (Mozaic)</translation>
+    </message>
+    <message>
+        <source>Staggered tile</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>X spacing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Y spacing</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>DlgConvertUnsharp</name>
@@ -5824,6 +5856,14 @@ Reload it and discard the changes?</source>
     <message>
         <source>Offset</source>
         <translation>Decalaj</translation>
+    </message>
+    <message>
+        <source>Spacing</source>
+        <translation type="unfinished">Spațiere</translation>
+    </message>
+    <message>
+        <source>Staggered</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -8259,10 +8299,160 @@ Te rugăm să te asiguri că fișierele nu sunt în modul doar citire!</translat
     </message>
 </context>
 <context>
+    <name>DlgPeople</name>
+    <message>
+        <source>Search Faces</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Apply</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Hide face</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Not a face</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Ctrl+S</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Write...</source>
+        <translation type="unfinished">Scrie...</translation>
+    </message>
+    <message>
+        <source>Grouping faces needs the latest version of the FaceTag add-on.
+Update it now?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clear the name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This is %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This is not %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show again</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Not this person</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Names have been given to faces.
+
+Do you want to write them?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Analysing photos: %1 / %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <source>%n photo(s) analysed</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%n face(s) to name</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Hidden</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Can&apos;t be compared</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Looking for faces...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No face to name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <source>%n face(s)</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Named: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Suggestion: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Who is it?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <source>%n file(s) to write</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>Write the face regions of %n file(s)?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%n face(s) not named: the person is already in the photo.</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+</context>
+<context>
     <name>DlgPlugins</name>
     <message>
         <source>Abort</source>
         <translation>Întrerupe</translation>
+    </message>
+    <message>
+        <source>Restart XnView MP to use the updated add-ons and plugins.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -9856,6 +10046,10 @@ Vrei să le redenumești?</translation>
     <message>
         <source>Columns</source>
         <translation>Coloane</translation>
+    </message>
+    <message>
+        <source>Keep the rating filter when changing folder</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -11723,10 +11917,6 @@ Dorești să-l reatribui?</translation>
         <translation type="unfinished">Filtru</translation>
     </message>
     <message>
-        <source>Use \t for a tabulation</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Insert the selected field in the selected cell</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11748,6 +11938,10 @@ Dorești să-l reatribui?</translation>
     </message>
     <message>
         <source>Default</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Use \t for a tab character, \n for a line break</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -12707,6 +12901,41 @@ Do you want to continue?</source>
         <translation>Aceasta va suprascrie regiunile feței XMP ale fișierului.
 
 Vrei să continui?</translation>
+    </message>
+    <message>
+        <source>Detect faces on open</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Use the proposed names (shown in italic) for the unnamed faces</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Accept suggestions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Ctrl+Enter: write and go to the next file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Write when changing file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Name suggestions need the latest version of the FaceTag add-on.
+Update it now?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 is already the name of another face of this photo.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Face regions of this file have been modified.
+
+Do you want to write them?</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -17116,6 +17345,10 @@ Vrei să continui?</translation>
         <source>Name - natural (numeric) order</source>
         <translation>Nume - ordine naturală (numerică)</translation>
     </message>
+    <message>
+        <source>Search faces...</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>MenuGlobal</name>
@@ -19609,6 +19842,17 @@ O poți schimba în Setări › Catalog.</translation>
     <message>
         <source>Slideshow</source>
         <translation>Prezentare de imagini</translation>
+    </message>
+</context>
+<context>
+    <name>TagEntryDelegate</name>
+    <message>
+        <source>Accept: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reject</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>

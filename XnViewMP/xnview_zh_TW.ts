@@ -4,132 +4,132 @@
 <context>
     <name>@default</name>
     <message>
-        <location filename="MyThumbSettings.cpp" line="976"/>
+        <location filename="MyThumbSettings.cpp" line="1008"/>
         <source>Uncolored</source>
         <translation>無顏色標籤</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="982"/>
+        <location filename="MyThumbSettings.cpp" line="1014"/>
         <source>Important</source>
         <translation>重要</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="982"/>
+        <location filename="MyThumbSettings.cpp" line="1014"/>
         <source>Red</source>
         <translation>紅</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="982"/>
+        <location filename="MyThumbSettings.cpp" line="1014"/>
         <source>Select</source>
         <translation>選取</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="983"/>
+        <location filename="MyThumbSettings.cpp" line="1015"/>
         <source>Work</source>
         <translation>工作</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="983"/>
+        <location filename="MyThumbSettings.cpp" line="1015"/>
         <source>Yellow</source>
         <translation>黃</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="983"/>
+        <location filename="MyThumbSettings.cpp" line="1015"/>
         <source>Second</source>
         <translation>秒</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="984"/>
+        <location filename="MyThumbSettings.cpp" line="1016"/>
         <source>Personal</source>
         <translation>個人</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="984"/>
+        <location filename="MyThumbSettings.cpp" line="1016"/>
         <source>Green</source>
         <translation>綠</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="984"/>
+        <location filename="MyThumbSettings.cpp" line="1016"/>
         <source>Approved</source>
         <translation>認可</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="985"/>
+        <location filename="MyThumbSettings.cpp" line="1017"/>
         <source>To do</source>
         <translation>待辦</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="985"/>
+        <location filename="MyThumbSettings.cpp" line="1017"/>
         <source>Blue</source>
         <translation>藍</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="985"/>
+        <location filename="MyThumbSettings.cpp" line="1017"/>
         <source>Review</source>
         <translation>審閱</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="986"/>
+        <location filename="MyThumbSettings.cpp" line="1018"/>
         <source>Later</source>
         <translation>稍後</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="986"/>
+        <location filename="MyThumbSettings.cpp" line="1018"/>
         <source>Purple</source>
         <translation>紫</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="986"/>
+        <location filename="MyThumbSettings.cpp" line="1018"/>
         <source>To Do</source>
         <translation>待辦</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="987"/>
+        <location filename="MyThumbSettings.cpp" line="1019"/>
         <source>Orange</source>
         <translation>橘</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="988"/>
+        <location filename="MyThumbSettings.cpp" line="1020"/>
         <source>Grey</source>
         <translation>灰</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="989"/>
+        <location filename="MyThumbSettings.cpp" line="1021"/>
         <source>Black</source>
         <translation>黑</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="990"/>
+        <location filename="MyThumbSettings.cpp" line="1022"/>
         <source>White</source>
         <translation>白</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="856"/>
+        <location filename="MyThumbSettings.cpp" line="886"/>
         <source>Unrated</source>
         <translation>無評分標籤</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="857"/>
+        <location filename="MyThumbSettings.cpp" line="887"/>
         <source>Poor</source>
         <translation>較差</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="858"/>
+        <location filename="MyThumbSettings.cpp" line="888"/>
         <source>Fair</source>
         <translation>尚可</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="859"/>
+        <location filename="MyThumbSettings.cpp" line="889"/>
         <source>Average</source>
         <translation>普通</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="860"/>
+        <location filename="MyThumbSettings.cpp" line="890"/>
         <source>Good</source>
         <translation>良好</translation>
     </message>
     <message>
-        <location filename="MyThumbSettings.cpp" line="861"/>
+        <location filename="MyThumbSettings.cpp" line="891"/>
         <source>Excellent</source>
         <translation>極佳</translation>
     </message>
@@ -618,22 +618,22 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
 <context>
     <name>BrowserWindow</name>
     <message>
-        <location filename="BrowserWindow.cpp" line="1794"/>
+        <location filename="BrowserWindow.cpp" line="1801"/>
         <source>Folders</source>
         <translation>資料夾</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="1798"/>
+        <location filename="BrowserWindow.cpp" line="1805"/>
         <source>Favorites</source>
         <translation>資料夾最愛</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="1813"/>
+        <location filename="BrowserWindow.cpp" line="1820"/>
         <source>Categories</source>
         <translation>類別</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="1855"/>
+        <location filename="BrowserWindow.cpp" line="1862"/>
         <source>Info</source>
         <translation>資訊</translation>
     </message>
@@ -654,163 +654,163 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>資料庫已毀損. 請您檢查後再繼續！</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="1695"/>
+        <location filename="BrowserWindow.cpp" line="1696"/>
         <source>Add to Favorites</source>
         <translation>加入資料夾最愛</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="1802"/>
+        <location filename="BrowserWindow.cpp" line="1809"/>
         <source>Catalog Filter</source>
         <oldsource>Categories Filter</oldsource>
         <translation>資料庫篩選器</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="1818"/>
+        <location filename="BrowserWindow.cpp" line="1825"/>
         <source>Category Sets</source>
         <translation>類別合集</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="2081"/>
+        <location filename="BrowserWindow.cpp" line="2088"/>
         <source>Global</source>
         <translation>全域性</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="2081"/>
+        <location filename="BrowserWindow.cpp" line="2088"/>
         <source>Current folder</source>
         <translation>目前資料夾</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="2081"/>
+        <location filename="BrowserWindow.cpp" line="2088"/>
         <source>Current folder (Recursive)</source>
         <translation>目前資料夾 (包含子資料夾)</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="2116"/>
+        <location filename="BrowserWindow.cpp" line="2123"/>
         <source>Collapse all trees</source>
         <translation>收合所有樹狀結構</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="2341"/>
+        <location filename="BrowserWindow.cpp" line="2348"/>
         <source>Thumbnails</source>
         <translation>縮圖</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="3545"/>
+        <location filename="BrowserWindow.cpp" line="3552"/>
         <source>&lt;Search results&gt;</source>
         <translation>&lt;搜尋結果&gt;</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="3644"/>
+        <location filename="BrowserWindow.cpp" line="3651"/>
         <source>This folder doesn&apos;t exist!</source>
         <translation>資料夾不存在！</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="3881"/>
+        <location filename="BrowserWindow.cpp" line="3888"/>
         <source>Favorite name:</source>
         <translation>資料夾最愛項目名稱:</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4138"/>
+        <location filename="BrowserWindow.cpp" line="4145"/>
         <source>Delete item</source>
         <translation>刪除項目</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4139"/>
+        <location filename="BrowserWindow.cpp" line="4146"/>
         <source>Are you sure to delete &apos;%1&apos;?</source>
         <translation>您確定要刪除 &apos;%1&apos; 嗎？</translation>
     </message>
     <message numerus="yes">
-        <location filename="BrowserWindow.cpp" line="4146"/>
+        <location filename="BrowserWindow.cpp" line="4153"/>
         <source>Are you sure to delete these %n item(s)?</source>
         <translation>
             <numerusform>您確定要刪除這 %n 個項目嗎？</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4234"/>
+        <location filename="BrowserWindow.cpp" line="4241"/>
         <source>The files cannot be renamed, an error occurred.</source>
         <translation>檔案重新命名時發生錯誤.</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="3644"/>
-        <location filename="BrowserWindow.cpp" line="4234"/>
+        <location filename="BrowserWindow.cpp" line="3651"/>
+        <location filename="BrowserWindow.cpp" line="4241"/>
         <source>Error</source>
         <translation>錯誤</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="1863"/>
+        <location filename="BrowserWindow.cpp" line="1870"/>
         <source>Metadata</source>
         <translation>拍攝參數</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="1872"/>
+        <location filename="BrowserWindow.cpp" line="1879"/>
         <source>Histogram</source>
         <translation>直方圖</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="2131"/>
+        <location filename="BrowserWindow.cpp" line="2138"/>
         <source>&lt;b&gt;Catalog filter&lt;/b&gt;&lt;br&gt;Left-click to filter&lt;br&gt;&amp;bull; Shift/Ctrl - multi-select&lt;br&gt;&amp;bull; Alt - exclude items&lt;br&gt;Right-click to open node options&lt;br&gt;Drag &amp; drop onto a node to assign</source>
         <translation>&lt;b&gt;[ 資料庫篩選器 ]&lt;/b&gt;&lt;br&gt;左鍵單擊項目開始篩選流程:&lt;br&gt;&amp;bull; Shift - 整段選取&lt;br&gt;&amp;bull; Ctrl/Cmd - 複選&lt;br&gt;&amp;bull; Alt/Opt - 排除項目&lt;br&gt;右鍵單擊開啟功能選單&lt;br&gt;將檔案拖放到項目上進行指派</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="3547"/>
+        <location filename="BrowserWindow.cpp" line="3554"/>
         <source>&lt;Checked files&gt;</source>
         <translation>&lt;勾選的檔案&gt;</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="3549"/>
+        <location filename="BrowserWindow.cpp" line="3556"/>
         <source>&lt;Catalog filter results&gt;</source>
         <translation>&lt;資料庫篩選器: 篩選結果&gt;</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="3551"/>
+        <location filename="BrowserWindow.cpp" line="3558"/>
         <source>&lt;files&gt;</source>
         <translation>&lt;檔案&gt;</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4129"/>
+        <location filename="BrowserWindow.cpp" line="4136"/>
         <source>Delete items &amp; companions</source>
         <translation>刪除檔案及其並行檔案</translation>
     </message>
     <message numerus="yes">
-        <location filename="BrowserWindow.cpp" line="4130"/>
+        <location filename="BrowserWindow.cpp" line="4137"/>
         <source>Are you sure to delete these %n item(s) - %1 item(s) selected?</source>
         <translation>
             <numerusform>您確定要刪除這 %n 個項目嗎 (已選取 %1 項)？</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4664"/>
+        <location filename="BrowserWindow.cpp" line="4671"/>
         <source>Search...</source>
         <translation>搜尋...</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4665"/>
+        <location filename="BrowserWindow.cpp" line="4672"/>
         <source>Add to favorites...</source>
         <translation>加入資料夾最愛...</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4668"/>
+        <location filename="BrowserWindow.cpp" line="4675"/>
         <source>Start slideshow</source>
         <translation>啟動幻燈片</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4670"/>
+        <location filename="BrowserWindow.cpp" line="4677"/>
         <source>Open in file manager</source>
         <translation>開啟於檔案總管中</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4673"/>
+        <location filename="BrowserWindow.cpp" line="4680"/>
         <source>Properties</source>
         <translation>屬性</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4780"/>
+        <location filename="BrowserWindow.cpp" line="4787"/>
         <source>Load filelist</source>
         <translation>載入檔案列表</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4145"/>
+        <location filename="BrowserWindow.cpp" line="4152"/>
         <source>Delete items</source>
         <translation>刪除項目</translation>
     </message>
@@ -820,39 +820,39 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>自訂工具列...</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="1703"/>
+        <location filename="BrowserWindow.cpp" line="1704"/>
         <source>Add Favorite...</source>
         <translation>加入資料夾最愛...</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="2061"/>
-        <location filename="BrowserWindow.cpp" line="2073"/>
+        <location filename="BrowserWindow.cpp" line="2068"/>
+        <location filename="BrowserWindow.cpp" line="2080"/>
         <source>AND</source>
         <translation>每一個</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="2061"/>
-        <location filename="BrowserWindow.cpp" line="2067"/>
+        <location filename="BrowserWindow.cpp" line="2068"/>
+        <location filename="BrowserWindow.cpp" line="2074"/>
         <source>OR</source>
         <translation>任一個</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="2062"/>
+        <location filename="BrowserWindow.cpp" line="2069"/>
         <source>&lt;b&gt;Match&lt;/b&gt;&lt;br&gt;OR - match any selected entry&lt;br&gt;AND - match all selected entries</source>
         <translation>&lt;b&gt;[ 匹配 ]&lt;/b&gt;&lt;br&gt;任一個 - 匹配任一個複選的項目&lt;br&gt;每一個 - 匹配每一個複選的項目</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4662"/>
+        <location filename="BrowserWindow.cpp" line="4669"/>
         <source>Show files in subfolders</source>
         <translation>顯示子資料夾檔案</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4610"/>
+        <location filename="BrowserWindow.cpp" line="4617"/>
         <source>Delete folder</source>
         <translation>刪除資料夾</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4610"/>
+        <location filename="BrowserWindow.cpp" line="4617"/>
         <source>Are you sure to delete this folder?</source>
         <translation>您確定要刪除這個資料夾嗎？</translation>
     </message>
@@ -1203,12 +1203,12 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>關閉</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="1352"/>
+        <location filename="CompareWidget.cpp" line="1372"/>
         <source>Delete file</source>
         <translation>刪除檔案</translation>
     </message>
     <message>
-        <location filename="CompareWidget.cpp" line="1352"/>
+        <location filename="CompareWidget.cpp" line="1372"/>
         <source>Do you want to delete this file?</source>
         <translation>您確定要刪除這個檔案嗎？</translation>
     </message>
@@ -1334,7 +1334,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>變更顏色深度</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2683"/>
+        <location filename="DlgConvert.cpp" line="2880"/>
         <location filename="DlgConvertProcess.h" line="375"/>
         <source>Adjust</source>
         <translation>調整</translation>
@@ -1366,38 +1366,38 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>浮水印</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="882"/>
+        <location filename="DlgConvertProcess.h" line="887"/>
         <source>Text</source>
         <translation>文字</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="1411"/>
+        <location filename="DlgConvertProcess.h" line="1448"/>
         <source>Crop</source>
         <translation>裁切</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="1479"/>
+        <location filename="DlgConvertProcess.h" line="1516"/>
         <source>Canvas resize</source>
         <translation>調整畫布大小</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="1721"/>
+        <location filename="DlgConvertProcess.h" line="1758"/>
         <source>Resize</source>
         <translation>調整大小</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="2169"/>
+        <location filename="DlgConvertProcess.h" line="2206"/>
         <source>Rotate</source>
         <translation>旋轉</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="2516"/>
+        <location filename="DlgConvertProcess.h" line="2553"/>
         <source>Set DPI</source>
         <oldsource>Set dpi</oldsource>
         <translation>設定 DPI</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="2555"/>
+        <location filename="DlgConvertProcess.h" line="2592"/>
         <source>Extract channel</source>
         <translation>提取色版</translation>
     </message>
@@ -1415,259 +1415,259 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     </message>
     <message>
         <location filename="DlgWhiteBalance.h" line="64"/>
-        <location filename="DlgConvertProcess.h" line="4814"/>
+        <location filename="DlgConvertProcess.h" line="4851"/>
         <source>White Balance</source>
         <translation>白平衡</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="2579"/>
+        <location filename="DlgConvertProcess.h" line="2616"/>
         <source>Black/White Points</source>
         <translation>黑/白點</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="2600"/>
+        <location filename="DlgConvertProcess.h" line="2637"/>
         <source>Mirror</source>
         <translation>鏡射</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="2624"/>
+        <location filename="DlgConvertProcess.h" line="2661"/>
         <source>Replace color</source>
         <translation>替換色彩</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="2656"/>
+        <location filename="DlgConvertProcess.h" line="2693"/>
         <source>Transparent color</source>
         <translation>透明色</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="2703"/>
+        <location filename="DlgConvertProcess.h" line="2740"/>
         <source>Aspect Pad</source>
         <translation>保留特定長寬比例</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="2762"/>
+        <location filename="DlgConvertProcess.h" line="2799"/>
         <source>Color balance</source>
         <translation>色彩平衡</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="2788"/>
+        <location filename="DlgConvertProcess.h" line="2825"/>
         <source>HLS</source>
         <translation>HLS 色彩空間</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="2863"/>
+        <location filename="DlgConvertProcess.h" line="2900"/>
         <location filename="DlgShadowHighlight.h" line="65"/>
         <source>Shadow-Highlight</source>
         <translation>暗部-高光</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="2885"/>
+        <location filename="DlgConvertProcess.h" line="2922"/>
         <source>Add noise</source>
         <translation>加入雜訊</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="2961"/>
+        <location filename="DlgConvertProcess.h" line="2998"/>
         <source>Edge detect</source>
         <translation>邊緣偵測</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="3028"/>
+        <location filename="DlgConvertProcess.h" line="3065"/>
         <source>De-interlace</source>
         <translation>去交錯</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="3365"/>
+        <location filename="DlgConvertProcess.h" line="3402"/>
         <source>Blurred frame</source>
         <translation>模糊框格</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="3621"/>
+        <location filename="DlgConvertProcess.h" line="3658"/>
         <source>Inner Frame</source>
         <translation>內框格</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="3975"/>
+        <location filename="DlgConvertProcess.h" line="4012"/>
         <source>JPEG Lossless rotation</source>
         <translation>JPEG 無失真旋轉</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="4386"/>
+        <location filename="DlgConvertProcess.h" line="4423"/>
         <source>Retro</source>
         <translation>復古</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="4615"/>
+        <location filename="DlgConvertProcess.h" line="4652"/>
         <source>Film Simulation</source>
         <translation>底片模擬</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="4655"/>
+        <location filename="DlgConvertProcess.h" line="4692"/>
         <source>Bloom</source>
         <translation>光暈</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="4679"/>
+        <location filename="DlgConvertProcess.h" line="4716"/>
         <source>Unsharp Mask</source>
         <translation>鈍化遮罩</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="4711"/>
+        <location filename="DlgConvertProcess.h" line="4748"/>
         <source>Clear transparent pixels</source>
         <translation>清空不透明像素</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="4725"/>
+        <location filename="DlgConvertProcess.h" line="4762"/>
         <source>Remove alpha channel</source>
         <translation>移除透明色版</translation>
     </message>
     <message>
         <location filename="DlgOffset.h" line="104"/>
-        <location filename="DlgConvertProcess.h" line="4739"/>
+        <location filename="DlgConvertProcess.h" line="4776"/>
         <source>Offset</source>
         <translation>偏移</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="4765"/>
+        <location filename="DlgConvertProcess.h" line="4802"/>
         <source>Symmetry</source>
         <translation>對稱</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="4786"/>
+        <location filename="DlgConvertProcess.h" line="4823"/>
         <source>Saturation</source>
         <translation>飽和度</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="4830"/>
+        <location filename="DlgConvertProcess.h" line="4867"/>
         <source>Mono Mixer</source>
         <translation>單色混調器</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="4855"/>
+        <location filename="DlgConvertProcess.h" line="4892"/>
         <source>Fantasy</source>
         <translation>夢幻</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="4875"/>
+        <location filename="DlgConvertProcess.h" line="4912"/>
         <source>Crystallize</source>
         <translation>晶格化</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="4893"/>
+        <location filename="DlgConvertProcess.h" line="4930"/>
         <source>Temperature</source>
         <translation>色溫</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="4910"/>
+        <location filename="DlgConvertProcess.h" line="4947"/>
         <source>Photo Spread</source>
         <translation>拼圖效果</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="4937"/>
+        <location filename="DlgConvertProcess.h" line="4974"/>
         <source>Frequency</source>
         <translation>頻率</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="4942"/>
+        <location filename="DlgConvertProcess.h" line="4979"/>
         <source>Halftone</source>
         <translation>半色調</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="5076"/>
+        <location filename="DlgConvertProcess.h" line="5113"/>
         <source>QR Code</source>
         <translation>二維條碼 (QR Code)</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="3050"/>
+        <location filename="DlgConvertProcess.h" line="3087"/>
         <location filename="Dlg1SliderPanel.h" line="78"/>
         <source>Posterize</source>
         <translation>色調分離/海報化</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="2828"/>
+        <location filename="DlgConvertProcess.h" line="2865"/>
         <source>Swap color</source>
         <translation>對調顏色</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="3070"/>
+        <location filename="DlgConvertProcess.h" line="3107"/>
         <source>Border 3D</source>
         <translation>立體邊框</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="3097"/>
+        <location filename="DlgConvertProcess.h" line="3134"/>
         <source>Waves</source>
         <translation>波紋</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="3102"/>
+        <location filename="DlgConvertProcess.h" line="3139"/>
         <source>Length</source>
         <translation>長度</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="3103"/>
+        <location filename="DlgConvertProcess.h" line="3140"/>
         <source>Phase</source>
         <translation>相度</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="3104"/>
+        <location filename="DlgConvertProcess.h" line="3141"/>
         <source>Amount</source>
         <translation>總數</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="3146"/>
+        <location filename="DlgConvertProcess.h" line="3183"/>
         <source>Normalize Ex</source>
         <translation>標準化 Ex</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="3151"/>
-        <location filename="DlgConvertProcess.h" line="3209"/>
+        <location filename="DlgConvertProcess.h" line="3188"/>
+        <location filename="DlgConvertProcess.h" line="3246"/>
         <source>Black limit %</source>
         <translation>黑色界限 %</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="3152"/>
-        <location filename="DlgConvertProcess.h" line="3210"/>
+        <location filename="DlgConvertProcess.h" line="3189"/>
+        <location filename="DlgConvertProcess.h" line="3247"/>
         <source>White limit %</source>
         <translation>白色界限 %</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="3153"/>
+        <location filename="DlgConvertProcess.h" line="3190"/>
         <source>Expansion limit</source>
         <translation>擴張界限</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="3204"/>
+        <location filename="DlgConvertProcess.h" line="3241"/>
         <source>Align histogram</source>
         <translation>對齊直方圖</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="3211"/>
+        <location filename="DlgConvertProcess.h" line="3248"/>
         <source>Align %</source>
         <translation>對齊 %</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="3280"/>
+        <location filename="DlgConvertProcess.h" line="3317"/>
         <source>ICC convert</source>
         <translation>轉換 ICC 描述檔</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="3427"/>
+        <location filename="DlgConvertProcess.h" line="3464"/>
         <source>Border</source>
         <translation>邊框</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="3667"/>
+        <location filename="DlgConvertProcess.h" line="3704"/>
         <location filename="DlgOldCamera.h" line="82"/>
         <source>Old camera</source>
         <translation>舊式相機</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="3688"/>
+        <location filename="DlgConvertProcess.h" line="3725"/>
         <location filename="DlgVignetting.h" line="90"/>
         <source>Vignetting</source>
         <translation>漸暈</translation>
     </message>
     <message>
-        <location filename="DlgConvertProcess.h" line="3867"/>
+        <location filename="DlgConvertProcess.h" line="3904"/>
         <source>Add mask</source>
         <translation>加入遮罩</translation>
     </message>
@@ -1712,268 +1712,268 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>右</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="770"/>
+        <location filename="DlgConvert.cpp" line="925"/>
         <source>Automatic levels</source>
         <translation>自動色階</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="771"/>
+        <location filename="DlgConvert.cpp" line="926"/>
         <source>Automatic contrast</source>
         <translation>自動對比</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="772"/>
+        <location filename="DlgConvert.cpp" line="927"/>
         <source>Negative</source>
         <translation>負片</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="773"/>
+        <location filename="DlgConvert.cpp" line="928"/>
         <source>Desaturate</source>
         <translation>去除飽和度</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="776"/>
+        <location filename="DlgConvert.cpp" line="931"/>
         <source>Logarithmic LUT</source>
         <oldsource>Logarithmic lut</oldsource>
         <translation>Log LUT/對數查找表</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="778"/>
+        <location filename="DlgConvert.cpp" line="933"/>
         <source>Normalize</source>
         <translation>標準化</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="782"/>
+        <location filename="DlgConvert.cpp" line="937"/>
         <source>Equalize</source>
         <translation>直方圖均衡化</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="783"/>
+        <location filename="DlgConvert.cpp" line="938"/>
         <location filename="Dlg1SliderPanel.h" line="87"/>
         <source>Sepia</source>
         <translation>棕褐色/烏賊色 (復古)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="784"/>
+        <location filename="DlgConvert.cpp" line="939"/>
         <location filename="Dlg1SliderPanel.h" line="69"/>
         <source>Solarize</source>
         <translation>中途曝光</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="793"/>
+        <location filename="DlgConvert.cpp" line="948"/>
         <source>Exposure</source>
         <translation>曝光</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="801"/>
+        <location filename="DlgConvert.cpp" line="956"/>
         <location filename="DlgFilter.cpp" line="47"/>
         <source>Enhance detail</source>
         <translation>增強細節</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="802"/>
+        <location filename="DlgConvert.cpp" line="957"/>
         <location filename="DlgFilter.cpp" line="48"/>
         <source>Enhance focus</source>
         <translation>增強對焦</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="803"/>
+        <location filename="DlgConvert.cpp" line="958"/>
         <location filename="DlgFilter.cpp" line="49"/>
         <source>Enhance edges</source>
         <translation>增強邊緣</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="804"/>
+        <location filename="DlgConvert.cpp" line="959"/>
         <location filename="DlgFilter.cpp" line="50"/>
         <source>Focus restoration</source>
         <translation>對焦修復</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="806"/>
+        <location filename="DlgConvert.cpp" line="961"/>
         <location filename="DlgFilter.cpp" line="57"/>
         <source>Emboss</source>
         <translation>浮雕</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="807"/>
+        <location filename="DlgConvert.cpp" line="962"/>
         <location filename="DlgFilter.cpp" line="58"/>
         <source>Emboss more</source>
         <translation>更加浮雕</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="808"/>
+        <location filename="DlgConvert.cpp" line="963"/>
         <location filename="DlgFilter.cpp" line="41"/>
         <source>Average</source>
         <translation>均勻</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="809"/>
-        <location filename="DlgConvert.cpp" line="2684"/>
+        <location filename="DlgConvert.cpp" line="964"/>
+        <location filename="DlgConvert.cpp" line="2881"/>
         <location filename="DlgFilter.cpp" line="42"/>
         <source>Blur</source>
         <translation>模糊</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="810"/>
+        <location filename="DlgConvert.cpp" line="965"/>
         <location filename="DlgFilter.cpp" line="43"/>
         <source>Soften</source>
         <translation>柔化</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="811"/>
+        <location filename="DlgConvert.cpp" line="966"/>
         <location filename="DlgFilter.cpp" line="44"/>
         <source>Gaussian blur</source>
         <translation>高斯模糊</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="812"/>
+        <location filename="DlgConvert.cpp" line="967"/>
         <location filename="DlgFilter.cpp" line="59"/>
         <source>Maximum</source>
         <translation>最大化</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="813"/>
+        <location filename="DlgConvert.cpp" line="968"/>
         <location filename="DlgFilter.cpp" line="60"/>
         <source>Minimum</source>
         <translation>最小化</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="814"/>
+        <location filename="DlgConvert.cpp" line="969"/>
         <location filename="DlgFilter.cpp" line="61"/>
         <source>Median box</source>
         <translation>方框中值</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="815"/>
+        <location filename="DlgConvert.cpp" line="970"/>
         <location filename="DlgFilter.cpp" line="62"/>
         <source>Median cross</source>
         <translation>交叉中值</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="816"/>
+        <location filename="DlgConvert.cpp" line="971"/>
         <location filename="DlgFilter.cpp" line="56"/>
         <source>Sharpen</source>
         <translation>銳化</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="818"/>
+        <location filename="DlgConvert.cpp" line="973"/>
         <location filename="DlgFilter.cpp" line="64"/>
         <source>Reduce noise</source>
         <translation>減少雜訊</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="827"/>
+        <location filename="DlgConvert.cpp" line="982"/>
         <location filename="DlgFilter.cpp" line="73"/>
         <source>Mosaic</source>
         <translation>馬賽克</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="828"/>
+        <location filename="DlgConvert.cpp" line="983"/>
         <location filename="DlgFilter.cpp" line="74"/>
         <source>Slice</source>
         <translation>切片</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="829"/>
+        <location filename="DlgConvert.cpp" line="984"/>
         <location filename="DlgFilter.cpp" line="75"/>
         <source>Tile</source>
         <translation>鋪排</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="830"/>
+        <location filename="DlgConvert.cpp" line="985"/>
         <location filename="DlgFilter.cpp" line="76"/>
         <source>Shear</source>
         <translation>推移/錯切</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="831"/>
+        <location filename="DlgConvert.cpp" line="986"/>
         <location filename="DlgFilter.cpp" line="77"/>
         <source>Oil painting</source>
         <translation>油畫</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="832"/>
+        <location filename="DlgConvert.cpp" line="987"/>
         <location filename="DlgFilter.cpp" line="78"/>
         <source>Oil painting 2</source>
         <translation>油畫 2</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="833"/>
+        <location filename="DlgConvert.cpp" line="988"/>
         <location filename="DlgFilter.cpp" line="79"/>
         <source>Swirl</source>
         <translation>漩渦</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="834"/>
+        <location filename="DlgConvert.cpp" line="989"/>
         <location filename="DlgFilter.cpp" line="80"/>
         <source>Spread</source>
         <translation>擴散</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="835"/>
+        <location filename="DlgConvert.cpp" line="990"/>
         <location filename="DlgFilter.cpp" line="81"/>
         <source>Lens</source>
         <translation>鏡頭</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="838"/>
+        <location filename="DlgConvert.cpp" line="993"/>
         <location filename="DlgFilter.cpp" line="84"/>
         <source>Band</source>
         <translation>波段</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="851"/>
+        <location filename="DlgConvert.cpp" line="1006"/>
         <location filename="DlgFilter.cpp" line="97"/>
         <source>Pointillize</source>
         <translation>點繪</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2682"/>
+        <location filename="DlgConvert.cpp" line="2879"/>
         <source>Add</source>
         <translation>加入</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2685"/>
+        <location filename="DlgConvert.cpp" line="2882"/>
         <source>Channel</source>
         <translation>色版</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2686"/>
+        <location filename="DlgConvert.cpp" line="2883"/>
         <source>Enhance</source>
         <translation>增強</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2687"/>
+        <location filename="DlgConvert.cpp" line="2884"/>
         <source>Frame</source>
         <translation>框格</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2688"/>
+        <location filename="DlgConvert.cpp" line="2885"/>
         <source>Metadata</source>
         <translation>後製資料</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2689"/>
+        <location filename="DlgConvert.cpp" line="2886"/>
         <source>Noise</source>
         <translation>雜訊</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2690"/>
+        <location filename="DlgConvert.cpp" line="2887"/>
         <source>Pixelate</source>
         <translation>像素化</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2691"/>
+        <location filename="DlgConvert.cpp" line="2888"/>
         <source>Stylize</source>
         <translation>風格化</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2692"/>
+        <location filename="DlgConvert.cpp" line="2889"/>
         <source>Transform</source>
         <translation>轉換</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2693"/>
+        <location filename="DlgConvert.cpp" line="2890"/>
         <source>Video</source>
         <translation>影片</translation>
     </message>
@@ -2006,8 +2006,8 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
 <context>
     <name>ConvertThread</name>
     <message>
-        <location filename="ConvertThread.cpp" line="865"/>
-        <location filename="ConvertThread.cpp" line="1382"/>
+        <location filename="ConvertThread.cpp" line="874"/>
+        <location filename="ConvertThread.cpp" line="1391"/>
         <source>WARNING: Image will be converted to 24-bit RGB (8bits per channel)</source>
         <oldsource>WARNING: The picture will be converted to RGB with 8bits per component</oldsource>
         <translation>警告！影像將轉換為 24-bit RGB ( 8bits 每色版)</translation>
@@ -2016,13 +2016,18 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
 <context>
     <name>CustomTreeWidgetItem</name>
     <message>
-        <location filename="DlgPlugins.h" line="84"/>
+        <location filename="DlgPlugins.h" line="92"/>
         <source>Install</source>
         <translation>安裝</translation>
     </message>
     <message>
-        <location filename="DlgPlugins.h" line="98"/>
-        <location filename="DlgPlugins.h" line="122"/>
+        <location filename="DlgPlugins.h" line="92"/>
+        <source>Update</source>
+        <translation type="unfinished">更新</translation>
+    </message>
+    <message>
+        <location filename="DlgPlugins.h" line="106"/>
+        <location filename="DlgPlugins.h" line="130"/>
         <source>Installed</source>
         <translation>已安裝</translation>
     </message>
@@ -3821,29 +3826,29 @@ Do you want to overwrite it?</oldsource>
 <context>
     <name>DlgConvert</name>
     <message>
-        <location filename="DlgConvert.cpp" line="1587"/>
+        <location filename="DlgConvert.cpp" line="1783"/>
         <source>_result</source>
         <translation>_結果</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2037"/>
+        <location filename="DlgConvert.cpp" line="2234"/>
         <source>&lt;br&gt;XnConvert is provided as freeware for private (non commercial), or educational use, including non-profit organization. &lt;br&gt;Company must purchase licenses to be able to use it.&lt;br&gt;&lt;br&gt;You are granted the right to use and to make an unlimited number of copies of these software.&lt;br&gt;&lt;br&gt;These software are provided &quot;as-is&quot;.&lt;br&gt;No warranty of any kind is expressed or implied.&lt;br&gt;The author will not be liable for data loss, damages, loss of profits or any other kind of loss while using or misusing this software.&lt;br&gt;&lt;br&gt;Any suggestions, feedback and comments are welcome. </source>
         <oldsource>&lt;br&gt;XnConvert is provided as freeware&lt;br&gt;&lt;br&gt;You are granted the right to use and to make an unlimited number of copies of these software.&lt;br&gt;&lt;br&gt;These software are provided &quot;as-is&quot;.&lt;br&gt;No warranty of any kind is expressed or implied.&lt;br&gt;The author will not be liable for data loss, damages, loss of profits or any other kind of loss while using or misusing this software.&lt;br&gt;&lt;br&gt;Any suggestions, feedback and comments are welcome. </oldsource>
         <translation>&lt;br&gt;XnConvert是以免費軟體(Freeware)方式提供給私人(非商業性質)或教育使用，包括非營利組織。 &lt;br&gt;一般公司必須購買授權才可使用。&lt;br&gt;&lt;br&gt;您被給予可使用及不限套數複製這些軟體的權利。&lt;br&gt;&lt;br&gt;這些軟體如原樣提供。&lt;br&gt;不做任何明示或暗示的保證。&lt;br&gt;作者不承擔使用或誤用此軟體所導致資料的遺失損壞、利潤損失或任何種類的損失。&lt;br&gt;&lt;br&gt;歡迎任何建議、回饋和意見。 </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2221"/>
+        <location filename="DlgConvert.cpp" line="2418"/>
         <source>Please restart application.</source>
         <oldsource>Please restart XnConvert</oldsource>
         <translation>請重新啟動應用程式.</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2243"/>
+        <location filename="DlgConvert.cpp" line="2440"/>
         <source>New version</source>
         <translation>新版本</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2244"/>
+        <location filename="DlgConvert.cpp" line="2441"/>
         <source>The %1 version of XnConvert is available. 
 
 Do you want to go on the download page?</source>
@@ -3853,90 +3858,90 @@ Do you want to go on the download page?</source>
 您要前往下載頁面嗎？</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2572"/>
+        <location filename="DlgConvert.cpp" line="2769"/>
         <source>Export script</source>
         <translation>匯出指令碼</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2578"/>
+        <location filename="DlgConvert.cpp" line="2775"/>
         <source>Would you like to export filenames, too?</source>
         <translation>您也想匯出檔名嗎？</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2988"/>
-        <location filename="DlgConvert.cpp" line="2992"/>
+        <location filename="DlgConvert.cpp" line="3186"/>
+        <location filename="DlgConvert.cpp" line="3190"/>
         <source>Parameters</source>
         <translation>參數</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3026"/>
+        <location filename="DlgConvert.cpp" line="3224"/>
         <source>Input: %n file(s)</source>
         <translation>
             <numerusform>輸入: %n 檔案</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3076"/>
+        <location filename="DlgConvert.cpp" line="3274"/>
         <source>Choose ZIP filename</source>
         <translation>選擇 ZIP 壓縮檔名</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3133"/>
+        <location filename="DlgConvert.cpp" line="3331"/>
         <source>Cancel batch processing</source>
         <translation>取消批次處理</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3133"/>
+        <location filename="DlgConvert.cpp" line="3331"/>
         <source>Do you want to cancel current batch processing?</source>
         <translation>您確定要取消目前的批次處理？</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4461"/>
+        <location filename="DlgConvert.cpp" line="4670"/>
         <source>Loading error(s):</source>
         <translation>載入錯誤:</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4469"/>
+        <location filename="DlgConvert.cpp" line="4678"/>
         <source>Saving error(s):</source>
         <translation>儲存錯誤:</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3277"/>
+        <location filename="DlgConvert.cpp" line="3475"/>
         <source>Overwrite</source>
         <translation>覆寫</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2836"/>
+        <location filename="DlgConvert.cpp" line="3033"/>
         <source>Load</source>
         <translation>載入</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2837"/>
+        <location filename="DlgConvert.cpp" line="3034"/>
         <source>Remove from list</source>
         <translation>從列表中移除</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2876"/>
+        <location filename="DlgConvert.cpp" line="3073"/>
         <source>This file is not a valid preset:
 %1</source>
         <translation>此檔案不是有效的預設合集:
 %1</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2915"/>
-        <location filename="DlgConvert.cpp" line="2949"/>
+        <location filename="DlgConvert.cpp" line="3112"/>
+        <location filename="DlgConvert.cpp" line="3147"/>
         <source>Save preset</source>
         <translation>儲存預設合集</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2915"/>
+        <location filename="DlgConvert.cpp" line="3112"/>
         <source>Unable to write the file:
 %1</source>
         <translation>無法寫入檔案:
 %1</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3278"/>
+        <location filename="DlgConvert.cpp" line="3476"/>
         <source>Output file already exist. 
 
 Do you want to overwrite it?</source>
@@ -3946,147 +3951,147 @@ Do you want to overwrite it?</source>
 您要覆寫嗎？</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3289"/>
+        <location filename="DlgConvert.cpp" line="3487"/>
         <source>: saved</source>
         <translation>: 已儲存</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3315"/>
+        <location filename="DlgConvert.cpp" line="3513"/>
         <source>Uploading image(s) to server...</source>
         <translation>上傳影像到伺服器...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3358"/>
-        <location filename="DlgConvert.cpp" line="3360"/>
+        <location filename="DlgConvert.cpp" line="3556"/>
+        <location filename="DlgConvert.cpp" line="3558"/>
         <source>[Finished]</source>
         <translation>[完成]</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3535"/>
+        <location filename="DlgConvert.cpp" line="3733"/>
         <source>%n second(s) remaining</source>
         <translation>
             <numerusform>剩餘 %n 秒</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3538"/>
-        <location filename="DlgConvert.cpp" line="3542"/>
+        <location filename="DlgConvert.cpp" line="3736"/>
+        <location filename="DlgConvert.cpp" line="3740"/>
         <source>%n minute(s) remaining</source>
         <translation>
             <numerusform>剩餘 %n 分</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3542"/>
+        <location filename="DlgConvert.cpp" line="3740"/>
         <source>%n hour(s) and </source>
         <translation>
             <numerusform>%n 小時又 </numerusform>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="411"/>
-        <location filename="DlgConvert.cpp" line="1121"/>
+        <location filename="DlgConvert.cpp" line="532"/>
+        <location filename="DlgConvert.cpp" line="1276"/>
         <source>Same as original</source>
         <translation>同原始</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="954"/>
+        <location filename="DlgConvert.cpp" line="1109"/>
         <source>Convert with XnConvert</source>
         <translation>使用 XnConvert 轉換</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="462"/>
+        <location filename="DlgConvert.cpp" line="583"/>
         <source>Save log as...</source>
         <translation>另存日誌為...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="512"/>
+        <location filename="DlgConvert.cpp" line="636"/>
         <source>Hide presets</source>
         <translation>隱藏預設合集</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="520"/>
+        <location filename="DlgConvert.cpp" line="675"/>
         <source>Show presets</source>
         <translation>顯示預設合集</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="992"/>
+        <location filename="DlgConvert.cpp" line="1147"/>
         <source>Export log</source>
         <translation>匯出日誌</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1109"/>
+        <location filename="DlgConvert.cpp" line="1264"/>
         <source>Unreadable preset</source>
         <translation>無法讀取的預設合集</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1119"/>
+        <location filename="DlgConvert.cpp" line="1274"/>
         <source>no action</source>
         <translation>(無動作)</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="1119"/>
+        <location filename="DlgConvert.cpp" line="1274"/>
         <source>%n action(s)</source>
         <translation>
             <numerusform>%n 動作</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1130"/>
+        <location filename="DlgConvert.cpp" line="1285"/>
         <source>Source folder</source>
         <translation>來源資料夾</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1138"/>
+        <location filename="DlgConvert.cpp" line="1293"/>
         <source>ZIP: %1</source>
         <translation>ZIP: %1</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1140"/>
+        <location filename="DlgConvert.cpp" line="1295"/>
         <source>Email: %1</source>
         <translation>電子信箱: %1</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1142"/>
+        <location filename="DlgConvert.cpp" line="1297"/>
         <source>FTP: %1</source>
         <translation>FTP: %1</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1154"/>
-        <location filename="DlgConvert.cpp" line="3615"/>
-        <location filename="DlgConvert.cpp" line="3648"/>
+        <location filename="DlgConvert.cpp" line="1309"/>
+        <location filename="DlgConvert.cpp" line="3819"/>
+        <location filename="DlgConvert.cpp" line="3854"/>
         <source>Presets</source>
         <translation>預設合集</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1165"/>
+        <location filename="DlgConvert.cpp" line="1327"/>
         <source>&amp;Convert</source>
         <translation>轉換(&amp;C)</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="1168"/>
+        <location filename="DlgConvert.cpp" line="1330"/>
         <source>%n preset(s)</source>
         <translation>
             <numerusform>%n 預設合集</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1332"/>
-        <location filename="DlgConvert.cpp" line="1382"/>
-        <location filename="DlgConvert.cpp" line="2876"/>
-        <location filename="DlgConvert.cpp" line="2895"/>
+        <location filename="DlgConvert.cpp" line="1519"/>
+        <location filename="DlgConvert.cpp" line="1577"/>
+        <location filename="DlgConvert.cpp" line="3073"/>
+        <location filename="DlgConvert.cpp" line="3092"/>
         <source>Load preset</source>
         <translation>載入預設合集</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1332"/>
+        <location filename="DlgConvert.cpp" line="1519"/>
         <source>Unable to read the preset:
 %1</source>
         <translation>無法讀取預設合集:
 %1</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1379"/>
+        <location filename="DlgConvert.cpp" line="1574"/>
         <source>The preset &quot;%1&quot; has been modified.
 
 Load &quot;%2&quot; and discard the changes?</source>
@@ -4095,7 +4100,7 @@ Load &quot;%2&quot; and discard the changes?</source>
 要載入 &apos;%2&apos; 並捨棄變更嗎?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1380"/>
+        <location filename="DlgConvert.cpp" line="1575"/>
         <source>Load the preset &quot;%1&quot;?
 
 The current settings will be replaced.</source>
@@ -4104,102 +4109,102 @@ The current settings will be replaced.</source>
 目前的設定將會被取代.</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1503"/>
+        <location filename="DlgConvert.cpp" line="1698"/>
         <source>Load preset...</source>
         <translation>載入預設合集...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1505"/>
+        <location filename="DlgConvert.cpp" line="1700"/>
         <source>Export for NConvert...</source>
         <translation>匯出供 NConvert 使用...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1507"/>
+        <location filename="DlgConvert.cpp" line="1702"/>
         <source>Sort by name</source>
         <translation>依名稱排序</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2403"/>
-        <location filename="DlgConvert.cpp" line="2412"/>
+        <location filename="DlgConvert.cpp" line="2600"/>
+        <location filename="DlgConvert.cpp" line="2609"/>
         <source>Actions</source>
         <translation>動作</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2527"/>
+        <location filename="DlgConvert.cpp" line="2724"/>
         <source>Load image...</source>
         <translation>載入影像...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2533"/>
+        <location filename="DlgConvert.cpp" line="2730"/>
         <source>Remove file from filelist</source>
         <translation>從檔案列表中移除檔案</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2540"/>
+        <location filename="DlgConvert.cpp" line="2737"/>
         <source>Use image from input files</source>
         <translation>使用輸入檔案的影像</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="126"/>
-        <location filename="ConvertLogModel.cpp" line="440"/>
-        <location filename="ConvertLogModel.cpp" line="451"/>
+        <location filename="ConvertLogModel.cpp" line="127"/>
+        <location filename="ConvertLogModel.cpp" line="443"/>
+        <location filename="ConvertLogModel.cpp" line="454"/>
         <source>Page %1</source>
         <translation>頁 %1</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="147"/>
-        <location filename="ConvertLogModel.cpp" line="406"/>
+        <location filename="ConvertLogModel.cpp" line="148"/>
+        <location filename="ConvertLogModel.cpp" line="409"/>
         <source>Errors</source>
         <translation>錯誤</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="181"/>
-        <location filename="ConvertLogModel.cpp" line="569"/>
+        <location filename="ConvertLogModel.cpp" line="182"/>
+        <location filename="ConvertLogModel.cpp" line="572"/>
         <source>Original</source>
         <translation>原始</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="361"/>
+        <location filename="ConvertLogModel.cpp" line="364"/>
         <source>File</source>
         <translation>檔案</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="361"/>
+        <location filename="ConvertLogModel.cpp" line="364"/>
         <source>Output</source>
         <translation>輸出</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="361"/>
+        <location filename="ConvertLogModel.cpp" line="364"/>
         <source>Size</source>
         <translation>大小</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="361"/>
+        <location filename="ConvertLogModel.cpp" line="364"/>
         <source>Ratio</source>
         <translation>比例</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="361"/>
+        <location filename="ConvertLogModel.cpp" line="364"/>
         <source>Details</source>
         <translation>詳細資料</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="400"/>
+        <location filename="ConvertLogModel.cpp" line="403"/>
         <source>Summary</source>
         <translation>摘要</translation>
     </message>
     <message numerus="yes">
-        <location filename="ConvertLogModel.cpp" line="408"/>
-        <location filename="DlgConvert.cpp" line="3565"/>
+        <location filename="ConvertLogModel.cpp" line="411"/>
+        <location filename="DlgConvert.cpp" line="3763"/>
         <source>%n error(s)</source>
         <translation>
             <numerusform>%n 錯誤</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="ConvertLogModel.cpp" line="443"/>
-        <location filename="ConvertLogModel.cpp" line="554"/>
-        <location filename="DlgConvert.cpp" line="3562"/>
+        <location filename="ConvertLogModel.cpp" line="446"/>
+        <location filename="ConvertLogModel.cpp" line="557"/>
+        <location filename="DlgConvert.cpp" line="3760"/>
         <source>%n file(s)</source>
         <translation>
             <numerusform>%n 檔案</numerusform>
@@ -4207,181 +4212,186 @@ The current settings will be replaced.</source>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="462"/>
+        <location filename="DlgConvert.cpp" line="4611"/>
+        <source>Original kept: converted file was larger (%1)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ConvertLogModel.cpp" line="465"/>
         <source>Waiting</source>
         <translation>等待中</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="491"/>
-        <location filename="DlgConvert.cpp" line="4480"/>
+        <location filename="ConvertLogModel.cpp" line="494"/>
+        <location filename="DlgConvert.cpp" line="4689"/>
         <source>Input files:</source>
         <translation>輸入檔案:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="491"/>
-        <location filename="DlgConvert.cpp" line="4481"/>
+        <location filename="ConvertLogModel.cpp" line="494"/>
+        <location filename="DlgConvert.cpp" line="4690"/>
         <source>Extracted pages:</source>
         <translation>取出的頁:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="491"/>
-        <location filename="DlgConvert.cpp" line="4484"/>
+        <location filename="ConvertLogModel.cpp" line="494"/>
+        <location filename="DlgConvert.cpp" line="4693"/>
         <source>New files:</source>
         <translation>新檔案:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="491"/>
-        <location filename="DlgConvert.cpp" line="4486"/>
+        <location filename="ConvertLogModel.cpp" line="494"/>
+        <location filename="DlgConvert.cpp" line="4695"/>
         <source>Overwritten:</source>
         <translation>已覆寫:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="492"/>
-        <location filename="DlgConvert.cpp" line="4488"/>
+        <location filename="ConvertLogModel.cpp" line="495"/>
+        <location filename="DlgConvert.cpp" line="4697"/>
         <source>Skipped:</source>
         <translation>已跳過:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="492"/>
+        <location filename="ConvertLogModel.cpp" line="495"/>
         <source>Total input file size:</source>
         <translation>總輸入檔案大小:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="492"/>
+        <location filename="ConvertLogModel.cpp" line="495"/>
         <source>Total output file size:</source>
         <translation>總輸出檔案大小:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="492"/>
+        <location filename="ConvertLogModel.cpp" line="495"/>
         <source>Errors:</source>
         <translation>錯誤:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="493"/>
+        <location filename="ConvertLogModel.cpp" line="495"/>
+        <source>Original kept, converted file larger:</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ConvertLogModel.cpp" line="496"/>
         <source>File size ratio:</source>
         <translation>檔案大小比例:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="493"/>
+        <location filename="ConvertLogModel.cpp" line="496"/>
         <source>Total Duration:</source>
         <translation>全部持續時間:</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="539"/>
+        <location filename="ConvertLogModel.cpp" line="542"/>
         <source>Loading...</source>
         <translation>載入中...</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="540"/>
+        <location filename="ConvertLogModel.cpp" line="543"/>
         <source>Processing...</source>
         <translation>處理中...</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="541"/>
+        <location filename="ConvertLogModel.cpp" line="544"/>
         <source>Saving...</source>
         <translation>儲存中...</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="543"/>
-        <location filename="DlgConvert.cpp" line="3560"/>
+        <location filename="ConvertLogModel.cpp" line="546"/>
+        <location filename="DlgConvert.cpp" line="3758"/>
         <source>Stopped</source>
         <translation>已停止</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="571"/>
+        <location filename="ConvertLogModel.cpp" line="574"/>
         <source>Deleted: %1, kept: %2</source>
         <translation>已刪除: %1, 已保留: %2</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="584"/>
+        <location filename="ConvertLogModel.cpp" line="587"/>
         <source>Deleted</source>
         <translation>已刪除</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="584"/>
+        <location filename="ConvertLogModel.cpp" line="587"/>
         <source>Kept</source>
         <translation>已保留</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3405"/>
+        <location filename="DlgConvert.cpp" line="3603"/>
         <source>uploaded</source>
         <translation>已上傳</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3413"/>
+        <location filename="DlgConvert.cpp" line="3611"/>
         <source>not an image</source>
         <oldsource>not a picture</oldsource>
         <translation>不是影像</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3416"/>
+        <location filename="DlgConvert.cpp" line="3614"/>
         <source>open error</source>
         <translation>開啟錯誤</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3419"/>
+        <location filename="DlgConvert.cpp" line="3617"/>
         <source>create error</source>
         <translation>建立錯誤</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3422"/>
+        <location filename="DlgConvert.cpp" line="3620"/>
         <source>has read-only attribute, and can&apos;t be overwritten!</source>
         <translation>具唯獨屬性, 故無法覆寫！</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3425"/>
+        <location filename="DlgConvert.cpp" line="3623"/>
         <source>skipped, file already exists!</source>
         <translation>已跳過, 因檔案已存在！</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3427"/>
+        <location filename="DlgConvert.cpp" line="3625"/>
         <source>failed</source>
         <translation>失敗</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4361"/>
+        <location filename="DlgConvert.cpp" line="4570"/>
         <source>loading</source>
         <translation>載入中</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4376"/>
+        <location filename="DlgConvert.cpp" line="4585"/>
         <source>loaded</source>
         <translation>已載入</translation>
     </message>
     <message>
-        <location filename="ConvertLogModel.cpp" line="459"/>
-        <location filename="DlgConvert.cpp" line="4402"/>
-        <source>copied</source>
-        <translation>已複製</translation>
-    </message>
-    <message>
-        <location filename="DlgConvert.cpp" line="4406"/>
+        <location filename="DlgConvert.cpp" line="4615"/>
         <source>saved</source>
         <translation>已儲存</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3499"/>
+        <location filename="DlgConvert.cpp" line="3697"/>
         <source>Overwrite file</source>
         <oldsource>Overwrite file?</oldsource>
         <translation>覆寫檔案</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="461"/>
+        <location filename="DlgConvert.cpp" line="582"/>
         <source>Copy to clipboard</source>
         <translation>複製到剪貼簿</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1170"/>
-        <location filename="DlgConvert.cpp" line="3623"/>
+        <location filename="DlgConvert.cpp" line="1332"/>
+        <location filename="DlgConvert.cpp" line="3827"/>
         <source>Current settings</source>
         <translation>目前的設定</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1402"/>
+        <location filename="DlgConvert.cpp" line="1597"/>
         <source>Reload preset</source>
         <translation>重新載入預設合集</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1402"/>
+        <location filename="DlgConvert.cpp" line="1597"/>
         <source>The preset &quot;%1&quot; has been modified.
 
 Reload it and discard the changes?</source>
@@ -4390,12 +4400,12 @@ Reload it and discard the changes?</source>
 是否要重新載入並捨棄變更？</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2836"/>
+        <location filename="DlgConvert.cpp" line="3033"/>
         <source>Reload</source>
         <translation>重新載入</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3500"/>
+        <location filename="DlgConvert.cpp" line="3698"/>
         <source>Destination already has a file named: 
 %1
 
@@ -4408,67 +4418,67 @@ Do you want to overwrite it?</oldsource>
 您要覆寫嗎？</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3502"/>
+        <location filename="DlgConvert.cpp" line="3700"/>
         <source>Yes to &amp;all</source>
         <translation>全都確定(&amp;A)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3503"/>
+        <location filename="DlgConvert.cpp" line="3701"/>
         <source>&amp;Yes</source>
         <translation>是(&amp;Y)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3504"/>
+        <location filename="DlgConvert.cpp" line="3702"/>
         <source>&amp;No</source>
         <translation>否(&amp;N)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3505"/>
+        <location filename="DlgConvert.cpp" line="3703"/>
         <source>&amp;Rename</source>
         <translation>重新命名(&amp;R)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3506"/>
+        <location filename="DlgConvert.cpp" line="3704"/>
         <source>&amp;Cancel</source>
         <translation>取消(&amp;C)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3560"/>
+        <location filename="DlgConvert.cpp" line="3758"/>
         <source>%1 / %2 files</source>
         <translation>%1 / %2 檔案</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3570"/>
+        <location filename="DlgConvert.cpp" line="3768"/>
         <source>Started %1</source>
         <translation>已啟動 %1</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3570"/>
+        <location filename="DlgConvert.cpp" line="3768"/>
         <source>%1 elapsed</source>
         <translation>%1 已運行</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3572"/>
+        <location filename="DlgConvert.cpp" line="3770"/>
         <source>%1 remaining (end %2)</source>
         <translation>剩餘 %1 (結束於 %2)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3606"/>
+        <location filename="DlgConvert.cpp" line="3810"/>
         <source>%1: may replace the original files, also read by the other presets</source>
         <translation>%1: 可能會取代原始檔案, 且會被其他預設合集讀取</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3611"/>
+        <location filename="DlgConvert.cpp" line="3815"/>
         <source>%1 and %2: same folder, filename and format</source>
         <translation>%1 與 %2: 相同的資料夾、檔名、格式</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3615"/>
+        <location filename="DlgConvert.cpp" line="3819"/>
         <source>Do you want to continue?</source>
         <translation>您想繼續嗎?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3648"/>
+        <location filename="DlgConvert.cpp" line="3854"/>
         <source>The preset &apos;%1&apos; can&apos;t be read, or its output is not a folder.
 
 ZIP, email and FTP outputs are not possible with several presets.</source>
@@ -4477,7 +4487,7 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
 部分預設合集無法使用 ZIP、電子郵件或 FTP 輸出.</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3659"/>
+        <location filename="DlgConvert.cpp" line="3865"/>
         <source>The &apos;Delete original&apos; option is enabled
 
 Do you want to continue?</source>
@@ -4486,12 +4496,12 @@ Do you want to continue?</source>
 您要繼續嗎？</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3669"/>
+        <location filename="DlgConvert.cpp" line="3875"/>
         <source>Output filename</source>
         <translation>輸出檔名</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3669"/>
+        <location filename="DlgConvert.cpp" line="3875"/>
         <source>Output filename will be the same for all converted files. 
 
 Do you want to continue?</source>
@@ -4500,7 +4510,7 @@ Do you want to continue?</source>
 您要繼續嗎？</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3692"/>
+        <location filename="DlgConvert.cpp" line="3898"/>
         <source>You have the option &apos;keep original file if result is larger&apos; and some actions. 
 
 Do you want to continue?</source>
@@ -4509,12 +4519,12 @@ Do you want to continue?</source>
 您是否要繼續？</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3677"/>
+        <location filename="DlgConvert.cpp" line="3883"/>
         <source>Choose output pathname</source>
         <translation>選擇輸出路徑名</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3840"/>
+        <location filename="DlgConvert.cpp" line="4049"/>
         <source>The &apos;Use multiple CPU Cores&apos; setting was disabled. This setting can&apos;t be combined with &apos;Ask&apos; mode or multipage PDF files.</source>
         <oldsource>The &apos;Use CPU Cores&apos; setting was disabled. This setting can&apos;t be combined with &apos;Ask&apos; mode or multipage PDF files.</oldsource>
         <translation>&apos;使用多CPU內核&apos; 被禁用 此設置不能與 &apos;詢問&apos; 模式或多頁 PDF 檔合併使用.</translation>
@@ -5090,8 +5100,8 @@ Do you want to continue?</source>
         <translation>全部移除</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="219"/>
-        <location filename="DlgConvert.ui" line="231"/>
+        <location filename="DlgConvert.ui" line="215"/>
+        <location filename="DlgConvert.ui" line="227"/>
         <location filename="DlgConvert-old.ui" line="148"/>
         <source>Actions</source>
         <translation>動作</translation>
@@ -5107,7 +5117,7 @@ Do you want to continue?</source>
         <translation>&gt;</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="281"/>
+        <location filename="DlgConvert.ui" line="277"/>
         <location filename="DlgConvert-old.ui" line="195"/>
         <source>Clear all</source>
         <translation>全部清空</translation>
@@ -5123,62 +5133,62 @@ Do you want to continue?</source>
         <translation>您可以用空白鍵切換頁籤</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="994"/>
+        <location filename="DlgConvert.ui" line="1012"/>
         <location filename="DlgConvert-old.ui" line="1389"/>
         <source>Case</source>
         <translation>大小寫</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1004"/>
+        <location filename="DlgConvert.ui" line="1022"/>
         <location filename="DlgConvert-old.ui" line="1397"/>
         <source>No change</source>
         <translation>不變更</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1009"/>
+        <location filename="DlgConvert.ui" line="1027"/>
         <location filename="DlgConvert-old.ui" line="1402"/>
         <source>Name &amp; extension lowercase</source>
         <translation>檔名/副檔名 都小寫</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1014"/>
+        <location filename="DlgConvert.ui" line="1032"/>
         <location filename="DlgConvert-old.ui" line="1407"/>
         <source>Name &amp; extension uppercase</source>
         <translation>檔名/副檔名 都大寫</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1019"/>
+        <location filename="DlgConvert.ui" line="1037"/>
         <location filename="DlgConvert-old.ui" line="1412"/>
         <source>Name lowercase</source>
         <translation>檔名小寫</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1024"/>
+        <location filename="DlgConvert.ui" line="1042"/>
         <location filename="DlgConvert-old.ui" line="1417"/>
         <source>Name uppercase</source>
         <translation>檔名大寫</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1029"/>
+        <location filename="DlgConvert.ui" line="1047"/>
         <location filename="DlgConvert-old.ui" line="1422"/>
         <source>Extension lowercase</source>
         <translation>副檔名小寫</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1034"/>
+        <location filename="DlgConvert.ui" line="1052"/>
         <location filename="DlgConvert-old.ui" line="1427"/>
         <source>Extension uppercase</source>
         <translation>副檔名大寫</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1039"/>
+        <location filename="DlgConvert.ui" line="1057"/>
         <location filename="DlgConvert-old.ui" line="1432"/>
         <source>First letters uppercase</source>
         <translation>第一個字母大寫</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="953"/>
-        <location filename="DlgConvert.ui" line="1121"/>
+        <location filename="DlgConvert.ui" line="968"/>
+        <location filename="DlgConvert.ui" line="1139"/>
         <location filename="DlgConvert-old.ui" line="1223"/>
         <location filename="DlgConvert-old.ui" line="1285"/>
         <location filename="DlgConvert-old.ui" line="1322"/>
@@ -5187,13 +5197,13 @@ Do you want to continue?</source>
         <translation>設定...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="693"/>
+        <location filename="DlgConvert.ui" line="689"/>
         <location filename="DlgConvert-old.ui" line="994"/>
         <source>E-Mail</source>
         <translation>電子郵件</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="703"/>
+        <location filename="DlgConvert.ui" line="699"/>
         <location filename="DlgConvert-old.ui" line="1004"/>
         <source>FTP</source>
         <translation></translation>
@@ -5220,31 +5230,31 @@ Do you want to continue?</source>
         <translation>當輸出檔已存在</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="812"/>
+        <location filename="DlgConvert.ui" line="818"/>
         <location filename="DlgConvert-old.ui" line="1508"/>
         <source>Replace</source>
         <translation>替換</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="817"/>
+        <location filename="DlgConvert.ui" line="823"/>
         <location filename="DlgConvert-old.ui" line="1513"/>
         <source>Ask</source>
         <translation>詢問</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="822"/>
+        <location filename="DlgConvert.ui" line="828"/>
         <location filename="DlgConvert-old.ui" line="1518"/>
         <source>Skip</source>
         <translation>跳過</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="827"/>
+        <location filename="DlgConvert.ui" line="833"/>
         <location filename="DlgConvert-old.ui" line="1523"/>
         <source>Rename</source>
         <translation>重新命名</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="751"/>
+        <location filename="DlgConvert.ui" line="757"/>
         <location filename="DlgConvert-old.ui" line="1533"/>
         <source>Keep folder structure</source>
         <translation>保留資料夾結構</translation>
@@ -5265,19 +5275,19 @@ Do you want to continue?</source>
         <translation>保存色彩描述檔</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1236"/>
+        <location filename="DlgConvert.ui" line="1252"/>
         <location filename="DlgConvert-old.ui" line="1561"/>
         <source>Delete original</source>
         <translation>刪除原始檔案</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1245"/>
+        <location filename="DlgConvert.ui" line="1259"/>
         <source>Use multiple CPU Cores</source>
         <oldsource>Use CPU Cores</oldsource>
         <translation>啟用多核CPU</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1200"/>
+        <location filename="DlgConvert.ui" line="1216"/>
         <location filename="DlgConvert-old.ui" line="1575"/>
         <source>Multipage</source>
         <translation>多頁</translation>
@@ -5293,7 +5303,7 @@ Do you want to continue?</source>
         <translation>轉換多頁檔中所有頁</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1305"/>
+        <location filename="DlgConvert.ui" line="1315"/>
         <location filename="DlgConvert-old.ui" line="1604"/>
         <source>After conversion</source>
         <translation>轉換後</translation>
@@ -5304,55 +5314,55 @@ Do you want to continue?</source>
         <translation>開啟檔案總管</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1680"/>
+        <location filename="DlgConvert.ui" line="1690"/>
         <source>Use color based on file format</source>
         <translation>基於檔案格式使用色彩</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1339"/>
+        <location filename="DlgConvert.ui" line="1349"/>
         <source>Beep at the end of process</source>
         <translation>處理程序結束時發出嗶聲提醒</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="63"/>
+        <location filename="DlgConvert.ui" line="59"/>
         <source>Save preset</source>
         <translation>儲存預設合集</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1788"/>
+        <location filename="DlgConvert.ui" line="1798"/>
         <source>&amp;Convert</source>
         <translation>轉換(&amp;C)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1725"/>
+        <location filename="DlgConvert.ui" line="1735"/>
         <location filename="DlgConvert-old.ui" line="1763"/>
         <source>About</source>
         <translation>關於</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1434"/>
+        <location filename="DlgConvert.ui" line="1444"/>
         <location filename="DlgConvert-old.ui" line="1798"/>
         <source>Language</source>
         <translation>語系</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1559"/>
+        <location filename="DlgConvert.ui" line="1569"/>
         <location filename="DlgConvert-old.ui" line="1825"/>
         <source>Load last script used at startup</source>
         <translation>啟動時載入上次使用的指令碼</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1627"/>
+        <location filename="DlgConvert.ui" line="1637"/>
         <source>Preview background color</source>
         <translation>預覽背景色</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1666"/>
+        <location filename="DlgConvert.ui" line="1676"/>
         <source>Restore previous input file list</source>
         <translation>還原前次輸入檔案列表</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1615"/>
+        <location filename="DlgConvert.ui" line="1625"/>
         <source>Registration...</source>
         <translation>註冊...</translation>
     </message>
@@ -5372,7 +5382,7 @@ Do you want to continue?</source>
         <translation>匯出供 NConvert 使用...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1781"/>
+        <location filename="DlgConvert.ui" line="1791"/>
         <location filename="DlgConvert-old.ui" line="1943"/>
         <source>Stop</source>
         <translation>停止</translation>
@@ -5383,21 +5393,21 @@ Do you want to continue?</source>
         <translation>取消</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1799"/>
+        <location filename="DlgConvert.ui" line="1809"/>
         <source>Close</source>
         <translation>關閉</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="143"/>
-        <location filename="DlgConvert.ui" line="378"/>
-        <location filename="DlgConvert.ui" line="405"/>
-        <location filename="DlgConvert.ui" line="419"/>
-        <location filename="DlgConvert.ui" line="433"/>
-        <location filename="DlgConvert.ui" line="447"/>
-        <location filename="DlgConvert.ui" line="551"/>
-        <location filename="DlgConvert.ui" line="568"/>
-        <location filename="DlgConvert.ui" line="585"/>
-        <location filename="DlgConvert.ui" line="602"/>
+        <location filename="DlgConvert.ui" line="139"/>
+        <location filename="DlgConvert.ui" line="374"/>
+        <location filename="DlgConvert.ui" line="401"/>
+        <location filename="DlgConvert.ui" line="415"/>
+        <location filename="DlgConvert.ui" line="429"/>
+        <location filename="DlgConvert.ui" line="443"/>
+        <location filename="DlgConvert.ui" line="547"/>
+        <location filename="DlgConvert.ui" line="564"/>
+        <location filename="DlgConvert.ui" line="581"/>
+        <location filename="DlgConvert.ui" line="598"/>
         <location filename="DlgConvert-old.ui" line="755"/>
         <location filename="DlgConvert-old.ui" line="830"/>
         <location filename="DlgConvert-old.ui" line="847"/>
@@ -5419,30 +5429,30 @@ Do you want to continue?</source>
         <translation>轉換後</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="565"/>
+        <location filename="DlgConvert.ui" line="561"/>
         <location filename="DlgConvert-old.ui" line="827"/>
         <source>Previous file</source>
         <translation>上個檔</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="582"/>
+        <location filename="DlgConvert.ui" line="578"/>
         <location filename="DlgConvert-old.ui" line="844"/>
         <source>Next file</source>
         <translation>下個檔</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="402"/>
+        <location filename="DlgConvert.ui" line="398"/>
         <source>Zoom in</source>
         <translation>放大</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="444"/>
+        <location filename="DlgConvert.ui" line="440"/>
         <location filename="DlgConvert-old.ui" line="871"/>
         <source>Best fit</source>
         <translation>最適大小</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="416"/>
+        <location filename="DlgConvert.ui" line="412"/>
         <source>Zoom out</source>
         <translation>縮小</translation>
     </message>
@@ -5452,7 +5462,7 @@ Do you want to continue?</source>
         <translation>載入影像...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="319"/>
+        <location filename="DlgConvert.ui" line="315"/>
         <location filename="DlgConvert-old.ui" line="777"/>
         <source>Preview</source>
         <translation>預覽</translation>
@@ -5468,145 +5478,145 @@ Do you want to continue?</source>
         <translation>新增資料夾...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="195"/>
+        <location filename="DlgConvert.ui" line="191"/>
         <source>Hot folders...</source>
         <translation>熱門資料夾...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="254"/>
+        <location filename="DlgConvert.ui" line="250"/>
         <source>Add action&gt;</source>
         <translation>加入動作&gt;</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1060"/>
+        <location filename="DlgConvert.ui" line="1078"/>
         <source>Start index</source>
         <translation>起始編號</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1229"/>
+        <location filename="DlgConvert.ui" line="1245"/>
         <source>Keep original file when encoded result is larger (experimental)</source>
         <oldsource>Keep original file when encoded result is larger</oldsource>
         <translation>編碼結果過大時保留原檔 (仍在實驗階段)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="777"/>
+        <location filename="DlgConvert.ui" line="783"/>
         <source>Keep parent folder</source>
         <translation>保留父資料夾</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1311"/>
+        <location filename="DlgConvert.ui" line="1321"/>
         <source>Open File Manager</source>
         <translation>開啟檔案總管</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1318"/>
+        <location filename="DlgConvert.ui" line="1328"/>
         <source>Open in Browser</source>
         <translation>在瀏覽器中開啟</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1325"/>
+        <location filename="DlgConvert.ui" line="1335"/>
         <location filename="DlgConvert-old.ui" line="1617"/>
         <source>Clear the &apos;Input&apos; file(s)</source>
         <translation>清空 &apos;輸入&apos; 的檔案</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1412"/>
+        <location filename="DlgConvert.ui" line="1422"/>
         <source>Settings</source>
         <translation>設定</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1465"/>
+        <location filename="DlgConvert.ui" line="1475"/>
         <source>Theme</source>
         <translation>主題</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1473"/>
+        <location filename="DlgConvert.ui" line="1483"/>
         <source>Default</source>
         <translation>預設</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1478"/>
+        <location filename="DlgConvert.ui" line="1488"/>
         <source>Light</source>
         <translation>淺色</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1483"/>
+        <location filename="DlgConvert.ui" line="1493"/>
         <source>Dark</source>
         <translation>深色</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1488"/>
+        <location filename="DlgConvert.ui" line="1498"/>
         <source>Black</source>
         <translation>黑色</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1513"/>
+        <location filename="DlgConvert.ui" line="1523"/>
         <source>Check for program updates</source>
         <translation>檢查程式更新</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1521"/>
+        <location filename="DlgConvert.ui" line="1531"/>
         <source>Never</source>
         <translation>從不</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1526"/>
+        <location filename="DlgConvert.ui" line="1536"/>
         <source>Daily</source>
         <translation>每日</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1531"/>
+        <location filename="DlgConvert.ui" line="1541"/>
         <source>Weekly</source>
         <translation>每週</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1536"/>
+        <location filename="DlgConvert.ui" line="1546"/>
         <source>Monthly</source>
         <translation>每月</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1566"/>
+        <location filename="DlgConvert.ui" line="1576"/>
         <source>Add &apos;Convert with XnConvert&apos; to context menu</source>
         <translation>加入 &apos;使用 XnConvert 轉換&apos; 到右鍵選單</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1591"/>
+        <location filename="DlgConvert.ui" line="1601"/>
         <source>Note: You need to start with admin rights to be able to change this setting</source>
         <translation>註: 您需要管理員權限方可變更這個設定</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1659"/>
+        <location filename="DlgConvert.ui" line="1669"/>
         <source>Clear filename field at startup</source>
         <translation>啟動時清空檔名欄位</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1689"/>
+        <location filename="DlgConvert.ui" line="1699"/>
         <location filename="DlgConvert-old.ui" line="101"/>
         <source>Load format settings...</source>
         <translation>載入格式設定...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="332"/>
+        <location filename="DlgConvert.ui" line="328"/>
         <location filename="DlgConvert-old.ui" line="726"/>
         <source>Update preview</source>
         <translation>更新預覽</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="358"/>
+        <location filename="DlgConvert.ui" line="354"/>
         <location filename="DlgConvert-old.ui" line="752"/>
         <source>Apply actions</source>
         <translation>套用動作</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="662"/>
-        <location filename="DlgConvert.ui" line="674"/>
+        <location filename="DlgConvert.ui" line="658"/>
+        <location filename="DlgConvert.ui" line="670"/>
         <location filename="DlgConvert-old.ui" line="962"/>
         <location filename="DlgConvert-old.ui" line="974"/>
         <source>Output</source>
         <translation>輸出</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="975"/>
+        <location filename="DlgConvert.ui" line="990"/>
         <location filename="DlgConvert-old.ui" line="1370"/>
         <location filename="DlgConvert-old.ui" line="1379"/>
         <source>Filename</source>
@@ -5623,142 +5633,142 @@ Do you want to continue?</source>
         <translation>同原始</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1102"/>
+        <location filename="DlgConvert.ui" line="1120"/>
         <location filename="DlgConvert-old.ui" line="1449"/>
         <source>Format</source>
         <translation>格式</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="683"/>
-        <location filename="DlgConvert.ui" line="739"/>
+        <location filename="DlgConvert.ui" line="679"/>
+        <location filename="DlgConvert.ui" line="745"/>
         <location filename="DlgConvert-old.ui" line="989"/>
         <location filename="DlgConvert-old.ui" line="1083"/>
         <source>Folder</source>
         <translation>資料夾</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="49"/>
-        <source>&lt;</source>
-        <translation>&lt;</translation>
-    </message>
-    <message>
-        <location filename="DlgConvert.ui" line="66"/>
+        <location filename="DlgConvert.ui" line="62"/>
         <source>Save</source>
         <translation>儲存</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="77"/>
+        <location filename="DlgConvert.ui" line="73"/>
         <source>Save preset as...</source>
         <translation>預設合集另存為...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="80"/>
+        <location filename="DlgConvert.ui" line="76"/>
         <source>Save as...</source>
         <translation>另存為...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="107"/>
+        <location filename="DlgConvert.ui" line="103"/>
         <source>Move up</source>
         <translation>向上移動</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="120"/>
+        <location filename="DlgConvert.ui" line="116"/>
         <source>Move down</source>
         <translation>向下移動</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="375"/>
+        <location filename="DlgConvert.ui" line="371"/>
         <source>Show original</source>
         <translation>顯示原圖</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="548"/>
+        <location filename="DlgConvert.ui" line="544"/>
         <source>First file</source>
         <translation>第一個檔案</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="599"/>
+        <location filename="DlgConvert.ui" line="595"/>
         <source>Last file</source>
         <translation>最後一個檔案</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="688"/>
+        <location filename="DlgConvert.ui" line="684"/>
         <location filename="DlgConvert-old.ui" line="1068"/>
         <source>Source folder</source>
         <translation>來源資料夾</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="799"/>
+        <location filename="DlgConvert.ui" line="720"/>
+        <source>Use this output for all active presets</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgConvert.ui" line="805"/>
         <source>If file exists</source>
         <translation>如果檔案存在</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="861"/>
+        <location filename="DlgConvert.ui" line="870"/>
         <source>Recipient</source>
         <translation>收件人</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="897"/>
+        <location filename="DlgConvert.ui" line="909"/>
         <source>Output filename</source>
         <translation>輸出檔名</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="984"/>
+        <location filename="DlgConvert.ui" line="1002"/>
         <source>Template</source>
         <translation>模板</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1079"/>
+        <location filename="DlgConvert.ui" line="1097"/>
         <source>Example</source>
         <translation>範例</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1148"/>
+        <location filename="DlgConvert.ui" line="1166"/>
         <source>Preserve</source>
         <translation>保存</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1154"/>
+        <location filename="DlgConvert.ui" line="1172"/>
         <source>Metadata</source>
         <translation>後製資料</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1161"/>
+        <location filename="DlgConvert.ui" line="1179"/>
         <source>Color profile</source>
         <translation>色彩描述檔</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1168"/>
+        <location filename="DlgConvert.ui" line="1186"/>
         <source>Original date/time</source>
         <translation>原始 日期/時間</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1175"/>
+        <location filename="DlgConvert.ui" line="1193"/>
         <source>Original extension</source>
         <translation>原始副檔名</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1206"/>
+        <location filename="DlgConvert.ui" line="1222"/>
         <source>Keep multipage (when possible)</source>
         <translation>保留多頁 (可能的話)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1213"/>
+        <location filename="DlgConvert.ui" line="1229"/>
         <source>Convert all pages</source>
         <translation>轉換所有頁面</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1223"/>
+        <location filename="DlgConvert.ui" line="1239"/>
         <source>Advanced</source>
         <translation>進階</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1332"/>
+        <location filename="DlgConvert.ui" line="1342"/>
         <source>Exit</source>
         <translation>離開</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1378"/>
+        <location filename="DlgConvert.ui" line="1388"/>
         <location filename="DlgConvert-old.ui" line="1658"/>
         <source>Status</source>
         <translation>狀態</translation>
@@ -5779,12 +5789,12 @@ Do you want to continue?</source>
         <translation>錯誤:</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1652"/>
+        <location filename="DlgConvert.ui" line="1662"/>
         <source>Save actions list at exiting</source>
         <translation>離開時先儲存動作列表</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1673"/>
+        <location filename="DlgConvert.ui" line="1683"/>
         <source>Rotate images according to EXIF orientation tag</source>
         <translation>依據 EXIF 方向標籤旋轉影像</translation>
     </message>
@@ -7129,35 +7139,65 @@ Do you want to continue?</source>
         <translation>旋轉</translation>
     </message>
     <message>
-        <location filename="DlgConvertText.ui" line="268"/>
+        <location filename="DlgConvertText.ui" line="256"/>
+        <source>Repeat</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgConvertText.ui" line="264"/>
+        <source>None</source>
+        <translation type="unfinished">無</translation>
+    </message>
+    <message>
+        <location filename="DlgConvertText.ui" line="269"/>
+        <source>Tile</source>
+        <translation type="unfinished">鋪排</translation>
+    </message>
+    <message>
+        <location filename="DlgConvertText.ui" line="274"/>
+        <source>Staggered tile</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgConvertText.ui" line="282"/>
+        <source>X spacing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgConvertText.ui" line="296"/>
+        <source>Y spacing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgConvertText.ui" line="339"/>
         <source>Text</source>
         <translation>文字</translation>
     </message>
     <message>
-        <location filename="DlgConvertText.ui" line="276"/>
+        <location filename="DlgConvertText.ui" line="347"/>
         <source>Font</source>
         <translation>字體</translation>
     </message>
     <message>
-        <location filename="DlgConvertText.ui" line="307"/>
-        <location filename="DlgConvertText.ui" line="605"/>
-        <location filename="DlgConvertText.ui" line="683"/>
+        <location filename="DlgConvertText.ui" line="378"/>
+        <location filename="DlgConvertText.ui" line="676"/>
+        <location filename="DlgConvertText.ui" line="754"/>
         <source>Size</source>
         <translation>大小</translation>
     </message>
     <message>
-        <location filename="DlgConvertText.ui" line="405"/>
+        <location filename="DlgConvertText.ui" line="476"/>
         <source>Alignment</source>
         <translation>對齊</translation>
     </message>
     <message>
-        <location filename="DlgConvertText.ui" line="471"/>
+        <location filename="DlgConvertText.ui" line="542"/>
         <source>Use anti-aliasing</source>
         <oldsource>Antialiasing</oldsource>
         <translation>使用抗鋸齒</translation>
     </message>
     <message>
-        <location filename="DlgConvertText.ui" line="640"/>
+        <location filename="DlgConvertText.ui" line="711"/>
         <source>Adjust to image&apos;s width</source>
         <translation>調整為影像寬度</translation>
     </message>
@@ -7187,85 +7227,85 @@ Do you want to continue?</source>
         <translation>右中</translation>
     </message>
     <message>
-        <location filename="DlgConvertText.ui" line="338"/>
+        <location filename="DlgConvertText.ui" line="409"/>
         <source>Style</source>
         <translation>風格</translation>
     </message>
     <message>
-        <location filename="DlgConvertText.ui" line="345"/>
+        <location filename="DlgConvertText.ui" line="416"/>
         <source>B</source>
         <translation>粗體</translation>
     </message>
     <message>
-        <location filename="DlgConvertText.ui" line="358"/>
+        <location filename="DlgConvertText.ui" line="429"/>
         <source>I</source>
         <translation>斜體</translation>
     </message>
     <message>
-        <location filename="DlgConvertText.ui" line="368"/>
+        <location filename="DlgConvertText.ui" line="439"/>
         <source>U</source>
         <translation>底線</translation>
     </message>
     <message>
-        <location filename="DlgConvertText.ui" line="378"/>
+        <location filename="DlgConvertText.ui" line="449"/>
         <source>S</source>
         <translation>刪除線</translation>
     </message>
     <message>
-        <location filename="DlgConvertText.ui" line="432"/>
-        <location filename="DlgConvertText.ui" line="726"/>
+        <location filename="DlgConvertText.ui" line="503"/>
+        <location filename="DlgConvertText.ui" line="797"/>
         <source>Color</source>
         <translation>顏色</translation>
     </message>
     <message>
-        <location filename="DlgConvertText.ui" line="442"/>
-        <location filename="DlgConvertText.ui" line="515"/>
-        <location filename="DlgConvertText.ui" line="656"/>
+        <location filename="DlgConvertText.ui" line="513"/>
+        <location filename="DlgConvertText.ui" line="586"/>
+        <location filename="DlgConvertText.ui" line="727"/>
         <source>Opacity</source>
         <translation>不透明度</translation>
     </message>
     <message>
-        <location filename="DlgConvertText.ui" line="492"/>
+        <location filename="DlgConvertText.ui" line="563"/>
         <source>Aspect</source>
         <translation>外觀</translation>
     </message>
     <message>
-        <location filename="DlgConvertText.ui" line="570"/>
+        <location filename="DlgConvertText.ui" line="641"/>
         <source>Border</source>
         <translation>邊框</translation>
     </message>
     <message>
-        <location filename="DlgConvertText.ui" line="580"/>
+        <location filename="DlgConvertText.ui" line="651"/>
         <source>Fill</source>
         <translation>填滿</translation>
     </message>
     <message>
-        <location filename="DlgConvertText.ui" line="547"/>
+        <location filename="DlgConvertText.ui" line="618"/>
         <source>Outline</source>
         <translation>外框</translation>
     </message>
     <message>
-        <location filename="DlgConvertText.ui" line="708"/>
+        <location filename="DlgConvertText.ui" line="779"/>
         <source>Shadow</source>
         <translation>陰影</translation>
     </message>
     <message>
-        <location filename="DlgConvertText.ui" line="714"/>
+        <location filename="DlgConvertText.ui" line="785"/>
         <source>Activated</source>
         <translation>啟用</translation>
     </message>
     <message>
-        <location filename="DlgConvertText.ui" line="736"/>
+        <location filename="DlgConvertText.ui" line="807"/>
         <source>Offset X</source>
         <translation>X偏移</translation>
     </message>
     <message>
-        <location filename="DlgConvertText.ui" line="753"/>
+        <location filename="DlgConvertText.ui" line="824"/>
         <source>Offset Y</source>
         <translation>Y偏移</translation>
     </message>
     <message>
-        <location filename="DlgConvertText.ui" line="770"/>
+        <location filename="DlgConvertText.ui" line="841"/>
         <source>Blur</source>
         <translation>模糊</translation>
     </message>
@@ -7340,32 +7380,32 @@ Do you want to continue?</source>
         <translation>鋪排</translation>
     </message>
     <message>
-        <location filename="DlgConvertWatermark.ui" line="189"/>
+        <location filename="DlgConvertWatermark.ui" line="264"/>
         <source>Top-Center</source>
         <translation>中上</translation>
     </message>
     <message>
-        <location filename="DlgConvertWatermark.ui" line="199"/>
+        <location filename="DlgConvertWatermark.ui" line="274"/>
         <source>Center-Left</source>
         <translation>左中</translation>
     </message>
     <message>
-        <location filename="DlgConvertWatermark.ui" line="209"/>
+        <location filename="DlgConvertWatermark.ui" line="284"/>
         <source>Center-Right</source>
         <translation>右中</translation>
     </message>
     <message>
-        <location filename="DlgConvertWatermark.ui" line="296"/>
+        <location filename="DlgConvertWatermark.ui" line="371"/>
         <source>Offset</source>
         <translation>偏移</translation>
     </message>
     <message>
-        <location filename="DlgConvertWatermark.ui" line="310"/>
+        <location filename="DlgConvertWatermark.ui" line="385"/>
         <source>Opacity</source>
         <translation>不透明度</translation>
     </message>
     <message>
-        <location filename="DlgConvertWatermark.ui" line="339"/>
+        <location filename="DlgConvertWatermark.ui" line="414"/>
         <source>Don&apos;t use alpha channel</source>
         <translation>勿使用透明色版</translation>
     </message>
@@ -7411,57 +7451,69 @@ Do you want to continue?</source>
         <translation>適配</translation>
     </message>
     <message>
-        <location filename="DlgConvertWatermark.ui" line="165"/>
+        <location filename="DlgConvertWatermark.ui" line="180"/>
+        <source>Spacing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgConvertWatermark.ui" line="215"/>
+        <source>Staggered</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgConvertWatermark.ui" line="240"/>
         <source>Position</source>
         <translation>位置</translation>
     </message>
     <message>
-        <location filename="DlgConvertWatermark.ui" line="173"/>
+        <location filename="DlgConvertWatermark.ui" line="248"/>
         <source>Anchor</source>
         <translation>錨點</translation>
     </message>
     <message>
-        <location filename="DlgConvertWatermark.ui" line="184"/>
+        <location filename="DlgConvertWatermark.ui" line="259"/>
         <source>Top-Left</source>
         <oldsource>Top left</oldsource>
         <translation>左上</translation>
     </message>
     <message>
-        <location filename="DlgConvertWatermark.ui" line="194"/>
+        <location filename="DlgConvertWatermark.ui" line="269"/>
         <source>Top-Right</source>
         <oldsource>Top right</oldsource>
         <translation>右上</translation>
     </message>
     <message>
-        <location filename="DlgConvertWatermark.ui" line="204"/>
+        <location filename="DlgConvertWatermark.ui" line="279"/>
         <source>Center</source>
         <translation>中</translation>
     </message>
     <message>
-        <location filename="DlgConvertWatermark.ui" line="214"/>
+        <location filename="DlgConvertWatermark.ui" line="289"/>
         <source>Bottom-Left</source>
         <oldsource>Bottom left</oldsource>
         <translation>左下</translation>
     </message>
     <message>
-        <location filename="DlgConvertWatermark.ui" line="219"/>
+        <location filename="DlgConvertWatermark.ui" line="294"/>
         <source>Bottom-Center</source>
         <oldsource>Bottom</oldsource>
         <translation>中下</translation>
     </message>
     <message>
-        <location filename="DlgConvertWatermark.ui" line="224"/>
+        <location filename="DlgConvertWatermark.ui" line="299"/>
         <source>Bottom-Right</source>
         <oldsource>Bottom right</oldsource>
         <translation>右下</translation>
     </message>
     <message>
-        <location filename="DlgConvertWatermark.ui" line="289"/>
+        <location filename="DlgConvertWatermark.ui" line="187"/>
+        <location filename="DlgConvertWatermark.ui" line="364"/>
         <source>X</source>
         <translation></translation>
     </message>
     <message>
-        <location filename="DlgConvertWatermark.ui" line="249"/>
+        <location filename="DlgConvertWatermark.ui" line="201"/>
+        <location filename="DlgConvertWatermark.ui" line="324"/>
         <source>Y</source>
         <translation></translation>
     </message>
@@ -10549,11 +10601,182 @@ Please make sure that files are not read-only!</oldsource>
     </message>
 </context>
 <context>
+    <name>DlgPeople</name>
+    <message>
+        <location filename="DlgPeople.ui" line="14"/>
+        <source>Search Faces</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgPeople.ui" line="36"/>
+        <source>Stop</source>
+        <translation type="unfinished">停止</translation>
+    </message>
+    <message>
+        <location filename="DlgPeople.ui" line="121"/>
+        <source>Apply</source>
+        <translation type="unfinished">套用</translation>
+    </message>
+    <message>
+        <location filename="DlgPeople.ui" line="131"/>
+        <source>Hide face</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgPeople.ui" line="141"/>
+        <location filename="DlgPeople.cpp" line="790"/>
+        <location filename="DlgPeople.cpp" line="861"/>
+        <source>Not a face</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgPeople.ui" line="166"/>
+        <source>Ctrl+S</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgPeople.ui" line="169"/>
+        <source>Write...</source>
+        <translation type="unfinished">寫入...</translation>
+    </message>
+    <message>
+        <location filename="DlgPeople.cpp" line="303"/>
+        <source>Grouping faces needs the latest version of the FaceTag add-on.
+Update it now?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgPeople.cpp" line="355"/>
+        <source>Clear the name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgPeople.cpp" line="356"/>
+        <source>This is %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgPeople.cpp" line="356"/>
+        <source>This is not %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgPeople.cpp" line="370"/>
+        <source>Show again</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgPeople.cpp" line="370"/>
+        <source>Not this person</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgPeople.cpp" line="410"/>
+        <source>Names have been given to faces.
+
+Do you want to write them?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgPeople.cpp" line="526"/>
+        <source>Analysing photos: %1 / %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <location filename="DlgPeople.cpp" line="528"/>
+        <source>%n photo(s) analysed</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="DlgPeople.cpp" line="528"/>
+        <source>%n face(s) to name</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="DlgPeople.cpp" line="786"/>
+        <location filename="DlgPeople.cpp" line="859"/>
+        <source>Hidden</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgPeople.cpp" line="798"/>
+        <source>%1?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgPeople.cpp" line="802"/>
+        <source>Can&apos;t be compared</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgPeople.cpp" line="827"/>
+        <source>Looking for faces...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgPeople.cpp" line="827"/>
+        <source>No face to name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <location filename="DlgPeople.cpp" line="857"/>
+        <source>%n face(s)</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="DlgPeople.cpp" line="863"/>
+        <source>Named: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgPeople.cpp" line="865"/>
+        <source>Suggestion: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgPeople.cpp" line="867"/>
+        <source>Who is it?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <location filename="DlgPeople.cpp" line="1284"/>
+        <source>%n file(s) to write</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="DlgPeople.cpp" line="1295"/>
+        <source>Write the face regions of %n file(s)?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <location filename="DlgPeople.cpp" line="1363"/>
+        <source>%n face(s) not named: the person is already in the photo.</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+        </translation>
+    </message>
+</context>
+<context>
     <name>DlgPlugins</name>
     <message>
-        <location filename="DlgPlugins.cpp" line="45"/>
+        <location filename="DlgPlugins.cpp" line="50"/>
         <source>Abort</source>
         <translation>中斷</translation>
+    </message>
+    <message>
+        <location filename="DlgPlugins.cpp" line="76"/>
+        <source>Restart XnView MP to use the updated add-ons and plugins.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -11361,12 +11584,12 @@ Thank you for purchasing %1.</source>
 <context>
     <name>DlgRemoveBg</name>
     <message>
-        <location filename="DlgRemoveBg.cpp" line="113"/>
+        <location filename="DlgRemoveBg.cpp" line="119"/>
         <source>Background remover</source>
         <translation>背景移除器</translation>
     </message>
     <message>
-        <location filename="DlgRemoveBg.cpp" line="113"/>
+        <location filename="DlgRemoveBg.cpp" line="119"/>
         <source>Plugin is not installed. 
 Please install it via Tools › Plugins</source>
         <translation>未安裝插件.
@@ -12301,42 +12524,42 @@ Do you want to remove them?</source>
 <context>
     <name>DlgSettingsBrowser</name>
     <message>
-        <location filename="DlgSettingsBrowser.cpp" line="379"/>
+        <location filename="DlgSettingsBrowser.cpp" line="381"/>
         <source>Clear All</source>
         <translation>全部清空</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.cpp" line="379"/>
+        <location filename="DlgSettingsBrowser.cpp" line="381"/>
         <source>Remove all items from the list?</source>
         <translation>移除列表中的所有項目？</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.cpp" line="398"/>
+        <location filename="DlgSettingsBrowser.cpp" line="400"/>
         <source>Default</source>
         <translation>預設</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.cpp" line="398"/>
+        <location filename="DlgSettingsBrowser.cpp" line="400"/>
         <source>Reset list to default?</source>
         <translation>是否將列表重置回預設狀態？</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.cpp" line="589"/>
+        <location filename="DlgSettingsBrowser.cpp" line="591"/>
         <source>Expand All</source>
         <translation>全部展開</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.cpp" line="594"/>
+        <location filename="DlgSettingsBrowser.cpp" line="596"/>
         <source>Collapse All</source>
         <translation>收合所有樹狀結構</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.cpp" line="933"/>
+        <location filename="DlgSettingsBrowser.cpp" line="935"/>
         <source>Save Preset</source>
         <translation>儲存預設合集</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.cpp" line="933"/>
+        <location filename="DlgSettingsBrowser.cpp" line="935"/>
         <source>Preset name:</source>
         <translation>預設合集名稱:</translation>
     </message>
@@ -12349,7 +12572,7 @@ Do you want to remove them?</source>
         <translation>瀏覽器</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="145"/>
+        <location filename="DlgSettingsBrowser.ui" line="152"/>
         <source>Use tooltips</source>
         <translation>使用提示工具</translation>
     </message>
@@ -12374,113 +12597,118 @@ Do you want to remove them?</source>
         <translation>在資料夾樹中顯示 &apos;桌面&apos;</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="207"/>
+        <location filename="DlgSettingsBrowser.ui" line="125"/>
+        <source>Keep the rating filter when changing folder</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgSettingsBrowser.ui" line="214"/>
         <source>ToolBar</source>
         <translation>工具列 (列表)</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="215"/>
+        <location filename="DlgSettingsBrowser.ui" line="222"/>
         <source>Layout</source>
         <translation>佈局</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="223"/>
+        <location filename="DlgSettingsBrowser.ui" line="230"/>
         <source>1 bar v1</source>
         <translation>1 列 (版本 1 )</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="228"/>
+        <location filename="DlgSettingsBrowser.ui" line="235"/>
         <source>1 bar v2</source>
         <translation>1 列 (版本 2 )</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="233"/>
+        <location filename="DlgSettingsBrowser.ui" line="240"/>
         <source>2 bars (top and bottom)</source>
         <translation>2 列 (頂部 及 底部)</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="238"/>
+        <location filename="DlgSettingsBrowser.ui" line="245"/>
         <source>2 bars (top)</source>
         <translation>2 列 (頂部)</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="270"/>
+        <location filename="DlgSettingsBrowser.ui" line="277"/>
         <source>Delete</source>
         <translation>刪除</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="365"/>
-        <location filename="DlgSettingsBrowser.ui" line="562"/>
+        <location filename="DlgSettingsBrowser.ui" line="372"/>
+        <location filename="DlgSettingsBrowser.ui" line="569"/>
         <source>Filter</source>
         <translation>列表篩選</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="585"/>
+        <location filename="DlgSettingsBrowser.ui" line="589"/>
         <source>Label</source>
         <translation>標籤</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="590"/>
+        <location filename="DlgSettingsBrowser.ui" line="594"/>
         <source>Field</source>
         <translation>欄位</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="553"/>
+        <location filename="DlgSettingsBrowser.ui" line="560"/>
         <source>Clear all</source>
         <translation>全部清空</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="498"/>
+        <location filename="DlgSettingsBrowser.ui" line="505"/>
         <source>Columns</source>
         <translation>欄位 (列表-詳細資料)</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="510"/>
+        <location filename="DlgSettingsBrowser.ui" line="517"/>
         <source>&lt;Default&gt;</source>
         <translation>&lt;預設&gt;</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="291"/>
+        <location filename="DlgSettingsBrowser.ui" line="298"/>
         <source>Sort</source>
         <translation>列表排序</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="358"/>
+        <location filename="DlgSettingsBrowser.ui" line="365"/>
         <source>Thumbnails + Details</source>
         <translation>縮圖 + 詳細資料</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="263"/>
+        <location filename="DlgSettingsBrowser.ui" line="270"/>
         <source>Thumbnails + Filename</source>
         <translation>縮圖 + 檔名</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="328"/>
+        <location filename="DlgSettingsBrowser.ui" line="335"/>
         <source>Thumbnails</source>
         <translation>縮圖</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="372"/>
+        <location filename="DlgSettingsBrowser.ui" line="379"/>
         <source>Icons</source>
         <translation>圖示</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="277"/>
+        <location filename="DlgSettingsBrowser.ui" line="284"/>
         <source>List</source>
         <translation>檔名</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="400"/>
+        <location filename="DlgSettingsBrowser.ui" line="407"/>
         <source>Favorites</source>
         <translation>資料夾最愛</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="284"/>
+        <location filename="DlgSettingsBrowser.ui" line="291"/>
         <source>View as</source>
         <translation>列表檢視</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="314"/>
+        <location filename="DlgSettingsBrowser.ui" line="321"/>
         <source>Thumbnails + Labels</source>
         <translation>縮圖 + 標籤</translation>
     </message>
@@ -12490,68 +12718,68 @@ Do you want to remove them?</source>
         <translation>預覽面板</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="139"/>
+        <location filename="DlgSettingsBrowser.ui" line="146"/>
         <source>Tooltip</source>
         <translation>提示工具 (列表)</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="393"/>
+        <location filename="DlgSettingsBrowser.ui" line="400"/>
         <source>Details</source>
         <translation>詳細資料</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="321"/>
+        <location filename="DlgSettingsBrowser.ui" line="328"/>
         <source>Thumbnails scaling</source>
         <translation>縮圖縮放</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="438"/>
+        <location filename="DlgSettingsBrowser.ui" line="445"/>
         <source>Clear the list of checked files</source>
         <oldsource>Clear the list of tagged files</oldsource>
         <translation>清空所有的勾選 (所有的檔案列表)</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="446"/>
+        <location filename="DlgSettingsBrowser.ui" line="453"/>
         <source>After an operation</source>
         <translation>在操作後</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="451"/>
+        <location filename="DlgSettingsBrowser.ui" line="458"/>
         <source>After folder change</source>
         <translation>在變更資料夾後</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="456"/>
+        <location filename="DlgSettingsBrowser.ui" line="463"/>
         <source>On exit</source>
         <translation>離開時</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="461"/>
+        <location filename="DlgSettingsBrowser.ui" line="468"/>
         <source>Never</source>
         <translation>從不</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="351"/>
+        <location filename="DlgSettingsBrowser.ui" line="358"/>
         <source>Quick search</source>
         <translation>快速搜尋</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="379"/>
+        <location filename="DlgSettingsBrowser.ui" line="386"/>
         <source>Rename</source>
         <translation>重新命名</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="386"/>
+        <location filename="DlgSettingsBrowser.ui" line="393"/>
         <source>New folder</source>
         <translation>新增資料夾</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="407"/>
+        <location filename="DlgSettingsBrowser.ui" line="414"/>
         <source>Rating (filter)</source>
         <translation>評分標籤 (篩選)</translation>
     </message>
     <message>
-        <location filename="DlgSettingsBrowser.ui" line="430"/>
+        <location filename="DlgSettingsBrowser.ui" line="437"/>
         <source>Check</source>
         <translation>勾選</translation>
     </message>
@@ -14902,6 +15130,7 @@ Do you want to reassign?</source>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1133"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1411"/>
         <source>Text</source>
         <translation>文字色彩</translation>
     </message>
@@ -14922,8 +15151,8 @@ Do you want to reassign?</source>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1266"/>
-        <source>Use \t for a tabulation</source>
-        <translation>使用 (跳格字元/Tab) \t 將文字或資料排版對齊成簡單的表格或列表</translation>
+        <source>Use \t for a tab character, \n for a line break</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1310"/>
@@ -14956,37 +15185,37 @@ Do you want to reassign?</source>
         <translation>預設</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1412"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1467"/>
         <source>Label colors</source>
         <translation>標籤底色</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1418"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1473"/>
         <source>Use color based on file format</source>
         <translation>基於檔案格式使用色彩</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1431"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1486"/>
         <source>Enter an extension:</source>
         <translation>輸入副檔名:</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1441"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1496"/>
         <source>or choose a format:</source>
         <translation>或選擇一種格式:</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1487"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1542"/>
         <source>New</source>
         <translation>新增</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1497"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1552"/>
         <source>Remove</source>
         <translation>移除</translation>
     </message>
     <message>
-        <location filename="DlgSettingsThumbnail.ui" line="1521"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1576"/>
         <source>Default color</source>
         <translation>預設底色</translation>
     </message>
@@ -15028,6 +15257,7 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="404"/>
         <location filename="DlgSettingsThumbnail.ui" line="1163"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1425"/>
         <source>Background</source>
         <translation>背景底色</translation>
     </message>
@@ -15147,6 +15377,7 @@ Do you want to reassign?</source>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1197"/>
+        <location filename="DlgSettingsThumbnail.ui" line="1442"/>
         <source>Reset color</source>
         <translation>重設色彩</translation>
     </message>
@@ -16347,6 +16578,7 @@ Do you want to reassign?</source>
     <name>DlgTagPhoto</name>
     <message>
         <location filename="DlgTagPhoto.ui" line="14"/>
+        <location filename="DlgTagPhoto.cpp" line="385"/>
         <source>Face Tag</source>
         <oldsource>Tag Face</oldsource>
         <translation>人臉標記</translation>
@@ -16357,7 +16589,22 @@ Do you want to reassign?</source>
         <translation>門檻值/臨界點</translation>
     </message>
     <message>
-        <location filename="DlgTagPhoto.ui" line="124"/>
+        <location filename="DlgTagPhoto.ui" line="108"/>
+        <source>Detect faces on open</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgTagPhoto.ui" line="138"/>
+        <source>Use the proposed names (shown in italic) for the unnamed faces</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgTagPhoto.ui" line="141"/>
+        <source>Accept suggestions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgTagPhoto.ui" line="151"/>
         <source>Add</source>
         <translation>新增</translation>
     </message>
@@ -16367,20 +16614,48 @@ Do you want to reassign?</source>
         <translation>搜尋人臉標記</translation>
     </message>
     <message>
-        <location filename="DlgTagPhoto.ui" line="141"/>
+        <location filename="DlgTagPhoto.ui" line="168"/>
         <source>Clear regions</source>
         <translation>清空人臉標記區域</translation>
     </message>
     <message>
-        <location filename="DlgTagPhoto.ui" line="283"/>
+        <location filename="DlgTagPhoto.ui" line="175"/>
+        <source>Ctrl+Enter: write and go to the next file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgTagPhoto.ui" line="178"/>
+        <source>Write when changing file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgTagPhoto.ui" line="333"/>
         <source>Write...</source>
         <translation>寫入...</translation>
     </message>
     <message>
-        <location filename="DlgTagPhoto.ui" line="134"/>
-        <location filename="DlgTagPhoto.cpp" line="454"/>
+        <location filename="DlgTagPhoto.ui" line="161"/>
+        <location filename="DlgTagPhoto.cpp" line="431"/>
         <source>Remove</source>
         <translation>移除</translation>
+    </message>
+    <message>
+        <location filename="DlgTagPhoto.cpp" line="86"/>
+        <source>Name suggestions need the latest version of the FaceTag add-on.
+Update it now?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgTagPhoto.cpp" line="307"/>
+        <source>%1 is already the name of another face of this photo.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgTagPhoto.cpp" line="385"/>
+        <source>Face regions of this file have been modified.
+
+Do you want to write them?</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.cpp" line="475"/>
@@ -18076,7 +18351,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="InfoPropertiesView.cpp" line="67"/>
         <location filename="InfoPropertiesView.cpp" line="505"/>
-        <location filename="ItemModel.cpp" line="1056"/>
+        <location filename="ItemModel.cpp" line="1061"/>
         <location filename="SearchField.cpp" line="45"/>
         <location filename="TemplateData.cpp" line="2639"/>
         <location filename="TemplateData.cpp" line="2662"/>
@@ -18086,7 +18361,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="InfoPropertiesView.cpp" line="68"/>
         <location filename="InfoPropertiesView.cpp" line="506"/>
-        <location filename="ItemModel.cpp" line="1058"/>
+        <location filename="ItemModel.cpp" line="1063"/>
         <location filename="SearchField.cpp" line="46"/>
         <location filename="TemplateData.cpp" line="2640"/>
         <location filename="TemplateData.cpp" line="2663"/>
@@ -18140,7 +18415,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="88"/>
-        <location filename="ItemModel.cpp" line="1060"/>
+        <location filename="ItemModel.cpp" line="1065"/>
         <location filename="TemplateData.cpp" line="2643"/>
         <location filename="TemplateData.cpp" line="2665"/>
         <source>DPI</source>
@@ -18148,7 +18423,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="93"/>
-        <location filename="ItemModel.cpp" line="1036"/>
+        <location filename="ItemModel.cpp" line="1041"/>
         <source>Print size</source>
         <translation>列印尺寸</translation>
     </message>
@@ -18362,53 +18637,53 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>版權</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1034"/>
+        <location filename="ItemModel.cpp" line="1039"/>
         <source>Properties</source>
         <translation>屬性</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1040"/>
+        <location filename="ItemModel.cpp" line="1045"/>
         <location filename="SearchField.cpp" line="38"/>
         <location filename="TemplateData.cpp" line="2847"/>
         <source>Rating</source>
         <translation>評分標籤</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1042"/>
+        <location filename="ItemModel.cpp" line="1047"/>
         <source>Colour label</source>
         <translation>顏色標籤</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1044"/>
+        <location filename="ItemModel.cpp" line="1049"/>
         <source>Check</source>
         <translation>勾選</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1050"/>
+        <location filename="ItemModel.cpp" line="1055"/>
         <source>Comment, annotation</source>
         <translation>評論、註釋</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1052"/>
+        <location filename="ItemModel.cpp" line="1057"/>
         <source>Path</source>
         <translation>路徑</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1066"/>
+        <location filename="ItemModel.cpp" line="1071"/>
         <source>Bits</source>
         <translation>Bits (位元)</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="517"/>
         <location filename="InfoPropertiesView.cpp" line="557"/>
-        <location filename="ItemModel.cpp" line="1046"/>
+        <location filename="ItemModel.cpp" line="1051"/>
         <location filename="SearchField.cpp" line="50"/>
         <location filename="TemplateData.cpp" line="2642"/>
         <source>Comment</source>
         <translation>評論</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1054"/>
+        <location filename="ItemModel.cpp" line="1059"/>
         <location filename="SearchField.cpp" line="48"/>
         <location filename="TemplateData.cpp" line="2652"/>
         <source>Ratio</source>
@@ -18425,7 +18700,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>檔案類型</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1062"/>
+        <location filename="ItemModel.cpp" line="1067"/>
         <source>Extension</source>
         <translation>副檔名</translation>
     </message>
@@ -18475,7 +18750,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>欄位 (數值)</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1064"/>
+        <location filename="ItemModel.cpp" line="1069"/>
         <location filename="SearchField.cpp" line="37"/>
         <location filename="TemplateData.cpp" line="2851"/>
         <source>Categories</source>
@@ -18496,7 +18771,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <location filename="EditXMPWidget.cpp" line="374"/>
         <location filename="IptcEditBase.cpp" line="83"/>
         <location filename="IptcEditBase.cpp" line="115"/>
-        <location filename="ItemModel.cpp" line="1048"/>
+        <location filename="ItemModel.cpp" line="1053"/>
         <location filename="SearchField.cpp" line="49"/>
         <location filename="TemplateData.cpp" line="2873"/>
         <source>Annotation</source>
@@ -20373,52 +20648,52 @@ Do you want to continue?</source>
 <context>
     <name>ItemModel</name>
     <message>
-        <location filename="ItemModel.cpp" line="1018"/>
+        <location filename="ItemModel.cpp" line="1023"/>
         <source>No.</source>
         <translation>序號</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1020"/>
+        <location filename="ItemModel.cpp" line="1025"/>
         <source>Name</source>
         <translation>名稱</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1022"/>
+        <location filename="ItemModel.cpp" line="1027"/>
         <source>Size</source>
         <translation>大小</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1024"/>
+        <location filename="ItemModel.cpp" line="1029"/>
         <source>Info</source>
         <translation>資訊</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1026"/>
+        <location filename="ItemModel.cpp" line="1031"/>
         <source>Modified date</source>
         <translation>修改日期</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1028"/>
+        <location filename="ItemModel.cpp" line="1033"/>
         <source>Created date</source>
         <translation>建立日期</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1030"/>
+        <location filename="ItemModel.cpp" line="1035"/>
         <source>EXIF Date Taken</source>
         <translation>EXIF 拍攝日期</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1032"/>
+        <location filename="ItemModel.cpp" line="1037"/>
         <source>EXIF Date Modified</source>
         <translation>EXIF 修改日期</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1038"/>
+        <location filename="ItemModel.cpp" line="1043"/>
         <source>Type</source>
         <translation>類型</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="5161"/>
+        <location filename="ItemModel.cpp" line="5167"/>
         <source>New Folder %1</source>
         <translation>新增資料夾 %1</translation>
     </message>
@@ -21096,104 +21371,109 @@ Do you want to continue?</oldsource>
         <translation>地圖</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="462"/>
+        <location filename="BrowserMenu.h" line="463"/>
         <source>Navigate to</source>
         <translation>導覽至</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="465"/>
+        <location filename="BrowserMenu.h" line="466"/>
         <source>Check/Uncheck</source>
         <translation>全部勾選/無勾選 (已選取的檔案)</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="479"/>
         <location filename="BrowserMenu.h" line="480"/>
         <location filename="BrowserMenu.h" line="481"/>
         <location filename="BrowserMenu.h" line="482"/>
         <location filename="BrowserMenu.h" line="483"/>
         <location filename="BrowserMenu.h" line="484"/>
+        <location filename="BrowserMenu.h" line="485"/>
         <source>##rating## (go to next image)</source>
         <oldsource>Excellent (go to next image)</oldsource>
         <translation>##rating## (移至下張影像)</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="497"/>
+        <location filename="BrowserMenu.h" line="498"/>
         <source>##label## (go to next image)</source>
         <translation>##label## (移至下張影像)</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="515"/>
+        <location filename="BrowserMenu.h" line="516"/>
         <source>Check</source>
         <translation>勾選</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="516"/>
+        <location filename="BrowserMenu.h" line="517"/>
         <source>Set Rating</source>
         <translation>指派評分標籤</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="517"/>
+        <location filename="BrowserMenu.h" line="518"/>
         <source>Set Color label</source>
         <translation>指派顏色標籤</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="518"/>
+        <location filename="BrowserMenu.h" line="519"/>
         <source>Set Category</source>
         <translation>指派類別</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="549"/>
+        <location filename="BrowserMenu.h" line="550"/>
         <source>Show files in subfolders</source>
         <translation>顯示子資料夾檔案</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="555"/>
+        <location filename="BrowserMenu.h" line="556"/>
         <source>Open in file manager</source>
         <translation>開啟至檔案總管中</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="573"/>
+        <location filename="BrowserMenu.h" line="574"/>
         <source>Info panels</source>
         <translation>瀏覽器資訊面板</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="601"/>
+        <location filename="BrowserMenu.h" line="602"/>
         <source>Open GPS location in</source>
         <translation>開啟 GPS 地點於</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="608"/>
+        <location filename="BrowserMenu.h" line="609"/>
         <source>Edit GPS...</source>
         <translation>編輯 GPS...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="662"/>
+        <location filename="BrowserMenu.h" line="663"/>
         <source>Show channel</source>
         <translation>顯示色版</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="668"/>
+        <location filename="BrowserMenu.h" line="669"/>
         <source>Show clipping</source>
         <translation>顯示裁平削波</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="669"/>
+        <location filename="BrowserMenu.h" line="670"/>
         <source>Channel clipping</source>
         <translation>裁平削波色版</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="677"/>
+        <location filename="BrowserMenu.h" line="678"/>
         <source>Switch panel</source>
         <oldsource>Switch panel...</oldsource>
         <translation>面板之間切換聚焦</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="685"/>
+        <location filename="BrowserMenu.h" line="683"/>
+        <source>Search faces...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="BrowserMenu.h" line="687"/>
         <source>Paste as image</source>
         <translation>貼上影像內容</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="689"/>
+        <location filename="BrowserMenu.h" line="691"/>
         <source>Acquire (TWAIN)</source>
         <translation>擷取影像 (透過 TWAIN 協定, 直接從掃描器、相機等裝置擷取影像)</translation>
     </message>
@@ -21213,47 +21493,47 @@ Do you want to continue?</oldsource>
         <translation>普通</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="520"/>
+        <location filename="BrowserMenu.h" line="521"/>
         <source>Remove from category</source>
         <translation>從類別中移除</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="521"/>
+        <location filename="BrowserMenu.h" line="522"/>
         <source>Remove from all categories</source>
         <translation>從所有類別中移除</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="576"/>
+        <location filename="BrowserMenu.h" line="577"/>
         <source>Rotate 90° right</source>
         <translation>右轉90度</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="577"/>
+        <location filename="BrowserMenu.h" line="578"/>
         <source>Rotate 90° left</source>
         <translation>左轉90度</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="580"/>
+        <location filename="BrowserMenu.h" line="581"/>
         <source>Rotate 90° right (lossless)</source>
         <translation>右轉90度 (無失真)</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="581"/>
+        <location filename="BrowserMenu.h" line="582"/>
         <source>Rotate 90° left (lossless)</source>
         <translation>左轉90度 (無失真)</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="582"/>
+        <location filename="BrowserMenu.h" line="583"/>
         <source>Rotate 180° (lossless)</source>
         <translation>旋轉180度 (無失真)</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="583"/>
+        <location filename="BrowserMenu.h" line="584"/>
         <source>Rotate based on EXIF orientation field</source>
         <translation>依據 EXIF 方向欄位旋轉影像</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="584"/>
+        <location filename="BrowserMenu.h" line="585"/>
         <source>Reset EXIF orientation field</source>
         <translation>重置 EXIF 方向欄位</translation>
     </message>
@@ -21268,120 +21548,120 @@ Do you want to continue?</oldsource>
         <translation>無顏色標籤</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="433"/>
+        <location filename="BrowserMenu.h" line="434"/>
         <source>Image</source>
         <translation>複製影像內容</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="547"/>
+        <location filename="BrowserMenu.h" line="548"/>
         <source>Update files from catalog</source>
         <translation>由 &apos;資料庫&apos; 更新 &apos;螢幕前列表裡全部或已選取之檔案&apos; 裡的後製資料</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="578"/>
+        <location filename="BrowserMenu.h" line="579"/>
         <source>Rotate 180°</source>
         <translation>旋轉180度</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="585"/>
+        <location filename="BrowserMenu.h" line="586"/>
         <source>Flip horizontally (lossless)</source>
         <translation>水平翻轉 (無失真)</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="586"/>
+        <location filename="BrowserMenu.h" line="587"/>
         <source>Flip vertically (lossless)</source>
         <translation>垂直翻轉 (無失真)</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="603"/>
+        <location filename="BrowserMenu.h" line="604"/>
         <source>Find similar files...</source>
         <translation>尋找相似檔案...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="606"/>
+        <location filename="BrowserMenu.h" line="607"/>
         <source>Edit IPTC...</source>
         <translation>編輯 IPTC...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="607"/>
+        <location filename="BrowserMenu.h" line="608"/>
         <source>Edit XMP...</source>
         <translation>編輯 XMP...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="632"/>
+        <location filename="BrowserMenu.h" line="633"/>
         <source>Multi-page file...</source>
         <translation>多頁檔...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="633"/>
+        <location filename="BrowserMenu.h" line="634"/>
         <source>Join images...</source>
         <translation>影像拼接...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="634"/>
+        <location filename="BrowserMenu.h" line="635"/>
         <source>Contact sheet...</source>
         <translation>底片印樣...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="635"/>
+        <location filename="BrowserMenu.h" line="636"/>
         <source>Slideshow...</source>
         <translation>幻燈片...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="636"/>
+        <location filename="BrowserMenu.h" line="637"/>
         <source>Split image(s)...</source>
         <oldsource>Split...</oldsource>
         <translation>影像分割...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="637"/>
+        <location filename="BrowserMenu.h" line="638"/>
         <source>Banner...</source>
         <translation>橫幅圖...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="638"/>
+        <location filename="BrowserMenu.h" line="639"/>
         <source>New image...</source>
         <translation>建立新影像...</translation>
     </message>
     <message>
         <location filename="DlgSettingsView.cpp" line="19"/>
         <location filename="DlgSettingsView.cpp" line="308"/>
-        <location filename="BrowserMenu.h" line="654"/>
+        <location filename="BrowserMenu.h" line="655"/>
         <source>No fit</source>
         <translation>不調整縮放</translation>
     </message>
     <message>
         <location filename="DlgSettingsView.cpp" line="20"/>
         <location filename="DlgSettingsView.cpp" line="309"/>
-        <location filename="BrowserMenu.h" line="655"/>
+        <location filename="BrowserMenu.h" line="656"/>
         <source>Fit image to window</source>
         <translation>影像符合視窗大小</translation>
     </message>
     <message>
         <location filename="DlgSettingsView.cpp" line="22"/>
         <location filename="DlgSettingsView.cpp" line="311"/>
-        <location filename="BrowserMenu.h" line="656"/>
+        <location filename="BrowserMenu.h" line="657"/>
         <source>Fit image to window, large only</source>
         <translation>影像符合視窗大小 (僅大型影像)</translation>
     </message>
     <message>
         <location filename="DlgSettingsView.cpp" line="23"/>
         <location filename="DlgSettingsView.cpp" line="312"/>
-        <location filename="BrowserMenu.h" line="658"/>
+        <location filename="BrowserMenu.h" line="659"/>
         <source>Fit image to window width</source>
         <translation>影像符合視窗寬度</translation>
     </message>
     <message>
         <location filename="DlgSettingsView.cpp" line="24"/>
         <location filename="DlgSettingsView.cpp" line="313"/>
-        <location filename="BrowserMenu.h" line="659"/>
+        <location filename="BrowserMenu.h" line="660"/>
         <source>Fit image to window height</source>
         <translation>影像符合視窗高度</translation>
     </message>
     <message>
         <location filename="DlgSettingsView.cpp" line="25"/>
         <location filename="DlgSettingsView.cpp" line="314"/>
-        <location filename="BrowserMenu.h" line="660"/>
+        <location filename="BrowserMenu.h" line="661"/>
         <source>Fit image to window width or height</source>
         <translation>影像符合視窗寬度或高度/放大或縮小至最早與邊切齊時</translation>
     </message>
@@ -21391,22 +21671,22 @@ Do you want to continue?</oldsource>
         <translation>影像符合桌面大小</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="428"/>
+        <location filename="BrowserMenu.h" line="429"/>
         <source>Open file list...</source>
         <translation>開啟 檔案列表(純文字)...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="434"/>
+        <location filename="BrowserMenu.h" line="435"/>
         <source>Selected path(s)</source>
         <translation>複製被選取檔案的路徑</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="435"/>
+        <location filename="BrowserMenu.h" line="436"/>
         <source>Selected filename(s)</source>
         <translation>複製被選取檔案的檔名</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="436"/>
+        <location filename="BrowserMenu.h" line="437"/>
         <source>Selected filename(s) and path(s)</source>
         <translation>複製被選取檔案的路徑及檔名</translation>
     </message>
@@ -21453,23 +21733,23 @@ Do you want to continue?</oldsource>
         <translation>存成介面佈局 C</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="535"/>
+        <location filename="BrowserMenu.h" line="536"/>
         <source>Back</source>
         <translation>後退</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="536"/>
+        <location filename="BrowserMenu.h" line="537"/>
         <source>Forward</source>
         <oldsource>forward</oldsource>
         <translation>前進</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="540"/>
+        <location filename="BrowserMenu.h" line="541"/>
         <source>Toolbar</source>
         <translation>瀏覽器工具列</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="541"/>
+        <location filename="BrowserMenu.h" line="542"/>
         <source>Status bar</source>
         <translation>瀏覽器狀態列</translation>
     </message>
@@ -21522,8 +21802,8 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="BrowserMenu.h" line="307"/>
         <location filename="BrowserMenu.h" line="317"/>
-        <location filename="BrowserMenu.h" line="567"/>
-        <location filename="BrowserMenu.h" line="664"/>
+        <location filename="BrowserMenu.h" line="568"/>
+        <location filename="BrowserMenu.h" line="665"/>
         <source>Preview</source>
         <translation>瀏覽器預覽面板</translation>
     </message>
@@ -21576,150 +21856,150 @@ Do you want to continue?</oldsource>
         <translation>資訊</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="423"/>
+        <location filename="BrowserMenu.h" line="424"/>
         <source>Open with</source>
         <oldsource>Open with test</oldsource>
         <translation>以...開啟</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="424"/>
+        <location filename="BrowserMenu.h" line="425"/>
         <source>Recent files</source>
         <translation>最近使用的檔案</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="572"/>
+        <location filename="BrowserMenu.h" line="573"/>
         <source>Panels</source>
         <translation>瀏覽器面板</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="427"/>
+        <location filename="BrowserMenu.h" line="428"/>
         <source>Open...</source>
         <translation>開啟檔案...</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4645"/>
-        <location filename="BrowserMenu.h" line="430"/>
+        <location filename="BrowserWindow.cpp" line="4652"/>
+        <location filename="BrowserMenu.h" line="431"/>
         <source>Cut</source>
         <translation>剪下</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4647"/>
-        <location filename="BrowserMenu.h" line="432"/>
+        <location filename="BrowserWindow.cpp" line="4654"/>
+        <location filename="BrowserMenu.h" line="433"/>
         <source>Copy</source>
         <translation>複製</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4649"/>
-        <location filename="BrowserMenu.h" line="437"/>
+        <location filename="BrowserWindow.cpp" line="4656"/>
+        <location filename="BrowserMenu.h" line="438"/>
         <source>Paste</source>
         <translation>貼上</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="440"/>
+        <location filename="BrowserMenu.h" line="441"/>
         <source>Select all</source>
         <translation>選取全部物件</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="441"/>
+        <location filename="BrowserMenu.h" line="442"/>
         <source>Select none</source>
         <translation>取消選取</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="442"/>
+        <location filename="BrowserMenu.h" line="443"/>
         <source>Invert selection</source>
         <translation>反向選取</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="443"/>
+        <location filename="BrowserMenu.h" line="444"/>
         <source>Select all images</source>
         <translation>選取全部影像</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="444"/>
+        <location filename="BrowserMenu.h" line="445"/>
         <source>Select all files</source>
         <translation>選取全部檔案</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="445"/>
+        <location filename="BrowserMenu.h" line="446"/>
         <source>Select checked files</source>
         <oldsource>Select tagged files</oldsource>
         <translation>選取勾選的檔案 (螢幕前的檔案列表)</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4657"/>
-        <location filename="BrowserMenu.h" line="447"/>
+        <location filename="BrowserWindow.cpp" line="4664"/>
+        <location filename="BrowserMenu.h" line="448"/>
         <source>Copy to...</source>
         <translation>複製到...</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4659"/>
-        <location filename="BrowserMenu.h" line="448"/>
+        <location filename="BrowserWindow.cpp" line="4666"/>
+        <location filename="BrowserMenu.h" line="449"/>
         <source>Move to...</source>
         <translation>移動到...</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4652"/>
-        <location filename="BrowserMenu.h" line="449"/>
+        <location filename="BrowserWindow.cpp" line="4659"/>
+        <location filename="BrowserMenu.h" line="450"/>
         <source>Delete</source>
         <translation>刪除</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="450"/>
+        <location filename="BrowserMenu.h" line="451"/>
         <source>Rename...</source>
         <translation>重新命名...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="451"/>
+        <location filename="BrowserMenu.h" line="452"/>
         <source>New folder</source>
         <translation>新增資料夾</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="453"/>
+        <location filename="BrowserMenu.h" line="454"/>
         <source>Previous file</source>
         <translation>上個檔</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="454"/>
+        <location filename="BrowserMenu.h" line="455"/>
         <source>Next file</source>
         <translation>下個檔</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="455"/>
+        <location filename="BrowserMenu.h" line="456"/>
         <source>First file</source>
         <translation>第一個檔</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="456"/>
+        <location filename="BrowserMenu.h" line="457"/>
         <source>Last file</source>
         <translation>最後一個檔</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="457"/>
+        <location filename="BrowserMenu.h" line="458"/>
         <source>Previous page</source>
         <translation>上一頁</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="458"/>
+        <location filename="BrowserMenu.h" line="459"/>
         <source>Next page</source>
         <translation>下一頁</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="459"/>
+        <location filename="BrowserMenu.h" line="460"/>
         <source>First page</source>
         <translation>第一頁</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="460"/>
+        <location filename="BrowserMenu.h" line="461"/>
         <source>Last page</source>
         <translation>最後一頁</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="461"/>
+        <location filename="BrowserMenu.h" line="462"/>
         <source>Page</source>
         <translation>頁面導覽</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="464"/>
+        <location filename="BrowserMenu.h" line="465"/>
         <source>Show header</source>
         <translation>顯示 &apos;詳細資料列表&apos; 之表頭</translation>
     </message>
@@ -21730,565 +22010,565 @@ Do you want to continue?</oldsource>
         <translation>勾選/無勾選 (目前的檔案)</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="466"/>
+        <location filename="BrowserMenu.h" line="467"/>
         <source>Invert</source>
         <translation>反向勾選 (已選取的檔案)</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="467"/>
+        <location filename="BrowserMenu.h" line="468"/>
         <source>Uncheck all</source>
         <oldsource>Untag all</oldsource>
         <translation>全部無勾選 (螢幕前的檔案列表)</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="468"/>
+        <location filename="BrowserMenu.h" line="469"/>
         <source>Clear all checks</source>
         <oldsource>Clear all tags</oldsource>
         <translation>清空所有的勾選 (所有的檔案列表)</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="469"/>
+        <location filename="BrowserMenu.h" line="470"/>
         <source>Show checked files</source>
         <oldsource>Show tagged files</oldsource>
         <translation>顯示勾選的檔案 (所有的檔案列表)</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="470"/>
+        <location filename="BrowserMenu.h" line="471"/>
         <source>Show checkbox</source>
         <oldsource>Show tag box</oldsource>
         <translation>顯示勾選框</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="510"/>
-        <location filename="BrowserMenu.h" line="665"/>
+        <location filename="BrowserMenu.h" line="511"/>
+        <location filename="BrowserMenu.h" line="666"/>
         <source>Layout</source>
         <translation>瀏覽器介面</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="511"/>
+        <location filename="BrowserMenu.h" line="512"/>
         <source>View as</source>
         <translation>列表檢視</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="512"/>
+        <location filename="BrowserMenu.h" line="513"/>
         <source>Sort by</source>
         <translation>列表排序</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="513"/>
+        <location filename="BrowserMenu.h" line="514"/>
         <source>Filter by</source>
         <translation>列表篩選</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="514"/>
+        <location filename="BrowserMenu.h" line="515"/>
         <source>Thumbnails size</source>
         <translation>列表縮圖大小</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="519"/>
+        <location filename="BrowserMenu.h" line="520"/>
         <source>Add to album</source>
         <translation>指派相簿/加入相簿</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="522"/>
+        <location filename="BrowserMenu.h" line="523"/>
         <source>Remove from this album</source>
         <translation>從本相簿中移除</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="523"/>
+        <location filename="BrowserMenu.h" line="524"/>
         <source>Remove from all albums</source>
         <translation>從全部相簿中移除</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="525"/>
+        <location filename="BrowserMenu.h" line="526"/>
         <source>View as Thumbnails</source>
         <oldsource>Views as Thumbnails</oldsource>
         <translation>以縮圖檢視</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="526"/>
+        <location filename="BrowserMenu.h" line="527"/>
         <source>View as Thumbnails+Filename</source>
         <oldsource>Views as Thumbnails+Filename</oldsource>
         <translation>以縮圖 + 檔名檢視</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="527"/>
+        <location filename="BrowserMenu.h" line="528"/>
         <source>View as Thumbnails+Labels</source>
         <oldsource>Views as Thumbnails+Labels</oldsource>
         <translation>以縮圖 + 標籤檢視</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="528"/>
+        <location filename="BrowserMenu.h" line="529"/>
         <source>View as Thumbnails+Details</source>
         <oldsource>Views as Thumbnails+Details</oldsource>
         <translation>以縮圖 + 詳細資料檢視</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="529"/>
+        <location filename="BrowserMenu.h" line="530"/>
         <source>View as Icons</source>
         <oldsource>Views as Icons</oldsource>
         <translation>以圖示檢視</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="530"/>
+        <location filename="BrowserMenu.h" line="531"/>
         <source>View as List</source>
         <oldsource>Views as List</oldsource>
         <translation>以列表檢視</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="531"/>
+        <location filename="BrowserMenu.h" line="532"/>
         <source>View as Details</source>
         <oldsource>Views as Details</oldsource>
         <translation>以詳細資料檢視</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="533"/>
+        <location filename="BrowserMenu.h" line="534"/>
         <source>Show hidden files</source>
         <translation>顯示隱藏檔</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="537"/>
+        <location filename="BrowserMenu.h" line="538"/>
         <source>Up</source>
         <translation>上一層資料夾</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="539"/>
+        <location filename="BrowserMenu.h" line="540"/>
         <source>Filelist toolbar</source>
         <translation>列表工具列</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="542"/>
+        <location filename="BrowserMenu.h" line="543"/>
         <source>Show title of panels</source>
         <translation>顯示面板標題列</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="544"/>
+        <location filename="BrowserMenu.h" line="545"/>
         <source>Rebuild thumbnails</source>
         <translation>重建縮圖</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="545"/>
+        <location filename="BrowserMenu.h" line="546"/>
         <source>Update catalog from files</source>
         <translation>由 &apos;螢幕前列表裡全部或已選取之檔案&apos; 更新 &apos;資料庫&apos; 裡的後製資料</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="546"/>
+        <location filename="BrowserMenu.h" line="547"/>
         <source>Update catalog from files (+options)...</source>
         <translation>由 &apos;螢幕前列表裡全部或已選取之檔案&apos; 更新 &apos;資料庫&apos; 裡的後製資料...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="548"/>
+        <location filename="BrowserMenu.h" line="549"/>
         <source>Refresh</source>
         <translation>重新整理</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="550"/>
+        <location filename="BrowserMenu.h" line="551"/>
         <source>Stop</source>
         <translation>停止</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="551"/>
+        <location filename="BrowserMenu.h" line="552"/>
         <source>Play/Stop audio companion</source>
         <translation>播放/停止播放 音訊的並行檔案</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="553"/>
+        <location filename="BrowserMenu.h" line="554"/>
         <source>Open</source>
         <translation>開啟於檢視器中</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="554"/>
+        <location filename="BrowserMenu.h" line="555"/>
         <source>Open containing folder</source>
         <translation>開啟包含的資料夾</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="556"/>
+        <location filename="BrowserMenu.h" line="557"/>
         <source>Open all selected</source>
         <oldsource>Open in Finder</oldsource>
         <translation>開啟所有選取物件</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="558"/>
+        <location filename="BrowserMenu.h" line="559"/>
         <source>Fullscreen</source>
         <translation>全螢幕</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="559"/>
+        <location filename="BrowserMenu.h" line="560"/>
         <source>Show</source>
         <translation>顯示資訊面板</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="560"/>
+        <location filename="BrowserMenu.h" line="561"/>
         <source>Use tabs</source>
         <translation>顯示資訊面板頁籤</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="561"/>
+        <location filename="BrowserMenu.h" line="562"/>
         <source>Preview as tab</source>
         <translation>預覽面板併入成資訊面板頁籤</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="564"/>
+        <location filename="BrowserMenu.h" line="565"/>
         <source>Show source panels</source>
         <translation>顯示來源面板</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="566"/>
+        <location filename="BrowserMenu.h" line="567"/>
         <source>Vertical tabs</source>
         <translation>垂直來源面板頁籤</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="569"/>
+        <location filename="BrowserMenu.h" line="570"/>
         <source>Add to favorites...</source>
         <translation>加入資料夾最愛...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="571"/>
+        <location filename="BrowserMenu.h" line="572"/>
         <source>Thumbnails view only</source>
         <translation>只顯示縮圖</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="587"/>
+        <location filename="BrowserMenu.h" line="588"/>
         <source>Lossless transformations (JPEG)</source>
         <oldsource>JPEG lossless transformations</oldsource>
         <translation>JPEG 無失真旋轉</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="589"/>
+        <location filename="BrowserMenu.h" line="590"/>
         <source>Load...</source>
         <translation>載入工作階段...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="590"/>
+        <location filename="BrowserMenu.h" line="591"/>
         <source>Save...</source>
         <translation>儲存工作階段...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="591"/>
+        <location filename="BrowserMenu.h" line="592"/>
         <source>Unload all</source>
         <translation>清除工作階段</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="593"/>
+        <location filename="BrowserMenu.h" line="594"/>
         <source>Session</source>
         <translation>工作階段</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="594"/>
+        <location filename="BrowserMenu.h" line="595"/>
         <source>Batch rename...</source>
         <translation>批次重新命名...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="596"/>
+        <location filename="BrowserMenu.h" line="597"/>
         <source>Compare...</source>
         <oldsource>Compare</oldsource>
         <translation>比對...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="602"/>
+        <location filename="BrowserMenu.h" line="603"/>
         <source>Search...</source>
         <translation>搜尋...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="604"/>
+        <location filename="BrowserMenu.h" line="605"/>
         <source>Edit comment...</source>
         <oldsource>Set comment...</oldsource>
         <translation>編輯評論...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="605"/>
+        <location filename="BrowserMenu.h" line="606"/>
         <source>Change timestamp...</source>
         <translation>替換時間戳記...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="609"/>
+        <location filename="BrowserMenu.h" line="610"/>
         <source>Edit EXIF...</source>
         <translation>編輯 EXIF...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="610"/>
-        <location filename="BrowserMenu.h" line="671"/>
+        <location filename="BrowserMenu.h" line="611"/>
+        <location filename="BrowserMenu.h" line="672"/>
         <source>Export...</source>
         <translation>匯出...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="611"/>
+        <location filename="BrowserMenu.h" line="612"/>
         <source>Clean...</source>
         <translation>清理後製資料...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="612"/>
+        <location filename="BrowserMenu.h" line="613"/>
         <source>EXIF thumbnail - Rotate 90° left</source>
         <translation>EXIF縮圖 - 左轉90度</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="613"/>
+        <location filename="BrowserMenu.h" line="614"/>
         <source>EXIF thumbnail - Rotate 90° right</source>
         <translation>EXIF縮圖 - 右轉90度</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="614"/>
+        <location filename="BrowserMenu.h" line="615"/>
         <source>EXIF thumbnail - Rebuild</source>
         <translation>EXIF縮圖 - 重建</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="615"/>
+        <location filename="BrowserMenu.h" line="616"/>
         <source>Add/Replace metadata...</source>
         <translation>新增/替換 後製資料...</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="305"/>
-        <location filename="BrowserMenu.h" line="616"/>
+        <location filename="BrowserMenu.h" line="617"/>
         <source>Metadata</source>
         <translation>後製資料</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="617"/>
+        <location filename="BrowserMenu.h" line="618"/>
         <source>EXIF Thumbnail</source>
         <translation>EXIF縮圖</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="618"/>
+        <location filename="BrowserMenu.h" line="619"/>
         <source>Convert into</source>
         <translation>轉換為</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="619"/>
+        <location filename="BrowserMenu.h" line="620"/>
         <source>Batch convert...</source>
         <translation>批次轉換...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="620"/>
+        <location filename="BrowserMenu.h" line="621"/>
         <source>Send by FTP...</source>
         <translation>用 FTP 傳送...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="621"/>
+        <location filename="BrowserMenu.h" line="622"/>
         <source>Upload on web...</source>
         <translation>上傳到網上...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="622"/>
+        <location filename="BrowserMenu.h" line="623"/>
         <source>File listing...</source>
         <translation>檔案列表(純文字)...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="623"/>
+        <location filename="BrowserMenu.h" line="624"/>
         <source>Archive...</source>
         <translation>封存/壓縮檔...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="624"/>
+        <location filename="BrowserMenu.h" line="625"/>
         <source>Send by email...</source>
         <translation>以電子郵件傳送...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="625"/>
+        <location filename="BrowserMenu.h" line="626"/>
         <source>Set as wallpaper...</source>
         <translation>設成桌布...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="626"/>
+        <location filename="BrowserMenu.h" line="627"/>
         <source>Print...</source>
         <translation>列印...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="628"/>
+        <location filename="BrowserMenu.h" line="629"/>
         <source>Properties...</source>
         <translation>屬性...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="631"/>
+        <location filename="BrowserMenu.h" line="632"/>
         <source>Import...</source>
         <translation>匯入檔案...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="639"/>
+        <location filename="BrowserMenu.h" line="640"/>
         <source>Video thumbnails gallery...</source>
         <translation>影片預覽圖...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="642"/>
+        <location filename="BrowserMenu.h" line="643"/>
         <source>Real size</source>
         <translation>真實尺寸</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="643"/>
+        <location filename="BrowserMenu.h" line="644"/>
         <source>100%</source>
         <translation>100%</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="644"/>
+        <location filename="BrowserMenu.h" line="645"/>
         <source>Zoom in</source>
         <translation>放大</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="645"/>
+        <location filename="BrowserMenu.h" line="646"/>
         <source>Zoom out</source>
         <translation>縮小</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="646"/>
+        <location filename="BrowserMenu.h" line="647"/>
         <source>Lock zoom</source>
         <translation>鎖住縮放</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="647"/>
+        <location filename="BrowserMenu.h" line="648"/>
         <source>Use transparent index (≤ 8bits)</source>
         <oldsource>Use transparent index (&lt;=8bits)</oldsource>
         <translation>使用透明索引 (≤ 8bits)</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="648"/>
+        <location filename="BrowserMenu.h" line="649"/>
         <source>Use alpha channel</source>
         <translation>使用透明色版</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="649"/>
+        <location filename="BrowserMenu.h" line="650"/>
         <source>Show alpha</source>
         <translation>顯示透明色版</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="650"/>
+        <location filename="BrowserMenu.h" line="651"/>
         <source>Show red</source>
         <translation>顯示紅色</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="651"/>
+        <location filename="BrowserMenu.h" line="652"/>
         <source>Show green</source>
         <translation>顯示綠色</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="652"/>
+        <location filename="BrowserMenu.h" line="653"/>
         <source>Show blue</source>
         <translation>顯示藍色</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="653"/>
+        <location filename="BrowserMenu.h" line="654"/>
         <source>Draw as tiled</source>
         <translation>鋪排式繪製</translation>
     </message>
     <message>
         <location filename="DlgSettingsView.cpp" line="21"/>
         <location filename="DlgSettingsView.cpp" line="310"/>
-        <location filename="BrowserMenu.h" line="657"/>
+        <location filename="BrowserMenu.h" line="658"/>
         <source>Fit image to window, small only</source>
         <translation>影像符合視窗大小 (僅小型影像)</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="663"/>
+        <location filename="BrowserMenu.h" line="664"/>
         <source>Zoom</source>
         <translation>縮放</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="666"/>
+        <location filename="BrowserMenu.h" line="667"/>
         <source>Copy to clipboard</source>
         <translation>複製...到剪貼簿</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="667"/>
+        <location filename="BrowserMenu.h" line="668"/>
         <source>File operations</source>
         <translation>檔案操作</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="672"/>
+        <location filename="BrowserMenu.h" line="673"/>
         <source>Clear &amp;&amp; Import...</source>
         <translation>清空並匯入資料庫...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="673"/>
+        <location filename="BrowserMenu.h" line="674"/>
         <source>Catalog</source>
         <translation>資料庫</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="675"/>
+        <location filename="BrowserMenu.h" line="676"/>
         <source>Quick Filter</source>
         <translation>列表快速篩選</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="676"/>
+        <location filename="BrowserMenu.h" line="677"/>
         <source>Category Search</source>
         <translation>類別搜尋</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="678"/>
+        <location filename="BrowserMenu.h" line="679"/>
         <source>Path focus</source>
         <oldsource>Path focus...</oldsource>
         <translation>聚焦至檔案路徑列</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="679"/>
+        <location filename="BrowserMenu.h" line="680"/>
         <source>Filter by All</source>
         <translation>列表篩選 - 全部檔案類型</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="681"/>
+        <location filename="BrowserMenu.h" line="682"/>
         <source>Edit face tag...</source>
         <translation>編輯人臉標記...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="684"/>
+        <location filename="BrowserMenu.h" line="686"/>
         <source>Capture...</source>
         <translation>螢幕截圖...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="686"/>
+        <location filename="BrowserMenu.h" line="688"/>
         <source>Empty tab</source>
         <oldsource>Empty tab...</oldsource>
         <translation>空白頁面</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="688"/>
+        <location filename="BrowserMenu.h" line="690"/>
         <source>Select TWAIN source...</source>
         <translation>選擇 TWAIN 影像擷取來源裝置...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="834"/>
+        <location filename="BrowserMenu.h" line="836"/>
         <source>&amp;File</source>
         <translation>檔案(&amp;F)</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="835"/>
+        <location filename="BrowserMenu.h" line="837"/>
         <source>&amp;Edit</source>
         <translation>編輯(&amp;E)</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="836"/>
+        <location filename="BrowserMenu.h" line="838"/>
         <source>&amp;View</source>
         <translation>顯示(&amp;V)</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="837"/>
+        <location filename="BrowserMenu.h" line="839"/>
         <source>Meta&amp;data</source>
         <translation>後製資料(&amp;D)</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="838"/>
+        <location filename="BrowserMenu.h" line="840"/>
         <source>&amp;Tools</source>
         <translation>工具(&amp;T)</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="690"/>
+        <location filename="BrowserMenu.h" line="692"/>
         <source>Acquire into (TWAIN)...</source>
         <translation>擷取影像至... (透過 TWAIN 協定)...</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="839"/>
+        <location filename="BrowserMenu.h" line="841"/>
         <source>C&amp;reate</source>
         <translation>建立(&amp;R)</translation>
     </message>
     <message>
-        <location filename="BrowserMenu.h" line="840"/>
+        <location filename="BrowserMenu.h" line="842"/>
         <source>&amp;Help</source>
         <translation>輔助說明(&amp;H)</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4642"/>
+        <location filename="BrowserWindow.cpp" line="4649"/>
         <source>New Folder</source>
         <translation>新增資料夾</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4654"/>
+        <location filename="BrowserWindow.cpp" line="4661"/>
         <source>Rename</source>
         <translation>重新命名</translation>
     </message>
@@ -24061,7 +24341,7 @@ Best for astrophotography and HDR images.</source>
 <context>
     <name>MyLittleToolBarV1</name>
     <message>
-        <location filename="MyLittleToolBar.h" line="722"/>
+        <location filename="MyLittleToolBar.h" line="725"/>
         <source>Toggle slider: thumbnail size / thumbnails per row</source>
         <translation>&lt;b&gt;點擊左圖示, 可切換滑桿的 2 種模式:&lt;/b&gt;&lt;br&gt;&amp;bull; 調整縮圖的固定 &apos;像素尺寸&apos;&lt;br&gt;&amp;bull; ﻿﻿調整縮圖的固定 &apos;每列數量&apos;</translation>
     </message>
@@ -24146,7 +24426,7 @@ Best for astrophotography and HDR images.</source>
 <context>
     <name>MyThumbView</name>
     <message>
-        <location filename="MyThumbView.cpp" line="651"/>
+        <location filename="MyThumbView.cpp" line="688"/>
         <source>Size of cached thumbnails is smaller than chosen one. 
 You can change it in Settings › Catalog.</source>
         <oldsource>Size of cached thumbnails is smaller than choosen one. 
@@ -24155,33 +24435,33 @@ You can change it in Settings › Catalog.</oldsource>
 您可以在 &apos;設定 &gt; 資料庫&apos; 中變更此設定.</translation>
     </message>
     <message>
-        <location filename="MyThumbView.cpp" line="787"/>
+        <location filename="MyThumbView.cpp" line="830"/>
         <source>Updating catalog, please wait...</source>
         <translation>更新資料庫中, 請稍候…</translation>
     </message>
     <message>
-        <location filename="MyThumbView.cpp" line="805"/>
+        <location filename="MyThumbView.cpp" line="848"/>
         <source>Updating files, please wait...</source>
         <oldsource>Updating files, please wait... </oldsource>
         <translation>更新檔案中, 請稍候...</translation>
     </message>
     <message numerus="yes">
-        <location filename="MyThumbView.cpp" line="1399"/>
-        <location filename="MyThumbView.cpp" line="1412"/>
+        <location filename="MyThumbView.cpp" line="1458"/>
+        <location filename="MyThumbView.cpp" line="1471"/>
         <source>%n object(s)</source>
         <translation>
             <numerusform>%n 物件</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="MyThumbView.cpp" line="1399"/>
+        <location filename="MyThumbView.cpp" line="1458"/>
         <source>%n object(s) selected [%3 %4]</source>
         <translation>
             <numerusform>%n 物件已選取 [%3 %4]</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="MyThumbView.cpp" line="1410"/>
+        <location filename="MyThumbView.cpp" line="1469"/>
         <source>%n object(s) [%2 %3]</source>
         <oldsource>%1 object(s)</oldsource>
         <translation>
@@ -24189,12 +24469,12 @@ You can change it in Settings › Catalog.</oldsource>
         </translation>
     </message>
     <message>
-        <location filename="MyThumbView.cpp" line="1452"/>
+        <location filename="MyThumbView.cpp" line="1511"/>
         <source>[Free disk space: %1 %2]</source>
         <translation>[可用磁碟空間: %1 %2]</translation>
     </message>
     <message>
-        <location filename="MyThumbView.cpp" line="1750"/>
+        <location filename="MyThumbView.cpp" line="1809"/>
         <source>Customize columns...</source>
         <translation>自訂欄位...</translation>
     </message>
@@ -24731,22 +25011,22 @@ You can change it in Settings › Catalog.</oldsource>
 <context>
     <name>PromoBanner</name>
     <message>
-        <location filename="PromoBanner.h" line="56"/>
+        <location filename="PromoBanner.h" line="57"/>
         <source>XnView Gallery, our photo gallery for Android, is available on Google Play.</source>
         <translation>XnView Gallery (XnView 圖庫: 我們為 Android 平台打造的照片圖庫應用程式) 現已在 Google Play 商店上架.</translation>
     </message>
     <message>
-        <location filename="PromoBanner.h" line="61"/>
+        <location filename="PromoBanner.h" line="62"/>
         <source>QR code</source>
         <translation>二維條碼 (QR Code)</translation>
     </message>
     <message>
-        <location filename="PromoBanner.h" line="67"/>
+        <location filename="PromoBanner.h" line="69"/>
         <source>Close</source>
         <translation>關閉</translation>
     </message>
     <message>
-        <location filename="PromoBanner.h" line="125"/>
+        <location filename="PromoBanner.h" line="127"/>
         <source>Scan this code with your phone to open Google Play.</source>
         <translation>用您的手機掃描此二維條碼 (QR Code) 來開啟 Google Play 商店.</translation>
     </message>
@@ -25315,7 +25595,7 @@ You can change it in Settings › Catalog.</oldsource>
 <context>
     <name>Rename</name>
     <message>
-        <location filename="ItemModel.cpp" line="4754"/>
+        <location filename="ItemModel.cpp" line="4760"/>
         <source>An error has occurred during renaming!</source>
         <oldsource>An error occured during renaming!</oldsource>
         <translation>重新命名時發生錯誤！</translation>
@@ -25525,9 +25805,22 @@ You can change it in Settings › Catalog.</oldsource>
     </message>
 </context>
 <context>
+    <name>TagEntryDelegate</name>
+    <message>
+        <location filename="TagEntryDelegate.h" line="125"/>
+        <source>Accept: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="TagEntryDelegate.h" line="130"/>
+        <source>Reject</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>TagEntryModel</name>
     <message>
-        <location filename="TagEntryModel.h" line="82"/>
+        <location filename="TagEntryModel.h" line="144"/>
         <source>Enter a name</source>
         <translation>輸入名稱</translation>
     </message>

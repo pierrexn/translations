@@ -1569,6 +1569,10 @@ Haluatko poistaa suosikin &quot;% 1&quot;?</translation>
         <source>Installed</source>
         <translation>Asennettu</translation>
     </message>
+    <message>
+        <source>Update</source>
+        <translation type="unfinished">Päivitä</translation>
+    </message>
 </context>
 <context>
     <name>DB</name>
@@ -3202,10 +3206,6 @@ Haluatko korvata sen?</translation>
         <translation>Tallennusvirheet:</translation>
     </message>
     <message>
-        <source>copied</source>
-        <translation>Kopioitu</translation>
-    </message>
-    <message>
         <source>Please restart application.</source>
         <translation>Uudelleenkäynnistä sovellus.</translation>
     </message>
@@ -3521,6 +3521,14 @@ Reload it and discard the changes?</source>
     <message>
         <source>Reload</source>
         <translation type="unfinished">Lataa uudelleen</translation>
+    </message>
+    <message>
+        <source>Original kept: converted file was larger (%1)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Original kept, converted file larger:</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4400,10 +4408,6 @@ Reload it and discard the changes?</source>
         <translation>Musta</translation>
     </message>
     <message>
-        <source>&lt;</source>
-        <translation type="unfinished">&lt;</translation>
-    </message>
-    <message>
         <source>Save</source>
         <translation type="unfinished">Tallenna</translation>
     </message>
@@ -4477,6 +4481,10 @@ Reload it and discard the changes?</source>
     </message>
     <message>
         <source>Exit</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Use this output for all active presets</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -5645,6 +5653,30 @@ Reload it and discard the changes?</source>
         <source>Bottom-Right</source>
         <translation>Alhaalta-Oikealle</translation>
     </message>
+    <message>
+        <source>Repeat</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>None</source>
+        <translation type="unfinished">Ei mitään</translation>
+    </message>
+    <message>
+        <source>Tile</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Staggered tile</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>X spacing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Y spacing</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>DlgConvertUnsharp</name>
@@ -5797,6 +5829,14 @@ Reload it and discard the changes?</source>
     <message>
         <source>Tile</source>
         <translation>Laatta</translation>
+    </message>
+    <message>
+        <source>Spacing</source>
+        <translation type="unfinished">Välit</translation>
+    </message>
+    <message>
+        <source>Staggered</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -8225,10 +8265,154 @@ Varmista, että tiedostot eivät ole &apos;vain luku&apos; -tyyppisiä!</transla
     </message>
 </context>
 <context>
+    <name>DlgPeople</name>
+    <message>
+        <source>Search Faces</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Stop</source>
+        <translation type="unfinished">Pysäytä</translation>
+    </message>
+    <message>
+        <source>Apply</source>
+        <translation type="unfinished">Käytä</translation>
+    </message>
+    <message>
+        <source>Hide face</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Not a face</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Ctrl+S</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Write...</source>
+        <translation type="unfinished">Kirjoita...</translation>
+    </message>
+    <message>
+        <source>Grouping faces needs the latest version of the FaceTag add-on.
+Update it now?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Clear the name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This is %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This is not %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Show again</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Not this person</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Names have been given to faces.
+
+Do you want to write them?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Analysing photos: %1 / %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <source>%n photo(s) analysed</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%n face(s) to name</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Hidden</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Can&apos;t be compared</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Looking for faces...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>No face to name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <source>%n face(s)</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>Named: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Suggestion: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Who is it?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <source>%n file(s) to write</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>Write the face regions of %n file(s)?</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message numerus="yes">
+        <source>%n face(s) not named: the person is already in the photo.</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+</context>
+<context>
     <name>DlgPlugins</name>
     <message>
         <source>Abort</source>
         <translation>Keskeytä</translation>
+    </message>
+    <message>
+        <source>Restart XnView MP to use the updated add-ons and plugins.</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -9826,6 +10010,10 @@ Haluatko poistaa ne?</translation>
     <message>
         <source>Columns</source>
         <translation>Sarakkeet</translation>
+    </message>
+    <message>
+        <source>Keep the rating filter when changing folder</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -11694,10 +11882,6 @@ Haluatko määrittää uudelleen?</translation>
         <translation type="unfinished">Suodin</translation>
     </message>
     <message>
-        <source>Use \t for a tabulation</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Insert the selected field in the selected cell</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11720,6 +11904,10 @@ Haluatko määrittää uudelleen?</translation>
     <message>
         <source>Default</source>
         <translation type="unfinished">Oletus</translation>
+    </message>
+    <message>
+        <source>Use \t for a tab character, \n for a line break</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -12678,6 +12866,41 @@ Do you want to continue?</source>
         <translation>Tämä korvaa tiedoston XMP-kasvoalueet tiedostosta.
 
 Haluatko jatkaa?</translation>
+    </message>
+    <message>
+        <source>Detect faces on open</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Use the proposed names (shown in italic) for the unnamed faces</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Accept suggestions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Ctrl+Enter: write and go to the next file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Write when changing file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Name suggestions need the latest version of the FaceTag add-on.
+Update it now?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>%1 is already the name of another face of this photo.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Face regions of this file have been modified.
+
+Do you want to write them?</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -17087,6 +17310,10 @@ Jatketaanko?</translation>
         <source>Name - natural (numeric) order</source>
         <translation>Nimi - luonnollinen (numeerinen) järjestys</translation>
     </message>
+    <message>
+        <source>Search faces...</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>MenuGlobal</name>
@@ -19577,6 +19804,17 @@ Voit muuttaa sitä asetusten kohdasta &quot;Katalogi&quot;.</translation>
     <message>
         <source>Slideshow</source>
         <translation>Kuvaesitys</translation>
+    </message>
+</context>
+<context>
+    <name>TagEntryDelegate</name>
+    <message>
+        <source>Accept: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Reject</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
