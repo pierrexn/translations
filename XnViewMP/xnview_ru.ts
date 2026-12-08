@@ -2043,7 +2043,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="DlgPlugins.h" line="92"/>
         <source>Update</source>
-        <translation type="unfinished"></translation>
+        <translation>Обновить</translation>
     </message>
     <message>
         <location filename="DlgPlugins.h" line="106"/>
@@ -4271,7 +4271,7 @@ The current settings will be replaced.</source>
         <location filename="ConvertLogModel.cpp" line="462"/>
         <location filename="DlgConvert.cpp" line="4611"/>
         <source>Original kept: converted file was larger (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Оригинал сохранён: преобразованный файл оказался больше (%1)</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="465"/>
@@ -4326,7 +4326,7 @@ The current settings will be replaced.</source>
     <message>
         <location filename="ConvertLogModel.cpp" line="495"/>
         <source>Original kept, converted file larger:</source>
-        <translation type="unfinished"></translation>
+        <translation>Оригинал сохранён, преобразованный файл больше:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="496"/>
@@ -5433,7 +5433,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvert.ui" line="720"/>
         <source>Use this output for all active presets</source>
-        <translation type="unfinished"></translation>
+        <translation>Применить эти выходные данные ко всем активным предустановкам</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="805"/>
@@ -7210,32 +7210,32 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertText.ui" line="256"/>
         <source>Repeat</source>
-        <translation type="unfinished"></translation>
+        <translation>Повтор</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="264"/>
         <source>None</source>
-        <translation type="unfinished"></translation>
+        <translation>Нет</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="269"/>
         <source>Tile</source>
-        <translation type="unfinished">Замостить</translation>
+        <translation>Замостить</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="274"/>
         <source>Staggered tile</source>
-        <translation type="unfinished"></translation>
+        <translation>Плитка со смещением</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="282"/>
         <source>X spacing</source>
-        <translation type="unfinished"></translation>
+        <translation>Интервал по X</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="296"/>
         <source>Y spacing</source>
-        <translation type="unfinished"></translation>
+        <translation>Интервал по Y</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="339"/>
@@ -7523,12 +7523,12 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertWatermark.ui" line="180"/>
         <source>Spacing</source>
-        <translation type="unfinished">Интервал</translation>
+        <translation>Интервал</translation>
     </message>
     <message>
         <location filename="DlgConvertWatermark.ui" line="215"/>
         <source>Staggered</source>
-        <translation type="unfinished"></translation>
+        <translation>Со смещением</translation>
     </message>
     <message>
         <location filename="DlgConvertWatermark.ui" line="240"/>
@@ -10706,176 +10706,179 @@ Please make sure that files are not read-only!</oldsource>
     <message>
         <location filename="DlgPeople.ui" line="14"/>
         <source>Search Faces</source>
-        <translation type="unfinished"></translation>
+        <translation>Поиск лиц</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="36"/>
         <source>Stop</source>
-        <translation type="unfinished">Остановить</translation>
+        <translation>Остановить</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="121"/>
         <source>Apply</source>
-        <translation type="unfinished">Применить</translation>
+        <translation>Применить</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="131"/>
         <source>Hide face</source>
-        <translation type="unfinished"></translation>
+        <translation>Скрыть лицо</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="141"/>
         <location filename="DlgPeople.cpp" line="790"/>
         <location filename="DlgPeople.cpp" line="861"/>
         <source>Not a face</source>
-        <translation type="unfinished"></translation>
+        <translation>Не лицо</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="166"/>
         <source>Ctrl+S</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+S</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="169"/>
         <source>Write...</source>
-        <translation type="unfinished">Записать...</translation>
+        <translation>Записать...</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="303"/>
         <source>Grouping faces needs the latest version of the FaceTag add-on.
 Update it now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Для группировки лиц требуется последняя версия дополнения FaceTag.
+Обновить сейчас?</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="355"/>
         <source>Clear the name</source>
-        <translation type="unfinished"></translation>
+        <translation>Очистить имя</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="356"/>
         <source>This is %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Это %1</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="356"/>
         <source>This is not %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Это не %1</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="370"/>
         <source>Show again</source>
-        <translation type="unfinished"></translation>
+        <translation>Показать ещё раз</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="370"/>
         <source>Not this person</source>
-        <translation type="unfinished"></translation>
+        <translation>Не этот человек</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="410"/>
         <source>Names have been given to faces.
 
 Do you want to write them?</source>
-        <translation type="unfinished"></translation>
+        <translation>Лицам присвоены имена.
+
+Вы хотите их записать?</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="526"/>
         <source>Analysing photos: %1 / %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Анализ фотографий: %1 / %2</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="528"/>
         <source>%n photo(s) analysed</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>проанализирована %n фотография</numerusform>
+            <numerusform>проанализировано %n фотографии</numerusform>
+            <numerusform>проанализировано %n фотографий</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="528"/>
         <source>%n face(s) to name</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n лицо для именования</numerusform>
+            <numerusform>%n лица для именования</numerusform>
+            <numerusform>%n лиц для именования</numerusform>
         </translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="786"/>
         <location filename="DlgPeople.cpp" line="859"/>
         <source>Hidden</source>
-        <translation type="unfinished"></translation>
+        <translation>Скрытое</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="798"/>
         <source>%1?</source>
-        <translation type="unfinished"></translation>
+        <translation>%1?</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="802"/>
         <source>Can&apos;t be compared</source>
-        <translation type="unfinished"></translation>
+        <translation>Невозможно сравнить</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="827"/>
         <source>Looking for faces...</source>
-        <translation type="unfinished"></translation>
+        <translation>Поиск лиц...</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="827"/>
         <source>No face to name.</source>
-        <translation type="unfinished"></translation>
+        <translation>Нет лиц для именования.</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="857"/>
         <source>%n face(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n лицо</numerusform>
+            <numerusform>%n лица</numerusform>
+            <numerusform>%n лиц</numerusform>
         </translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="863"/>
         <source>Named: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>С именем: %1</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="865"/>
         <source>Suggestion: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Предложение: %1</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="867"/>
         <source>Who is it?</source>
-        <translation type="unfinished"></translation>
+        <translation>Кто это?</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="1284"/>
         <source>%n file(s) to write</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n файл для записи</numerusform>
+            <numerusform>%n файла для записи</numerusform>
+            <numerusform>%n файлов для записи</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="1295"/>
         <source>Write the face regions of %n file(s)?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Записать области лиц из %n файла?</numerusform>
+            <numerusform>Записать области лиц из %n файлов?</numerusform>
+            <numerusform>Записать области лиц из %n файлов?</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="1363"/>
         <source>%n face(s) not named: the person is already in the photo.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>«%n неименованное лицо: человек уже есть на фотографии.</numerusform>
+            <numerusform>«%n неименованных лица: человек уже есть на фотографии.</numerusform>
+            <numerusform>«%n неименованных лиц: человек уже есть на фотографии.</numerusform>
         </translation>
     </message>
 </context>
@@ -10889,7 +10892,7 @@ Do you want to write them?</source>
     <message>
         <location filename="DlgPlugins.cpp" line="76"/>
         <source>Restart XnView MP to use the updated add-ons and plugins.</source>
-        <translation type="unfinished"></translation>
+        <translation>Перезапустите XnView MP, чтобы воспользоваться обновленными дополнениями и плагинами.</translation>
     </message>
 </context>
 <context>
@@ -12718,7 +12721,7 @@ Do you want to remove them?</source>
     <message>
         <location filename="DlgSettingsBrowser.ui" line="125"/>
         <source>Keep the rating filter when changing folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Сохранять фильтр по рейтингу при смене папки</translation>
     </message>
     <message>
         <location filename="DlgSettingsBrowser.ui" line="214"/>
@@ -15281,7 +15284,7 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1266"/>
         <source>Use \t for a tab character, \n for a line break</source>
-        <translation type="unfinished"></translation>
+        <translation>Используйте \t для табуляции, \n для переноса строки</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1310"/>
@@ -16724,17 +16727,17 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgTagPhoto.ui" line="108"/>
         <source>Detect faces on open</source>
-        <translation type="unfinished"></translation>
+        <translation>Обнаружить лица на открытых</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.ui" line="138"/>
         <source>Use the proposed names (shown in italic) for the unnamed faces</source>
-        <translation type="unfinished"></translation>
+        <translation>Использовать предложенные имена (выделены курсивом) для лиц без имени</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.ui" line="141"/>
         <source>Accept suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>Принять предложения</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.ui" line="151"/>
@@ -16755,12 +16758,12 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgTagPhoto.ui" line="175"/>
         <source>Ctrl+Enter: write and go to the next file</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Enter: записать и перейти к следующему файлу</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.ui" line="178"/>
         <source>Write when changing file</source>
-        <translation type="unfinished"></translation>
+        <translation>Записывать при смене файла</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.ui" line="333"/>
@@ -16777,19 +16780,22 @@ Do you want to reassign?</source>
         <location filename="DlgTagPhoto.cpp" line="86"/>
         <source>Name suggestions need the latest version of the FaceTag add-on.
 Update it now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Для предложения имён требуется последняя версия дополнения FaceTag.
+Обновить сейчас?</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.cpp" line="307"/>
         <source>%1 is already the name of another face of this photo.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 — это имя, уже присвоенное другому лицу на этой фотографии.</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.cpp" line="385"/>
         <source>Face regions of this file have been modified.
 
 Do you want to write them?</source>
-        <translation type="unfinished"></translation>
+        <translation>Области лиц в этом файле были изменены.
+
+Записать изменения в файл?</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.cpp" line="475"/>
@@ -21899,7 +21905,7 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="BrowserMenu.h" line="683"/>
         <source>Search faces...</source>
-        <translation type="unfinished"></translation>
+        <translation>Поиск лиц...</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="686"/>
@@ -24437,7 +24443,7 @@ Best for astrophotography and HDR images.</source>
     <message>
         <location filename="MyHistogram.cpp" line="281"/>
         <source>Ignore 0 and 255 for scaling</source>
-        <translation>Не учитывать значения 0 и 255 при масштабировании.</translation>
+        <translation>Исключать 0 и 255 при масштабировании</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="285"/>
@@ -25972,12 +25978,12 @@ You can change it in Settings › Catalog.</oldsource>
     <message>
         <location filename="TagEntryDelegate.h" line="125"/>
         <source>Accept: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Принять: %1</translation>
     </message>
     <message>
         <location filename="TagEntryDelegate.h" line="130"/>
         <source>Reject</source>
-        <translation type="unfinished"></translation>
+        <translation>Отклонить</translation>
     </message>
 </context>
 <context>
