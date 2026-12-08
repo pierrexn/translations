@@ -200,7 +200,7 @@
     <message>
         <location filename="AboutWidget.ui" line="346"/>
         <source>Plugins</source>
-        <translation>Plug-Ins</translation>
+        <translation>Plug-ins</translation>
     </message>
     <message>
         <location filename="AboutWidget.ui" line="371"/>
@@ -2022,7 +2022,7 @@ Möchten Sie den Favoriten &quot;%1&quot; löschen?</translation>
     <message>
         <location filename="DlgPlugins.h" line="92"/>
         <source>Update</source>
-        <translation type="unfinished"></translation>
+        <translation>Update</translation>
     </message>
     <message>
         <location filename="DlgPlugins.h" line="106"/>
@@ -2365,7 +2365,7 @@ Möchten Sie den Favoriten &quot;%1&quot; löschen?</translation>
     <message>
         <location filename="DlgAdobeConfigure.ui" line="14"/>
         <source>Configure Adobe Plugin</source>
-        <translation>Adobe-Plug-In konfigurieren</translation>
+        <translation>Adobe-Plug-in konfigurieren</translation>
     </message>
     <message>
         <location filename="DlgAdobeConfigure.ui" line="48"/>
@@ -4012,7 +4012,7 @@ Wollen Sie die Datei überschrieben?</translation>
         <location filename="ConvertLogModel.cpp" line="462"/>
         <location filename="DlgConvert.cpp" line="4611"/>
         <source>Original kept: converted file was larger (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Original beibehalten: konvertierte Datei war größer (%1)</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="465"/>
@@ -4057,7 +4057,7 @@ Wollen Sie die Datei überschrieben?</translation>
     <message>
         <location filename="ConvertLogModel.cpp" line="495"/>
         <source>Original kept, converted file larger:</source>
-        <translation type="unfinished"></translation>
+        <translation>Original beibehalten, konvertierte Datei größer:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="496"/>
@@ -5401,7 +5401,7 @@ Möchten Sie fortfahren?</translation>
     <message>
         <location filename="DlgConvert.ui" line="720"/>
         <source>Use this output for all active presets</source>
-        <translation type="unfinished"></translation>
+        <translation>Diese Ausgabe für alle aktiven Voreinstellungen verwenden</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="805"/>
@@ -7150,32 +7150,32 @@ Möchten Sie fortfahren?</translation>
     <message>
         <location filename="DlgConvertText.ui" line="256"/>
         <source>Repeat</source>
-        <translation type="unfinished"></translation>
+        <translation>Wiederholen</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="264"/>
         <source>None</source>
-        <translation type="unfinished"></translation>
+        <translation>Keine</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="269"/>
         <source>Tile</source>
-        <translation type="unfinished"></translation>
+        <translation>Kachel</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="274"/>
         <source>Staggered tile</source>
-        <translation type="unfinished"></translation>
+        <translation>Versetzte Kachel</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="282"/>
         <source>X spacing</source>
-        <translation type="unfinished"></translation>
+        <translation>X-Abstand</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="296"/>
         <source>Y spacing</source>
-        <translation type="unfinished"></translation>
+        <translation>Y-Abstand</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="339"/>
@@ -7462,12 +7462,12 @@ Möchten Sie fortfahren?</translation>
     <message>
         <location filename="DlgConvertWatermark.ui" line="180"/>
         <source>Spacing</source>
-        <translation type="unfinished">Abstand</translation>
+        <translation>Abstand</translation>
     </message>
     <message>
         <location filename="DlgConvertWatermark.ui" line="215"/>
         <source>Staggered</source>
-        <translation type="unfinished"></translation>
+        <translation>Versetzt</translation>
     </message>
     <message>
         <location filename="DlgConvertWatermark.ui" line="240"/>
@@ -8372,7 +8372,7 @@ Möchten Sie fortfahren?</translation>
         <location filename="DlgEditGps.cpp" line="41"/>
         <source>ExifTool is not installed in AddOn folder!</source>
         <oldsource>ExifTool is not installed in Addon folder!</oldsource>
-        <translation>ExifTool ist nicht im AddOn-Verzeichnis installiert!</translation>
+        <translation>ExifTool ist nicht im Add-on-Verzeichnis installiert!</translation>
     </message>
 </context>
 <context>
@@ -8584,7 +8584,7 @@ Bitte stellen Sie sicher, dass die Dateien nicht schreibgeschützt sind.</transl
     <message>
         <location filename="DlgEmailSettings.ui" line="22"/>
         <source>Sender address:</source>
-        <translation>E-Mailadresse (Absender):</translation>
+        <translation>E-Mail-Adresse (Absender):</translation>
     </message>
     <message>
         <location filename="DlgEmailSettings.ui" line="36"/>
@@ -9346,7 +9346,7 @@ Bitte versuchen Sie, mit Administratorrechten zu starten.</translation>
     <message>
         <location filename="DlgFtp.cpp" line="241"/>
         <source>Retry</source>
-        <translation>Wiederholen</translation>
+        <translation>Erneut versuchen</translation>
     </message>
     <message>
         <location filename="DlgFtp.cpp" line="433"/>
@@ -10621,170 +10621,173 @@ Bitte stellen Sie sicher, dass die Dateien nicht schreibgeschützt sind.</transl
     <message>
         <location filename="DlgPeople.ui" line="14"/>
         <source>Search Faces</source>
-        <translation type="unfinished"></translation>
+        <translation>Gesichter suchen</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="36"/>
         <source>Stop</source>
-        <translation type="unfinished">Stoppen</translation>
+        <translation>Stopp</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="121"/>
         <source>Apply</source>
-        <translation type="unfinished"></translation>
+        <translation>Übernehmen</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="131"/>
         <source>Hide face</source>
-        <translation type="unfinished"></translation>
+        <translation>Gesicht verbergen</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="141"/>
         <location filename="DlgPeople.cpp" line="790"/>
         <location filename="DlgPeople.cpp" line="861"/>
         <source>Not a face</source>
-        <translation type="unfinished"></translation>
+        <translation>Kein Gesicht</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="166"/>
         <source>Ctrl+S</source>
-        <translation type="unfinished"></translation>
+        <translation>Strg+S</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="169"/>
         <source>Write...</source>
-        <translation type="unfinished">Schreiben...</translation>
+        <translation>Schreiben...</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="303"/>
         <source>Grouping faces needs the latest version of the FaceTag add-on.
 Update it now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Für die Gruppierung von Gesichtern ist die neueste Version des FaceTag-Add-ons erforderlich.
+Es jetzt aktualisieren?</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="355"/>
         <source>Clear the name</source>
-        <translation type="unfinished"></translation>
+        <translation>Namen löschen</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="356"/>
         <source>This is %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Dies ist %1</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="356"/>
         <source>This is not %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Dies ist nicht %1</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="370"/>
         <source>Show again</source>
-        <translation type="unfinished"></translation>
+        <translation>Erneut anzeigen</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="370"/>
         <source>Not this person</source>
-        <translation type="unfinished"></translation>
+        <translation>Nicht diese Person</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="410"/>
         <source>Names have been given to faces.
 
 Do you want to write them?</source>
-        <translation type="unfinished"></translation>
+        <translation>Gesichtern wurden Namen gegeben.
+
+Möchten Sie sie schreiben?</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="526"/>
         <source>Analysing photos: %1 / %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Fotos analysieren: %1 / %2</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="528"/>
         <source>%n photo(s) analysed</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n Foto analysiert</numerusform>
+            <numerusform>%n Fotos analysiert</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="528"/>
         <source>%n face(s) to name</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n Gesicht einem Namen zuordnen</numerusform>
+            <numerusform>%n Gesichter einem Namen zuordnen</numerusform>
         </translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="786"/>
         <location filename="DlgPeople.cpp" line="859"/>
         <source>Hidden</source>
-        <translation type="unfinished"></translation>
+        <translation>Verborgen</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="798"/>
         <source>%1?</source>
-        <translation type="unfinished"></translation>
+        <translation>%1?</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="802"/>
         <source>Can&apos;t be compared</source>
-        <translation type="unfinished"></translation>
+        <translation>Nicht vergleichbar</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="827"/>
         <source>Looking for faces...</source>
-        <translation type="unfinished"></translation>
+        <translation>Nach Gesichtern wird gesucht...</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="827"/>
         <source>No face to name.</source>
-        <translation type="unfinished"></translation>
+        <translation>Kein Gesicht zum Namen.</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="857"/>
         <source>%n face(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n Gesicht</numerusform>
+            <numerusform>%n Gesichter</numerusform>
         </translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="863"/>
         <source>Named: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Benannt: %1</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="865"/>
         <source>Suggestion: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Vorschlag: %1</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="867"/>
         <source>Who is it?</source>
-        <translation type="unfinished"></translation>
+        <translation>Wer ist es?</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="1284"/>
         <source>%n file(s) to write</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n Datei zum Schreiben</numerusform>
+            <numerusform>%n Dateien zum Schreiben</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="1295"/>
         <source>Write the face regions of %n file(s)?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Gesichtsbereiche der Datei %n schreiben?</numerusform>
+            <numerusform>Gesichtsbereiche der Dateien %n schreiben?</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="1363"/>
         <source>%n face(s) not named: the person is already in the photo.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n Gesicht nicht benannt: Die Person ist bereits auf dem Foto vorhanden.</numerusform>
+            <numerusform>%n Gesichter nicht benannt: Die Person ist bereits auf dem Foto vorhanden.</numerusform>
         </translation>
     </message>
 </context>
@@ -10798,7 +10801,7 @@ Do you want to write them?</source>
     <message>
         <location filename="DlgPlugins.cpp" line="76"/>
         <source>Restart XnView MP to use the updated add-ons and plugins.</source>
-        <translation type="unfinished"></translation>
+        <translation>Starten Sie XnView MP neu, um die aktualisierten Add-ons und Plug-ins zu verwenden.</translation>
     </message>
 </context>
 <context>
@@ -10806,12 +10809,12 @@ Do you want to write them?</source>
     <message>
         <location filename="DlgPlugins.ui" line="14"/>
         <source>AddOns &amp; Plugins</source>
-        <translation>Add-Ons &amp; Plug-Ins</translation>
+        <translation>Add-ons &amp; Plug-ins</translation>
     </message>
     <message>
         <location filename="DlgPlugins.ui" line="24"/>
         <source>AddOns</source>
-        <translation>Add-Ons</translation>
+        <translation>Add-ons</translation>
     </message>
     <message>
         <location filename="DlgPlugins.ui" line="42"/>
@@ -10822,7 +10825,7 @@ Do you want to write them?</source>
     <message>
         <location filename="DlgPlugins.ui" line="51"/>
         <source>Plugins</source>
-        <translation>Plug-Ins</translation>
+        <translation>Plug-ins</translation>
     </message>
 </context>
 <context>
@@ -11615,7 +11618,7 @@ Thank you for purchasing %1.</source>
         <source>Plugin is not installed. 
 Please install it via Tools › Plugins</source>
         <translation>Das Plug-In ist nicht installiert.
-Bitte installieren Sie es über Werkzeuge › PlugIns.</translation>
+Bitte installieren Sie es über Werkzeuge › Plug-ins.</translation>
     </message>
 </context>
 <context>
@@ -12619,7 +12622,7 @@ Möchten Sie sie entfernen?</translation>
     <message>
         <location filename="DlgSettingsBrowser.ui" line="125"/>
         <source>Keep the rating filter when changing folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Bewertungsfilter beim Ordnerwechsel beibehalten</translation>
     </message>
     <message>
         <location filename="DlgSettingsBrowser.ui" line="214"/>
@@ -15248,7 +15251,7 @@ Möchten Sie neu zuweisen?</translation>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1266"/>
         <source>Use \t for a tab character, \n for a line break</source>
-        <translation type="unfinished"></translation>
+        <translation>Verwenden Sie \t für ein Tabulatorzeichen, \n für einen Zeilenumbruch</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1310"/>
@@ -16609,17 +16612,17 @@ Möchten Sie neu zuweisen?</translation>
     <message>
         <location filename="DlgTagPhoto.ui" line="108"/>
         <source>Detect faces on open</source>
-        <translation type="unfinished"></translation>
+        <translation>Gesichter beim Öffnen erkennen</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.ui" line="138"/>
         <source>Use the proposed names (shown in italic) for the unnamed faces</source>
-        <translation type="unfinished"></translation>
+        <translation>Die vorgeschlagenen Namen (kursiv dargestellt) für die unbenannten Gesicher verwenden</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.ui" line="141"/>
         <source>Accept suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>Vorschläge annehmen</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.ui" line="151"/>
@@ -16639,12 +16642,12 @@ Möchten Sie neu zuweisen?</translation>
     <message>
         <location filename="DlgTagPhoto.ui" line="175"/>
         <source>Ctrl+Enter: write and go to the next file</source>
-        <translation type="unfinished"></translation>
+        <translation>Strg+Eingabetaste: schreiben und zur nächsten Datei wechseln</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.ui" line="178"/>
         <source>Write when changing file</source>
-        <translation type="unfinished"></translation>
+        <translation>Bei Dateiänderung schreiben</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.ui" line="333"/>
@@ -16661,19 +16664,22 @@ Möchten Sie neu zuweisen?</translation>
         <location filename="DlgTagPhoto.cpp" line="86"/>
         <source>Name suggestions need the latest version of the FaceTag add-on.
 Update it now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Für Namensvorschläge ist die neueste Version des FaceTag-Add-ons erforderlich.
+Es jetzt aktualisieren?</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.cpp" line="307"/>
         <source>%1 is already the name of another face of this photo.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 ist bereits der Name eines anderen Gesichts auf diesem Foto.</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.cpp" line="385"/>
         <source>Face regions of this file have been modified.
 
 Do you want to write them?</source>
-        <translation type="unfinished"></translation>
+        <translation>Die Gesichtsbereiche dieser Datei wurden verändert.
+
+Möchten Sie sie schreiben?</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.cpp" line="475"/>
@@ -21780,7 +21786,7 @@ Möchten Sie fortfahren?</translation>
     <message>
         <location filename="BrowserMenu.h" line="683"/>
         <source>Search faces...</source>
-        <translation type="unfinished"></translation>
+        <translation>Gesichter werden gesucht...</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="686"/>
@@ -22619,7 +22625,7 @@ Möchten Sie fortfahren?</translation>
     <message>
         <location filename="xnview.cpp" line="1366"/>
         <source>PlugIns...</source>
-        <translation>Plug-Ins...</translation>
+        <translation>Plug-ins...</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="1368"/>
@@ -23693,7 +23699,7 @@ Möchten Sie fortfahren?</translation>
     <message>
         <location filename="ViewMenu.h" line="544"/>
         <source>Adobe Photoshop Plugin...</source>
-        <translation>Adobe Photoshop-Plug-In...</translation>
+        <translation>Adobe Photoshop-Plug-in...</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="547"/>
@@ -25495,7 +25501,7 @@ You can change it in Settings › Catalog.</oldsource>
     <message>
         <location filename="qtotherdialog.ui" line="129"/>
         <source>Retry</source>
-        <translation>Wiederholen</translation>
+        <translation>Erneut versuchen</translation>
     </message>
     <message>
         <location filename="qtotherdialog.ui" line="136"/>
@@ -25827,12 +25833,12 @@ You can change it in Settings › Catalog.</oldsource>
     <message>
         <location filename="TagEntryDelegate.h" line="125"/>
         <source>Accept: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Akzeptieren: %1</translation>
     </message>
     <message>
         <location filename="TagEntryDelegate.h" line="130"/>
         <source>Reject</source>
-        <translation type="unfinished"></translation>
+        <translation>Ablehnen</translation>
     </message>
 </context>
 <context>
