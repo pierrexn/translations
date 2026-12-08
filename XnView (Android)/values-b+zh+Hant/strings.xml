@@ -387,6 +387,24 @@
     <string name="compare_name_crc">%1$s · CRC %2$s</string>
     <string name="compare_diff_map">差值圖</string>
     <string name="compare_comparing">Comparing…</string>
+    <string name="compare_details">詳細資料</string>
+    <string name="compare_details_differences_only">僅顯示差異</string>
+    <string name="compare_details_all_fields">所有欄位</string>
+    <string name="compare_details_loading">正在讀取中繼資料…</string>
+    <string name="compare_details_no_differences">沒有差異</string>
+    <string name="compare_details_different">不同</string>
+    <string name="compare_details_no_value">無數值</string>
+    <string name="compare_details_expanded">已展開</string>
+    <string name="compare_details_collapsed">已收合</string>
+    <string name="compare_details_camera">相機</string>
+    <string name="compare_details_serial_number">序號</string>
+    <string name="compare_details_shutter_speed">快門速度</string>
+    <string name="compare_details_flash">閃光燈</string>
+    <string name="compare_details_white_balance">白平衡</string>
+    <string name="compare_details_flash_fired">已閃光</string>
+    <string name="compare_details_flash_not_fired">未閃光</string>
+    <string name="compare_details_white_balance_auto">自動</string>
+    <string name="compare_details_white_balance_manual">手動</string>
     <!-- Batch rename screen + outcomes -->
     <string name="rename_title">重新命名</string>
     <string name="rename_apply_count">重新命名 (%1$d)</string>
@@ -871,7 +889,7 @@
     <string name="settings_type_label_reset_one">Default</string>
     <string name="settings_type_label_preview">取樣標籤</string>
     <string name="color_wheel">色環</string>
-    <string name="color_wheel_state">色相 %1$d 度, 飽和度 %2$d%</string>
+    <string name="color_wheel_state">色相 %1$d 度, 飽和度 %2$d%%</string>
     <string name="color_brightness">亮度</string>
     <string name="color_hex">Hex code</string>
     <string name="color_value_percent">%1$d%%</string>
@@ -1257,6 +1275,10 @@
     <string name="remote_nearby_media_none">附近未發現媒體伺服器. 部分網路可能會阻擋搜尋功能: 請輸入上方的位址.</string>
     <string name="remote_err_not_local_network">此位址不在您的區域網路上. 僅限於區域網路上的媒體伺服器才能被開啟.</string>
     <string name="remote_err_no_space">此裝置上的可用儲存空間不足, 無法下載此檔案.</string>
+    <string name="remote_copy_to_device">複製到裝置</string>
+    <string name="remote_copy_err_no_space">此裝置上的可用儲存空間不足, 無法存放這些檔案.</string>
+    <string name="remote_copy_err_destination">目的地資料夾已無法寫入.</string>
+    <string name="remote_copy_err_write">無法將某個檔案寫入此裝置.</string>
     <string name="remote_type_smb_short" translatable="false">SMB</string>
     <string name="remote_type_dlna_short" translatable="false">DLNA</string>
     <string name="remote_type_webdav_short" translatable="false">WebDAV</string>
