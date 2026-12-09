@@ -1849,7 +1849,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     </message>
     <message>
         <source>Configure...</source>
-        <translation>Կարգավորել...</translation>
+        <translation>Կազմաձևել...</translation>
     </message>
     <message>
         <source>Start...</source>
@@ -4446,15 +4446,15 @@ Reload it and discard the changes?</source>
     </message>
     <message>
         <source>Example</source>
-        <translation type="unfinished"></translation>
+        <translation>Օրինակ</translation>
     </message>
     <message>
         <source>Preserve</source>
-        <translation type="unfinished"></translation>
+        <translation>Պահպանել</translation>
     </message>
     <message>
         <source>Metadata</source>
-        <translation type="unfinished"></translation>
+        <translation>Մետատվյալներ</translation>
     </message>
     <message>
         <source>Color profile</source>
@@ -4462,31 +4462,31 @@ Reload it and discard the changes?</source>
     </message>
     <message>
         <source>Original date/time</source>
-        <translation type="unfinished"></translation>
+        <translation>Սկզբնական ամսաթիվ/ժամանակ</translation>
     </message>
     <message>
         <source>Original extension</source>
-        <translation type="unfinished"></translation>
+        <translation>Սկզբնական ընդլայնում</translation>
     </message>
     <message>
         <source>Keep multipage (when possible)</source>
-        <translation type="unfinished"></translation>
+        <translation>Պահել բազմակի էջը (երբ հնարավոր է)</translation>
     </message>
     <message>
         <source>Convert all pages</source>
-        <translation type="unfinished"></translation>
+        <translation>Փոխարկել բոլոր էջերը</translation>
     </message>
     <message>
         <source>Advanced</source>
-        <translation type="unfinished"></translation>
+        <translation>Ընդլայնված</translation>
     </message>
     <message>
         <source>Exit</source>
-        <translation type="unfinished"></translation>
+        <translation>Փակել</translation>
     </message>
     <message>
         <source>Use this output for all active presets</source>
-        <translation type="unfinished"></translation>
+        <translation>Օգտագործել այս արտածումը բոլոր ակտիվ նախակայումների համար</translation>
     </message>
 </context>
 <context>
@@ -5656,7 +5656,7 @@ Reload it and discard the changes?</source>
     </message>
     <message>
         <source>Repeat</source>
-        <translation type="unfinished"></translation>
+        <translation>Կրկնել</translation>
     </message>
     <message>
         <source>None</source>
@@ -5664,19 +5664,19 @@ Reload it and discard the changes?</source>
     </message>
     <message>
         <source>Tile</source>
-        <translation type="unfinished"></translation>
+        <translation>Սալիկ</translation>
     </message>
     <message>
         <source>Staggered tile</source>
-        <translation type="unfinished"></translation>
+        <translation>Փուլկավոր սալիկ</translation>
     </message>
     <message>
         <source>X spacing</source>
-        <translation type="unfinished"></translation>
+        <translation>X բացատ</translation>
     </message>
     <message>
         <source>Y spacing</source>
-        <translation type="unfinished"></translation>
+        <translation>Y բացատ</translation>
     </message>
 </context>
 <context>
@@ -5833,11 +5833,11 @@ Reload it and discard the changes?</source>
     </message>
     <message>
         <source>Spacing</source>
-        <translation type="unfinished"></translation>
+        <translation>Բացատում</translation>
     </message>
     <message>
         <source>Staggered</source>
-        <translation type="unfinished"></translation>
+        <translation>Շերտավորում</translation>
     </message>
 </context>
 <context>
@@ -6504,11 +6504,11 @@ Reload it and discard the changes?</source>
     </message>
     <message>
         <source>Preview</source>
-        <translation type="unfinished"></translation>
+        <translation>Նախատեսք</translation>
     </message>
     <message>
         <source>Map</source>
-        <translation type="unfinished"></translation>
+        <translation>Քարտեզ</translation>
     </message>
 </context>
 <context>
@@ -8268,7 +8268,7 @@ Please make sure that files are not read-only!</source>
     <name>DlgPeople</name>
     <message>
         <source>Search Faces</source>
-        <translation type="unfinished"></translation>
+        <translation>Փնտրել դեմքեր</translation>
     </message>
     <message>
         <source>Stop</source>
@@ -8276,19 +8276,19 @@ Please make sure that files are not read-only!</source>
     </message>
     <message>
         <source>Apply</source>
-        <translation type="unfinished"></translation>
+        <translation>Գործադրել</translation>
     </message>
     <message>
         <source>Hide face</source>
-        <translation type="unfinished"></translation>
+        <translation>Դեմքը թաքցնել</translation>
     </message>
     <message>
         <source>Not a face</source>
-        <translation type="unfinished"></translation>
+        <translation>Դեմք չէ</translation>
     </message>
     <message>
         <source>Ctrl+S</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ctrl+S</translation>
     </message>
     <message>
         <source>Write...</source>
@@ -8297,110 +8297,113 @@ Please make sure that files are not read-only!</source>
     <message>
         <source>Grouping faces needs the latest version of the FaceTag add-on.
 Update it now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Դեմքերը խմբավորելու համար անհրաժեշտ է FaceTag հավելվածի վերջին տարբերակը։
+Թարմացնե՞լ հիմա։</translation>
     </message>
     <message>
         <source>Clear the name</source>
-        <translation type="unfinished"></translation>
+        <translation>Մաքրել անունը</translation>
     </message>
     <message>
         <source>This is %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Սա %1 է</translation>
     </message>
     <message>
         <source>This is not %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Սա ոչ %1 է</translation>
     </message>
     <message>
         <source>Show again</source>
-        <translation type="unfinished"></translation>
+        <translation>Կրկին ցույց տալ</translation>
     </message>
     <message>
         <source>Not this person</source>
-        <translation type="unfinished"></translation>
+        <translation>Ոչ այս մարդը</translation>
     </message>
     <message>
         <source>Names have been given to faces.
 
 Do you want to write them?</source>
-        <translation type="unfinished"></translation>
+        <translation>Դեմքերին անուններ են տրվել։
+
+Գրե՞լ դրանք:</translation>
     </message>
     <message>
         <source>Analysing photos: %1 / %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Լուսանկարների վերլուծություն: %1 / %2</translation>
     </message>
     <message numerus="yes">
         <source>%n photo(s) analysed</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Վերլուծվել է %n լուսանկար</numerusform>
+            <numerusform>Վերլուծվել է %n լուսանկար</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n face(s) to name</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n դեմքեր՝ անունը նշելու համար</numerusform>
+            <numerusform>%n դեմքեր՝ անունը նշելու համար</numerusform>
         </translation>
     </message>
     <message>
         <source>Hidden</source>
-        <translation type="unfinished"></translation>
+        <translation>Թաքնված</translation>
     </message>
     <message>
         <source>%1?</source>
-        <translation type="unfinished"></translation>
+        <translation>%1?</translation>
     </message>
     <message>
         <source>Can&apos;t be compared</source>
-        <translation type="unfinished"></translation>
+        <translation>Չի կարելի համեմատել</translation>
     </message>
     <message>
         <source>Looking for faces...</source>
-        <translation type="unfinished"></translation>
+        <translation>Փնտրում է դեմքեր...</translation>
     </message>
     <message>
         <source>No face to name.</source>
-        <translation type="unfinished"></translation>
+        <translation>Դեմք չկա անուն տալու համար։</translation>
     </message>
     <message numerus="yes">
         <source>%n face(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n դեմք</numerusform>
+            <numerusform>%n դեմքեր</numerusform>
         </translation>
     </message>
     <message>
         <source>Named: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Անվանվեց՝ %1</translation>
     </message>
     <message>
         <source>Suggestion: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Առաջարկ՝ %1</translation>
     </message>
     <message>
         <source>Who is it?</source>
-        <translation type="unfinished"></translation>
+        <translation>Դա ո՞վ է:</translation>
     </message>
     <message numerus="yes">
         <source>%n file(s) to write</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n ֆայլ գրելու համար</numerusform>
+            <numerusform>%n ֆայլեր գրելու համար</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Write the face regions of %n file(s)?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Գրել %n ֆայլի դեմքի հատվածները:</numerusform>
+            <numerusform>Գրել %n ֆայլերի դեմքի հատվածները:</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n face(s) not named: the person is already in the photo.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n չնշված դեմք՝ անձը արդեն լուսանկարում է։</numerusform>
+            <numerusform>%n չնշված դեմքեր՝ անձը արդեն լուսանկարում է։</numerusform>
         </translation>
     </message>
 </context>
@@ -8412,7 +8415,7 @@ Do you want to write them?</source>
     </message>
     <message>
         <source>Restart XnView MP to use the updated add-ons and plugins.</source>
-        <translation type="unfinished"></translation>
+        <translation>Վերամեկնարկեք XnView MP-ը՝ թարմացված հավելումներն ու բաղադրիչները օգտագործելու համար։</translation>
     </message>
 </context>
 <context>
@@ -9063,8 +9066,8 @@ Thank you for purchasing %1.</source>
     <message>
         <source>Plugin is not installed. 
 Please install it via Tools › Plugins</source>
-        <translation>Օժանդակիչը տեղադրված չէ:
-Տեղադրեք այն Գործիքներ » Օժանդակիչներ բաժնում</translation>
+        <translation>Բաղադրիչները տեղադրված չեն:
+Տեղադրեք այն Գործիքներ » Բաղադրիչներներ բաժնում</translation>
     </message>
 </context>
 <context>
@@ -10009,7 +10012,7 @@ Do you want to remove them?</source>
     </message>
     <message>
         <source>Keep the rating filter when changing folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Թղթապանակը փոխելիս պահպանել գնահատման ֆիլտրը</translation>
     </message>
 </context>
 <context>
@@ -11866,11 +11869,11 @@ Do you want to reassign?</source>
     </message>
     <message>
         <source>Details</source>
-        <translation type="unfinished"></translation>
+        <translation>Մանրամասն</translation>
     </message>
     <message>
         <source>Lines under the filename in Browser &gt; View &gt; View as &gt; Thumbnails + Details.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ֆայլի անվան տակ գտնվող գծերը Դիտարկիչ » Տեսք » Դիտել որպես » Մանրապատկերներ + մանրամասներ։</translation>
     </message>
     <message>
         <source>Filter</source>
@@ -11878,23 +11881,23 @@ Do you want to reassign?</source>
     </message>
     <message>
         <source>Insert the selected field in the selected cell</source>
-        <translation type="unfinished"></translation>
+        <translation>Տեղադրեք ընտրված դաշտը ընտրված վանդակում</translation>
     </message>
     <message>
         <source>Add a line</source>
-        <translation type="unfinished"></translation>
+        <translation>Ավելացնել տող</translation>
     </message>
     <message>
         <source>Remove the selected line</source>
-        <translation type="unfinished"></translation>
+        <translation>Հեռացնել ընտրված տողը</translation>
     </message>
     <message>
         <source>Move up</source>
-        <translation type="unfinished"></translation>
+        <translation>Շարժվել վերև</translation>
     </message>
     <message>
         <source>Move down</source>
-        <translation type="unfinished"></translation>
+        <translation>Շարժել ներքև</translation>
     </message>
     <message>
         <source>Default</source>
@@ -11902,7 +11905,7 @@ Do you want to reassign?</source>
     </message>
     <message>
         <source>Use \t for a tab character, \n for a line break</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Օգտագործեք \t տաբի համար, \n տողի կոտրման համար</translation>
     </message>
 </context>
 <context>
@@ -12864,38 +12867,41 @@ Do you want to continue?</source>
     </message>
     <message>
         <source>Detect faces on open</source>
-        <translation type="unfinished"></translation>
+        <translation>Բացված դեմքերը հայտնաբերել</translation>
     </message>
     <message>
         <source>Use the proposed names (shown in italic) for the unnamed faces</source>
-        <translation type="unfinished"></translation>
+        <translation>Օգտագործեք առաջարկվող անունները (շեղ ցուցադրված) անանուն դեմքերի համար</translation>
     </message>
     <message>
         <source>Accept suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>Ընդունել առաջարկությունները</translation>
     </message>
     <message>
         <source>Ctrl+Enter: write and go to the next file</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Enter: գրել և անցնել հաջորդ ֆայլին</translation>
     </message>
     <message>
         <source>Write when changing file</source>
-        <translation type="unfinished"></translation>
+        <translation>Ֆայլը փոխելիս գրել</translation>
     </message>
     <message>
         <source>Name suggestions need the latest version of the FaceTag add-on.
 Update it now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Անունների առաջարկների համար անհրաժեշտ է FaceTag հավելվածի վերջին տարբերակը։
+Թարմացնե՞լ հիմա։</translation>
     </message>
     <message>
         <source>%1 is already the name of another face of this photo.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1-ն արդեն այս լուսանկարի մեկ այլ դեմքի անունն է։</translation>
     </message>
     <message>
         <source>Face regions of this file have been modified.
 
 Do you want to write them?</source>
-        <translation type="unfinished"></translation>
+        <translation>Այս ֆայլի դեմքի հատվածները փոփոխվել են։
+
+Ցանկանո՞ւմ եք դրանք գրել։</translation>
     </message>
 </context>
 <context>
@@ -14182,31 +14188,31 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <name>GeoPlaces</name>
     <message>
         <source>Africa</source>
-        <translation type="unfinished"></translation>
+        <translation>Աֆրիկա</translation>
     </message>
     <message>
         <source>Antarctica</source>
-        <translation type="unfinished"></translation>
+        <translation>Անտարկտիդա</translation>
     </message>
     <message>
         <source>Asia</source>
-        <translation type="unfinished"></translation>
+        <translation>Ասիա</translation>
     </message>
     <message>
         <source>Europe</source>
-        <translation type="unfinished"></translation>
+        <translation>Եվրոպա</translation>
     </message>
     <message>
         <source>North America</source>
-        <translation type="unfinished"></translation>
+        <translation>Հյուսիսային Ամերիկա</translation>
     </message>
     <message>
         <source>Oceania</source>
-        <translation type="unfinished"></translation>
+        <translation>Օվկիանա</translation>
     </message>
     <message>
         <source>South America</source>
-        <translation type="unfinished"></translation>
+        <translation>Հարավային Ամերիկա</translation>
     </message>
 </context>
 <context>
@@ -14668,11 +14674,11 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     </message>
     <message>
         <source>Geolocation</source>
-        <translation type="unfinished"></translation>
+        <translation>Գեոլոկացիա</translation>
     </message>
     <message>
         <source>Comment, annotation</source>
-        <translation type="unfinished"></translation>
+        <translation>Հավելյալ մեկնաբանություն, նշում</translation>
     </message>
 </context>
 <context>
@@ -15768,7 +15774,7 @@ Do you want to continue?</source>
     </message>
     <message>
         <source>Continent</source>
-        <translation type="unfinished"></translation>
+        <translation>Մայրցամաք</translation>
     </message>
     <message>
         <source>Country</source>
@@ -17307,7 +17313,7 @@ Do you want to continue?</source>
     </message>
     <message>
         <source>Search faces...</source>
-        <translation type="unfinished"></translation>
+        <translation>Որոնել դեմքեր...</translation>
     </message>
 </context>
 <context>
@@ -17382,11 +17388,11 @@ Do you want to continue?</source>
     </message>
     <message>
         <source>PlugIns...</source>
-        <translation>Բաղադրիչներ</translation>
+        <translation>Բաղադրիչներ...</translation>
     </message>
     <message>
         <source>Compare open images</source>
-        <translation type="unfinished"></translation>
+        <translation>Համեմատել բաց պատկերները</translation>
     </message>
 </context>
 <context>
@@ -18654,21 +18660,23 @@ Do you want to continue?</source>
     </message>
     <message>
         <source>Non-linear adaptive scale</source>
-        <translation type="unfinished"></translation>
+        <translation>Ոչ գծային հարմարվող մասշտաբ</translation>
     </message>
     <message>
         <source>Useful for very high dynamic range images that have detail in extremely low and high value </source>
-        <translation type="unfinished"></translation>
+        <translation>Շատ օգտակար է շատ բարձր դինամիկ տիրույթի պատկերների համար, որոնք ունեն մանրամասներ ծայրահեղ ցածր և բարձր արժեքներում։ </translation>
     </message>
     <message>
         <source>Displays values on a linear scale, allowing extremely high peaks to be clipped (Photoshop-style). 
 Best for most images.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ցուցադրում է արժեքները գծային մասշտաբով, թույլ տալով չափազանց բարձր գագաթները կտրել (Photoshop-ի ոճով): 
+Լավագույնն է մեծամասնություն պատկերների համար:</translation>
     </message>
     <message>
         <source>Compresses high peaks to keep them within the scale, making lower values more visible (asinh stretching). 
 Best for astrophotography and HDR images.</source>
-        <translation type="unfinished"></translation>
+        <translation>Կոմպրեսացնում է բարձր գագաթները՝ դրանք սանդղակի սահմաններում պահելու համար, ինչի շնորհիվ ցածր արժեքները ավելի տեսանելի են դառնում (asinh ձգում)։ 
+Լավագույնը աստղագիտական լուսանկարչության և HDR պատկերների համար։</translation>
     </message>
 </context>
 <context>
@@ -18727,7 +18735,7 @@ Best for astrophotography and HDR images.</source>
     </message>
     <message>
         <source>Compare open images</source>
-        <translation type="unfinished"></translation>
+        <translation>Համեմատել բաց պատկերները</translation>
     </message>
 </context>
 <context>
@@ -19805,11 +19813,11 @@ You can change it in Settings › Catalog.</source>
     <name>TagEntryDelegate</name>
     <message>
         <source>Accept: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ընդունել՝ %1</translation>
     </message>
     <message>
         <source>Reject</source>
-        <translation type="unfinished"></translation>
+        <translation>Մերժել</translation>
     </message>
 </context>
 <context>
@@ -20242,7 +20250,7 @@ will not be saved to the database.</source>
     </message>
     <message>
         <source>At least 2 images must be opened in tabs.</source>
-        <translation type="unfinished"></translation>
+        <translation>Առնվազն 2 պատկեր պետք է բացվեն ներդիրներում։</translation>
     </message>
 </context>
 </TS>
