@@ -436,7 +436,7 @@
     <message>
         <location filename="ActionPanelItem.cpp" line="70"/>
         <source>Enable/Disable this action</source>
-        <translation type="unfinished"></translation>
+        <translation>Diese Aktion aktivieren/deaktivieren</translation>
     </message>
 </context>
 <context>
@@ -1288,213 +1288,213 @@ Möchten Sie den Favoriten &quot;%1&quot; löschen?</translation>
     <message>
         <location filename="ContentCredentials.cpp" line="237"/>
         <source>file too large</source>
-        <translation type="unfinished"></translation>
+        <translation>Datei zu groß</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="302"/>
         <source>Not verified (Content Credentials add-on not installed)</source>
-        <translation type="unfinished"></translation>
+        <translation>Nicht verifiziert (Add-on &quot;Content Credentials&quot; nicht installiert)</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="304"/>
         <source>Not verified: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nicht verifiziert: %1</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="306"/>
         <source>Invalid</source>
-        <translation type="unfinished"></translation>
+        <translation>Ungültig</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="308"/>
         <source>Valid, unknown signer</source>
-        <translation type="unfinished"></translation>
+        <translation>Gültig, unbekannter Signierer</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="310"/>
         <source>Valid, trusted signer</source>
-        <translation type="unfinished"></translation>
+        <translation>Gültiger, vertrauenswürdiger Signierer</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="318"/>
         <source>Modified after signing</source>
-        <translation type="unfinished"></translation>
+        <translation>Nach Signierung geändert</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="320"/>
         <source>Altered assertion</source>
-        <translation type="unfinished"></translation>
+        <translation>Geänderte Behauptung</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="322"/>
         <source>Unknown signer</source>
-        <translation type="unfinished"></translation>
+        <translation>Unbekannter Signierer</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="324"/>
         <source>Certificate expired</source>
-        <translation type="unfinished"></translation>
+        <translation>Zertifikat abgelaufen</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="326"/>
         <source>Certificate revoked</source>
-        <translation type="unfinished"></translation>
+        <translation>Zertifikat widerrufen</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="328"/>
         <source>Invalid signature</source>
-        <translation type="unfinished"></translation>
+        <translation>Ungültige Signatur</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="330"/>
         <source>Missing or altered history</source>
-        <translation type="unfinished"></translation>
+        <translation>Fehlende oder veränderte Historie</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="340"/>
         <source>Created</source>
-        <translation type="unfinished"></translation>
+        <translation>Erstellt</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="341"/>
         <source>Opened</source>
-        <translation type="unfinished"></translation>
+        <translation>Geöffnet</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="342"/>
         <source>Edited</source>
-        <translation type="unfinished"></translation>
+        <translation>Bearbeitet</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="343"/>
         <source>Metadata edited</source>
-        <translation type="unfinished"></translation>
+        <translation>Metadaten bearbeitet</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="344"/>
         <source>Color adjustments</source>
-        <translation type="unfinished"></translation>
+        <translation>Farbanpassungen</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="345"/>
         <source>Cropped</source>
-        <translation type="unfinished"></translation>
+        <translation>Zugeschnitten</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="346"/>
         <source>Resized</source>
-        <translation type="unfinished"></translation>
+        <translation>Größe geändert</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="347"/>
         <source>Orientation changed</source>
-        <translation type="unfinished"></translation>
+        <translation>Ausrichtung geändert</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="348"/>
         <source>Filtered</source>
-        <translation type="unfinished"></translation>
+        <translation>Gefiltert</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="349"/>
         <source>Drawing</source>
-        <translation type="unfinished">Zeichnung</translation>
+        <translation>Zeichnung</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="350"/>
         <source>Placed</source>
-        <translation type="unfinished"></translation>
+        <translation>Platziert</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="351"/>
         <source>Removed</source>
-        <translation type="unfinished"></translation>
+        <translation>Entfernt</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="352"/>
         <source>Converted</source>
-        <translation type="unfinished"></translation>
+        <translation>Konvertiert</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="353"/>
         <source>Transcoded</source>
-        <translation type="unfinished"></translation>
+        <translation>Transkodiert</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="354"/>
         <source>Repackaged</source>
-        <translation type="unfinished"></translation>
+        <translation>Neu verpackt</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="355"/>
         <source>Published</source>
-        <translation type="unfinished"></translation>
+        <translation>Veröffentlicht</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="356"/>
         <source>Redacted</source>
-        <translation type="unfinished"></translation>
+        <translation>Geschwärzt</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="370"/>
         <source>Generated by AI</source>
-        <translation type="unfinished"></translation>
+        <translation>Von KI generiert</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="371"/>
         <source>Edited with AI</source>
-        <translation type="unfinished"></translation>
+        <translation>Mit KI bearbeitet</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="372"/>
         <source>Composite including AI</source>
-        <translation type="unfinished"></translation>
+        <translation>Komposition mit KI-Elementen</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="373"/>
         <source>Algorithmic media</source>
-        <translation type="unfinished"></translation>
+        <translation>Algorithmische Medien</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="374"/>
         <source>Digital capture</source>
-        <translation type="unfinished"></translation>
+        <translation>Digitale Erfassung</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="375"/>
         <source>Computational capture</source>
-        <translation type="unfinished"></translation>
+        <translation>Computergestützte Aufnahme</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="376"/>
         <source>Composite capture</source>
-        <translation type="unfinished"></translation>
+        <translation>Zusammengesetzte Aufnahme</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="377"/>
         <source>Composite</source>
-        <translation type="unfinished"></translation>
+        <translation>Komposition</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="378"/>
         <source>Screen capture</source>
-        <translation type="unfinished"></translation>
+        <translation>Bildschirmaufnahme</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="379"/>
         <source>Digital creation</source>
-        <translation type="unfinished"></translation>
+        <translation>Digitale Kreation</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="380"/>
         <location filename="ContentCredentials.cpp" line="381"/>
         <source>Scanned film</source>
-        <translation type="unfinished"></translation>
+        <translation>Gescannter Film</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="382"/>
         <source>Scanned print</source>
-        <translation type="unfinished"></translation>
+        <translation>Gescannter Druck</translation>
     </message>
 </context>
 <context>
@@ -18121,7 +18121,7 @@ Wollen Sie fortfahren?</translation>
     <message>
         <location filename="EditXMPWidget.ui" line="341"/>
         <source>Date created</source>
-        <translation>Erstellt</translation>
+        <translation>Erstellungsdatum</translation>
     </message>
     <message>
         <location filename="EditXMPWidget.ui" line="433"/>
@@ -18482,7 +18482,7 @@ Möchten Sie den Favoriten &quot;%1&quot; löschen?</translation>
     <message>
         <location filename="ThumbInfo.cpp" line="168"/>
         <source>Date created</source>
-        <translation>Erstellt</translation>
+        <translation>Erstellungsdatum</translation>
     </message>
     <message>
         <location filename="ThumbInfo.cpp" line="169"/>
@@ -20730,62 +20730,62 @@ Möchten Sie fortfahren?</translation>
     <message>
         <location filename="InfoPropertiesView.cpp" line="319"/>
         <source>Content Credentials</source>
-        <translation type="unfinished"></translation>
+        <translation>Inhaltsnachweise</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="322"/>
         <source>Status</source>
-        <translation type="unfinished">Status</translation>
+        <translation>Status</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="334"/>
         <source>Issues</source>
-        <translation type="unfinished"></translation>
+        <translation>Probleme</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="341"/>
         <source>Signed by</source>
-        <translation type="unfinished"></translation>
+        <translation>Signiert von</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="346"/>
         <source>Signed on</source>
-        <translation type="unfinished"></translation>
+        <translation>Signiert am</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="349"/>
         <source>Software</source>
-        <translation type="unfinished">Software</translation>
+        <translation>Software</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="351"/>
         <source>Source</source>
-        <translation type="unfinished"></translation>
+        <translation>Quelle</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="357"/>
         <source>Actions</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktionen</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="360"/>
         <source>Ingredients</source>
-        <translation type="unfinished"></translation>
+        <translation>Quellenmaterialien</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="362"/>
         <source>Manifests</source>
-        <translation type="unfinished"></translation>
+        <translation>Manifeste</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="364"/>
         <source>Active manifest</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktives Manifest</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="365"/>
         <source>Size</source>
-        <translation type="unfinished">Größe</translation>
+        <translation>Größe</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="540"/>
