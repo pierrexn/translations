@@ -437,9 +437,9 @@
 <context>
     <name>ActionPanelItem</name>
     <message>
-        <location filename="ActionPanelItem.cpp" line="74"/>
-        <source>Enabled</source>
-        <translation>Zapnutá</translation>
+        <location filename="ActionPanelItem.cpp" line="70"/>
+        <source>Enable/Disable this action</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -1289,6 +1289,220 @@ Chcete odstrániť obľúbenú položku &quot;% 1&quot;?</translation>
     </message>
 </context>
 <context>
+    <name>ContentCredentials</name>
+    <message>
+        <location filename="ContentCredentials.cpp" line="237"/>
+        <source>file too large</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="302"/>
+        <source>Not verified (Content Credentials add-on not installed)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="304"/>
+        <source>Not verified: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="306"/>
+        <source>Invalid</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="308"/>
+        <source>Valid, unknown signer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="310"/>
+        <source>Valid, trusted signer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="318"/>
+        <source>Modified after signing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="320"/>
+        <source>Altered assertion</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="322"/>
+        <source>Unknown signer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="324"/>
+        <source>Certificate expired</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="326"/>
+        <source>Certificate revoked</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="328"/>
+        <source>Invalid signature</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="330"/>
+        <source>Missing or altered history</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="340"/>
+        <source>Created</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="341"/>
+        <source>Opened</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="342"/>
+        <source>Edited</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="343"/>
+        <source>Metadata edited</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="344"/>
+        <source>Color adjustments</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="345"/>
+        <source>Cropped</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="346"/>
+        <source>Resized</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="347"/>
+        <source>Orientation changed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="348"/>
+        <source>Filtered</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="349"/>
+        <source>Drawing</source>
+        <translation type="unfinished">Kresba</translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="350"/>
+        <source>Placed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="351"/>
+        <source>Removed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="352"/>
+        <source>Converted</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="353"/>
+        <source>Transcoded</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="354"/>
+        <source>Repackaged</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="355"/>
+        <source>Published</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="356"/>
+        <source>Redacted</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="370"/>
+        <source>Generated by AI</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="371"/>
+        <source>Edited with AI</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="372"/>
+        <source>Composite including AI</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="373"/>
+        <source>Algorithmic media</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="374"/>
+        <source>Digital capture</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="375"/>
+        <source>Computational capture</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="376"/>
+        <source>Composite capture</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="377"/>
+        <source>Composite</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="378"/>
+        <source>Screen capture</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="379"/>
+        <source>Digital creation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="380"/>
+        <location filename="ContentCredentials.cpp" line="381"/>
+        <source>Scanned film</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="382"/>
+        <source>Scanned print</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>Convert</name>
     <message>
         <location filename="DlgConvertCanvas.h" line="43"/>
@@ -1715,217 +1929,217 @@ Chcete odstrániť obľúbenú položku &quot;% 1&quot;?</translation>
         <translation>Vpravo</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="925"/>
+        <location filename="DlgConvert.cpp" line="929"/>
         <source>Automatic levels</source>
         <translation>Automatické úrovne</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="926"/>
+        <location filename="DlgConvert.cpp" line="930"/>
         <source>Automatic contrast</source>
         <translation>Automatický kontrast</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="927"/>
+        <location filename="DlgConvert.cpp" line="931"/>
         <source>Negative</source>
         <translation>Negatív</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="928"/>
+        <location filename="DlgConvert.cpp" line="932"/>
         <source>Desaturate</source>
         <translation>Odsýtenie</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="931"/>
+        <location filename="DlgConvert.cpp" line="935"/>
         <source>Logarithmic LUT</source>
         <oldsource>Logarithmic lut</oldsource>
         <translation>Logaritmický LUT</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="933"/>
+        <location filename="DlgConvert.cpp" line="937"/>
         <source>Normalize</source>
         <translation>Normalizácia</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="937"/>
+        <location filename="DlgConvert.cpp" line="941"/>
         <source>Equalize</source>
         <translation>Ekvalizácia</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="938"/>
+        <location filename="DlgConvert.cpp" line="942"/>
         <location filename="Dlg1SliderPanel.h" line="87"/>
         <source>Sepia</source>
         <translation>Sépia</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="939"/>
+        <location filename="DlgConvert.cpp" line="943"/>
         <location filename="Dlg1SliderPanel.h" line="69"/>
         <source>Solarize</source>
         <translation>Solarizácia</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="948"/>
+        <location filename="DlgConvert.cpp" line="952"/>
         <source>Exposure</source>
         <translation>Expozícia</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="956"/>
+        <location filename="DlgConvert.cpp" line="960"/>
         <location filename="DlgFilter.cpp" line="47"/>
         <source>Enhance detail</source>
         <translation>Zvýšiť detaily</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="957"/>
+        <location filename="DlgConvert.cpp" line="961"/>
         <location filename="DlgFilter.cpp" line="48"/>
         <source>Enhance focus</source>
         <translation>Zvýšiť ostrosť</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="958"/>
+        <location filename="DlgConvert.cpp" line="962"/>
         <location filename="DlgFilter.cpp" line="49"/>
         <source>Enhance edges</source>
         <translation>Zvýrazniť hrany</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="959"/>
+        <location filename="DlgConvert.cpp" line="963"/>
         <location filename="DlgFilter.cpp" line="50"/>
         <source>Focus restoration</source>
         <translation>Zvýrazniť ostrosť</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="961"/>
+        <location filename="DlgConvert.cpp" line="965"/>
         <location filename="DlgFilter.cpp" line="57"/>
         <source>Emboss</source>
         <translation>Vyraziť</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="962"/>
+        <location filename="DlgConvert.cpp" line="966"/>
         <location filename="DlgFilter.cpp" line="58"/>
         <source>Emboss more</source>
         <translation>Zvýrazniť vyrazenie</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="963"/>
+        <location filename="DlgConvert.cpp" line="967"/>
         <location filename="DlgFilter.cpp" line="41"/>
         <source>Average</source>
         <translation>Priemerovať</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="964"/>
+        <location filename="DlgConvert.cpp" line="968"/>
         <location filename="DlgConvert.cpp" line="2881"/>
         <location filename="DlgFilter.cpp" line="42"/>
         <source>Blur</source>
         <translation>Rozostriť</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="965"/>
+        <location filename="DlgConvert.cpp" line="969"/>
         <location filename="DlgFilter.cpp" line="43"/>
         <source>Soften</source>
         <translation>Zjemniť</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="966"/>
+        <location filename="DlgConvert.cpp" line="970"/>
         <location filename="DlgFilter.cpp" line="44"/>
         <source>Gaussian blur</source>
         <translation>Gaussové rozostrenie</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="967"/>
+        <location filename="DlgConvert.cpp" line="971"/>
         <location filename="DlgFilter.cpp" line="59"/>
         <source>Maximum</source>
         <translation>Maximum</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="968"/>
+        <location filename="DlgConvert.cpp" line="972"/>
         <location filename="DlgFilter.cpp" line="60"/>
         <source>Minimum</source>
         <translation>Maximum</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="969"/>
+        <location filename="DlgConvert.cpp" line="973"/>
         <location filename="DlgFilter.cpp" line="61"/>
         <source>Median box</source>
         <translation>Stredná kocka</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="970"/>
+        <location filename="DlgConvert.cpp" line="974"/>
         <location filename="DlgFilter.cpp" line="62"/>
         <source>Median cross</source>
         <translation>Stredný kríž</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="971"/>
+        <location filename="DlgConvert.cpp" line="975"/>
         <location filename="DlgFilter.cpp" line="56"/>
         <source>Sharpen</source>
         <translation>Zaostriť</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="973"/>
+        <location filename="DlgConvert.cpp" line="977"/>
         <location filename="DlgFilter.cpp" line="64"/>
         <source>Reduce noise</source>
         <translation>Zmierniť šum</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="982"/>
+        <location filename="DlgConvert.cpp" line="986"/>
         <location filename="DlgFilter.cpp" line="73"/>
         <source>Mosaic</source>
         <translation>Mozaika</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="983"/>
+        <location filename="DlgConvert.cpp" line="987"/>
         <location filename="DlgFilter.cpp" line="74"/>
         <source>Slice</source>
         <translation>Rozkrájať</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="984"/>
+        <location filename="DlgConvert.cpp" line="988"/>
         <location filename="DlgFilter.cpp" line="75"/>
         <source>Tile</source>
         <translation>Dlaždice</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="985"/>
+        <location filename="DlgConvert.cpp" line="989"/>
         <location filename="DlgFilter.cpp" line="76"/>
         <source>Shear</source>
         <translation>Strihať</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="986"/>
+        <location filename="DlgConvert.cpp" line="990"/>
         <location filename="DlgFilter.cpp" line="77"/>
         <source>Oil painting</source>
         <translation>Olejomaľba</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="987"/>
+        <location filename="DlgConvert.cpp" line="991"/>
         <location filename="DlgFilter.cpp" line="78"/>
         <source>Oil painting 2</source>
         <translation>Olejomaľba 2</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="988"/>
+        <location filename="DlgConvert.cpp" line="992"/>
         <location filename="DlgFilter.cpp" line="79"/>
         <source>Swirl</source>
         <translation>Rozvíriť</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="989"/>
+        <location filename="DlgConvert.cpp" line="993"/>
         <location filename="DlgFilter.cpp" line="80"/>
         <source>Spread</source>
         <translation>Rozšíriť šum</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="990"/>
+        <location filename="DlgConvert.cpp" line="994"/>
         <location filename="DlgFilter.cpp" line="81"/>
         <source>Lens</source>
         <translation>Šošovka</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="993"/>
+        <location filename="DlgConvert.cpp" line="997"/>
         <location filename="DlgFilter.cpp" line="84"/>
         <source>Band</source>
         <translation>Pruh</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1006"/>
+        <location filename="DlgConvert.cpp" line="1010"/>
         <location filename="DlgFilter.cpp" line="97"/>
         <source>Pointillize</source>
         <translation>Pointillize</translation>
@@ -3844,29 +4058,29 @@ Chcete ho prepísať?</translation>
 <context>
     <name>DlgConvert</name>
     <message>
-        <location filename="DlgConvert.cpp" line="1783"/>
+        <location filename="DlgConvert.cpp" line="1790"/>
         <source>_result</source>
         <translation>_výsledok</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2234"/>
+        <location filename="DlgConvert.cpp" line="2229"/>
         <source>&lt;br&gt;XnConvert is provided as freeware for private (non commercial), or educational use, including non-profit organization. &lt;br&gt;Company must purchase licenses to be able to use it.&lt;br&gt;&lt;br&gt;You are granted the right to use and to make an unlimited number of copies of these software.&lt;br&gt;&lt;br&gt;These software are provided &quot;as-is&quot;.&lt;br&gt;No warranty of any kind is expressed or implied.&lt;br&gt;The author will not be liable for data loss, damages, loss of profits or any other kind of loss while using or misusing this software.&lt;br&gt;&lt;br&gt;Any suggestions, feedback and comments are welcome. </source>
         <oldsource>&lt;br&gt;XnConvert is provided as freeware&lt;br&gt;&lt;br&gt;You are granted the right to use and to make an unlimited number of copies of these software.&lt;br&gt;&lt;br&gt;These software are provided &quot;as-is&quot;.&lt;br&gt;No warranty of any kind is expressed or implied.&lt;br&gt;The author will not be liable for data loss, damages, loss of profits or any other kind of loss while using or misusing this software.&lt;br&gt;&lt;br&gt;Any suggestions, feedback and comments are welcome. </oldsource>
         <translation>&lt;br&gt;XnConvert je poskytovaný ako freeware, bezplatne pre osobné (nekomerčné), alebo vzdelávacie použitie, vrátane neziskových organizácii. &lt;br&gt;Komerčné firmy si musia zakúpiť licencie, aby ho mohli používať.&lt;br&gt;&lt;br&gt;&lt;br&gt;Máte právo používať a vytvárať neobmedzený počet kópii tohoto programu.&lt;br&gt;&lt;br&gt;Tento program je poskytovaný tak ako je.&lt;br&gt;Nie je poskytovaná záruka akéhokoľvek druhu.&lt;br&gt;Autor nebude zodpovedný pri strate dát, škodách, strate ušlého zisku alebo stratách akéhokoľvek iného druhu počas používania alebo pri nesprávnom použití tohoto programu.&lt;br&gt;&lt;br&gt;Akékoľvek návrhy, pripomienky a komentáre sú vítané. </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2418"/>
+        <location filename="DlgConvert.cpp" line="2413"/>
         <source>Please restart application.</source>
         <oldsource>Please restart XnConvert</oldsource>
         <translation>Prosím reštartujte aplikáciu.</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2440"/>
+        <location filename="DlgConvert.cpp" line="2435"/>
         <source>New version</source>
         <translation>Nová verzia</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2441"/>
+        <location filename="DlgConvert.cpp" line="2436"/>
         <source>The %1 version of XnConvert is available. 
 
 Do you want to go on the download page?</source>
@@ -3876,8 +4090,8 @@ Do you want to go on the download page?</source>
 Chcete prejsť na stránku s odkazom na stiahnutie?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2600"/>
-        <location filename="DlgConvert.cpp" line="2609"/>
+        <location filename="DlgConvert.cpp" line="2595"/>
+        <location filename="DlgConvert.cpp" line="2604"/>
         <source>Actions</source>
         <translation>Operácie</translation>
     </message>
@@ -3902,7 +4116,7 @@ Chcete prejsť na stránku s odkazom na stiahnutie?</translation>
         <translation>Chcete exportovať aj názvy súborov?</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3224"/>
+        <location filename="DlgConvert.cpp" line="3219"/>
         <source>Input: %n file(s)</source>
         <translation>
             <numerusform>Vstup: %n súbor</numerusform>
@@ -3911,17 +4125,17 @@ Chcete prejsť na stránku s odkazom na stiahnutie?</translation>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3274"/>
+        <location filename="DlgConvert.cpp" line="3269"/>
         <source>Choose ZIP filename</source>
         <translation>Zvoľte názov súboru ZIP</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3475"/>
+        <location filename="DlgConvert.cpp" line="3474"/>
         <source>Overwrite</source>
         <translation>Nahradiť</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3476"/>
+        <location filename="DlgConvert.cpp" line="3475"/>
         <source>Output file already exist. 
 
 Do you want to overwrite it?</source>
@@ -3931,23 +4145,23 @@ Do you want to overwrite it?</source>
 Chcete ho nahradiť?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3487"/>
+        <location filename="DlgConvert.cpp" line="3486"/>
         <source>: saved</source>
         <translation>: uložené</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3513"/>
+        <location filename="DlgConvert.cpp" line="3512"/>
         <source>Uploading image(s) to server...</source>
         <translation>Odosielanie obrázka (obrázkov) na server...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3556"/>
-        <location filename="DlgConvert.cpp" line="3558"/>
+        <location filename="DlgConvert.cpp" line="3555"/>
+        <location filename="DlgConvert.cpp" line="3557"/>
         <source>[Finished]</source>
         <translation>[Dokončené]</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3733"/>
+        <location filename="DlgConvert.cpp" line="3732"/>
         <source>%n second(s) remaining</source>
         <translation>
             <numerusform>%n sekunda do konca</numerusform>
@@ -3956,8 +4170,8 @@ Chcete ho nahradiť?</translation>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3736"/>
-        <location filename="DlgConvert.cpp" line="3740"/>
+        <location filename="DlgConvert.cpp" line="3735"/>
+        <location filename="DlgConvert.cpp" line="3739"/>
         <source>%n minute(s) remaining</source>
         <translation>
             <numerusform>%n minúta do konca</numerusform>
@@ -3966,7 +4180,7 @@ Chcete ho nahradiť?</translation>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3740"/>
+        <location filename="DlgConvert.cpp" line="3739"/>
         <source>%n hour(s) and </source>
         <translation>
             <numerusform>%n hodina a </numerusform>
@@ -3976,12 +4190,12 @@ Chcete ho nahradiť?</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="532"/>
-        <location filename="DlgConvert.cpp" line="1276"/>
+        <location filename="DlgConvert.cpp" line="1283"/>
         <source>Same as original</source>
         <translation>Ako pôvodný</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1109"/>
+        <location filename="DlgConvert.cpp" line="1113"/>
         <source>Convert with XnConvert</source>
         <translation>Konvertovať s XnConvert</translation>
     </message>
@@ -4006,22 +4220,22 @@ Chcete ho nahradiť?</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1147"/>
+        <location filename="DlgConvert.cpp" line="1151"/>
         <source>Export log</source>
         <translation>Exportovať denník</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1264"/>
+        <location filename="DlgConvert.cpp" line="1271"/>
         <source>Unreadable preset</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1274"/>
+        <location filename="DlgConvert.cpp" line="1281"/>
         <source>no action</source>
         <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="1274"/>
+        <location filename="DlgConvert.cpp" line="1281"/>
         <source>%n action(s)</source>
         <translation type="unfinished">
             <numerusform></numerusform>
@@ -4030,39 +4244,35 @@ Chcete ho nahradiť?</translation>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1285"/>
+        <location filename="DlgConvert.cpp" line="867"/>
+        <location filename="DlgConvert.cpp" line="1292"/>
         <source>Source folder</source>
         <translation type="unfinished">Zdrojový priečinok</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1293"/>
+        <location filename="DlgConvert.cpp" line="1300"/>
         <source>ZIP: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1295"/>
+        <location filename="DlgConvert.cpp" line="1302"/>
         <source>Email: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1297"/>
+        <location filename="DlgConvert.cpp" line="1304"/>
         <source>FTP: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1309"/>
-        <location filename="DlgConvert.cpp" line="3819"/>
-        <location filename="DlgConvert.cpp" line="3854"/>
+        <location filename="DlgConvert.cpp" line="1316"/>
+        <location filename="DlgConvert.cpp" line="3817"/>
+        <location filename="DlgConvert.cpp" line="3852"/>
         <source>Presets</source>
         <translation type="unfinished"></translation>
     </message>
-    <message>
-        <location filename="DlgConvert.cpp" line="1327"/>
-        <source>&amp;Convert</source>
-        <translation type="unfinished">&amp;Konvertovať</translation>
-    </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="1330"/>
+        <location filename="DlgConvert.cpp" line="1337"/>
         <source>%n preset(s)</source>
         <translation type="unfinished">
             <numerusform></numerusform>
@@ -4071,57 +4281,57 @@ Chcete ho nahradiť?</translation>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1519"/>
-        <location filename="DlgConvert.cpp" line="1577"/>
-        <location filename="DlgConvert.cpp" line="3073"/>
-        <location filename="DlgConvert.cpp" line="3092"/>
+        <location filename="DlgConvert.cpp" line="1526"/>
+        <location filename="DlgConvert.cpp" line="1584"/>
+        <location filename="DlgConvert.cpp" line="3068"/>
+        <location filename="DlgConvert.cpp" line="3087"/>
         <source>Load preset</source>
         <translation type="unfinished">Načítať predvoľbu</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1519"/>
+        <location filename="DlgConvert.cpp" line="1526"/>
         <source>Unable to read the preset:
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1574"/>
+        <location filename="DlgConvert.cpp" line="1581"/>
         <source>The preset &quot;%1&quot; has been modified.
 
 Load &quot;%2&quot; and discard the changes?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1575"/>
+        <location filename="DlgConvert.cpp" line="1582"/>
         <source>Load the preset &quot;%1&quot;?
 
 The current settings will be replaced.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1597"/>
+        <location filename="DlgConvert.cpp" line="1604"/>
         <source>Reload preset</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1597"/>
+        <location filename="DlgConvert.cpp" line="1604"/>
         <source>The preset &quot;%1&quot; has been modified.
 
 Reload it and discard the changes?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1698"/>
+        <location filename="DlgConvert.cpp" line="1705"/>
         <source>Load preset...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1700"/>
+        <location filename="DlgConvert.cpp" line="1707"/>
         <source>Export for NConvert...</source>
         <translation type="unfinished">Exportovať pre NConvert...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1702"/>
+        <location filename="DlgConvert.cpp" line="1709"/>
         <source>Sort by name</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4131,103 +4341,103 @@ Reload it and discard the changes?</source>
         <translation>Odstrániť súbor zo zoznamu súborov</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3033"/>
+        <location filename="DlgConvert.cpp" line="3028"/>
         <source>Load</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3033"/>
+        <location filename="DlgConvert.cpp" line="3028"/>
         <source>Reload</source>
         <translation type="unfinished">Obnoviť</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3034"/>
+        <location filename="DlgConvert.cpp" line="3029"/>
         <source>Remove from list</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3073"/>
+        <location filename="DlgConvert.cpp" line="3068"/>
         <source>This file is not a valid preset:
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3112"/>
-        <location filename="DlgConvert.cpp" line="3147"/>
+        <location filename="DlgConvert.cpp" line="3107"/>
+        <location filename="DlgConvert.cpp" line="3142"/>
         <source>Save preset</source>
         <translation type="unfinished">Uložiť predvoľbu</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3112"/>
+        <location filename="DlgConvert.cpp" line="3107"/>
         <source>Unable to write the file:
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3186"/>
-        <location filename="DlgConvert.cpp" line="3190"/>
+        <location filename="DlgConvert.cpp" line="3181"/>
+        <location filename="DlgConvert.cpp" line="3185"/>
         <source>Parameters</source>
         <translation>Parametre</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3331"/>
+        <location filename="DlgConvert.cpp" line="3330"/>
         <source>Cancel batch processing</source>
         <translation>Zrušiť dávkové spracovanie</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3331"/>
+        <location filename="DlgConvert.cpp" line="3330"/>
         <source>Do you want to cancel current batch processing?</source>
         <translation>Chcete zrušiť aktuálne dávkové spracovanie?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3758"/>
+        <location filename="DlgConvert.cpp" line="3757"/>
         <source>%1 / %2 files</source>
         <translation type="unfinished">%1 / %2 súborov</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3768"/>
+        <location filename="DlgConvert.cpp" line="3767"/>
         <source>Started %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3768"/>
+        <location filename="DlgConvert.cpp" line="3767"/>
         <source>%1 elapsed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3770"/>
+        <location filename="DlgConvert.cpp" line="3769"/>
         <source>%1 remaining (end %2)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3810"/>
+        <location filename="DlgConvert.cpp" line="3808"/>
         <source>%1: may replace the original files, also read by the other presets</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3815"/>
+        <location filename="DlgConvert.cpp" line="3813"/>
         <source>%1 and %2: same folder, filename and format</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3819"/>
+        <location filename="DlgConvert.cpp" line="3817"/>
         <source>Do you want to continue?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3854"/>
+        <location filename="DlgConvert.cpp" line="3852"/>
         <source>The preset &apos;%1&apos; can&apos;t be read, or its output is not a folder.
 
 ZIP, email and FTP outputs are not possible with several presets.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4670"/>
+        <location filename="DlgConvert.cpp" line="4668"/>
         <source>Loading error(s):</source>
         <translation>Chyby pri načítavaní:</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4678"/>
+        <location filename="DlgConvert.cpp" line="4676"/>
         <source>Saving error(s):</source>
         <translation>Chyby pri ukladaní:</translation>
     </message>
@@ -4282,7 +4492,7 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
     </message>
     <message numerus="yes">
         <location filename="ConvertLogModel.cpp" line="411"/>
-        <location filename="DlgConvert.cpp" line="3763"/>
+        <location filename="DlgConvert.cpp" line="3762"/>
         <source>%n error(s)</source>
         <translation type="unfinished">
             <numerusform></numerusform>
@@ -4293,7 +4503,7 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
     <message numerus="yes">
         <location filename="ConvertLogModel.cpp" line="446"/>
         <location filename="ConvertLogModel.cpp" line="557"/>
-        <location filename="DlgConvert.cpp" line="3760"/>
+        <location filename="DlgConvert.cpp" line="3759"/>
         <source>%n file(s)</source>
         <translation type="unfinished">
             <numerusform>%n súbor</numerusform>
@@ -4303,7 +4513,7 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="462"/>
-        <location filename="DlgConvert.cpp" line="4611"/>
+        <location filename="DlgConvert.cpp" line="4609"/>
         <source>Original kept: converted file was larger (%1)</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4314,31 +4524,31 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="494"/>
-        <location filename="DlgConvert.cpp" line="4689"/>
+        <location filename="DlgConvert.cpp" line="4687"/>
         <source>Input files:</source>
         <translation>Vstupné súbory:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="494"/>
-        <location filename="DlgConvert.cpp" line="4690"/>
+        <location filename="DlgConvert.cpp" line="4688"/>
         <source>Extracted pages:</source>
         <translation>Extrahované stránky:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="494"/>
-        <location filename="DlgConvert.cpp" line="4693"/>
+        <location filename="DlgConvert.cpp" line="4691"/>
         <source>New files:</source>
         <translation>Nové súbory:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="494"/>
-        <location filename="DlgConvert.cpp" line="4695"/>
+        <location filename="DlgConvert.cpp" line="4693"/>
         <source>Overwritten:</source>
         <translation>Prepísané:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="495"/>
-        <location filename="DlgConvert.cpp" line="4697"/>
+        <location filename="DlgConvert.cpp" line="4695"/>
         <source>Skipped:</source>
         <translation>Preskočené:</translation>
     </message>
@@ -4389,7 +4599,7 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="546"/>
-        <location filename="DlgConvert.cpp" line="3758"/>
+        <location filename="DlgConvert.cpp" line="3757"/>
         <source>Stopped</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4409,70 +4619,70 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3603"/>
+        <location filename="DlgConvert.cpp" line="3602"/>
         <source>uploaded</source>
         <translation>odoslané</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3611"/>
+        <location filename="DlgConvert.cpp" line="3610"/>
         <source>not an image</source>
         <oldsource>not a picture</oldsource>
         <translation>nie je obrázok</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3614"/>
+        <location filename="DlgConvert.cpp" line="3613"/>
         <source>open error</source>
         <translation>chyba pri otvorení</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3617"/>
+        <location filename="DlgConvert.cpp" line="3616"/>
         <source>create error</source>
         <translation>chyba pri vytváraní</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3620"/>
+        <location filename="DlgConvert.cpp" line="3619"/>
         <source>has read-only attribute, and can&apos;t be overwritten!</source>
         <translation>ma atribút len na čítanie a preto nemôže byť prepísaný!</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3623"/>
+        <location filename="DlgConvert.cpp" line="3622"/>
         <source>skipped, file already exists!</source>
         <translation>preskočené, súbor už existuje!</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3625"/>
+        <location filename="DlgConvert.cpp" line="3624"/>
         <source>failed</source>
         <translation>neúspešný</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4570"/>
+        <location filename="DlgConvert.cpp" line="4568"/>
         <source>loading</source>
         <translation>načítanie</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4585"/>
+        <location filename="DlgConvert.cpp" line="4583"/>
         <source>loaded</source>
         <translation>načítaný</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4615"/>
+        <location filename="DlgConvert.cpp" line="4613"/>
         <source>saved</source>
         <translation>uložený</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3697"/>
+        <location filename="DlgConvert.cpp" line="3696"/>
         <source>Overwrite file</source>
         <oldsource>Overwrite file?</oldsource>
         <translation>Prepísať súbor</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1332"/>
-        <location filename="DlgConvert.cpp" line="3827"/>
+        <location filename="DlgConvert.cpp" line="1341"/>
+        <location filename="DlgConvert.cpp" line="3825"/>
         <source>Current settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3698"/>
+        <location filename="DlgConvert.cpp" line="3697"/>
         <source>Destination already has a file named: 
 %1
 
@@ -4485,32 +4695,32 @@ Do you want to overwrite it?</oldsource>
 Chcete ho prepísať?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3700"/>
+        <location filename="DlgConvert.cpp" line="3699"/>
         <source>Yes to &amp;all</source>
         <translation>Áno pre &amp;všetky</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3701"/>
+        <location filename="DlgConvert.cpp" line="3700"/>
         <source>&amp;Yes</source>
         <translation>Án&amp;o</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3702"/>
+        <location filename="DlgConvert.cpp" line="3701"/>
         <source>&amp;No</source>
         <translation>&amp;Nie</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3703"/>
+        <location filename="DlgConvert.cpp" line="3702"/>
         <source>&amp;Rename</source>
         <translation>&amp;Premenovať</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3704"/>
+        <location filename="DlgConvert.cpp" line="3703"/>
         <source>&amp;Cancel</source>
         <translation>&amp;Zrušiť</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3865"/>
+        <location filename="DlgConvert.cpp" line="3863"/>
         <source>The &apos;Delete original&apos; option is enabled
 
 Do you want to continue?</source>
@@ -4519,7 +4729,7 @@ Do you want to continue?</source>
 Chcete pokračovať?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3875"/>
+        <location filename="DlgConvert.cpp" line="3873"/>
         <source>Output filename will be the same for all converted files. 
 
 Do you want to continue?</source>
@@ -4528,7 +4738,7 @@ Do you want to continue?</source>
 Chcete pokračovať?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3898"/>
+        <location filename="DlgConvert.cpp" line="3896"/>
         <source>You have the option &apos;keep original file if result is larger&apos; and some actions. 
 
 Do you want to continue?</source>
@@ -4537,18 +4747,18 @@ Do you want to continue?</source>
 Chcete pokračovať?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4049"/>
+        <location filename="DlgConvert.cpp" line="4047"/>
         <source>The &apos;Use multiple CPU Cores&apos; setting was disabled. This setting can&apos;t be combined with &apos;Ask&apos; mode or multipage PDF files.</source>
         <oldsource>The &apos;Use CPU Cores&apos; setting was disabled. This setting can&apos;t be combined with &apos;Ask&apos; mode or multipage PDF files.</oldsource>
         <translation>Nastavenie &apos;Používať viacero jadier procesora&apos; je vypnuté. Toto nastavenie nemôže byť kombinované s režimom &apos;Spýtať sa&apos; alebo viacstránkovými súbormi PDF.</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3875"/>
+        <location filename="DlgConvert.cpp" line="3873"/>
         <source>Output filename</source>
         <translation>Názov výstupného súboru</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3883"/>
+        <location filename="DlgConvert.cpp" line="3881"/>
         <source>Choose output pathname</source>
         <translation>Vybrať výstupnú cestu</translation>
     </message>
@@ -5123,7 +5333,7 @@ Chcete pokračovať?</translation>
         <translation>Pridať priečinok...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1699"/>
+        <location filename="DlgConvert.ui" line="1693"/>
         <location filename="DlgConvert-old.ui" line="101"/>
         <source>Load format settings...</source>
         <translation>Načítať nastavenia formátu...</translation>
@@ -5249,110 +5459,110 @@ Chcete pokračovať?</translation>
         <translation>Vzdialiť</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1078"/>
+        <location filename="DlgConvert.ui" line="1072"/>
         <source>Start index</source>
         <translation>Počiatočný index</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1245"/>
+        <location filename="DlgConvert.ui" line="1239"/>
         <source>Keep original file when encoded result is larger (experimental)</source>
         <oldsource>Keep original file when encoded result is larger</oldsource>
         <translation>Ponechať pôvodný súbor, keď je zakódovaný výsledok väčší (experimentálne)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="783"/>
+        <location filename="DlgConvert.ui" line="778"/>
         <source>Keep parent folder</source>
         <translation>Zachovať nadradený priečinok</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="720"/>
+        <location filename="DlgConvert.ui" line="715"/>
         <source>Use this output for all active presets</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1259"/>
+        <location filename="DlgConvert.ui" line="1253"/>
         <source>Use multiple CPU Cores</source>
         <oldsource>Use CPU Cores</oldsource>
         <translation>Používať viacero jadier procesora</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1321"/>
+        <location filename="DlgConvert.ui" line="1315"/>
         <source>Open File Manager</source>
         <translation>Otvoriť prieskumníka súborov</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1328"/>
+        <location filename="DlgConvert.ui" line="1322"/>
         <source>Open in Browser</source>
         <translation>Otvoriť v prehliadači</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1335"/>
+        <location filename="DlgConvert.ui" line="1329"/>
         <location filename="DlgConvert-old.ui" line="1617"/>
         <source>Clear the &apos;Input&apos; file(s)</source>
         <translation>Vymazať súbor(y) na karte &apos;Vstup&apos;</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1422"/>
+        <location filename="DlgConvert.ui" line="1416"/>
         <source>Settings</source>
         <translation>Nastavenia</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1498"/>
+        <location filename="DlgConvert.ui" line="1492"/>
         <source>Black</source>
         <translation type="unfinished">Čierna</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1523"/>
+        <location filename="DlgConvert.ui" line="1517"/>
         <source>Check for program updates</source>
         <translation>Skontrolovať aktualizácie programu</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1531"/>
+        <location filename="DlgConvert.ui" line="1525"/>
         <source>Never</source>
         <translation>Nikdy</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1536"/>
+        <location filename="DlgConvert.ui" line="1530"/>
         <source>Daily</source>
         <translation>Denne</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1541"/>
+        <location filename="DlgConvert.ui" line="1535"/>
         <source>Weekly</source>
         <translation>Týždenne</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1546"/>
+        <location filename="DlgConvert.ui" line="1540"/>
         <source>Monthly</source>
         <translation>Mesačne</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1576"/>
+        <location filename="DlgConvert.ui" line="1570"/>
         <source>Add &apos;Convert with XnConvert&apos; to context menu</source>
         <translation>Pridať &apos;Konvertovať s XnConvert&apos; do kontextovej ponuky</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1601"/>
+        <location filename="DlgConvert.ui" line="1595"/>
         <source>Note: You need to start with admin rights to be able to change this setting</source>
         <translation>Poznámka: Pre zmenu tohoto nastavenia musíte spustiť program s právami administrátora</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1662"/>
+        <location filename="DlgConvert.ui" line="1656"/>
         <source>Save actions list at exiting</source>
         <translation>Uložiť zoznam operácii pri ukončení</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1669"/>
+        <location filename="DlgConvert.ui" line="1663"/>
         <source>Clear filename field at startup</source>
         <translation>Vymazať názov súboru v poli pri spustení</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1676"/>
+        <location filename="DlgConvert.ui" line="1670"/>
         <source>Restore previous input file list</source>
         <translation>Obnoviť predchádzajucí zoznam vstupných súborov</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1690"/>
+        <location filename="DlgConvert.ui" line="1684"/>
         <source>Use color based on file format</source>
         <translation>Používať farby podľa formátu</translation>
     </message>
@@ -5362,17 +5572,17 @@ Chcete pokračovať?</translation>
         <translation>Uložiť predvoľbu</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1798"/>
+        <location filename="DlgConvert.ui" line="1802"/>
         <source>&amp;Convert</source>
         <translation>&amp;Konvertovať</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1809"/>
+        <location filename="DlgConvert.ui" line="1813"/>
         <source>Close</source>
         <translation>Zatvoriť</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1683"/>
+        <location filename="DlgConvert.ui" line="1677"/>
         <source>Rotate images according to EXIF orientation tag</source>
         <translation>Otáčať obrázok podľa EXIF štítku orientácie</translation>
     </message>
@@ -5395,73 +5605,72 @@ Chcete pokračovať?</translation>
         <translation>Výstup</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="684"/>
         <location filename="DlgConvert-old.ui" line="1068"/>
         <source>Source folder</source>
         <translation>Zdrojový priečinok</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="805"/>
+        <location filename="DlgConvert.ui" line="800"/>
         <source>If file exists</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="870"/>
+        <location filename="DlgConvert.ui" line="864"/>
         <source>Recipient</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="909"/>
+        <location filename="DlgConvert.ui" line="903"/>
         <source>Output filename</source>
         <translation type="unfinished">Názov výstupného súboru</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1166"/>
+        <location filename="DlgConvert.ui" line="1160"/>
         <source>Preserve</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1172"/>
+        <location filename="DlgConvert.ui" line="1166"/>
         <source>Metadata</source>
         <translation type="unfinished">Metaúdaje</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1179"/>
+        <location filename="DlgConvert.ui" line="1173"/>
         <source>Color profile</source>
         <translation type="unfinished">Farebný profil</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1186"/>
+        <location filename="DlgConvert.ui" line="1180"/>
         <source>Original date/time</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1193"/>
+        <location filename="DlgConvert.ui" line="1187"/>
         <source>Original extension</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1222"/>
+        <location filename="DlgConvert.ui" line="1216"/>
         <source>Keep multipage (when possible)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1229"/>
+        <location filename="DlgConvert.ui" line="1223"/>
         <source>Convert all pages</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1239"/>
+        <location filename="DlgConvert.ui" line="1233"/>
         <source>Advanced</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1342"/>
+        <location filename="DlgConvert.ui" line="1336"/>
         <source>Exit</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1388"/>
+        <location filename="DlgConvert.ui" line="1382"/>
         <location filename="DlgConvert-old.ui" line="1658"/>
         <source>Status</source>
         <translation>Stav</translation>
@@ -5483,7 +5692,7 @@ Chcete pokračovať?</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="679"/>
-        <location filename="DlgConvert.ui" line="745"/>
+        <location filename="DlgConvert.ui" line="740"/>
         <location filename="DlgConvert-old.ui" line="989"/>
         <location filename="DlgConvert-old.ui" line="1083"/>
         <source>Folder</source>
@@ -5540,13 +5749,13 @@ Chcete pokračovať?</translation>
         <translation>Posledný súbor</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="689"/>
+        <location filename="DlgConvert.ui" line="684"/>
         <location filename="DlgConvert-old.ui" line="994"/>
         <source>E-Mail</source>
         <translation>E-mail</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="699"/>
+        <location filename="DlgConvert.ui" line="694"/>
         <location filename="DlgConvert-old.ui" line="1004"/>
         <source>FTP</source>
         <translation>FTP</translation>
@@ -5567,78 +5776,78 @@ Chcete pokračovať?</translation>
         <translation>Album:</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="990"/>
+        <location filename="DlgConvert.ui" line="984"/>
         <location filename="DlgConvert-old.ui" line="1370"/>
         <location filename="DlgConvert-old.ui" line="1379"/>
         <source>Filename</source>
         <translation>Názov súboru</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1002"/>
+        <location filename="DlgConvert.ui" line="996"/>
         <source>Template</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1012"/>
+        <location filename="DlgConvert.ui" line="1006"/>
         <location filename="DlgConvert-old.ui" line="1389"/>
         <source>Case</source>
         <translation>Veľkosť písmen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1022"/>
+        <location filename="DlgConvert.ui" line="1016"/>
         <location filename="DlgConvert-old.ui" line="1397"/>
         <source>No change</source>
         <translation>Bez zmeny</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1027"/>
+        <location filename="DlgConvert.ui" line="1021"/>
         <location filename="DlgConvert-old.ui" line="1402"/>
         <source>Name &amp; extension lowercase</source>
         <translation>Názov a prípona malými</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1032"/>
+        <location filename="DlgConvert.ui" line="1026"/>
         <location filename="DlgConvert-old.ui" line="1407"/>
         <source>Name &amp; extension uppercase</source>
         <translation>Názov a prípona veľkými</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1037"/>
+        <location filename="DlgConvert.ui" line="1031"/>
         <location filename="DlgConvert-old.ui" line="1412"/>
         <source>Name lowercase</source>
         <translation>Názov malými</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1042"/>
+        <location filename="DlgConvert.ui" line="1036"/>
         <location filename="DlgConvert-old.ui" line="1417"/>
         <source>Name uppercase</source>
         <translation>Názov veľkými</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1047"/>
+        <location filename="DlgConvert.ui" line="1041"/>
         <location filename="DlgConvert-old.ui" line="1422"/>
         <source>Extension lowercase</source>
         <translation>Prípona malými</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1052"/>
+        <location filename="DlgConvert.ui" line="1046"/>
         <location filename="DlgConvert-old.ui" line="1427"/>
         <source>Extension uppercase</source>
         <translation>Prípona veľkými</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1057"/>
+        <location filename="DlgConvert.ui" line="1051"/>
         <location filename="DlgConvert-old.ui" line="1432"/>
         <source>First letters uppercase</source>
         <translation>Prvé písmená veľkými</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1097"/>
+        <location filename="DlgConvert.ui" line="1091"/>
         <source>Example</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1120"/>
+        <location filename="DlgConvert.ui" line="1114"/>
         <location filename="DlgConvert-old.ui" line="1449"/>
         <source>Format</source>
         <translation>Formát</translation>
@@ -5649,8 +5858,8 @@ Chcete pokračovať?</translation>
         <translation>Ako pôvodný</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="968"/>
-        <location filename="DlgConvert.ui" line="1139"/>
+        <location filename="DlgConvert.ui" line="962"/>
+        <location filename="DlgConvert.ui" line="1133"/>
         <location filename="DlgConvert-old.ui" line="1223"/>
         <location filename="DlgConvert-old.ui" line="1285"/>
         <location filename="DlgConvert-old.ui" line="1322"/>
@@ -5669,31 +5878,31 @@ Chcete pokračovať?</translation>
         <translation>Ak už vystupné súbory existujú</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="818"/>
+        <location filename="DlgConvert.ui" line="813"/>
         <location filename="DlgConvert-old.ui" line="1508"/>
         <source>Replace</source>
         <translation>Nahradiť</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="823"/>
+        <location filename="DlgConvert.ui" line="818"/>
         <location filename="DlgConvert-old.ui" line="1513"/>
         <source>Ask</source>
         <translation>Spýtať sa</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="828"/>
+        <location filename="DlgConvert.ui" line="823"/>
         <location filename="DlgConvert-old.ui" line="1518"/>
         <source>Skip</source>
         <translation>Preskočiť</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="833"/>
+        <location filename="DlgConvert.ui" line="828"/>
         <location filename="DlgConvert-old.ui" line="1523"/>
         <source>Rename</source>
         <translation>Premenovať</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="757"/>
+        <location filename="DlgConvert.ui" line="752"/>
         <location filename="DlgConvert-old.ui" line="1533"/>
         <source>Keep folder structure</source>
         <translation>Zachovať štruktúru podpriečinkov</translation>
@@ -5714,13 +5923,13 @@ Chcete pokračovať?</translation>
         <translation>Zachovať farebný profil</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1252"/>
+        <location filename="DlgConvert.ui" line="1246"/>
         <location filename="DlgConvert-old.ui" line="1561"/>
         <source>Delete original</source>
         <translation>Odstrániť pôvodný súbor</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1216"/>
+        <location filename="DlgConvert.ui" line="1210"/>
         <location filename="DlgConvert-old.ui" line="1575"/>
         <source>Multipage</source>
         <translation>Viacstránkové súbory</translation>
@@ -5736,7 +5945,7 @@ Chcete pokračovať?</translation>
         <translation>Konvertovať všetky stránky viac stránkového súboru</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1315"/>
+        <location filename="DlgConvert.ui" line="1309"/>
         <location filename="DlgConvert-old.ui" line="1604"/>
         <source>After conversion</source>
         <translation>Po konverzii</translation>
@@ -5747,55 +5956,55 @@ Chcete pokračovať?</translation>
         <translation>Otvoriť súborového prieskumníka</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1475"/>
+        <location filename="DlgConvert.ui" line="1469"/>
         <source>Theme</source>
         <translation>Téma</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1483"/>
+        <location filename="DlgConvert.ui" line="1477"/>
         <source>Default</source>
         <translation>Predvolená</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1488"/>
+        <location filename="DlgConvert.ui" line="1482"/>
         <source>Light</source>
         <translation>Svetlá</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1493"/>
+        <location filename="DlgConvert.ui" line="1487"/>
         <source>Dark</source>
         <translation>Tmavá</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1349"/>
+        <location filename="DlgConvert.ui" line="1343"/>
         <source>Beep at the end of process</source>
         <translation>Po ukončení procesu pípnuť</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1735"/>
+        <location filename="DlgConvert.ui" line="1729"/>
         <location filename="DlgConvert-old.ui" line="1763"/>
         <source>About</source>
         <translation>O programe</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1444"/>
+        <location filename="DlgConvert.ui" line="1438"/>
         <location filename="DlgConvert-old.ui" line="1798"/>
         <source>Language</source>
         <translation>Jazyk</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1569"/>
+        <location filename="DlgConvert.ui" line="1563"/>
         <location filename="DlgConvert-old.ui" line="1825"/>
         <source>Load last script used at startup</source>
         <translation>Načítať naposledy použitý skript po spustení</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1637"/>
+        <location filename="DlgConvert.ui" line="1631"/>
         <source>Preview background color</source>
         <translation>Farba pozadia náhľadu</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1625"/>
+        <location filename="DlgConvert.ui" line="1619"/>
         <source>Registration...</source>
         <translation>Registrácia...</translation>
     </message>
@@ -5815,7 +6024,7 @@ Chcete pokračovať?</translation>
         <translation>Exportovať pre NConvert...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1791"/>
+        <location filename="DlgConvert.ui" line="1795"/>
         <location filename="DlgConvert-old.ui" line="1943"/>
         <source>Stop</source>
         <translation>Zastaviť</translation>
@@ -8389,7 +8598,7 @@ Chcete pokračovať?</translation>
         <translation>Zapísať všetky</translation>
     </message>
     <message>
-        <location filename="DlgEditGps.cpp" line="41"/>
+        <location filename="DlgEditGps.cpp" line="40"/>
         <source>ExifTool is not installed in AddOn folder!</source>
         <oldsource>ExifTool is not installed in Addon folder!</oldsource>
         <translation>Nástroj ExifTool nie je nainštalovaný v priečinku Addon!</translation>
@@ -10741,11 +10950,6 @@ Do you want to write them?</source>
         <location filename="DlgPeople.cpp" line="786"/>
         <location filename="DlgPeople.cpp" line="859"/>
         <source>Hidden</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="DlgPeople.cpp" line="798"/>
-        <source>%1?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -18385,18 +18589,18 @@ Chcete odstrániť obľúbenú položku &quot;% 1&quot;?</translation>
 <context>
     <name>Info</name>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="66"/>
-        <location filename="InfoPropertiesView.cpp" line="502"/>
-        <location filename="InfoPropertiesView.cpp" line="520"/>
-        <location filename="InfoPropertiesView.cpp" line="539"/>
+        <location filename="InfoPropertiesView.cpp" line="111"/>
+        <location filename="InfoPropertiesView.cpp" line="608"/>
+        <location filename="InfoPropertiesView.cpp" line="626"/>
+        <location filename="InfoPropertiesView.cpp" line="645"/>
         <location filename="SearchField.cpp" line="44"/>
         <location filename="TemplateData.cpp" line="2636"/>
         <source>Format</source>
         <translation>Formát</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="67"/>
-        <location filename="InfoPropertiesView.cpp" line="505"/>
+        <location filename="InfoPropertiesView.cpp" line="112"/>
+        <location filename="InfoPropertiesView.cpp" line="611"/>
         <location filename="ItemModel.cpp" line="1061"/>
         <location filename="SearchField.cpp" line="45"/>
         <location filename="TemplateData.cpp" line="2639"/>
@@ -18405,8 +18609,8 @@ Chcete odstrániť obľúbenú položku &quot;% 1&quot;?</translation>
         <translation>Šírka</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="68"/>
-        <location filename="InfoPropertiesView.cpp" line="506"/>
+        <location filename="InfoPropertiesView.cpp" line="113"/>
+        <location filename="InfoPropertiesView.cpp" line="612"/>
         <location filename="ItemModel.cpp" line="1063"/>
         <location filename="SearchField.cpp" line="46"/>
         <location filename="TemplateData.cpp" line="2640"/>
@@ -18415,52 +18619,52 @@ Chcete odstrániť obľúbenú položku &quot;% 1&quot;?</translation>
         <translation>Výška</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="72"/>
-        <location filename="InfoPropertiesView.cpp" line="74"/>
+        <location filename="InfoPropertiesView.cpp" line="117"/>
+        <location filename="InfoPropertiesView.cpp" line="119"/>
         <source>Dimension</source>
         <translation>Rozmer</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="75"/>
+        <location filename="InfoPropertiesView.cpp" line="120"/>
         <source># of bits</source>
         <translation>Počet bitov</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="76"/>
+        <location filename="InfoPropertiesView.cpp" line="121"/>
         <source>Bits per channel</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="78"/>
-        <location filename="InfoPropertiesView.cpp" line="80"/>
-        <location filename="InfoPropertiesView.cpp" line="82"/>
-        <location filename="InfoPropertiesView.cpp" line="84"/>
+        <location filename="InfoPropertiesView.cpp" line="123"/>
+        <location filename="InfoPropertiesView.cpp" line="125"/>
+        <location filename="InfoPropertiesView.cpp" line="127"/>
+        <location filename="InfoPropertiesView.cpp" line="129"/>
         <location filename="TemplateData.cpp" line="2637"/>
         <source>Color model</source>
         <translation>Farebný model</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="78"/>
+        <location filename="InfoPropertiesView.cpp" line="123"/>
         <source>Black&amp;White</source>
         <translation>Čiernobiely</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="80"/>
+        <location filename="InfoPropertiesView.cpp" line="125"/>
         <source>Indexed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="82"/>
+        <location filename="InfoPropertiesView.cpp" line="127"/>
         <source>Greyscale</source>
         <translation>Stupnica šedej</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="86"/>
+        <location filename="InfoPropertiesView.cpp" line="131"/>
         <source>Colors used</source>
         <translation>Použitých farieb</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="88"/>
+        <location filename="InfoPropertiesView.cpp" line="133"/>
         <location filename="ItemModel.cpp" line="1065"/>
         <location filename="TemplateData.cpp" line="2643"/>
         <location filename="TemplateData.cpp" line="2665"/>
@@ -18468,216 +18672,216 @@ Chcete odstrániť obľúbenú položku &quot;% 1&quot;?</translation>
         <translation>DPI</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="93"/>
+        <location filename="InfoPropertiesView.cpp" line="138"/>
         <location filename="ItemModel.cpp" line="1041"/>
         <source>Print size</source>
         <translation>Veľkosť pre tlač</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="96"/>
-        <location filename="InfoPropertiesView.cpp" line="101"/>
+        <location filename="InfoPropertiesView.cpp" line="141"/>
+        <location filename="InfoPropertiesView.cpp" line="146"/>
         <location filename="TemplateData.cpp" line="2638"/>
         <source>Compression</source>
         <translation>Kompresia</translation>
     </message>
     <message>
         <location filename="DlgImport.cpp" line="286"/>
-        <location filename="InfoPropertiesView.cpp" line="96"/>
+        <location filename="InfoPropertiesView.cpp" line="141"/>
         <source>None</source>
         <translation>Žiadna</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="106"/>
+        <location filename="InfoPropertiesView.cpp" line="151"/>
         <source>Progressive mode</source>
         <translation>Progresívný režim</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="115"/>
+        <location filename="InfoPropertiesView.cpp" line="160"/>
         <source>Subsampling</source>
         <oldsource>Sub-sampling</oldsource>
         <translation>Podvzorkovanie</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="119"/>
+        <location filename="InfoPropertiesView.cpp" line="164"/>
         <source>Estimated quality</source>
         <translation>Odhadovaná kvalita</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="121"/>
+        <location filename="InfoPropertiesView.cpp" line="166"/>
         <source>Images/frames count</source>
         <translation>Počet obrázkov/snímkov</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="138"/>
+        <location filename="InfoPropertiesView.cpp" line="183"/>
         <source>Origin</source>
         <translation>Pôvod</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="141"/>
-        <location filename="InfoPropertiesView.cpp" line="144"/>
+        <location filename="InfoPropertiesView.cpp" line="186"/>
+        <location filename="InfoPropertiesView.cpp" line="189"/>
         <source>Embedded comment</source>
         <translation>Zapustený komentár</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="174"/>
+        <location filename="InfoPropertiesView.cpp" line="219"/>
         <source>F-Number</source>
         <translation type="unfinished">F-číslo</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="181"/>
+        <location filename="InfoPropertiesView.cpp" line="226"/>
         <source>Date taken</source>
         <translation>Dátum zhotovenia</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="185"/>
+        <location filename="InfoPropertiesView.cpp" line="230"/>
         <source>Lens model</source>
         <translation>Model objektívu</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="187"/>
+        <location filename="InfoPropertiesView.cpp" line="232"/>
         <source>Focal length (mm)</source>
         <translation>Ohnisková vzdialenosť (mm)</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="218"/>
+        <location filename="InfoPropertiesView.cpp" line="263"/>
         <source>Description</source>
         <translation>Popis</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="223"/>
+        <location filename="InfoPropertiesView.cpp" line="268"/>
         <source>Manufacturer</source>
         <translation>Výrobca</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="503"/>
+        <location filename="InfoPropertiesView.cpp" line="609"/>
         <source>Encoded date</source>
         <translation>Dátum digitalizácie</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="504"/>
-        <location filename="InfoPropertiesView.cpp" line="524"/>
-        <location filename="InfoPropertiesView.cpp" line="543"/>
+        <location filename="InfoPropertiesView.cpp" line="610"/>
+        <location filename="InfoPropertiesView.cpp" line="630"/>
+        <location filename="InfoPropertiesView.cpp" line="649"/>
         <source>Codec</source>
         <translation>Kodek</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="507"/>
-        <location filename="InfoPropertiesView.cpp" line="525"/>
-        <location filename="InfoPropertiesView.cpp" line="544"/>
+        <location filename="InfoPropertiesView.cpp" line="613"/>
+        <location filename="InfoPropertiesView.cpp" line="631"/>
+        <location filename="InfoPropertiesView.cpp" line="650"/>
         <source>Duration</source>
         <translation>Trvanie</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="509"/>
-        <location filename="InfoPropertiesView.cpp" line="527"/>
-        <location filename="InfoPropertiesView.cpp" line="546"/>
+        <location filename="InfoPropertiesView.cpp" line="615"/>
+        <location filename="InfoPropertiesView.cpp" line="633"/>
+        <location filename="InfoPropertiesView.cpp" line="652"/>
         <source>Bit rate</source>
         <translation>Bitová rýchlosť</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="510"/>
+        <location filename="InfoPropertiesView.cpp" line="616"/>
         <source>Aspect ratio</source>
         <translation>Pomer strán</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="511"/>
+        <location filename="InfoPropertiesView.cpp" line="617"/>
         <source>Frame rate mode</source>
         <translation>Režim frekvencie snímok</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="512"/>
-        <location filename="InfoPropertiesView.cpp" line="529"/>
-        <location filename="InfoPropertiesView.cpp" line="548"/>
+        <location filename="InfoPropertiesView.cpp" line="618"/>
+        <location filename="InfoPropertiesView.cpp" line="635"/>
+        <location filename="InfoPropertiesView.cpp" line="654"/>
         <source>Frame rate</source>
         <translation>Frekvencia snímok</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="513"/>
-        <location filename="InfoPropertiesView.cpp" line="530"/>
-        <location filename="InfoPropertiesView.cpp" line="549"/>
+        <location filename="InfoPropertiesView.cpp" line="619"/>
+        <location filename="InfoPropertiesView.cpp" line="636"/>
+        <location filename="InfoPropertiesView.cpp" line="655"/>
         <source>Compression mode</source>
         <translation>Režim kompresie</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="514"/>
+        <location filename="InfoPropertiesView.cpp" line="620"/>
         <source>Bits/sample</source>
         <translation>Bitov na vzorku</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="521"/>
-        <location filename="InfoPropertiesView.cpp" line="540"/>
+        <location filename="InfoPropertiesView.cpp" line="627"/>
+        <location filename="InfoPropertiesView.cpp" line="646"/>
         <source>Format version</source>
         <translation>Verzia formátu</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="522"/>
-        <location filename="InfoPropertiesView.cpp" line="541"/>
+        <location filename="InfoPropertiesView.cpp" line="628"/>
+        <location filename="InfoPropertiesView.cpp" line="647"/>
         <source>Format profile</source>
         <translation>Profil formátu</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="523"/>
-        <location filename="InfoPropertiesView.cpp" line="542"/>
+        <location filename="InfoPropertiesView.cpp" line="629"/>
+        <location filename="InfoPropertiesView.cpp" line="648"/>
         <source>Format settings</source>
         <translation>Nastavenia formátu</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="526"/>
-        <location filename="InfoPropertiesView.cpp" line="545"/>
+        <location filename="InfoPropertiesView.cpp" line="632"/>
+        <location filename="InfoPropertiesView.cpp" line="651"/>
         <source>Bit rate mode</source>
         <translation>Režim frekvencie snímok</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="528"/>
-        <location filename="InfoPropertiesView.cpp" line="547"/>
+        <location filename="InfoPropertiesView.cpp" line="634"/>
+        <location filename="InfoPropertiesView.cpp" line="653"/>
         <source>Sampling rate</source>
         <translation>Vzorkovacia frekvencia</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="551"/>
+        <location filename="InfoPropertiesView.cpp" line="657"/>
         <source>Album</source>
         <translation>Album</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="552"/>
+        <location filename="InfoPropertiesView.cpp" line="658"/>
         <source>Title</source>
         <translation>Názov</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="553"/>
+        <location filename="InfoPropertiesView.cpp" line="659"/>
         <source>Performer</source>
         <translation>Interpret</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="554"/>
+        <location filename="InfoPropertiesView.cpp" line="660"/>
         <source>Genre</source>
         <translation>Žáner</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="555"/>
+        <location filename="InfoPropertiesView.cpp" line="661"/>
         <source>Recorded date</source>
         <translation>Dátum nahrávky</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="179"/>
-        <location filename="InfoPropertiesView.cpp" line="228"/>
+        <location filename="InfoPropertiesView.cpp" line="224"/>
+        <location filename="InfoPropertiesView.cpp" line="273"/>
         <source>Model</source>
         <translation>Model</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="172"/>
+        <location filename="InfoPropertiesView.cpp" line="217"/>
         <source>Exposure Time</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="176"/>
+        <location filename="InfoPropertiesView.cpp" line="221"/>
         <source>True ISO</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="233"/>
-        <location filename="InfoPropertiesView.cpp" line="516"/>
-        <location filename="InfoPropertiesView.cpp" line="556"/>
+        <location filename="InfoPropertiesView.cpp" line="278"/>
+        <location filename="InfoPropertiesView.cpp" line="622"/>
+        <location filename="InfoPropertiesView.cpp" line="662"/>
         <source>Copyright</source>
         <translation>Autorské právo</translation>
     </message>
@@ -18719,8 +18923,8 @@ Chcete odstrániť obľúbenú položku &quot;% 1&quot;?</translation>
         <translation>Bity</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="517"/>
-        <location filename="InfoPropertiesView.cpp" line="557"/>
+        <location filename="InfoPropertiesView.cpp" line="623"/>
+        <location filename="InfoPropertiesView.cpp" line="663"/>
         <location filename="ItemModel.cpp" line="1051"/>
         <location filename="SearchField.cpp" line="50"/>
         <location filename="TemplateData.cpp" line="2642"/>
@@ -20464,154 +20668,214 @@ Do you want to continue?</source>
 <context>
     <name>InfoPropertiesView</name>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="62"/>
+        <location filename="InfoPropertiesView.cpp" line="107"/>
         <source>Image</source>
         <translation>Obrázok</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="106"/>
+        <location filename="InfoPropertiesView.cpp" line="151"/>
         <source>Yes</source>
         <translation>Áno</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="106"/>
+        <location filename="InfoPropertiesView.cpp" line="151"/>
         <source>No</source>
         <translation>Nie</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="126"/>
+        <location filename="InfoPropertiesView.cpp" line="171"/>
         <source>Top-Right</source>
         <translation>Vpravo-hore</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="129"/>
+        <location filename="InfoPropertiesView.cpp" line="174"/>
         <source>Bottom-Left</source>
         <translation>Vľavo dole</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="132"/>
+        <location filename="InfoPropertiesView.cpp" line="177"/>
         <source>Bottom-Right</source>
         <translation>Vpravo-dole</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="136"/>
+        <location filename="InfoPropertiesView.cpp" line="181"/>
         <source>Top-Left</source>
         <translation>Vľavo-hore</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="153"/>
+        <location filename="InfoPropertiesView.cpp" line="198"/>
         <source>Extra</source>
         <translation>Extra</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="169"/>
+        <location filename="InfoPropertiesView.cpp" line="214"/>
         <source>Camera</source>
         <translation>Fotoaparát</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="199"/>
+        <location filename="InfoPropertiesView.cpp" line="244"/>
         <source>Location</source>
         <translation type="unfinished">Poloha</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="200"/>
+        <location filename="InfoPropertiesView.cpp" line="245"/>
         <source>Continent</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="201"/>
+        <location filename="InfoPropertiesView.cpp" line="246"/>
         <source>Country</source>
         <translation type="unfinished">Krajina</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="203"/>
+        <location filename="InfoPropertiesView.cpp" line="248"/>
         <source>State</source>
         <translation type="unfinished">Štát</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="205"/>
+        <location filename="InfoPropertiesView.cpp" line="250"/>
         <source>City</source>
         <translation type="unfinished">Mesto</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="211"/>
+        <location filename="InfoPropertiesView.cpp" line="256"/>
         <source>Color Profile</source>
         <translation>Farebný profil</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="245"/>
+        <location filename="InfoPropertiesView.cpp" line="290"/>
         <source>Extra info</source>
         <translation>Dodatočné informácie</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="435"/>
+        <location filename="InfoPropertiesView.cpp" line="319"/>
+        <source>Content Credentials</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="InfoPropertiesView.cpp" line="322"/>
+        <source>Status</source>
+        <translation type="unfinished">Stav</translation>
+    </message>
+    <message>
+        <location filename="InfoPropertiesView.cpp" line="334"/>
+        <source>Issues</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="InfoPropertiesView.cpp" line="341"/>
+        <source>Signed by</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="InfoPropertiesView.cpp" line="346"/>
+        <source>Signed on</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="InfoPropertiesView.cpp" line="349"/>
+        <source>Software</source>
+        <translation type="unfinished">Softvér</translation>
+    </message>
+    <message>
+        <location filename="InfoPropertiesView.cpp" line="351"/>
+        <source>Source</source>
+        <translation type="unfinished">Zdroj</translation>
+    </message>
+    <message>
+        <location filename="InfoPropertiesView.cpp" line="357"/>
+        <source>Actions</source>
+        <translation type="unfinished">Operácie</translation>
+    </message>
+    <message>
+        <location filename="InfoPropertiesView.cpp" line="360"/>
+        <source>Ingredients</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="InfoPropertiesView.cpp" line="362"/>
+        <source>Manifests</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="InfoPropertiesView.cpp" line="364"/>
+        <source>Active manifest</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="InfoPropertiesView.cpp" line="365"/>
+        <source>Size</source>
+        <translation type="unfinished">Veľkosť</translation>
+    </message>
+    <message>
+        <location filename="InfoPropertiesView.cpp" line="540"/>
         <source>File</source>
         <translation>Súbor</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="436"/>
+        <location filename="InfoPropertiesView.cpp" line="541"/>
         <source>Filename</source>
         <translation>Názov súboru</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="437"/>
+        <location filename="InfoPropertiesView.cpp" line="542"/>
         <source>Filepath</source>
         <translation>Cesta k súboru</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="442"/>
+        <location filename="InfoPropertiesView.cpp" line="547"/>
         <source>Description</source>
         <translation>Popis</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="448"/>
+        <location filename="InfoPropertiesView.cpp" line="553"/>
         <source>File size</source>
         <translation>Veľkosť súboru</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="449"/>
+        <location filename="InfoPropertiesView.cpp" line="554"/>
         <source>Creation date/time</source>
         <translation>Dátum/čas vytvorenia</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="450"/>
+        <location filename="InfoPropertiesView.cpp" line="555"/>
         <source>Modified date/time</source>
         <oldsource>Changed date/time</oldsource>
         <translation>Dátum/čas poslednej zmeny</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="451"/>
+        <location filename="InfoPropertiesView.cpp" line="556"/>
         <source>Accessed date/time</source>
         <translation>Dátum/čas posledného prístupu</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="453"/>
+        <location filename="InfoPropertiesView.cpp" line="558"/>
         <source>Rating</source>
         <translation>Hodnotenie</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="457"/>
+        <location filename="InfoPropertiesView.cpp" line="562"/>
         <source>Colour Label</source>
         <translation>Farebné značenie</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="467"/>
+        <location filename="InfoPropertiesView.cpp" line="572"/>
         <source>File&apos;s icon</source>
         <translation>Súborová ikona</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="482"/>
+        <location filename="InfoPropertiesView.cpp" line="587"/>
         <source>Annotation</source>
         <translation>Poznámka</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="501"/>
+        <location filename="InfoPropertiesView.cpp" line="607"/>
         <source>Video</source>
         <translation>Video súbory</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="519"/>
-        <location filename="InfoPropertiesView.cpp" line="538"/>
+        <location filename="InfoPropertiesView.cpp" line="625"/>
+        <location filename="InfoPropertiesView.cpp" line="644"/>
         <source>Audio</source>
         <translation>Audio súbory</translation>
     </message>
@@ -20735,7 +20999,7 @@ Do you want to continue?</source>
         <translation>Typ</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="5167"/>
+        <location filename="ItemModel.cpp" line="5168"/>
         <source>New Folder %1</source>
         <translation>Nový priečinok %1</translation>
     </message>
@@ -20743,13 +21007,13 @@ Do you want to continue?</source>
 <context>
     <name>ItemProcess</name>
     <message>
-        <location filename="ItemProcess.cpp" line="304"/>
+        <location filename="ItemProcess.cpp" line="306"/>
         <source>Lossless Crop</source>
         <translation>Bezstratové orezanie</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="305"/>
-        <location filename="ItemProcess.cpp" line="373"/>
+        <location filename="ItemProcess.cpp" line="307"/>
+        <location filename="ItemProcess.cpp" line="375"/>
         <source>JPEG lossless operation will modify original file(s), and may remove some unused pixels (width and height must be multiple of 8 pixels)!
 
 Do you want to continue?</source>
@@ -20758,47 +21022,47 @@ Do you want to continue?</source>
 Chcete pokračovať?</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="329"/>
-        <location filename="ItemProcess.cpp" line="361"/>
-        <location filename="ItemProcess.cpp" line="414"/>
-        <location filename="ItemProcess.cpp" line="507"/>
+        <location filename="ItemProcess.cpp" line="331"/>
+        <location filename="ItemProcess.cpp" line="363"/>
+        <location filename="ItemProcess.cpp" line="416"/>
+        <location filename="ItemProcess.cpp" line="509"/>
         <source>Problem</source>
         <translation>Problém</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="330"/>
-        <location filename="ItemProcess.cpp" line="362"/>
-        <location filename="ItemProcess.cpp" line="415"/>
+        <location filename="ItemProcess.cpp" line="332"/>
+        <location filename="ItemProcess.cpp" line="364"/>
+        <location filename="ItemProcess.cpp" line="417"/>
         <source>An error has occurred, the lossless rotation can&apos;t be executed.</source>
         <oldsource>An error occured, the lossless rotation can&apos;t be executed.</oldsource>
         <translation>Nastala chyba, bezstratové otočenie nemôže byť vykonané.</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="372"/>
+        <location filename="ItemProcess.cpp" line="374"/>
         <source>Lossless Operation</source>
         <translation>Bezstratová operácia</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="450"/>
-        <location filename="ItemProcess.cpp" line="460"/>
-        <location filename="ItemProcess.cpp" line="468"/>
-        <location filename="ItemProcess.cpp" line="474"/>
+        <location filename="ItemProcess.cpp" line="452"/>
+        <location filename="ItemProcess.cpp" line="462"/>
+        <location filename="ItemProcess.cpp" line="470"/>
+        <location filename="ItemProcess.cpp" line="476"/>
         <source>Info</source>
         <translation>Info</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="451"/>
-        <location filename="ItemProcess.cpp" line="469"/>
+        <location filename="ItemProcess.cpp" line="453"/>
+        <location filename="ItemProcess.cpp" line="471"/>
         <source>This file contains more than one page/image, so it&apos;s not possible to rotate it.</source>
         <translation>Tento súbor obsahuje viac ako jednu stránku/obrázok, preto nie je možné ho otočiť.</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="461"/>
+        <location filename="ItemProcess.cpp" line="463"/>
         <source>This file uses a nonwritable format, so it&apos;s not possible to rotate it.</source>
         <translation>Tento súbor používa nezapisovateľný formát, preto nie je možné ho otočiť.</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="475"/>
+        <location filename="ItemProcess.cpp" line="477"/>
         <source>Image will be converted to 24-bit RGB (8bits per channel). 
 
 Do you want to continue?</source>
@@ -20810,7 +21074,7 @@ Do you want to continue?</oldsource>
 Chcete pokračovať?</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="508"/>
+        <location filename="ItemProcess.cpp" line="510"/>
         <source>An error has occurred.</source>
         <oldsource>An error occured.</oldsource>
         <translation>Nastala chyba.</translation>
@@ -25641,7 +25905,7 @@ Môžete to zmeniť v Nastavenia › Katalóg.</translation>
 <context>
     <name>Rename</name>
     <message>
-        <location filename="ItemModel.cpp" line="4760"/>
+        <location filename="ItemModel.cpp" line="4761"/>
         <source>An error has occurred during renaming!</source>
         <oldsource>An error occured during renaming!</oldsource>
         <translation>Počas premenovania nastala chyba!</translation>

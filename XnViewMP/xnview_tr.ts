@@ -437,9 +437,9 @@
 <context>
     <name>ActionPanelItem</name>
     <message>
-        <location filename="ActionPanelItem.cpp" line="74"/>
-        <source>Enabled</source>
-        <translation>Aktif</translation>
+        <location filename="ActionPanelItem.cpp" line="70"/>
+        <source>Enable/Disable this action</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -1285,6 +1285,220 @@ Favori &quot;%1 &quot;i silmek istiyor musunuz?</translation>
     </message>
 </context>
 <context>
+    <name>ContentCredentials</name>
+    <message>
+        <location filename="ContentCredentials.cpp" line="237"/>
+        <source>file too large</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="302"/>
+        <source>Not verified (Content Credentials add-on not installed)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="304"/>
+        <source>Not verified: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="306"/>
+        <source>Invalid</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="308"/>
+        <source>Valid, unknown signer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="310"/>
+        <source>Valid, trusted signer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="318"/>
+        <source>Modified after signing</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="320"/>
+        <source>Altered assertion</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="322"/>
+        <source>Unknown signer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="324"/>
+        <source>Certificate expired</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="326"/>
+        <source>Certificate revoked</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="328"/>
+        <source>Invalid signature</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="330"/>
+        <source>Missing or altered history</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="340"/>
+        <source>Created</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="341"/>
+        <source>Opened</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="342"/>
+        <source>Edited</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="343"/>
+        <source>Metadata edited</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="344"/>
+        <source>Color adjustments</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="345"/>
+        <source>Cropped</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="346"/>
+        <source>Resized</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="347"/>
+        <source>Orientation changed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="348"/>
+        <source>Filtered</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="349"/>
+        <source>Drawing</source>
+        <translation type="unfinished">Çizim</translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="350"/>
+        <source>Placed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="351"/>
+        <source>Removed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="352"/>
+        <source>Converted</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="353"/>
+        <source>Transcoded</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="354"/>
+        <source>Repackaged</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="355"/>
+        <source>Published</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="356"/>
+        <source>Redacted</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="370"/>
+        <source>Generated by AI</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="371"/>
+        <source>Edited with AI</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="372"/>
+        <source>Composite including AI</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="373"/>
+        <source>Algorithmic media</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="374"/>
+        <source>Digital capture</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="375"/>
+        <source>Computational capture</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="376"/>
+        <source>Composite capture</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="377"/>
+        <source>Composite</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="378"/>
+        <source>Screen capture</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="379"/>
+        <source>Digital creation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="380"/>
+        <location filename="ContentCredentials.cpp" line="381"/>
+        <source>Scanned film</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="ContentCredentials.cpp" line="382"/>
+        <source>Scanned print</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>Convert</name>
     <message>
         <location filename="DlgConvertCanvas.h" line="43"/>
@@ -1712,205 +1926,205 @@ Favori &quot;%1 &quot;i silmek istiyor musunuz?</translation>
         <translation>Sağ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="925"/>
+        <location filename="DlgConvert.cpp" line="929"/>
         <source>Automatic levels</source>
         <translation>Otomatik Seviye</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="926"/>
+        <location filename="DlgConvert.cpp" line="930"/>
         <source>Automatic contrast</source>
         <translation>Otomatik Zıtlık</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="927"/>
+        <location filename="DlgConvert.cpp" line="931"/>
         <source>Negative</source>
         <translation>Negatif</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="928"/>
+        <location filename="DlgConvert.cpp" line="932"/>
         <source>Desaturate</source>
         <translation>Doymama</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="931"/>
+        <location filename="DlgConvert.cpp" line="935"/>
         <source>Logarithmic LUT</source>
         <oldsource>Logarithmic lut</oldsource>
         <translation>Logaritmik LUT</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="933"/>
+        <location filename="DlgConvert.cpp" line="937"/>
         <source>Normalize</source>
         <translation>Normalleştir</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="937"/>
+        <location filename="DlgConvert.cpp" line="941"/>
         <source>Equalize</source>
         <translation>Eşitle</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="948"/>
+        <location filename="DlgConvert.cpp" line="952"/>
         <source>Exposure</source>
         <translation type="unfinished">Pozlama</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="956"/>
+        <location filename="DlgConvert.cpp" line="960"/>
         <location filename="DlgFilter.cpp" line="47"/>
         <source>Enhance detail</source>
         <translation>Detayları Belirginleştir</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="957"/>
+        <location filename="DlgConvert.cpp" line="961"/>
         <location filename="DlgFilter.cpp" line="48"/>
         <source>Enhance focus</source>
         <translation>Odaklanmayı Belirginleştir</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="958"/>
+        <location filename="DlgConvert.cpp" line="962"/>
         <location filename="DlgFilter.cpp" line="49"/>
         <source>Enhance edges</source>
         <translation>Kenarları Belirginleştir</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="959"/>
+        <location filename="DlgConvert.cpp" line="963"/>
         <location filename="DlgFilter.cpp" line="50"/>
         <source>Focus restoration</source>
         <translation>Yenilemeye Odaklan</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="961"/>
+        <location filename="DlgConvert.cpp" line="965"/>
         <location filename="DlgFilter.cpp" line="57"/>
         <source>Emboss</source>
         <translation>Kabartma (Emboss)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="962"/>
+        <location filename="DlgConvert.cpp" line="966"/>
         <location filename="DlgFilter.cpp" line="58"/>
         <source>Emboss more</source>
         <translation>Daha Fazla Kabartma (Emboss)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="963"/>
+        <location filename="DlgConvert.cpp" line="967"/>
         <location filename="DlgFilter.cpp" line="41"/>
         <source>Average</source>
         <translation>Ortalama</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="964"/>
+        <location filename="DlgConvert.cpp" line="968"/>
         <location filename="DlgConvert.cpp" line="2881"/>
         <location filename="DlgFilter.cpp" line="42"/>
         <source>Blur</source>
         <translation>Bulanık (Blur)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="965"/>
+        <location filename="DlgConvert.cpp" line="969"/>
         <location filename="DlgFilter.cpp" line="43"/>
         <source>Soften</source>
         <translation>Yumuşatma (Soften)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="966"/>
+        <location filename="DlgConvert.cpp" line="970"/>
         <location filename="DlgFilter.cpp" line="44"/>
         <source>Gaussian blur</source>
         <translation>Gaussian bulanık</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="967"/>
+        <location filename="DlgConvert.cpp" line="971"/>
         <location filename="DlgFilter.cpp" line="59"/>
         <source>Maximum</source>
         <translation>Maksimum</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="968"/>
+        <location filename="DlgConvert.cpp" line="972"/>
         <location filename="DlgFilter.cpp" line="60"/>
         <source>Minimum</source>
         <translation>Minimum</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="969"/>
+        <location filename="DlgConvert.cpp" line="973"/>
         <location filename="DlgFilter.cpp" line="61"/>
         <source>Median box</source>
         <translation>Medyan Kutusu</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="970"/>
+        <location filename="DlgConvert.cpp" line="974"/>
         <location filename="DlgFilter.cpp" line="62"/>
         <source>Median cross</source>
         <translation>Medyan enine</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="971"/>
+        <location filename="DlgConvert.cpp" line="975"/>
         <location filename="DlgFilter.cpp" line="56"/>
         <source>Sharpen</source>
         <translation>Keskinlik</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="973"/>
+        <location filename="DlgConvert.cpp" line="977"/>
         <location filename="DlgFilter.cpp" line="64"/>
         <source>Reduce noise</source>
         <translation>Parazit (noise) Düşür</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="982"/>
+        <location filename="DlgConvert.cpp" line="986"/>
         <location filename="DlgFilter.cpp" line="73"/>
         <source>Mosaic</source>
         <translation>Mozaik</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="983"/>
+        <location filename="DlgConvert.cpp" line="987"/>
         <location filename="DlgFilter.cpp" line="74"/>
         <source>Slice</source>
         <translation>Dilim</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="984"/>
+        <location filename="DlgConvert.cpp" line="988"/>
         <location filename="DlgFilter.cpp" line="75"/>
         <source>Tile</source>
         <translation>Döşe</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="985"/>
+        <location filename="DlgConvert.cpp" line="989"/>
         <location filename="DlgFilter.cpp" line="76"/>
         <source>Shear</source>
         <translation>Makaslama</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="986"/>
+        <location filename="DlgConvert.cpp" line="990"/>
         <location filename="DlgFilter.cpp" line="77"/>
         <source>Oil painting</source>
         <translation>Yağlı Boya</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="987"/>
+        <location filename="DlgConvert.cpp" line="991"/>
         <location filename="DlgFilter.cpp" line="78"/>
         <source>Oil painting 2</source>
         <translation>Yağlı Boya 2</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="988"/>
+        <location filename="DlgConvert.cpp" line="992"/>
         <location filename="DlgFilter.cpp" line="79"/>
         <source>Swirl</source>
         <translation>Girdap (Swirl)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="989"/>
+        <location filename="DlgConvert.cpp" line="993"/>
         <location filename="DlgFilter.cpp" line="80"/>
         <source>Spread</source>
         <translation>Dağıt (Spread)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="990"/>
+        <location filename="DlgConvert.cpp" line="994"/>
         <location filename="DlgFilter.cpp" line="81"/>
         <source>Lens</source>
         <translation>Lens</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="993"/>
+        <location filename="DlgConvert.cpp" line="997"/>
         <location filename="DlgFilter.cpp" line="84"/>
         <source>Band</source>
         <translation>Bant</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1006"/>
+        <location filename="DlgConvert.cpp" line="1010"/>
         <location filename="DlgFilter.cpp" line="97"/>
         <source>Pointillize</source>
         <translation>Noktalaştır</translation>
@@ -1966,13 +2180,13 @@ Favori &quot;%1 &quot;i silmek istiyor musunuz?</translation>
         <translation type="unfinished">Video</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="938"/>
+        <location filename="DlgConvert.cpp" line="942"/>
         <location filename="Dlg1SliderPanel.h" line="87"/>
         <source>Sepia</source>
         <translation>Sepya</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="939"/>
+        <location filename="DlgConvert.cpp" line="943"/>
         <location filename="Dlg1SliderPanel.h" line="69"/>
         <source>Solarize</source>
         <translation>Solarize</translation>
@@ -3823,29 +4037,29 @@ Do you want to overwrite it?</oldsource>
 <context>
     <name>DlgConvert</name>
     <message>
-        <location filename="DlgConvert.cpp" line="1783"/>
+        <location filename="DlgConvert.cpp" line="1790"/>
         <source>_result</source>
         <translation>_result</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2234"/>
+        <location filename="DlgConvert.cpp" line="2229"/>
         <source>&lt;br&gt;XnConvert is provided as freeware for private (non commercial), or educational use, including non-profit organization. &lt;br&gt;Company must purchase licenses to be able to use it.&lt;br&gt;&lt;br&gt;You are granted the right to use and to make an unlimited number of copies of these software.&lt;br&gt;&lt;br&gt;These software are provided &quot;as-is&quot;.&lt;br&gt;No warranty of any kind is expressed or implied.&lt;br&gt;The author will not be liable for data loss, damages, loss of profits or any other kind of loss while using or misusing this software.&lt;br&gt;&lt;br&gt;Any suggestions, feedback and comments are welcome. </source>
         <oldsource>&lt;br&gt;XnConvert is provided as freeware&lt;br&gt;&lt;br&gt;You are granted the right to use and to make an unlimited number of copies of these software.&lt;br&gt;&lt;br&gt;These software are provided &quot;as-is&quot;.&lt;br&gt;No warranty of any kind is expressed or implied.&lt;br&gt;The author will not be liable for data loss, damages, loss of profits or any other kind of loss while using or misusing this software.&lt;br&gt;&lt;br&gt;Any suggestions, feedback and comments are welcome. </oldsource>
         <translation>&lt;br&gt;XnConvert ücretsiz bir yazılımdır. Ancak kullanımdan kaynaklanabilecek sorunlardan yazılımcı sorumlu tutulamaz.&lt;br&gt;Yazılım sınırsız kopyasını çıkarma ve kullanma hakkınız vardır. Yazılım kullanmak sizin sorumluluğunuzda olup, yazılım geliştiricileri herhangi bir garanti sunmamaktadır. Oluşabilecek veri kaybı, bozulma ve olabilecek tüm kayıplarda sorumluluk size aittir. &lt;br&gt;Yazılımı geliştirenler tüm öneri ve yorumlarınıza açıktır. </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2418"/>
+        <location filename="DlgConvert.cpp" line="2413"/>
         <source>Please restart application.</source>
         <oldsource>Please restart XnConvert</oldsource>
         <translation type="unfinished">Lütfen XnConvert yazılımını Yeniden Başlatın</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2440"/>
+        <location filename="DlgConvert.cpp" line="2435"/>
         <source>New version</source>
         <translation>Yeni Sürüm</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2441"/>
+        <location filename="DlgConvert.cpp" line="2436"/>
         <source>The %1 version of XnConvert is available. 
 
 Do you want to go on the download page?</source>
@@ -3853,8 +4067,8 @@ Do you want to go on the download page?</source>
         <translation type="unfinished">XnConvert %1 sürümü çıkmıştır, indirme sayfasına gitmek ister misiniz?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2600"/>
-        <location filename="DlgConvert.cpp" line="2609"/>
+        <location filename="DlgConvert.cpp" line="2595"/>
+        <location filename="DlgConvert.cpp" line="2604"/>
         <source>Actions</source>
         <translation>Görevler</translation>
     </message>
@@ -3879,40 +4093,40 @@ Do you want to go on the download page?</source>
         <translation>Betik Çıkart</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3186"/>
-        <location filename="DlgConvert.cpp" line="3190"/>
+        <location filename="DlgConvert.cpp" line="3181"/>
+        <location filename="DlgConvert.cpp" line="3185"/>
         <source>Parameters</source>
         <translation>Parametreler</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3224"/>
+        <location filename="DlgConvert.cpp" line="3219"/>
         <source>Input: %n file(s)</source>
         <translation>
             <numerusform>Girdi: %n Dosya</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3274"/>
+        <location filename="DlgConvert.cpp" line="3269"/>
         <source>Choose ZIP filename</source>
         <translation>ZIP Dosya Adı Seç</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3331"/>
+        <location filename="DlgConvert.cpp" line="3330"/>
         <source>Cancel batch processing</source>
         <translation>Toplu işlemeyi iptal et</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3331"/>
+        <location filename="DlgConvert.cpp" line="3330"/>
         <source>Do you want to cancel current batch processing?</source>
         <translation>Mevcut toplu işlemi iptal etmek istiyor musunuz?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4670"/>
+        <location filename="DlgConvert.cpp" line="4668"/>
         <source>Loading error(s):</source>
         <translation>Yükleme hatası(ları):</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4678"/>
+        <location filename="DlgConvert.cpp" line="4676"/>
         <source>Saving error(s):</source>
         <translation>Hata(lar) kaydediliyor:</translation>
     </message>
@@ -3967,7 +4181,7 @@ Do you want to go on the download page?</source>
     </message>
     <message numerus="yes">
         <location filename="ConvertLogModel.cpp" line="411"/>
-        <location filename="DlgConvert.cpp" line="3763"/>
+        <location filename="DlgConvert.cpp" line="3762"/>
         <source>%n error(s)</source>
         <translation type="unfinished">
             <numerusform></numerusform>
@@ -3976,7 +4190,7 @@ Do you want to go on the download page?</source>
     <message numerus="yes">
         <location filename="ConvertLogModel.cpp" line="446"/>
         <location filename="ConvertLogModel.cpp" line="557"/>
-        <location filename="DlgConvert.cpp" line="3760"/>
+        <location filename="DlgConvert.cpp" line="3759"/>
         <source>%n file(s)</source>
         <translation type="unfinished">
             <numerusform>%n dosya(lar)</numerusform>
@@ -3984,7 +4198,7 @@ Do you want to go on the download page?</source>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="462"/>
-        <location filename="DlgConvert.cpp" line="4611"/>
+        <location filename="DlgConvert.cpp" line="4609"/>
         <source>Original kept: converted file was larger (%1)</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3995,31 +4209,31 @@ Do you want to go on the download page?</source>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="494"/>
-        <location filename="DlgConvert.cpp" line="4689"/>
+        <location filename="DlgConvert.cpp" line="4687"/>
         <source>Input files:</source>
         <translation>Girdi Dosyaları:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="494"/>
-        <location filename="DlgConvert.cpp" line="4690"/>
+        <location filename="DlgConvert.cpp" line="4688"/>
         <source>Extracted pages:</source>
         <translation>Çıkartılan Sayfalar:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="494"/>
-        <location filename="DlgConvert.cpp" line="4693"/>
+        <location filename="DlgConvert.cpp" line="4691"/>
         <source>New files:</source>
         <translation>Yeni Dosyalar:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="494"/>
-        <location filename="DlgConvert.cpp" line="4695"/>
+        <location filename="DlgConvert.cpp" line="4693"/>
         <source>Overwritten:</source>
         <translation>Üzerine Yazılan:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="495"/>
-        <location filename="DlgConvert.cpp" line="4697"/>
+        <location filename="DlgConvert.cpp" line="4695"/>
         <source>Skipped:</source>
         <translation>Atlanılan:</translation>
     </message>
@@ -4070,7 +4284,7 @@ Do you want to go on the download page?</source>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="546"/>
-        <location filename="DlgConvert.cpp" line="3758"/>
+        <location filename="DlgConvert.cpp" line="3757"/>
         <source>Stopped</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4090,12 +4304,12 @@ Do you want to go on the download page?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3475"/>
+        <location filename="DlgConvert.cpp" line="3474"/>
         <source>Overwrite</source>
         <translation>Üzerine Yaz</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3476"/>
+        <location filename="DlgConvert.cpp" line="3475"/>
         <source>Output file already exist. 
 
 Do you want to overwrite it?</source>
@@ -4103,74 +4317,74 @@ Do you want to overwrite it?</source>
         <translation type="unfinished">Dosya zaten mevcut, üzerine yazmak istiyor musunuz?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3487"/>
+        <location filename="DlgConvert.cpp" line="3486"/>
         <source>: saved</source>
         <translation>: kaydedildi</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3513"/>
+        <location filename="DlgConvert.cpp" line="3512"/>
         <source>Uploading image(s) to server...</source>
         <translation>Resimler Sunucuya Yükleniyor...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3556"/>
-        <location filename="DlgConvert.cpp" line="3558"/>
+        <location filename="DlgConvert.cpp" line="3555"/>
+        <location filename="DlgConvert.cpp" line="3557"/>
         <source>[Finished]</source>
         <translation>[Bitti]</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3603"/>
+        <location filename="DlgConvert.cpp" line="3602"/>
         <source>uploaded</source>
         <translation>yüklenen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3611"/>
+        <location filename="DlgConvert.cpp" line="3610"/>
         <source>not an image</source>
         <oldsource>not a picture</oldsource>
         <translation type="unfinished">resim dosyası biçiminde değil</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3614"/>
+        <location filename="DlgConvert.cpp" line="3613"/>
         <source>open error</source>
         <translation>açma hatası</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3617"/>
+        <location filename="DlgConvert.cpp" line="3616"/>
         <source>create error</source>
         <translation>oluşturma hatası</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3620"/>
+        <location filename="DlgConvert.cpp" line="3619"/>
         <source>has read-only attribute, and can&apos;t be overwritten!</source>
         <translation>salt okunur nitelikte, üzerine yazılamyor!</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3623"/>
+        <location filename="DlgConvert.cpp" line="3622"/>
         <source>skipped, file already exists!</source>
         <translation>atlanıldı, dosya zaten mevcut!</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3625"/>
+        <location filename="DlgConvert.cpp" line="3624"/>
         <source>failed</source>
         <translation>başarısız</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4570"/>
+        <location filename="DlgConvert.cpp" line="4568"/>
         <source>loading</source>
         <translation>yükleniyor</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4585"/>
+        <location filename="DlgConvert.cpp" line="4583"/>
         <source>loaded</source>
         <translation>yüklendi</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4615"/>
+        <location filename="DlgConvert.cpp" line="4613"/>
         <source>saved</source>
         <translation>kaydedildi</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3697"/>
+        <location filename="DlgConvert.cpp" line="3696"/>
         <source>Overwrite file</source>
         <oldsource>Overwrite file?</oldsource>
         <translation>Dosyanın üzerine yaz</translation>
@@ -4181,13 +4395,13 @@ Do you want to overwrite it?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1332"/>
-        <location filename="DlgConvert.cpp" line="3827"/>
+        <location filename="DlgConvert.cpp" line="1341"/>
+        <location filename="DlgConvert.cpp" line="3825"/>
         <source>Current settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3698"/>
+        <location filename="DlgConvert.cpp" line="3697"/>
         <source>Destination already has a file named: 
 %1
 
@@ -4197,47 +4411,47 @@ Do you want to overwrite it?</oldsource>
         <translation type="unfinished">%1 dosyası zaten mevcut. Üzerine yazmak istiyor musunuz?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3700"/>
+        <location filename="DlgConvert.cpp" line="3699"/>
         <source>Yes to &amp;all</source>
         <translation>Hepsine &amp;Evet</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3701"/>
+        <location filename="DlgConvert.cpp" line="3700"/>
         <source>&amp;Yes</source>
         <translation>&amp;Evet</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3702"/>
+        <location filename="DlgConvert.cpp" line="3701"/>
         <source>&amp;No</source>
         <translation>&amp;Hayır</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3703"/>
+        <location filename="DlgConvert.cpp" line="3702"/>
         <source>&amp;Rename</source>
         <translation>Yeniden Adlandı&amp;r</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3704"/>
+        <location filename="DlgConvert.cpp" line="3703"/>
         <source>&amp;Cancel</source>
         <translation>İ&amp;ptal</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3733"/>
+        <location filename="DlgConvert.cpp" line="3732"/>
         <source>%n second(s) remaining</source>
         <translation>
             <numerusform>%n saniye kaldı</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3736"/>
-        <location filename="DlgConvert.cpp" line="3740"/>
+        <location filename="DlgConvert.cpp" line="3735"/>
+        <location filename="DlgConvert.cpp" line="3739"/>
         <source>%n minute(s) remaining</source>
         <translation>
             <numerusform>%n dakika kaldı</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3865"/>
+        <location filename="DlgConvert.cpp" line="3863"/>
         <source>The &apos;Delete original&apos; option is enabled
 
 Do you want to continue?</source>
@@ -4246,7 +4460,7 @@ Do you want to continue?</source>
 Devam etmek istiyor musun?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3875"/>
+        <location filename="DlgConvert.cpp" line="3873"/>
         <source>Output filename will be the same for all converted files. 
 
 Do you want to continue?</source>
@@ -4255,12 +4469,12 @@ Do you want to continue?</source>
 Devam etmek istiyor musun?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3883"/>
+        <location filename="DlgConvert.cpp" line="3881"/>
         <source>Choose output pathname</source>
         <translation>Dosya Yolu Seçin</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3898"/>
+        <location filename="DlgConvert.cpp" line="3896"/>
         <source>You have the option &apos;keep original file if result is larger&apos; and some actions. 
 
 Do you want to continue?</source>
@@ -4269,13 +4483,13 @@ Do you want to continue?</source>
 Devam etmek istiyor musun?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4049"/>
+        <location filename="DlgConvert.cpp" line="4047"/>
         <source>The &apos;Use multiple CPU Cores&apos; setting was disabled. This setting can&apos;t be combined with &apos;Ask&apos; mode or multipage PDF files.</source>
         <oldsource>The &apos;Use CPU Cores&apos; setting was disabled. This setting can&apos;t be combined with &apos;Ask&apos; mode or multipage PDF files.</oldsource>
         <translation>&apos;Çoklu CPU Çekirdek Kullanım&apos; ayarları devre dışıdır, Bu ayar &apos;Sor&apos; modunda veya çok sayfalı PDF dosyalarında kullanılamaz.</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3740"/>
+        <location filename="DlgConvert.cpp" line="3739"/>
         <source>%n hour(s) and </source>
         <translation>
             <numerusform>%n saat ve </numerusform>
@@ -4283,12 +4497,12 @@ Devam etmek istiyor musun?</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="532"/>
-        <location filename="DlgConvert.cpp" line="1276"/>
+        <location filename="DlgConvert.cpp" line="1283"/>
         <source>Same as original</source>
         <translation>Kendi dosya türü</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1109"/>
+        <location filename="DlgConvert.cpp" line="1113"/>
         <source>Convert with XnConvert</source>
         <translation>XnConvert ile Çevir</translation>
     </message>
@@ -4308,118 +4522,114 @@ Devam etmek istiyor musun?</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1147"/>
+        <location filename="DlgConvert.cpp" line="1151"/>
         <source>Export log</source>
         <translation>Günlüğü dışa aktar</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1264"/>
+        <location filename="DlgConvert.cpp" line="1271"/>
         <source>Unreadable preset</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1274"/>
+        <location filename="DlgConvert.cpp" line="1281"/>
         <source>no action</source>
         <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="1274"/>
+        <location filename="DlgConvert.cpp" line="1281"/>
         <source>%n action(s)</source>
         <translation type="unfinished">
             <numerusform></numerusform>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1285"/>
+        <location filename="DlgConvert.cpp" line="867"/>
+        <location filename="DlgConvert.cpp" line="1292"/>
         <source>Source folder</source>
         <translation type="unfinished">Kaynak Klasör</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1293"/>
+        <location filename="DlgConvert.cpp" line="1300"/>
         <source>ZIP: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1295"/>
+        <location filename="DlgConvert.cpp" line="1302"/>
         <source>Email: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1297"/>
+        <location filename="DlgConvert.cpp" line="1304"/>
         <source>FTP: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1309"/>
-        <location filename="DlgConvert.cpp" line="3819"/>
-        <location filename="DlgConvert.cpp" line="3854"/>
+        <location filename="DlgConvert.cpp" line="1316"/>
+        <location filename="DlgConvert.cpp" line="3817"/>
+        <location filename="DlgConvert.cpp" line="3852"/>
         <source>Presets</source>
         <translation type="unfinished"></translation>
     </message>
-    <message>
-        <location filename="DlgConvert.cpp" line="1327"/>
-        <source>&amp;Convert</source>
-        <translation type="unfinished">&amp;Çevir</translation>
-    </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="1330"/>
+        <location filename="DlgConvert.cpp" line="1337"/>
         <source>%n preset(s)</source>
         <translation type="unfinished">
             <numerusform></numerusform>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1519"/>
-        <location filename="DlgConvert.cpp" line="1577"/>
-        <location filename="DlgConvert.cpp" line="3073"/>
-        <location filename="DlgConvert.cpp" line="3092"/>
+        <location filename="DlgConvert.cpp" line="1526"/>
+        <location filename="DlgConvert.cpp" line="1584"/>
+        <location filename="DlgConvert.cpp" line="3068"/>
+        <location filename="DlgConvert.cpp" line="3087"/>
         <source>Load preset</source>
         <translation type="unfinished">Önayarı yükle</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1519"/>
+        <location filename="DlgConvert.cpp" line="1526"/>
         <source>Unable to read the preset:
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1574"/>
+        <location filename="DlgConvert.cpp" line="1581"/>
         <source>The preset &quot;%1&quot; has been modified.
 
 Load &quot;%2&quot; and discard the changes?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1575"/>
+        <location filename="DlgConvert.cpp" line="1582"/>
         <source>Load the preset &quot;%1&quot;?
 
 The current settings will be replaced.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1597"/>
+        <location filename="DlgConvert.cpp" line="1604"/>
         <source>Reload preset</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1597"/>
+        <location filename="DlgConvert.cpp" line="1604"/>
         <source>The preset &quot;%1&quot; has been modified.
 
 Reload it and discard the changes?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1698"/>
+        <location filename="DlgConvert.cpp" line="1705"/>
         <source>Load preset...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1700"/>
+        <location filename="DlgConvert.cpp" line="1707"/>
         <source>Export for NConvert...</source>
         <translation type="unfinished">NConvert için Dışa Aktar...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1702"/>
+        <location filename="DlgConvert.cpp" line="1709"/>
         <source>Sort by name</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4429,82 +4639,82 @@ Reload it and discard the changes?</source>
         <translation>Dosya adlarını da dışa aktarmak ister misiniz?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3033"/>
+        <location filename="DlgConvert.cpp" line="3028"/>
         <source>Load</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3033"/>
+        <location filename="DlgConvert.cpp" line="3028"/>
         <source>Reload</source>
         <translation type="unfinished">Yeniden Yükle</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3034"/>
+        <location filename="DlgConvert.cpp" line="3029"/>
         <source>Remove from list</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3073"/>
+        <location filename="DlgConvert.cpp" line="3068"/>
         <source>This file is not a valid preset:
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3112"/>
-        <location filename="DlgConvert.cpp" line="3147"/>
+        <location filename="DlgConvert.cpp" line="3107"/>
+        <location filename="DlgConvert.cpp" line="3142"/>
         <source>Save preset</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3112"/>
+        <location filename="DlgConvert.cpp" line="3107"/>
         <source>Unable to write the file:
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3758"/>
+        <location filename="DlgConvert.cpp" line="3757"/>
         <source>%1 / %2 files</source>
         <translation type="unfinished">%1 / %2 dosya</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3768"/>
+        <location filename="DlgConvert.cpp" line="3767"/>
         <source>Started %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3768"/>
+        <location filename="DlgConvert.cpp" line="3767"/>
         <source>%1 elapsed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3770"/>
+        <location filename="DlgConvert.cpp" line="3769"/>
         <source>%1 remaining (end %2)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3810"/>
+        <location filename="DlgConvert.cpp" line="3808"/>
         <source>%1: may replace the original files, also read by the other presets</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3815"/>
+        <location filename="DlgConvert.cpp" line="3813"/>
         <source>%1 and %2: same folder, filename and format</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3819"/>
+        <location filename="DlgConvert.cpp" line="3817"/>
         <source>Do you want to continue?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3854"/>
+        <location filename="DlgConvert.cpp" line="3852"/>
         <source>The preset &apos;%1&apos; can&apos;t be read, or its output is not a folder.
 
 ZIP, email and FTP outputs are not possible with several presets.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3875"/>
+        <location filename="DlgConvert.cpp" line="3873"/>
         <source>Output filename</source>
         <translation>Oluşturulacak Dosya Adı</translation>
     </message>
@@ -5064,7 +5274,7 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
         <translation>Filtresizleri Kaldır</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1699"/>
+        <location filename="DlgConvert.ui" line="1693"/>
         <location filename="DlgConvert-old.ui" line="101"/>
         <source>Load format settings...</source>
         <translation>Biçim Ayarlarını Yükle...</translation>
@@ -5168,19 +5378,18 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
         <translation>Çıktı</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="684"/>
         <location filename="DlgConvert-old.ui" line="1068"/>
         <source>Source folder</source>
         <translation>Kaynak Klasör</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1245"/>
+        <location filename="DlgConvert.ui" line="1239"/>
         <source>Keep original file when encoded result is larger (experimental)</source>
         <oldsource>Keep original file when encoded result is larger</oldsource>
         <translation>Kodlanmış sonuç daha büyük olduğunda orijinal dosyayı sakla (deneysel)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1388"/>
+        <location filename="DlgConvert.ui" line="1382"/>
         <location filename="DlgConvert-old.ui" line="1658"/>
         <source>Status</source>
         <translation>Durum</translation>
@@ -5202,100 +5411,100 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="679"/>
-        <location filename="DlgConvert.ui" line="745"/>
+        <location filename="DlgConvert.ui" line="740"/>
         <location filename="DlgConvert-old.ui" line="989"/>
         <location filename="DlgConvert-old.ui" line="1083"/>
         <source>Folder</source>
         <translation>Klasör</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="805"/>
+        <location filename="DlgConvert.ui" line="800"/>
         <source>If file exists</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="870"/>
+        <location filename="DlgConvert.ui" line="864"/>
         <source>Recipient</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="909"/>
+        <location filename="DlgConvert.ui" line="903"/>
         <source>Output filename</source>
         <translation type="unfinished">Oluşturulacak Dosya Adı</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="990"/>
+        <location filename="DlgConvert.ui" line="984"/>
         <location filename="DlgConvert-old.ui" line="1370"/>
         <location filename="DlgConvert-old.ui" line="1379"/>
         <source>Filename</source>
         <translation>Dosya Adı</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1002"/>
+        <location filename="DlgConvert.ui" line="996"/>
         <source>Template</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1012"/>
+        <location filename="DlgConvert.ui" line="1006"/>
         <location filename="DlgConvert-old.ui" line="1389"/>
         <source>Case</source>
         <translation>Büyük küçük harfler</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1022"/>
+        <location filename="DlgConvert.ui" line="1016"/>
         <location filename="DlgConvert-old.ui" line="1397"/>
         <source>No change</source>
         <translation>Değişiklik Yok</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1027"/>
+        <location filename="DlgConvert.ui" line="1021"/>
         <location filename="DlgConvert-old.ui" line="1402"/>
         <source>Name &amp; extension lowercase</source>
         <translation>Ad &amp; uzantı küçük harflerle</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1032"/>
+        <location filename="DlgConvert.ui" line="1026"/>
         <location filename="DlgConvert-old.ui" line="1407"/>
         <source>Name &amp; extension uppercase</source>
         <translation>Ad &amp; uzantı büyük harflerle</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1037"/>
+        <location filename="DlgConvert.ui" line="1031"/>
         <location filename="DlgConvert-old.ui" line="1412"/>
         <source>Name lowercase</source>
         <translation>Ad küçük harflerle</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1042"/>
+        <location filename="DlgConvert.ui" line="1036"/>
         <location filename="DlgConvert-old.ui" line="1417"/>
         <source>Name uppercase</source>
         <translation>Ad büyük harflerle</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1047"/>
+        <location filename="DlgConvert.ui" line="1041"/>
         <location filename="DlgConvert-old.ui" line="1422"/>
         <source>Extension lowercase</source>
         <translation>Uzantı küçük harflerle</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1052"/>
+        <location filename="DlgConvert.ui" line="1046"/>
         <location filename="DlgConvert-old.ui" line="1427"/>
         <source>Extension uppercase</source>
         <translation>Uzantı büyük harflerle</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1057"/>
+        <location filename="DlgConvert.ui" line="1051"/>
         <location filename="DlgConvert-old.ui" line="1432"/>
         <source>First letters uppercase</source>
         <translation>İlk harfler büyük</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1097"/>
+        <location filename="DlgConvert.ui" line="1091"/>
         <source>Example</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1120"/>
+        <location filename="DlgConvert.ui" line="1114"/>
         <location filename="DlgConvert-old.ui" line="1449"/>
         <source>Format</source>
         <translation>Dosya Türü</translation>
@@ -5306,8 +5515,8 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
         <translation>Kendi dosya türü</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="968"/>
-        <location filename="DlgConvert.ui" line="1139"/>
+        <location filename="DlgConvert.ui" line="962"/>
+        <location filename="DlgConvert.ui" line="1133"/>
         <location filename="DlgConvert-old.ui" line="1223"/>
         <location filename="DlgConvert-old.ui" line="1285"/>
         <location filename="DlgConvert-old.ui" line="1322"/>
@@ -5361,13 +5570,13 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
         <translation>Uzaklaştır</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="689"/>
+        <location filename="DlgConvert.ui" line="684"/>
         <location filename="DlgConvert-old.ui" line="994"/>
         <source>E-Mail</source>
         <translation>E-posta</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="699"/>
+        <location filename="DlgConvert.ui" line="694"/>
         <location filename="DlgConvert-old.ui" line="1004"/>
         <source>FTP</source>
         <translation>FTP</translation>
@@ -5399,31 +5608,31 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
         <translation>Oluşturulacak dosya zaten mevcutsa</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="818"/>
+        <location filename="DlgConvert.ui" line="813"/>
         <location filename="DlgConvert-old.ui" line="1508"/>
         <source>Replace</source>
         <translation>Eskisinin üzerine yaz</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="823"/>
+        <location filename="DlgConvert.ui" line="818"/>
         <location filename="DlgConvert-old.ui" line="1513"/>
         <source>Ask</source>
         <translation>Ne yapacağımı bana sor</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="828"/>
+        <location filename="DlgConvert.ui" line="823"/>
         <location filename="DlgConvert-old.ui" line="1518"/>
         <source>Skip</source>
         <translation>Dosyayı Atla</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="833"/>
+        <location filename="DlgConvert.ui" line="828"/>
         <location filename="DlgConvert-old.ui" line="1523"/>
         <source>Rename</source>
         <translation>Yeniden Adlandır</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="757"/>
+        <location filename="DlgConvert.ui" line="752"/>
         <location filename="DlgConvert-old.ui" line="1533"/>
         <source>Keep folder structure</source>
         <translation>Klasör Yapısını Koru</translation>
@@ -5444,19 +5653,19 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
         <translation>Renk Profilini Koru</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1252"/>
+        <location filename="DlgConvert.ui" line="1246"/>
         <location filename="DlgConvert-old.ui" line="1561"/>
         <source>Delete original</source>
         <translation>Dosyaların kaynak kopyalarını sil</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1259"/>
+        <location filename="DlgConvert.ui" line="1253"/>
         <source>Use multiple CPU Cores</source>
         <oldsource>Use CPU Cores</oldsource>
         <translation>Birden çok CPU Çekirdeği kullanın</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1216"/>
+        <location filename="DlgConvert.ui" line="1210"/>
         <location filename="DlgConvert-old.ui" line="1575"/>
         <source>Multipage</source>
         <translation>Çoklu Sayfa</translation>
@@ -5472,7 +5681,7 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
         <translation>Çoklu sayfa dosyalarının bütün sayfalarını dönüştür</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1315"/>
+        <location filename="DlgConvert.ui" line="1309"/>
         <location filename="DlgConvert-old.ui" line="1604"/>
         <source>After conversion</source>
         <translation>Dönüştürme Sonrası</translation>
@@ -5483,18 +5692,18 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
         <translation>Dosya Gezginini Aç</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1328"/>
+        <location filename="DlgConvert.ui" line="1322"/>
         <source>Open in Browser</source>
         <translation>Dosyayı Görüntüleyici de Aç</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1335"/>
+        <location filename="DlgConvert.ui" line="1329"/>
         <location filename="DlgConvert-old.ui" line="1617"/>
         <source>Clear the &apos;Input&apos; file(s)</source>
         <translation>Girdi Dosyalarını Temizle</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1078"/>
+        <location filename="DlgConvert.ui" line="1072"/>
         <source>Start index</source>
         <translation>Dizini başlat</translation>
     </message>
@@ -5514,107 +5723,107 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
         <translation type="unfinished">Son Dosya</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="720"/>
+        <location filename="DlgConvert.ui" line="715"/>
         <source>Use this output for all active presets</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="783"/>
+        <location filename="DlgConvert.ui" line="778"/>
         <source>Keep parent folder</source>
         <translation>Üst klasörü sakla</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1321"/>
+        <location filename="DlgConvert.ui" line="1315"/>
         <source>Open File Manager</source>
         <translation type="unfinished">Dosya Gezginini Aç</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1422"/>
+        <location filename="DlgConvert.ui" line="1416"/>
         <source>Settings</source>
         <translation>Ayarlar</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1475"/>
+        <location filename="DlgConvert.ui" line="1469"/>
         <source>Theme</source>
         <translation type="unfinished">Tema</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1483"/>
+        <location filename="DlgConvert.ui" line="1477"/>
         <source>Default</source>
         <translation type="unfinished">Varsayılan</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1488"/>
+        <location filename="DlgConvert.ui" line="1482"/>
         <source>Light</source>
         <translation>Hafif</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1493"/>
+        <location filename="DlgConvert.ui" line="1487"/>
         <source>Dark</source>
         <translation type="unfinished">Koyu</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1498"/>
+        <location filename="DlgConvert.ui" line="1492"/>
         <source>Black</source>
         <translation type="unfinished">Siyah</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1523"/>
+        <location filename="DlgConvert.ui" line="1517"/>
         <source>Check for program updates</source>
         <translation>Program Güncellemelerini Kontrol Et</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1531"/>
+        <location filename="DlgConvert.ui" line="1525"/>
         <source>Never</source>
         <translation>Hiç bir zaman</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1536"/>
+        <location filename="DlgConvert.ui" line="1530"/>
         <source>Daily</source>
         <translation>Günde bir</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1541"/>
+        <location filename="DlgConvert.ui" line="1535"/>
         <source>Weekly</source>
         <translation>Haftada bir</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1546"/>
+        <location filename="DlgConvert.ui" line="1540"/>
         <source>Monthly</source>
         <translation>Ayda bir</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1576"/>
+        <location filename="DlgConvert.ui" line="1570"/>
         <source>Add &apos;Convert with XnConvert&apos; to context menu</source>
         <translation>Windows sağ tuş Menüsüne XnConvert ile Dönüştür komutu Ekle</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1601"/>
+        <location filename="DlgConvert.ui" line="1595"/>
         <source>Note: You need to start with admin rights to be able to change this setting</source>
         <translation>Not: Ayarları değiştirmek için yönetici haklara sahip olmanız gerekir</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1662"/>
+        <location filename="DlgConvert.ui" line="1656"/>
         <source>Save actions list at exiting</source>
         <translation>Çıkarken Görevler Listesini Kaydet</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1669"/>
+        <location filename="DlgConvert.ui" line="1663"/>
         <source>Clear filename field at startup</source>
         <translation>Başlarken dosya adı alanını sıfırla</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1676"/>
+        <location filename="DlgConvert.ui" line="1670"/>
         <source>Restore previous input file list</source>
         <translation>Önceki giriş dosya listesini geriyükle</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1690"/>
+        <location filename="DlgConvert.ui" line="1684"/>
         <source>Use color based on file format</source>
         <translation>Dosya biçimine göre renk kullan</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1349"/>
+        <location filename="DlgConvert.ui" line="1343"/>
         <source>Beep at the end of process</source>
         <translation>İşlem sonunda bip sesi</translation>
     </message>
@@ -5624,90 +5833,90 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
         <translation>Önayarı kaydet</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1798"/>
+        <location filename="DlgConvert.ui" line="1802"/>
         <source>&amp;Convert</source>
         <translation>&amp;Çevir</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1809"/>
+        <location filename="DlgConvert.ui" line="1813"/>
         <source>Close</source>
         <translation>Kapat</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1683"/>
+        <location filename="DlgConvert.ui" line="1677"/>
         <source>Rotate images according to EXIF orientation tag</source>
         <translation>Resimleri EXIF yönlendirme etiketine göre döndür</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1735"/>
+        <location filename="DlgConvert.ui" line="1729"/>
         <location filename="DlgConvert-old.ui" line="1763"/>
         <source>About</source>
         <translation>Hakkında</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1444"/>
+        <location filename="DlgConvert.ui" line="1438"/>
         <location filename="DlgConvert-old.ui" line="1798"/>
         <source>Language</source>
         <translation>Dil</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1166"/>
+        <location filename="DlgConvert.ui" line="1160"/>
         <source>Preserve</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1172"/>
+        <location filename="DlgConvert.ui" line="1166"/>
         <source>Metadata</source>
         <translation type="unfinished">Metaveri</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1179"/>
+        <location filename="DlgConvert.ui" line="1173"/>
         <source>Color profile</source>
         <translation type="unfinished">Renk Profili</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1186"/>
+        <location filename="DlgConvert.ui" line="1180"/>
         <source>Original date/time</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1193"/>
+        <location filename="DlgConvert.ui" line="1187"/>
         <source>Original extension</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1222"/>
+        <location filename="DlgConvert.ui" line="1216"/>
         <source>Keep multipage (when possible)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1229"/>
+        <location filename="DlgConvert.ui" line="1223"/>
         <source>Convert all pages</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1239"/>
+        <location filename="DlgConvert.ui" line="1233"/>
         <source>Advanced</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1342"/>
+        <location filename="DlgConvert.ui" line="1336"/>
         <source>Exit</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1569"/>
+        <location filename="DlgConvert.ui" line="1563"/>
         <location filename="DlgConvert-old.ui" line="1825"/>
         <source>Load last script used at startup</source>
         <translation>Başlangıçta son kullanılan betiği yükle</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1637"/>
+        <location filename="DlgConvert.ui" line="1631"/>
         <source>Preview background color</source>
         <translation>Arkaplan rengi önizlemesi</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1625"/>
+        <location filename="DlgConvert.ui" line="1619"/>
         <source>Registration...</source>
         <translation>Kayıt...</translation>
     </message>
@@ -5732,7 +5941,7 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
         <translation>NConvert için Dışa Aktar...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1791"/>
+        <location filename="DlgConvert.ui" line="1795"/>
         <location filename="DlgConvert-old.ui" line="1943"/>
         <source>Stop</source>
         <translation>Dur</translation>
@@ -8329,7 +8538,7 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
         <translation>Hepsini Yaz</translation>
     </message>
     <message>
-        <location filename="DlgEditGps.cpp" line="41"/>
+        <location filename="DlgEditGps.cpp" line="40"/>
         <source>ExifTool is not installed in AddOn folder!</source>
         <oldsource>ExifTool is not installed in Addon folder!</oldsource>
         <translation>ExifTool Eklenti (AddOn) klasörüne kurulmamıştır!</translation>
@@ -10671,11 +10880,6 @@ Do you want to write them?</source>
         <location filename="DlgPeople.cpp" line="786"/>
         <location filename="DlgPeople.cpp" line="859"/>
         <source>Hidden</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="DlgPeople.cpp" line="798"/>
-        <source>%1?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
@@ -18292,18 +18496,18 @@ Favori &quot;%1 &quot;i silmek istiyor musunuz?</translation>
 <context>
     <name>Info</name>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="66"/>
-        <location filename="InfoPropertiesView.cpp" line="502"/>
-        <location filename="InfoPropertiesView.cpp" line="520"/>
-        <location filename="InfoPropertiesView.cpp" line="539"/>
+        <location filename="InfoPropertiesView.cpp" line="111"/>
+        <location filename="InfoPropertiesView.cpp" line="608"/>
+        <location filename="InfoPropertiesView.cpp" line="626"/>
+        <location filename="InfoPropertiesView.cpp" line="645"/>
         <location filename="SearchField.cpp" line="44"/>
         <location filename="TemplateData.cpp" line="2636"/>
         <source>Format</source>
         <translation>Biçim</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="67"/>
-        <location filename="InfoPropertiesView.cpp" line="505"/>
+        <location filename="InfoPropertiesView.cpp" line="112"/>
+        <location filename="InfoPropertiesView.cpp" line="611"/>
         <location filename="ItemModel.cpp" line="1061"/>
         <location filename="SearchField.cpp" line="45"/>
         <location filename="TemplateData.cpp" line="2639"/>
@@ -18312,8 +18516,8 @@ Favori &quot;%1 &quot;i silmek istiyor musunuz?</translation>
         <translation>Genişlik</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="68"/>
-        <location filename="InfoPropertiesView.cpp" line="506"/>
+        <location filename="InfoPropertiesView.cpp" line="113"/>
+        <location filename="InfoPropertiesView.cpp" line="612"/>
         <location filename="ItemModel.cpp" line="1063"/>
         <location filename="SearchField.cpp" line="46"/>
         <location filename="TemplateData.cpp" line="2640"/>
@@ -18322,52 +18526,52 @@ Favori &quot;%1 &quot;i silmek istiyor musunuz?</translation>
         <translation>Yükseklik</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="72"/>
-        <location filename="InfoPropertiesView.cpp" line="74"/>
+        <location filename="InfoPropertiesView.cpp" line="117"/>
+        <location filename="InfoPropertiesView.cpp" line="119"/>
         <source>Dimension</source>
         <translation>Boyut</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="75"/>
+        <location filename="InfoPropertiesView.cpp" line="120"/>
         <source># of bits</source>
         <translation># bit</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="76"/>
+        <location filename="InfoPropertiesView.cpp" line="121"/>
         <source>Bits per channel</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="78"/>
-        <location filename="InfoPropertiesView.cpp" line="80"/>
-        <location filename="InfoPropertiesView.cpp" line="82"/>
-        <location filename="InfoPropertiesView.cpp" line="84"/>
+        <location filename="InfoPropertiesView.cpp" line="123"/>
+        <location filename="InfoPropertiesView.cpp" line="125"/>
+        <location filename="InfoPropertiesView.cpp" line="127"/>
+        <location filename="InfoPropertiesView.cpp" line="129"/>
         <location filename="TemplateData.cpp" line="2637"/>
         <source>Color model</source>
         <translation>Renk Modeli</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="78"/>
+        <location filename="InfoPropertiesView.cpp" line="123"/>
         <source>Black&amp;White</source>
         <translation>Siyah&amp;Beyaz</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="80"/>
+        <location filename="InfoPropertiesView.cpp" line="125"/>
         <source>Indexed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="82"/>
+        <location filename="InfoPropertiesView.cpp" line="127"/>
         <source>Greyscale</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="86"/>
+        <location filename="InfoPropertiesView.cpp" line="131"/>
         <source>Colors used</source>
         <translation>Kullanılan renkler</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="88"/>
+        <location filename="InfoPropertiesView.cpp" line="133"/>
         <location filename="ItemModel.cpp" line="1065"/>
         <location filename="TemplateData.cpp" line="2643"/>
         <location filename="TemplateData.cpp" line="2665"/>
@@ -18375,222 +18579,222 @@ Favori &quot;%1 &quot;i silmek istiyor musunuz?</translation>
         <translation>DPI</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="93"/>
+        <location filename="InfoPropertiesView.cpp" line="138"/>
         <location filename="ItemModel.cpp" line="1041"/>
         <source>Print size</source>
         <translation>Yazdırma Boyutu</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="96"/>
-        <location filename="InfoPropertiesView.cpp" line="101"/>
+        <location filename="InfoPropertiesView.cpp" line="141"/>
+        <location filename="InfoPropertiesView.cpp" line="146"/>
         <location filename="TemplateData.cpp" line="2638"/>
         <source>Compression</source>
         <translation>Sıkıştırma</translation>
     </message>
     <message>
         <location filename="DlgImport.cpp" line="286"/>
-        <location filename="InfoPropertiesView.cpp" line="96"/>
+        <location filename="InfoPropertiesView.cpp" line="141"/>
         <source>None</source>
         <translation>Hiçbiri</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="106"/>
+        <location filename="InfoPropertiesView.cpp" line="151"/>
         <source>Progressive mode</source>
         <translation>Baskın Mod</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="115"/>
+        <location filename="InfoPropertiesView.cpp" line="160"/>
         <source>Subsampling</source>
         <oldsource>Sub-sampling</oldsource>
         <translation type="unfinished">Alt-Örnekleme</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="119"/>
+        <location filename="InfoPropertiesView.cpp" line="164"/>
         <source>Estimated quality</source>
         <translation>Tahmini Kalite</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="121"/>
+        <location filename="InfoPropertiesView.cpp" line="166"/>
         <source>Images/frames count</source>
         <translation>Resim/Kare Sayısı</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="138"/>
+        <location filename="InfoPropertiesView.cpp" line="183"/>
         <source>Origin</source>
         <translation>Kaynak</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="141"/>
-        <location filename="InfoPropertiesView.cpp" line="144"/>
+        <location filename="InfoPropertiesView.cpp" line="186"/>
+        <location filename="InfoPropertiesView.cpp" line="189"/>
         <source>Embedded comment</source>
         <translation>Gömülü Yorum</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="174"/>
+        <location filename="InfoPropertiesView.cpp" line="219"/>
         <source>F-Number</source>
         <translation type="unfinished">F-Numarası</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="181"/>
+        <location filename="InfoPropertiesView.cpp" line="226"/>
         <source>Date taken</source>
         <translation>Çekilme Tarihi</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="185"/>
+        <location filename="InfoPropertiesView.cpp" line="230"/>
         <source>Lens model</source>
         <translation>Lens modeli</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="187"/>
+        <location filename="InfoPropertiesView.cpp" line="232"/>
         <source>Focal length (mm)</source>
         <translation>Odak uzaklığı (mm)</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="218"/>
+        <location filename="InfoPropertiesView.cpp" line="263"/>
         <source>Description</source>
         <translation>Açıklama</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="223"/>
+        <location filename="InfoPropertiesView.cpp" line="268"/>
         <source>Manufacturer</source>
         <translation>Üretici</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="503"/>
+        <location filename="InfoPropertiesView.cpp" line="609"/>
         <source>Encoded date</source>
         <translation>Kodlanmış tarih</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="504"/>
-        <location filename="InfoPropertiesView.cpp" line="524"/>
-        <location filename="InfoPropertiesView.cpp" line="543"/>
+        <location filename="InfoPropertiesView.cpp" line="610"/>
+        <location filename="InfoPropertiesView.cpp" line="630"/>
+        <location filename="InfoPropertiesView.cpp" line="649"/>
         <source>Codec</source>
         <translation>Kodek</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="507"/>
-        <location filename="InfoPropertiesView.cpp" line="525"/>
-        <location filename="InfoPropertiesView.cpp" line="544"/>
+        <location filename="InfoPropertiesView.cpp" line="613"/>
+        <location filename="InfoPropertiesView.cpp" line="631"/>
+        <location filename="InfoPropertiesView.cpp" line="650"/>
         <source>Duration</source>
         <translation>Süre</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="509"/>
-        <location filename="InfoPropertiesView.cpp" line="527"/>
-        <location filename="InfoPropertiesView.cpp" line="546"/>
+        <location filename="InfoPropertiesView.cpp" line="615"/>
+        <location filename="InfoPropertiesView.cpp" line="633"/>
+        <location filename="InfoPropertiesView.cpp" line="652"/>
         <source>Bit rate</source>
         <translation>Bit oranı</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="510"/>
+        <location filename="InfoPropertiesView.cpp" line="616"/>
         <source>Aspect ratio</source>
         <translation>Görünüm oranı</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="511"/>
+        <location filename="InfoPropertiesView.cpp" line="617"/>
         <source>Frame rate mode</source>
         <translation>Çerçeve oran modu</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="512"/>
-        <location filename="InfoPropertiesView.cpp" line="529"/>
-        <location filename="InfoPropertiesView.cpp" line="548"/>
+        <location filename="InfoPropertiesView.cpp" line="618"/>
+        <location filename="InfoPropertiesView.cpp" line="635"/>
+        <location filename="InfoPropertiesView.cpp" line="654"/>
         <source>Frame rate</source>
         <translation>Çerçeve oranı</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="513"/>
-        <location filename="InfoPropertiesView.cpp" line="530"/>
-        <location filename="InfoPropertiesView.cpp" line="549"/>
+        <location filename="InfoPropertiesView.cpp" line="619"/>
+        <location filename="InfoPropertiesView.cpp" line="636"/>
+        <location filename="InfoPropertiesView.cpp" line="655"/>
         <source>Compression mode</source>
         <translation>Sılıştırma modu</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="514"/>
+        <location filename="InfoPropertiesView.cpp" line="620"/>
         <source>Bits/sample</source>
         <translation>Bitler/örnek</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="521"/>
-        <location filename="InfoPropertiesView.cpp" line="540"/>
+        <location filename="InfoPropertiesView.cpp" line="627"/>
+        <location filename="InfoPropertiesView.cpp" line="646"/>
         <source>Format version</source>
         <translation>Biçim sürümü</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="522"/>
-        <location filename="InfoPropertiesView.cpp" line="541"/>
+        <location filename="InfoPropertiesView.cpp" line="628"/>
+        <location filename="InfoPropertiesView.cpp" line="647"/>
         <source>Format profile</source>
         <translation>Biçim profili</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="523"/>
-        <location filename="InfoPropertiesView.cpp" line="542"/>
+        <location filename="InfoPropertiesView.cpp" line="629"/>
+        <location filename="InfoPropertiesView.cpp" line="648"/>
         <source>Format settings</source>
         <translation>Biçim ayarlarıBiçim Ayarları</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="526"/>
-        <location filename="InfoPropertiesView.cpp" line="545"/>
+        <location filename="InfoPropertiesView.cpp" line="632"/>
+        <location filename="InfoPropertiesView.cpp" line="651"/>
         <source>Bit rate mode</source>
         <translation>Bit oran modu</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="528"/>
-        <location filename="InfoPropertiesView.cpp" line="547"/>
+        <location filename="InfoPropertiesView.cpp" line="634"/>
+        <location filename="InfoPropertiesView.cpp" line="653"/>
         <source>Sampling rate</source>
         <translation>Örnekleme oranı</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="551"/>
+        <location filename="InfoPropertiesView.cpp" line="657"/>
         <source>Album</source>
         <translation>Albüm</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="552"/>
+        <location filename="InfoPropertiesView.cpp" line="658"/>
         <source>Title</source>
         <translation>Başlık</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="553"/>
+        <location filename="InfoPropertiesView.cpp" line="659"/>
         <source>Performer</source>
         <translation>Sanatçı</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="554"/>
+        <location filename="InfoPropertiesView.cpp" line="660"/>
         <source>Genre</source>
         <translation>Tür</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="555"/>
+        <location filename="InfoPropertiesView.cpp" line="661"/>
         <source>Recorded date</source>
         <translation>Kayıt târihi</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="179"/>
-        <location filename="InfoPropertiesView.cpp" line="228"/>
+        <location filename="InfoPropertiesView.cpp" line="224"/>
+        <location filename="InfoPropertiesView.cpp" line="273"/>
         <source>Model</source>
         <translation>Model</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="172"/>
+        <location filename="InfoPropertiesView.cpp" line="217"/>
         <source>Exposure Time</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="176"/>
+        <location filename="InfoPropertiesView.cpp" line="221"/>
         <source>True ISO</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="233"/>
-        <location filename="InfoPropertiesView.cpp" line="516"/>
-        <location filename="InfoPropertiesView.cpp" line="556"/>
+        <location filename="InfoPropertiesView.cpp" line="278"/>
+        <location filename="InfoPropertiesView.cpp" line="622"/>
+        <location filename="InfoPropertiesView.cpp" line="662"/>
         <source>Copyright</source>
         <translation>Telif</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="517"/>
-        <location filename="InfoPropertiesView.cpp" line="557"/>
+        <location filename="InfoPropertiesView.cpp" line="623"/>
+        <location filename="InfoPropertiesView.cpp" line="663"/>
         <location filename="ItemModel.cpp" line="1051"/>
         <location filename="SearchField.cpp" line="50"/>
         <location filename="TemplateData.cpp" line="2642"/>
@@ -20371,153 +20575,213 @@ Do you want to continue?</source>
 <context>
     <name>InfoPropertiesView</name>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="62"/>
+        <location filename="InfoPropertiesView.cpp" line="107"/>
         <source>Image</source>
         <translation>Resim</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="106"/>
+        <location filename="InfoPropertiesView.cpp" line="151"/>
         <source>Yes</source>
         <translation>Evet</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="106"/>
+        <location filename="InfoPropertiesView.cpp" line="151"/>
         <source>No</source>
         <translation>Hayır</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="126"/>
+        <location filename="InfoPropertiesView.cpp" line="171"/>
         <source>Top-Right</source>
         <translation>Üst-Sağ</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="129"/>
+        <location filename="InfoPropertiesView.cpp" line="174"/>
         <source>Bottom-Left</source>
         <translation>Alt-Sol</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="132"/>
+        <location filename="InfoPropertiesView.cpp" line="177"/>
         <source>Bottom-Right</source>
         <translation>Alt-Sağ</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="136"/>
+        <location filename="InfoPropertiesView.cpp" line="181"/>
         <source>Top-Left</source>
         <translation>Üst-Sol</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="153"/>
+        <location filename="InfoPropertiesView.cpp" line="198"/>
         <source>Extra</source>
         <translation type="unfinished">Ekstra</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="169"/>
+        <location filename="InfoPropertiesView.cpp" line="214"/>
         <source>Camera</source>
         <translation>Kamera</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="199"/>
+        <location filename="InfoPropertiesView.cpp" line="244"/>
         <source>Location</source>
         <translation type="unfinished">Konum</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="200"/>
+        <location filename="InfoPropertiesView.cpp" line="245"/>
         <source>Continent</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="201"/>
+        <location filename="InfoPropertiesView.cpp" line="246"/>
         <source>Country</source>
         <translation type="unfinished">Ülke</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="203"/>
+        <location filename="InfoPropertiesView.cpp" line="248"/>
         <source>State</source>
         <translation type="unfinished">Eyalet</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="205"/>
+        <location filename="InfoPropertiesView.cpp" line="250"/>
         <source>City</source>
         <translation type="unfinished">Şehir</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="211"/>
+        <location filename="InfoPropertiesView.cpp" line="256"/>
         <source>Color Profile</source>
         <translation>Renk Profili</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="245"/>
+        <location filename="InfoPropertiesView.cpp" line="290"/>
         <source>Extra info</source>
         <translation>Ekstra Bilgi</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="435"/>
+        <location filename="InfoPropertiesView.cpp" line="319"/>
+        <source>Content Credentials</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="InfoPropertiesView.cpp" line="322"/>
+        <source>Status</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="InfoPropertiesView.cpp" line="334"/>
+        <source>Issues</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="InfoPropertiesView.cpp" line="341"/>
+        <source>Signed by</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="InfoPropertiesView.cpp" line="346"/>
+        <source>Signed on</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="InfoPropertiesView.cpp" line="349"/>
+        <source>Software</source>
+        <translation type="unfinished">Yazılım</translation>
+    </message>
+    <message>
+        <location filename="InfoPropertiesView.cpp" line="351"/>
+        <source>Source</source>
+        <translation type="unfinished">Kaynak</translation>
+    </message>
+    <message>
+        <location filename="InfoPropertiesView.cpp" line="357"/>
+        <source>Actions</source>
+        <translation type="unfinished">Görevler</translation>
+    </message>
+    <message>
+        <location filename="InfoPropertiesView.cpp" line="360"/>
+        <source>Ingredients</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="InfoPropertiesView.cpp" line="362"/>
+        <source>Manifests</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="InfoPropertiesView.cpp" line="364"/>
+        <source>Active manifest</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="InfoPropertiesView.cpp" line="365"/>
+        <source>Size</source>
+        <translation type="unfinished">Boyut</translation>
+    </message>
+    <message>
+        <location filename="InfoPropertiesView.cpp" line="540"/>
         <source>File</source>
         <translation>Dosya</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="436"/>
+        <location filename="InfoPropertiesView.cpp" line="541"/>
         <source>Filename</source>
         <translation>Dosya Adı</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="437"/>
+        <location filename="InfoPropertiesView.cpp" line="542"/>
         <source>Filepath</source>
         <translation>Dosya Yolu</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="442"/>
+        <location filename="InfoPropertiesView.cpp" line="547"/>
         <source>Description</source>
         <translation>Açıklama</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="448"/>
+        <location filename="InfoPropertiesView.cpp" line="553"/>
         <source>File size</source>
         <translation>Dosya Boyutu</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="449"/>
+        <location filename="InfoPropertiesView.cpp" line="554"/>
         <source>Creation date/time</source>
         <translation>Oluşturulma Tarihi/Zamanı</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="450"/>
+        <location filename="InfoPropertiesView.cpp" line="555"/>
         <source>Modified date/time</source>
         <translation>Değiştirilme Tarihi/Zamanı</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="451"/>
+        <location filename="InfoPropertiesView.cpp" line="556"/>
         <source>Accessed date/time</source>
         <translation>Erişme Tarihi/Zamanı</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="453"/>
+        <location filename="InfoPropertiesView.cpp" line="558"/>
         <source>Rating</source>
         <translation>Puanlama</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="457"/>
+        <location filename="InfoPropertiesView.cpp" line="562"/>
         <source>Colour Label</source>
         <translation>Renk Etiketi</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="467"/>
+        <location filename="InfoPropertiesView.cpp" line="572"/>
         <source>File&apos;s icon</source>
         <translation>Dosya Simgesi</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="482"/>
+        <location filename="InfoPropertiesView.cpp" line="587"/>
         <source>Annotation</source>
         <translation>Not</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="501"/>
+        <location filename="InfoPropertiesView.cpp" line="607"/>
         <source>Video</source>
         <translation>Video</translation>
     </message>
     <message>
-        <location filename="InfoPropertiesView.cpp" line="519"/>
-        <location filename="InfoPropertiesView.cpp" line="538"/>
+        <location filename="InfoPropertiesView.cpp" line="625"/>
+        <location filename="InfoPropertiesView.cpp" line="644"/>
         <source>Audio</source>
         <translation>Ses</translation>
     </message>
@@ -20641,7 +20905,7 @@ Do you want to continue?</source>
         <translation>Tür</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="5167"/>
+        <location filename="ItemModel.cpp" line="5168"/>
         <source>New Folder %1</source>
         <translation>Yeni Klasör %1</translation>
     </message>
@@ -20649,13 +20913,13 @@ Do you want to continue?</source>
 <context>
     <name>ItemProcess</name>
     <message>
-        <location filename="ItemProcess.cpp" line="304"/>
+        <location filename="ItemProcess.cpp" line="306"/>
         <source>Lossless Crop</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="305"/>
-        <location filename="ItemProcess.cpp" line="373"/>
+        <location filename="ItemProcess.cpp" line="307"/>
+        <location filename="ItemProcess.cpp" line="375"/>
         <source>JPEG lossless operation will modify original file(s), and may remove some unused pixels (width and height must be multiple of 8 pixels)!
 
 Do you want to continue?</source>
@@ -20664,47 +20928,47 @@ Do you want to continue?</source>
 Devam etmek istiyor musunuz?</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="329"/>
-        <location filename="ItemProcess.cpp" line="361"/>
-        <location filename="ItemProcess.cpp" line="414"/>
-        <location filename="ItemProcess.cpp" line="507"/>
+        <location filename="ItemProcess.cpp" line="331"/>
+        <location filename="ItemProcess.cpp" line="363"/>
+        <location filename="ItemProcess.cpp" line="416"/>
+        <location filename="ItemProcess.cpp" line="509"/>
         <source>Problem</source>
         <translation>Problem</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="330"/>
-        <location filename="ItemProcess.cpp" line="362"/>
-        <location filename="ItemProcess.cpp" line="415"/>
+        <location filename="ItemProcess.cpp" line="332"/>
+        <location filename="ItemProcess.cpp" line="364"/>
+        <location filename="ItemProcess.cpp" line="417"/>
         <source>An error has occurred, the lossless rotation can&apos;t be executed.</source>
         <oldsource>An error occured, the lossless rotation can&apos;t be executed.</oldsource>
         <translation type="unfinished">Bir hata oluştu, kayıpsız döndürme çalıştırılamıyor.</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="372"/>
+        <location filename="ItemProcess.cpp" line="374"/>
         <source>Lossless Operation</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="450"/>
-        <location filename="ItemProcess.cpp" line="460"/>
-        <location filename="ItemProcess.cpp" line="468"/>
-        <location filename="ItemProcess.cpp" line="474"/>
+        <location filename="ItemProcess.cpp" line="452"/>
+        <location filename="ItemProcess.cpp" line="462"/>
+        <location filename="ItemProcess.cpp" line="470"/>
+        <location filename="ItemProcess.cpp" line="476"/>
         <source>Info</source>
         <translation>Bilgi</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="451"/>
-        <location filename="ItemProcess.cpp" line="469"/>
+        <location filename="ItemProcess.cpp" line="453"/>
+        <location filename="ItemProcess.cpp" line="471"/>
         <source>This file contains more than one page/image, so it&apos;s not possible to rotate it.</source>
         <translation>Bu dosya birden fazla resim/sayfa içermektedir, bu nedenle döndürme işlemi yapmak mümkün değildir.</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="461"/>
+        <location filename="ItemProcess.cpp" line="463"/>
         <source>This file uses a nonwritable format, so it&apos;s not possible to rotate it.</source>
         <translation>Bu dosya yazılamayan bir format kullanmaktadır,bu nedenle döndürme işlemi yapmak mümkün değildir.</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="475"/>
+        <location filename="ItemProcess.cpp" line="477"/>
         <source>Image will be converted to 24-bit RGB (8bits per channel). 
 
 Do you want to continue?</source>
@@ -20716,7 +20980,7 @@ Do you want to continue?</oldsource>
 Devam etmek istiyor musunuz?</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="508"/>
+        <location filename="ItemProcess.cpp" line="510"/>
         <source>An error has occurred.</source>
         <oldsource>An error occured.</oldsource>
         <translation type="unfinished">Bir hata oluştu.</translation>
@@ -25525,7 +25789,7 @@ You can change it in Settings › Catalog.</oldsource>
 <context>
     <name>Rename</name>
     <message>
-        <location filename="ItemModel.cpp" line="4760"/>
+        <location filename="ItemModel.cpp" line="4761"/>
         <source>An error has occurred during renaming!</source>
         <oldsource>An error occured during renaming!</oldsource>
         <translation type="unfinished">Yeniden adlandırma sırasında bir hata oluştu!</translation>
