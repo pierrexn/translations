@@ -345,7 +345,7 @@
     <name>ActionPanelItem</name>
     <message>
         <source>Enable/Disable this action</source>
-        <translation type="unfinished"></translation>
+        <translation>Activează/Dezactivează această acțiune</translation>
     </message>
 </context>
 <context>
@@ -978,11 +978,11 @@ Vrei să ștergi favoritul „%1”?</translation>
     </message>
     <message>
         <source>Previous file</source>
-        <translation type="unfinished">Fișierul anterior</translation>
+        <translation>Fișierul anterior</translation>
     </message>
     <message>
         <source>Next file</source>
-        <translation type="unfinished">Următorul fișier</translation>
+        <translation>Fișierul următor</translation>
     </message>
 </context>
 <context>
@@ -1023,178 +1023,178 @@ Vrei să ștergi favoritul „%1”?</translation>
     <name>ContentCredentials</name>
     <message>
         <source>file too large</source>
-        <translation type="unfinished"></translation>
+        <translation>Fișierul e prea mare</translation>
     </message>
     <message>
         <source>Not verified (Content Credentials add-on not installed)</source>
-        <translation type="unfinished"></translation>
+        <translation>Neverificat (suplimentul Content Credentials (Credențialele conținutului) nu este instalat)</translation>
     </message>
     <message>
         <source>Not verified: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Neverificat: %1</translation>
     </message>
     <message>
         <source>Invalid</source>
-        <translation type="unfinished"></translation>
+        <translation>Invalid (Nevalid)</translation>
     </message>
     <message>
         <source>Valid, unknown signer</source>
-        <translation type="unfinished"></translation>
+        <translation>Valid, semnatar necunoscut</translation>
     </message>
     <message>
         <source>Valid, trusted signer</source>
-        <translation type="unfinished"></translation>
+        <translation>Valid, semnatar de încredere</translation>
     </message>
     <message>
         <source>Modified after signing</source>
-        <translation type="unfinished"></translation>
+        <translation>Modificat după semnare</translation>
     </message>
     <message>
         <source>Altered assertion</source>
-        <translation type="unfinished"></translation>
+        <translation>Atribuire modificată</translation>
     </message>
     <message>
         <source>Unknown signer</source>
-        <translation type="unfinished"></translation>
+        <translation>Semnatar necunoscut</translation>
     </message>
     <message>
         <source>Certificate expired</source>
-        <translation type="unfinished"></translation>
+        <translation>Certificatul a expirat</translation>
     </message>
     <message>
         <source>Certificate revoked</source>
-        <translation type="unfinished"></translation>
+        <translation>Certificatul a fost revocat</translation>
     </message>
     <message>
         <source>Invalid signature</source>
-        <translation type="unfinished"></translation>
+        <translation>Semnătura e invalidă</translation>
     </message>
     <message>
         <source>Missing or altered history</source>
-        <translation type="unfinished"></translation>
+        <translation>Istoric lipsă sau modificat</translation>
     </message>
     <message>
         <source>Created</source>
-        <translation type="unfinished"></translation>
+        <translation>Creat(ă)</translation>
     </message>
     <message>
         <source>Opened</source>
-        <translation type="unfinished"></translation>
+        <translation>Deschis(ă)</translation>
     </message>
     <message>
         <source>Edited</source>
-        <translation type="unfinished"></translation>
+        <translation>Editat(ă)</translation>
     </message>
     <message>
         <source>Metadata edited</source>
-        <translation type="unfinished"></translation>
+        <translation>Metadatele au fost editate</translation>
     </message>
     <message>
         <source>Color adjustments</source>
-        <translation type="unfinished"></translation>
+        <translation>Ajustări de culoare</translation>
     </message>
     <message>
         <source>Cropped</source>
-        <translation type="unfinished"></translation>
+        <translation>Decupat(ă) (Trunchiat(ă))</translation>
     </message>
     <message>
         <source>Resized</source>
-        <translation type="unfinished"></translation>
+        <translation>Redimensionat(ă)</translation>
     </message>
     <message>
         <source>Orientation changed</source>
-        <translation type="unfinished"></translation>
+        <translation>Orientarea a fost schimbată</translation>
     </message>
     <message>
         <source>Filtered</source>
-        <translation type="unfinished"></translation>
+        <translation>Filtrat(ă)</translation>
     </message>
     <message>
         <source>Drawing</source>
-        <translation type="unfinished">Desen</translation>
+        <translation>Desen</translation>
     </message>
     <message>
         <source>Placed</source>
-        <translation type="unfinished"></translation>
+        <translation>Plasat(ă)</translation>
     </message>
     <message>
         <source>Removed</source>
-        <translation type="unfinished"></translation>
+        <translation>Eliminat(ă)</translation>
     </message>
     <message>
         <source>Converted</source>
-        <translation type="unfinished"></translation>
+        <translation>Convertit(ă)</translation>
     </message>
     <message>
         <source>Transcoded</source>
-        <translation type="unfinished"></translation>
+        <translation>Transcodat(ă)</translation>
     </message>
     <message>
         <source>Repackaged</source>
-        <translation type="unfinished"></translation>
+        <translation>Reîmpachetat(ă)</translation>
     </message>
     <message>
         <source>Published</source>
-        <translation type="unfinished"></translation>
+        <translation>Publicat(ă)</translation>
     </message>
     <message>
         <source>Redacted</source>
-        <translation type="unfinished"></translation>
+        <translation>Redactat(ă)</translation>
     </message>
     <message>
         <source>Generated by AI</source>
-        <translation type="unfinished"></translation>
+        <translation>Generat(ă) de AI (IA)</translation>
     </message>
     <message>
         <source>Edited with AI</source>
-        <translation type="unfinished"></translation>
+        <translation>Editat(ă) cu AI (IA)</translation>
     </message>
     <message>
         <source>Composite including AI</source>
-        <translation type="unfinished"></translation>
+        <translation>Compozit care include AI (IA)</translation>
     </message>
     <message>
         <source>Algorithmic media</source>
-        <translation type="unfinished"></translation>
+        <translation>Media algoritmică</translation>
     </message>
     <message>
         <source>Digital capture</source>
-        <translation type="unfinished"></translation>
+        <translation>Captură digitală</translation>
     </message>
     <message>
         <source>Computational capture</source>
-        <translation type="unfinished"></translation>
+        <translation>Captură computațională</translation>
     </message>
     <message>
         <source>Composite capture</source>
-        <translation type="unfinished"></translation>
+        <translation>Captură compozită</translation>
     </message>
     <message>
         <source>Composite</source>
-        <translation type="unfinished"></translation>
+        <translation>Compozit</translation>
     </message>
     <message>
         <source>Screen capture</source>
-        <translation type="unfinished"></translation>
+        <translation>Captură de ecran</translation>
     </message>
     <message>
         <source>Digital creation</source>
-        <translation type="unfinished"></translation>
+        <translation>Creație digitală</translation>
     </message>
     <message>
         <source>Scanned film</source>
-        <translation type="unfinished"></translation>
+        <translation>Film scanat</translation>
     </message>
     <message>
         <source>Scanned print</source>
-        <translation type="unfinished"></translation>
+        <translation>Imprimare (Tipăritură) scanată</translation>
     </message>
 </context>
 <context>
     <name>Convert</name>
     <message>
         <source>HLS</source>
-        <translation>HLS</translation>
+        <translation>HLS (Nuanță, luminozitate și saturație)</translation>
     </message>
     <message>
         <source>Band</source>
@@ -1744,7 +1744,7 @@ Vrei să ștergi favoritul „%1”?</translation>
     </message>
     <message>
         <source>Update</source>
-        <translation type="unfinished"></translation>
+        <translation>Actualizare</translation>
     </message>
 </context>
 <context>
@@ -3696,33 +3696,35 @@ Ieșirile pentru codul poștal (codul ZIP), adresa email sau adresa FTP nu sunt 
     </message>
     <message>
         <source>Copy to clipboard</source>
-        <translation type="unfinished">Copiază în clipboard</translation>
+        <translation>Copiază în clipboard</translation>
     </message>
     <message>
         <source>Current settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Setările curente</translation>
     </message>
     <message>
         <source>Reload preset</source>
-        <translation type="unfinished"></translation>
+        <translation>Reîncarcă presetarea</translation>
     </message>
     <message>
         <source>The preset &quot;%1&quot; has been modified.
 
 Reload it and discard the changes?</source>
-        <translation type="unfinished"></translation>
+        <translation>Presetarea „%1” a fost modificată.
+
+O reîncarci și renunți la modificări?</translation>
     </message>
     <message>
         <source>Reload</source>
-        <translation type="unfinished">Reîncarcă</translation>
+        <translation>Reîncarcă</translation>
     </message>
     <message>
         <source>Original kept: converted file was larger (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>S-a păstrat varianta originală: fișierul convertit este mai mare (%1)</translation>
     </message>
     <message>
         <source>Original kept, converted file larger:</source>
-        <translation type="unfinished"></translation>
+        <translation>S-a păstrat varianta originală, fișierul convertit e mai mare:</translation>
     </message>
 </context>
 <context>
@@ -4679,7 +4681,7 @@ Reload it and discard the changes?</source>
     </message>
     <message>
         <source>Use this output for all active presets</source>
-        <translation type="unfinished"></translation>
+        <translation>Folosește această ieșire pentru toate presetările active</translation>
     </message>
 </context>
 <context>
@@ -5849,27 +5851,27 @@ Reload it and discard the changes?</source>
     </message>
     <message>
         <source>Repeat</source>
-        <translation type="unfinished"></translation>
+        <translation>Repetă</translation>
     </message>
     <message>
         <source>None</source>
-        <translation type="unfinished"></translation>
+        <translation>Nici una</translation>
     </message>
     <message>
         <source>Tile</source>
-        <translation type="unfinished">Dală (Mozaic)</translation>
+        <translation>Dală (Mozaic)</translation>
     </message>
     <message>
         <source>Staggered tile</source>
-        <translation type="unfinished"></translation>
+        <translation>Dală dispusă decalat</translation>
     </message>
     <message>
         <source>X spacing</source>
-        <translation type="unfinished"></translation>
+        <translation>Spațiere pe axa X</translation>
     </message>
     <message>
         <source>Y spacing</source>
-        <translation type="unfinished"></translation>
+        <translation>Spațiere pe axa Y</translation>
     </message>
 </context>
 <context>
@@ -6026,11 +6028,11 @@ Reload it and discard the changes?</source>
     </message>
     <message>
         <source>Spacing</source>
-        <translation type="unfinished">Spațiere</translation>
+        <translation>Spațiere</translation>
     </message>
     <message>
         <source>Staggered</source>
-        <translation type="unfinished"></translation>
+        <translation>Decalat</translation>
     </message>
 </context>
 <context>
@@ -7987,7 +7989,7 @@ Dorești să-ți salvezi modificările?</translation>
     </message>
     <message>
         <source>Insert</source>
-        <translation>Introduce</translation>
+        <translation>Inserare</translation>
     </message>
     <message>
         <source>5: Normal</source>
@@ -8295,7 +8297,7 @@ Te rugăm să te asiguri că fișierele nu sunt în modul doar citire!</translat
     <name>DlgLayoutClass</name>
     <message>
         <source>Apply</source>
-        <translation>Aplica</translation>
+        <translation>Se aplică</translation>
     </message>
     <message>
         <source>Cancel</source>
@@ -8469,141 +8471,144 @@ Te rugăm să te asiguri că fișierele nu sunt în modul doar citire!</translat
     <name>DlgPeople</name>
     <message>
         <source>Search Faces</source>
-        <translation type="unfinished"></translation>
+        <translation>Caută fețe</translation>
     </message>
     <message>
         <source>Stop</source>
-        <translation type="unfinished"></translation>
+        <translation>Oprește (Stop)</translation>
     </message>
     <message>
         <source>Apply</source>
-        <translation type="unfinished"></translation>
+        <translation>Se aplică</translation>
     </message>
     <message>
         <source>Hide face</source>
-        <translation type="unfinished"></translation>
+        <translation>Ascunde fața</translation>
     </message>
     <message>
         <source>Not a face</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu este o față</translation>
     </message>
     <message>
         <source>Ctrl+S</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+S</translation>
     </message>
     <message>
         <source>Write...</source>
-        <translation type="unfinished">Scrie...</translation>
+        <translation>Scrie...</translation>
     </message>
     <message>
         <source>Grouping faces needs the latest version of the FaceTag add-on.
 Update it now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Gruparea fețelor necesită cea mai recentă versiune a extensiei FaceTag.
+O actualizezi acum?</translation>
     </message>
     <message>
         <source>Clear the name</source>
-        <translation type="unfinished"></translation>
+        <translation>Șterge numele</translation>
     </message>
     <message>
         <source>This is %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Aceasta e %1</translation>
     </message>
     <message>
         <source>This is not %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Aceasta nu e %1</translation>
     </message>
     <message>
         <source>Show again</source>
-        <translation type="unfinished"></translation>
+        <translation>Afișează din nou</translation>
     </message>
     <message>
         <source>Not this person</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu această persoană</translation>
     </message>
     <message>
         <source>Names have been given to faces.
 
 Do you want to write them?</source>
-        <translation type="unfinished"></translation>
+        <translation>Au fost atribuite nume unor fețe.
+
+Vrei să le scrii?</translation>
     </message>
     <message>
         <source>Analysing photos: %1 / %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Se analizează fotografiile: %1 / %2</translation>
     </message>
     <message numerus="yes">
         <source>%n photo(s) analysed</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n fotografie analizată</numerusform>
+            <numerusform>%n fotografii analizate</numerusform>
+            <numerusform>%n de fotografii analizate</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n face(s) to name</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n față căreia trebuie să i se dea nume</numerusform>
+            <numerusform>%n fețe cărora trebuie să li se dea nume</numerusform>
+            <numerusform>%n de fețe cărora trebuie să li se dea nume</numerusform>
         </translation>
     </message>
     <message>
         <source>Hidden</source>
-        <translation type="unfinished"></translation>
+        <translation>Ascunsă</translation>
     </message>
     <message>
         <source>Can&apos;t be compared</source>
-        <translation type="unfinished"></translation>
+        <translation>Nu poate fi comparată</translation>
     </message>
     <message>
         <source>Looking for faces...</source>
-        <translation type="unfinished"></translation>
+        <translation>Se caută fețe...</translation>
     </message>
     <message>
         <source>No face to name.</source>
-        <translation type="unfinished"></translation>
+        <translation>Niciun chip nu e asociat cu numele.</translation>
     </message>
     <message numerus="yes">
         <source>%n face(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n față</numerusform>
+            <numerusform>%n fețe</numerusform>
+            <numerusform>%n de fețe</numerusform>
         </translation>
     </message>
     <message>
         <source>Named: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Numită: %1</translation>
     </message>
     <message>
         <source>Suggestion: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Sugestie: %1</translation>
     </message>
     <message>
         <source>Who is it?</source>
-        <translation type="unfinished"></translation>
+        <translation>Cine e?</translation>
     </message>
     <message numerus="yes">
         <source>%n file(s) to write</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n fișier de scris</numerusform>
+            <numerusform>%n fișiere de scris</numerusform>
+            <numerusform>%n de fișiere de scris</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>Write the face regions of %n file(s)?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Să se scrie regiunile feței dintr-un fișier?</numerusform>
+            <numerusform>Să se scrie regiunile feței %n fișiere?</numerusform>
+            <numerusform>Să se scrie regiunile feței %n de fișiere?</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <source>%n face(s) not named: the person is already in the photo.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n față neidentificată: persoana se află deja în fotografie.</numerusform>
+            <numerusform>%n fețe neidentificate: persoana se află deja în fotografie.</numerusform>
+            <numerusform>%n de fețe neidentificate: persoana se află deja în fotografie.</numerusform>
         </translation>
     </message>
 </context>
@@ -8615,7 +8620,7 @@ Do you want to write them?</source>
     </message>
     <message>
         <source>Restart XnView MP to use the updated add-ons and plugins.</source>
-        <translation type="unfinished"></translation>
+        <translation>Repornește XnView MP pentru a utiliza modulele suplimentare și pluginurile actualizate.</translation>
     </message>
 </context>
 <context>
@@ -8986,7 +8991,7 @@ Do you want to write them?</source>
     </message>
     <message>
         <source>Apply</source>
-        <translation>Aplică</translation>
+        <translation>Se aplică</translation>
     </message>
     <message>
         <source>Apply to image</source>
@@ -10212,7 +10217,7 @@ Vrei să le redenumești?</translation>
     </message>
     <message>
         <source>Keep the rating filter when changing folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Păstrează filtrul de evaluare la schimbarea folderului (dosarului)</translation>
     </message>
 </context>
 <context>
@@ -11280,11 +11285,11 @@ Dorești să-l reatribui?</translation>
     <name>DlgSettingsInterfaceClass</name>
     <message>
         <source>Tab</source>
-        <translation>Filă</translation>
+        <translation>Filă (Tab)</translation>
     </message>
     <message>
         <source>Icon</source>
-        <translation>Pictogramă</translation>
+        <translation>Pictogramă (Iconiță)</translation>
     </message>
     <message>
         <source>None</source>
@@ -12069,43 +12074,43 @@ Dorești să-l reatribui?</translation>
     </message>
     <message>
         <source>Details</source>
-        <translation type="unfinished">Detalii</translation>
+        <translation>Detalii</translation>
     </message>
     <message>
         <source>Lines under the filename in Browser &gt; View &gt; View as &gt; Thumbnails + Details.</source>
-        <translation type="unfinished"></translation>
+        <translation>Liniile sunt sub numele fișierului în Browser &gt; Vizualizare &gt; Vizualizare ca &gt; Miniaturi + Detalii.</translation>
     </message>
     <message>
         <source>Filter</source>
-        <translation type="unfinished">Filtru</translation>
+        <translation>Filtru</translation>
     </message>
     <message>
         <source>Insert the selected field in the selected cell</source>
-        <translation type="unfinished"></translation>
+        <translation>Inserează câmpul selectat în celula selectată</translation>
     </message>
     <message>
         <source>Add a line</source>
-        <translation type="unfinished"></translation>
+        <translation>Adaugă o linie</translation>
     </message>
     <message>
         <source>Remove the selected line</source>
-        <translation type="unfinished"></translation>
+        <translation>Șterge linia selectată</translation>
     </message>
     <message>
         <source>Move up</source>
-        <translation type="unfinished">Mută în sus</translation>
+        <translation>Mută în sus</translation>
     </message>
     <message>
         <source>Move down</source>
-        <translation type="unfinished">Mută în jos</translation>
+        <translation>Mută în jos</translation>
     </message>
     <message>
         <source>Default</source>
-        <translation type="unfinished"></translation>
+        <translation>Implicit</translation>
     </message>
     <message>
         <source>Use \t for a tab character, \n for a line break</source>
-        <translation type="unfinished"></translation>
+        <translation>Folosește \t pentru un caracter tab (tabulator), \n pentru o întrerupere de linie</translation>
     </message>
 </context>
 <context>
@@ -13067,38 +13072,41 @@ Vrei să continui?</translation>
     </message>
     <message>
         <source>Detect faces on open</source>
-        <translation type="unfinished"></translation>
+        <translation>Detectează fețele la deschidere</translation>
     </message>
     <message>
         <source>Use the proposed names (shown in italic) for the unnamed faces</source>
-        <translation type="unfinished"></translation>
+        <translation>Folosește numele propuse (indicate cu caractere italice/înclinate) pentru fețele fără nume</translation>
     </message>
     <message>
         <source>Accept suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>Acceptă sugestiile</translation>
     </message>
     <message>
         <source>Ctrl+Enter: write and go to the next file</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Enter: scrie și treci la următorul fișier</translation>
     </message>
     <message>
         <source>Write when changing file</source>
-        <translation type="unfinished"></translation>
+        <translation>Scrie în timp ce modifici fișierul</translation>
     </message>
     <message>
         <source>Name suggestions need the latest version of the FaceTag add-on.
 Update it now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Sugestiile de nume necesită cea mai recentă versiune a extensiei FaceTag.
+O actualizezi acum?</translation>
     </message>
     <message>
         <source>%1 is already the name of another face of this photo.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 este deja numele unei alte fețe a acestei fotografii.</translation>
     </message>
     <message>
         <source>Face regions of this file have been modified.
 
 Do you want to write them?</source>
-        <translation type="unfinished"></translation>
+        <translation>Zonele feței din acest fișier au fost modificate.
+
+Vrei să le scrii?</translation>
     </message>
 </context>
 <context>
@@ -13449,11 +13457,11 @@ Do you want to write them?</source>
     </message>
     <message>
         <source>Apply</source>
-        <translation>Aplică</translation>
+        <translation>Se aplică</translation>
     </message>
     <message>
         <source>User filter</source>
-        <translation>Filtrul utilizatorului</translation>
+        <translation>Filtru de utilizator</translation>
     </message>
     <message>
         <source>New filter</source>
@@ -14875,7 +14883,7 @@ Dorești să ștergi favoritul „%1”?</translation>
     </message>
     <message>
         <source>Comment, annotation</source>
-        <translation type="unfinished"></translation>
+        <translation>Comentariu, adnotare</translation>
     </message>
 </context>
 <context>
@@ -15987,51 +15995,51 @@ Vrei să continui?</translation>
     </message>
     <message>
         <source>Content Credentials</source>
-        <translation type="unfinished"></translation>
+        <translation>Date de identificare a conținutului (Credențialele conținutului)</translation>
     </message>
     <message>
         <source>Status</source>
-        <translation type="unfinished"></translation>
+        <translation>Stare</translation>
     </message>
     <message>
         <source>Issues</source>
-        <translation type="unfinished"></translation>
+        <translation>Probleme</translation>
     </message>
     <message>
         <source>Signed by</source>
-        <translation type="unfinished"></translation>
+        <translation>Semnat(ă) de</translation>
     </message>
     <message>
         <source>Signed on</source>
-        <translation type="unfinished"></translation>
+        <translation>Semnat(ă) pe</translation>
     </message>
     <message>
         <source>Software</source>
-        <translation type="unfinished">Software</translation>
+        <translation>Software</translation>
     </message>
     <message>
         <source>Source</source>
-        <translation type="unfinished">Sursă</translation>
+        <translation>Sursă</translation>
     </message>
     <message>
         <source>Actions</source>
-        <translation type="unfinished">Acțiuni</translation>
+        <translation>Acțiuni</translation>
     </message>
     <message>
         <source>Ingredients</source>
-        <translation type="unfinished"></translation>
+        <translation>Ingrediente</translation>
     </message>
     <message>
         <source>Manifests</source>
-        <translation type="unfinished"></translation>
+        <translation>Manifeste</translation>
     </message>
     <message>
         <source>Active manifest</source>
-        <translation type="unfinished"></translation>
+        <translation>Manifest activ</translation>
     </message>
     <message>
         <source>Size</source>
-        <translation type="unfinished"></translation>
+        <translation>Dimensiunea</translation>
     </message>
 </context>
 <context>
@@ -16077,7 +16085,7 @@ Vrei să continui?</translation>
     </message>
     <message>
         <source>Insert</source>
-        <translation>Introduce</translation>
+        <translation>Inserare</translation>
     </message>
     <message>
         <source>Copy into</source>
@@ -17558,14 +17566,14 @@ Vrei să continui?</translation>
     </message>
     <message>
         <source>Search faces...</source>
-        <translation type="unfinished"></translation>
+        <translation>Caută fețe...</translation>
     </message>
 </context>
 <context>
     <name>MenuGlobal</name>
     <message>
         <source>Tab</source>
-        <translation>Filă</translation>
+        <translation>Filă (Tab)</translation>
     </message>
     <message>
         <source>Quit</source>
@@ -18914,12 +18922,14 @@ Vrei să continui?</translation>
     <message>
         <source>Displays values on a linear scale, allowing extremely high peaks to be clipped (Photoshop-style). 
 Best for most images.</source>
-        <translation type="unfinished"></translation>
+        <translation>Afișează valorile pe o scară liniară, permițând limitarea vârfurilor extrem de înalte (în stil Photoshop).
+Cea mai bună opțiune pentru majoritatea imaginilor.</translation>
     </message>
     <message>
         <source>Compresses high peaks to keep them within the scale, making lower values more visible (asinh stretching). 
 Best for astrophotography and HDR images.</source>
-        <translation type="unfinished"></translation>
+        <translation>Comprimă vârfurile înalte pentru a le menține în scală, făcând mai vizibile valorile mai mici (întindere asinh).
+Cel mai bun pentru astrofotografie și imagini HDR.</translation>
     </message>
 </context>
 <context>
@@ -20059,11 +20069,11 @@ O poți schimba în Setări › Catalog.</translation>
     <name>TagEntryDelegate</name>
     <message>
         <source>Accept: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Acceptă: %1</translation>
     </message>
     <message>
         <source>Reject</source>
-        <translation type="unfinished"></translation>
+        <translation>Respinge</translation>
     </message>
 </context>
 <context>
@@ -20228,7 +20238,7 @@ O poți schimba în Setări › Catalog.</translation>
     </message>
     <message>
         <source>Apply</source>
-        <translation>Aplicare</translation>
+        <translation>Se aplică</translation>
     </message>
     <message>
         <source>Green</source>
@@ -20263,7 +20273,7 @@ O poți schimba în Setări › Catalog.</translation>
     </message>
     <message>
         <source>Apply</source>
-        <translation>Aplică</translation>
+        <translation>Se aplică</translation>
     </message>
     <message>
         <source>TYPE YOUR TEXT</source>
@@ -20282,7 +20292,7 @@ O poți schimba în Setări › Catalog.</translation>
     <name>ViewWatermarkAction</name>
     <message>
         <source>Apply</source>
-        <translation>Aplica</translation>
+        <translation>Se aplică</translation>
     </message>
     <message>
         <source>Cancel</source>
