@@ -88,7 +88,7 @@
     <string name="edit_date_shift_minutes">min</string>
     <string name="edit_date_shift_seconds">s</string>
     <string name="edit_date_apply">Aplicar</string>
-    <string name="edit_date_selection_count">%1$d selecionados</string>
+    <string name="edit_date_selection_count">Selecionados: %1$d</string>
 
     <!-- Painel de classificação -->
     <string name="edit_rating_title">Classificação</string>
@@ -312,7 +312,7 @@
     <string name="crop_rotate_reset">Repor a rotação</string>
     <string name="action_adjust">Editar</string>
     <string name="action_edit_with">Editar com…</string>
-    <string name="action_watermark">Marca d\'água</string>
+    <string name="action_watermark">Marca de água</string>
     <string name="action_draw">Desenhar</string>
     <string name="edit_adjust_exposure">Exposição</string>
     <string name="edit_adjust_brightness">Brilho</string>
@@ -353,7 +353,7 @@
     <string name="edit_curve_channel_red_name">Canal vermelho</string>
     <string name="edit_curve_channel_green_name">Canal verde</string>
     <string name="edit_curve_channel_blue_name">Canal azul</string>
-    <string name="edit_requires_android13">Exposição, realçes, sombras, vibração, vinheta e curvas requerem Android 13 ou posterior.</string>
+    <string name="edit_requires_android13">Exposição, realces, sombras, vibração, vinheta e curvas requerem Android 13 ou posterior.</string>
     <!-- Confirmação e resultados da eliminação / reciclagem -->
     <string name="delete_confirm_title">Eliminar %1$d ficheiro(s)?</string>
     <string name="delete_confirm_trash_text">Os ficheiros movidos para a reciclagem podem ser restaurados durante cerca de 30 dias.</string>
@@ -367,7 +367,7 @@
     <string name="delete_result_trashed_mixed">%1$d na reciclagem, %2$d eliminados definitivamente (cartão SD)</string>
     <string name="delete_result_deleted_partial">%1$d eliminados, %2$d falharam</string>
     <string name="delete_result_none">Nada eliminado</string>
-    <string name="delete_busy_retry">Alguns arquivos ainda estavam sendo gravados. Tente novamente em instantes.</string>
+    <string name="delete_busy_retry">Alguns ficheiros ainda estavam a ser gravados. Tente novamente dentro de momentos.</string>
     <string name="delete_cancelled_partial">Cancelado — %1$d eliminados</string>
     <string name="delete_no_trash_title">Eliminar definitivamente %1$d ficheiro(s)?</string>
     <string name="delete_no_trash_text">Este armazenamento não tem reciclagem, por isso estes ficheiros não podem ser movidos para lá. A eliminação não pode ser anulada.</string>
@@ -400,6 +400,24 @@
     <string name="compare_name_crc">%1$s · CRC %2$s</string>
     <string name="compare_diff_map">Mapa de diferenças</string>
     <string name="compare_comparing">A comparar…</string>
+    <string name="compare_details">Detalhes</string>
+    <string name="compare_details_differences_only">Apenas diferenças</string>
+    <string name="compare_details_all_fields">Todos os campos</string>
+    <string name="compare_details_loading">A ler metadados…</string>
+    <string name="compare_details_no_differences">Sem diferenças</string>
+    <string name="compare_details_different">Diferente</string>
+    <string name="compare_details_no_value">Sem valor</string>
+    <string name="compare_details_expanded">Expandido</string>
+    <string name="compare_details_collapsed">Recolhido</string>
+    <string name="compare_details_camera">Câmara</string>
+    <string name="compare_details_serial_number">Número de série</string>
+    <string name="compare_details_shutter_speed">Velocidade do obturador</string>
+    <string name="compare_details_flash">Flash</string>
+    <string name="compare_details_white_balance">Equilíbrio de brancos</string>
+    <string name="compare_details_flash_fired">Disparado</string>
+    <string name="compare_details_flash_not_fired">Não disparado</string>
+    <string name="compare_details_white_balance_auto">Automático</string>
+    <string name="compare_details_white_balance_manual">Manual</string>
     <!-- Mudança de nome em lote -->
     <string name="rename_title">Mudar o nome</string>
     <string name="rename_apply_count">Mudar o nome (%1$d)</string>
@@ -491,13 +509,13 @@
     <string name="tags_group_name">Nome do grupo</string>
     <string name="tags_create">Criar</string>
     <string name="tags_cancel">Cancelar</string>
-    <string name="cd_tags_display">Modo de apresentação</string>
+    <string name="cd_tags_display">Modo de visualização</string>
 
     <!-- Definições da apresentação -->
     <string name="slideshow_title">Apresentação</string>
     <string name="slideshow_resume">Retomar</string>
     <string name="slideshow_group_playback">Reprodução</string>
-    <string name="slideshow_group_display">Apresentação</string>
+    <string name="slideshow_group_display">Visualização</string>
     <string name="slideshow_group_video">Vídeos</string>
     <string name="slideshow_interval">Intervalo</string>
     <string name="slideshow_unit_minutes">min</string>
@@ -505,7 +523,7 @@
     <string name="slideshow_repeat">Repetir</string>
     <string name="slideshow_shuffle">Aleatório</string>
     <string name="slideshow_keep_screen_on">Manter o ecrã ligado</string>
-    <string name="slideshow_fit_label">Modo de apresentação</string>
+    <string name="slideshow_fit_label">Modo de visualização</string>
     <string name="slideshow_fit_fit">Ajustar</string>
     <string name="slideshow_fit_fill">Preencher</string>
     <string name="slideshow_transition_label">Transição</string>
@@ -513,7 +531,7 @@
     <string name="slideshow_transition_dissolve">Dissolver</string>
     <string name="slideshow_transition_push">Empurrar</string>
     <string name="slideshow_transition_zoom_fade">Desvanecer com zoom</string>
-    <string name="slideshow_transition_parallax">Deslize paralaxe</string>
+    <string name="slideshow_transition_parallax">Deslizamento com paralaxe</string>
     <string name="slideshow_transition_fade_black">Desvanecer para preto</string>
     <string name="slideshow_transition_fade_blur">Desvanecer desfocado</string>
     <string name="slideshow_transition_iris">Íris</string>
@@ -530,10 +548,10 @@
     <string name="slideshow_show_info">Mostrar informações</string>
     <string name="slideshow_info_position">Posição das informações</string>
     <string name="slideshow_info_top_left">Superior esquerdo</string>
-    <string name="slideshow_info_top_center">Superior centro</string>
+    <string name="slideshow_info_top_center">Superior central</string>
     <string name="slideshow_info_top_right">Superior direito</string>
     <string name="slideshow_info_bottom_left">Inferior esquerdo</string>
-    <string name="slideshow_info_bottom_center">Inferior centro</string>
+    <string name="slideshow_info_bottom_center">Inferior central</string>
     <string name="slideshow_info_bottom_right">Inferior direito</string>
 
     <!-- Painel de redimensionamento -->
@@ -573,6 +591,7 @@
     <string name="source_label_search">Pesquisa</string>
     <string name="drawer_favorites">Favoritos</string>
     <string name="drawer_bookmarks">Marcadores</string>
+    <string name="bookmark_rename_title">Mudar o nome do marcador</string>
     <string name="drawer_folders">Pastas</string>
     <string name="drawer_tags">Etiquetas</string>
     <string name="drawer_all_media">Galeria</string>
@@ -581,7 +600,7 @@
     <string name="album_camera">Câmara</string>
     <string name="album_download">Transferências</string>
     <string name="album_screenshots">Capturas de ecrã</string>
-    <string name="sheet_affichage_title">Apresentação</string>
+    <string name="sheet_affichage_title">Visualização</string>
     <string name="sheet_tab_group">Agrupar</string>
     <string name="sheet_tab_sort">Ordenar</string>
     <string name="layout_style_title">Estilo</string>
@@ -759,7 +778,7 @@
     <!-- Barra de estado -->
     <string name="empty_state">Sem ficheiros</string>
     <string name="status_indexing">A indexar a galeria… %1$d/%2$d</string>
-    <string name="status_toggle_labels">Mostrar ou ocultar as etiquetas</string>
+    <string name="status_toggle_labels">Mostrar ou ocultar os rótulos</string>
     <string name="status_toggle_info">Mostrar ou ocultar a caixa de informação</string>
     <plurals name="entry_image_count">
         <item quantity="one">%1$d imagem</item>
@@ -777,6 +796,7 @@
     <!-- Visualizador -->
     <string name="viewer_title">Detalhes</string>
     <string name="viewer_long_press_hint">Mantenha premido para mostrar ou ocultar as informações</string>
+    <string name="viewer_brightness_level">Brilho %1$d%%</string>
     <string name="viewer_toggle_info">Mostrar ou ocultar as informações</string>
     <string name="viewer_previous_file">Ficheiro anterior</string>
     <string name="viewer_next_file">Ficheiro seguinte</string>
@@ -812,7 +832,7 @@
 
     <!-- Definições -->
     <string name="settings_title">Definições</string>
-    <string name="nav_back">Anterior</string>
+    <string name="nav_back">Voltar</string>
     <string name="settings_theme">Tema</string>
     <string name="settings_accent_color">Cor de destaque</string>
     <string name="accent_color_default">Laranja XnView</string>
@@ -877,12 +897,14 @@
     <string name="settings_badge_tags">Etiquetas</string>
     <string name="settings_badge_favorite">Favoritos</string>
     <string name="settings_badge_rating">Classificação</string>
-    <string name="settings_labels">Etiquetas das miniaturas</string>
-    <string name="settings_center_labels">Centrar o texto das etiquetas</string>
+    <string name="settings_badge_format">Formato de ficheiro</string>
+    <string name="settings_badge_format_summary">Na vista de lista: HEIC, RAW, WEBP…</string>
+    <string name="settings_labels">Rótulos das miniaturas</string>
+    <string name="settings_center_labels">Centrar o texto dos rótulos</string>
     <string name="settings_section_general">Geral</string>
     <string name="settings_section_files">Ficheiros</string>
     <string name="settings_section_thumbnails">Miniaturas</string>
-    <string name="settings_section_badges">Distintivos</string>
+    <string name="settings_section_badges">Indicadores</string>
     <string name="settings_thumbnail_fit">Visualização das miniaturas</string>
     <string name="settings_thumbnail_fit_fill">Preencher (recortar)</string>
     <string name="settings_thumbnail_fit_whole">Imagem inteira</string>
@@ -892,6 +914,10 @@
     <string name="settings_thumbnail_corner_small">Pequenos</string>
     <string name="settings_thumbnail_corner_medium">Médios</string>
     <string name="settings_thumbnail_corner_large">Grandes</string>
+    <string name="settings_thumbnail_text_size">Tamanho do texto das miniaturas</string>
+    <string name="settings_thumbnail_text_normal">Normal</string>
+    <string name="settings_thumbnail_text_large">Grande</string>
+    <string name="settings_thumbnail_text_larger">Muito grande</string>
     <string name="settings_folder_thumbnail_count">Pré-visualização da pasta</string>
     <string name="settings_folder_thumbnail_count_one">Uma miniatura</string>
     <string name="settings_folder_thumbnail_count_four">Quatro miniaturas (2×2)</string>
@@ -906,11 +932,11 @@
     <string name="settings_preserve_dates">Manter as datas dos ficheiros ao editar</string>
     <string name="settings_keep_edit_backups">Guardar o original ao substituir</string>
     <string name="settings_keep_edit_backups_hint">Guardado 30 dias em Cópias de segurança</string>
-    <string name="settings_always_rename_copies">Renomear sempre as cópias</string>
+    <string name="settings_always_rename_copies">Mudar sempre o nome das cópias</string>
     <string name="settings_always_rename_copies_hint">Uma cópia é numerada mesmo que o nome esteja livre</string>
     <string name="settings_analytics">Estatísticas anónimas e relatórios de falhas</string>
     <string name="settings_overlay_transparency">Transparência da sobreposição</string>
-    <string name="settings_details_fit_width">Mostrar a imagem inteira em Detalhes</string>
+    <string name="settings_details_fit_width">Imagem sem recorte em Detalhes</string>
     <string name="settings_details_fit_width_summary">Ajusta a imagem à metade superior do ecrã em vez de a recortar</string>
     <string name="settings_loop_videos">Reproduzir vídeos em ciclo</string>
     <string name="settings_loop_videos_summary">Cada vídeo recomeça quando termina. O botão Repetir do leitor também altera esta definição; a apresentação continua a avançar</string>
@@ -931,6 +957,8 @@
     <string name="viewer_tap_back">Fechar o visualizador</string>
     <string name="settings_advance_after_rating">Ir para a imagem seguinte após classificar</string>
     <string name="settings_advance_after_rating_summary">Aplica-se às estrelas da barra de ações rápidas que um toque na imagem mostra</string>
+    <string name="settings_brightness_gesture">Ajustar o brilho deslizando</string>
+    <string name="settings_brightness_gesture_summary">Deslize para cima ou para baixo na margem esquerda, em ecrã inteiro</string>
     <string name="quick_rating_remove">Remover a classificação</string>
     <string name="quick_rating_toggle">Mostrar ou ocultar a barra de ações rápidas</string>
     <plurals name="quick_rating_rate">
@@ -961,7 +989,7 @@
     <string name="field_file_duration">Duração</string>
 
     <!-- Etiquetas das miniaturas -->
-    <string name="label_add">Adicionar uma etiqueta</string>
+    <string name="label_add">Adicionar um rótulo</string>
     <string name="label_reorder">Reordenar</string>
     <string name="label_delete">Eliminar</string>
     <string name="cancel">Cancelar</string>
@@ -978,11 +1006,11 @@
     <string name="settings_section_selection_toolbar">Barra de ferramentas</string>
     <string name="settings_hidden_albums">Álbuns ocultos</string>
     <string name="hidden_albums_show_all">Mostrar todos</string>
-    <string name="hidden_albums_empty">Nenhum álbum oculto. Mantenha um álbum pressionado para o ocultar.</string>
+    <string name="hidden_albums_empty">Nenhum álbum oculto. Mantenha um álbum premido para o ocultar.</string>
     <string name="hidden_albums_show">Mostrar %1$s</string>
     <string name="settings_hidden_folders">Pastas ocultas</string>
-    <string name="hidden_folders_show_all">Mostrar tudo</string>
-    <string name="hidden_folders_empty">Nenhuma pasta oculta. Mantenha uma pasta pressionada na memória do dispositivo para a ocultar.</string>
+    <string name="hidden_folders_show_all">Mostrar todas</string>
+    <string name="hidden_folders_empty">Nenhuma pasta oculta. Mantenha uma pasta premida na memória do dispositivo para a ocultar.</string>
     <string name="hidden_folders_show">Mostrar %1$s</string>
     <string name="settings_all_files_access">Acesso a todos os ficheiros</string>
     <string name="settings_all_files_access_granted">Concedido</string>
@@ -995,11 +1023,11 @@
     <string name="convert_result_error_partial">%1$d convertidos, depois a conversão falhou</string>
     <string name="convert_result_original_not_kept">original sem cópia de segurança, mantido como ficheiro oculto na sua pasta</string>
     <string name="metadata_write_unsupported_format">Nada guardado: os ficheiros %1$s ainda não podem armazenar metadados</string>
-    <string name="settings_type_label_colors">Cor das etiquetas</string>
-    <string name="settings_type_label_colors_hint">Fundo da etiqueta apresentada sob cada miniatura, por formato de ficheiro.</string>
+    <string name="settings_type_label_colors">Cor dos rótulos</string>
+    <string name="settings_type_label_colors_hint">Fundo do rótulo apresentado sob cada miniatura, por formato de ficheiro.</string>
     <string name="settings_type_label_reset_all">Repor as cores predefinidas</string>
     <string name="settings_type_label_reset_one">Predefinido</string>
-    <string name="settings_type_label_preview">Etiqueta de exemplo</string>
+    <string name="settings_type_label_preview">Rótulo de exemplo</string>
     <string name="color_wheel">Roda de cores</string>
     <string name="color_wheel_state">Matiz %1$d graus, saturação %2$d por cento</string>
     <string name="color_brightness">Brilho</string>
@@ -1088,9 +1116,9 @@
     <string name="watermark_anchor_top_start">Superior esquerdo</string>
     <string name="watermark_anchor_top_center">Superior central</string>
     <string name="watermark_anchor_top_end">Superior direito</string>
-    <string name="watermark_anchor_center_start">Meio esquerdo</string>
+    <string name="watermark_anchor_center_start">Centro esquerdo</string>
     <string name="watermark_anchor_center">Centro</string>
-    <string name="watermark_anchor_center_end">Meio direito</string>
+    <string name="watermark_anchor_center_end">Centro direito</string>
     <string name="watermark_anchor_bottom_start">Inferior esquerdo</string>
     <string name="watermark_anchor_bottom_center">Inferior central</string>
     <string name="watermark_anchor_bottom_end">Inferior direito</string>
@@ -1117,8 +1145,8 @@
     <string name="watermark_pixels_unit">px</string>
     <string name="watermark_size_smaller">Reduzir %1$d px</string>
     <string name="watermark_size_larger">Aumentar %1$d px</string>
-    <string name="watermark_size_fixed_hint">A altura segue as proporções da marca d\'água; a mesma largura em cada imagem do lote.</string>
-    <string name="watermark_size_readout">Marca d\'água: %1$d × %2$d px</string>
+    <string name="watermark_size_fixed_hint">A altura segue as proporções da marca de água; a mesma largura em cada imagem do lote.</string>
+    <string name="watermark_size_readout">Marca de água: %1$d × %2$d px</string>
     <string name="watermark_color_custom">Outra cor…</string>
     <string name="watermark_ink_black">Preto</string>
     <string name="watermark_ink_white">Branco</string>
@@ -1170,7 +1198,7 @@
     <string name="draw_image_replace_short">Substituir</string>
     <string name="draw_rotation">Rotação</string>
     <string name="image_pick_unreadable">Não é possível usar esta imagem.</string>
-    <string name="image_pick_no_picker">Nenhum app para escolher imagens neste dispositivo.</string>
+    <string name="image_pick_no_picker">Nenhuma aplicação para escolher imagens neste dispositivo.</string>
     <!-- Network locations (read-only SMB browsing) -->
     <string name="drawer_network">Rede</string>
     <string name="remote_add_location">Adicionar localização</string>
@@ -1235,6 +1263,7 @@
     <string name="remote_video_unplayable">Não é possível reproduzir este vídeo.</string>
     <string name="remote_video_no_seek">Este servidor só envia ficheiros inteiros, por isso este vídeo só pode ser reproduzido desde o início, sem avançar nem recuar.</string>
     <string name="remote_video_play_from_start">Reproduzir desde o início</string>
+    <string name="cd_play_video">Reproduzir vídeo</string>
     <string name="remote_file_too_large">%1$s é demasiado grande para pré-visualizar através da rede (mais de %2$d MB).</string>
     <string name="remote_not_an_image">%1$s não é uma imagem que o XnView consiga mostrar.</string>
     <string name="remote_open_copying">A transferir da localização de rede…</string>
@@ -1269,6 +1298,10 @@
     <string name="remote_nearby_media_none">Nenhum servidor multimédia encontrado por perto. Algumas redes bloqueiam a pesquisa: introduza o endereço acima.</string>
     <string name="remote_err_not_local_network">Este endereço não está na sua rede local. Só é possível abrir servidores multimédia da rede local.</string>
     <string name="remote_err_no_space">Não há espaço de armazenamento livre suficiente neste dispositivo para transferir este ficheiro.</string>
+    <string name="remote_copy_to_device">Copiar para o dispositivo</string>
+    <string name="remote_copy_err_no_space">Não há espaço de armazenamento livre suficiente neste dispositivo para estes ficheiros.</string>
+    <string name="remote_copy_err_destination">Já não é possível escrever na pasta de destino.</string>
+    <string name="remote_copy_err_write">Não foi possível guardar um ficheiro neste dispositivo.</string>
     <string name="remote_type_webdav">WebDAV / Nextcloud</string>
     <string name="remote_field_webdav_url_hint">https://cloud.example.com, ou http:// apenas na rede local (http://192.168.1.10:5005)</string>
     <string name="remote_field_webdav_folder">Pasta (opcional)</string>
@@ -1294,7 +1327,7 @@
     <string name="remote_cert_forget">Esquecer</string>
     <string name="remote_review_certificate">Verificar o certificado</string>
     <string name="remote_sign_in_again">Iniciar sessão de novo</string>
-    <string name="remote_remove_app_password_message">A localização é removida deste dispositivo e a sua palavra-passe de aplicação do Nextcloud é revogada se o servidor estiver acessível. Nada é apagado no servidor.</string>
+    <string name="remote_remove_app_password_message">A localização é removida deste dispositivo e a sua palavra-passe de aplicação do Nextcloud é revogada se o servidor estiver acessível. Nada é eliminado no servidor.</string>
     <string name="remote_error_server_url_invalid">Introduza um endereço que comece por https:// ou http://</string>
     <plurals name="remote_test_ok_shares">
         <item quantity="one">Ligado: %1$d partilha encontrada</item>
@@ -1326,12 +1359,12 @@
     <string name="transfer_import_origin_undated">Exportadas pelo XnView %1$s</string>
     <string name="transfer_import_newer">Este ficheiro vem de uma versão mais recente do XnView: o que esta versão não conhece é ignorado.</string>
     <string name="transfer_import_rules">As listas (favoritos, localizações, pastas ocultas…) são acrescentadas às suas; as restantes definições substituem as suas. Poderá anular a importação depois.</string>
-    <string name="transfer_section_display">Apresentação e aspeto</string>
+    <string name="transfer_section_display">Visualização e aspeto</string>
     <string name="transfer_section_display_summary">Tema, idioma, ordenação, miniaturas, visualizador, apresentação de diapositivos</string>
     <string name="transfer_section_editing">Ficheiros e edição</string>
     <string name="transfer_section_editing_summary">Opções de ficheiros, conversão, opções de gravação, marca de água</string>
     <string name="transfer_section_folders">Pastas e álbuns</string>
-    <string name="transfer_section_folders_summary">Álbuns ocultos e afixados, pastas ocultas, capas, ordenação por pasta</string>
+    <string name="transfer_section_folders_summary">Álbuns ocultos e fixados, pastas ocultas, capas, ordenação por pasta</string>
     <string name="transfer_section_favorites">Favoritos e marcadores</string>
     <string name="transfer_section_favorites_summary">Pastas e álbuns marcados, imagens favoritas</string>
     <string name="transfer_section_tags">Etiquetas, filtros e pesquisa</string>
@@ -1349,7 +1382,8 @@
     <string name="transfer_file_empty">Este ficheiro não contém definições que esta versão do XnView consiga ler</string>
     <string name="transfer_undone">Importação anulada</string>
     <string name="transfer_undo_failed">Não foi possível anular a importação</string>
-    <string name="transfer_no_file_picker">Nenhuma app para escolher ficheiros neste dispositivo</string>
+    <string name="transfer_no_file_picker">Nenhuma aplicação para escolher ficheiros neste dispositivo</string>
+    <string name="folder_pick_no_picker">Nenhuma aplicação para escolher pastas neste dispositivo</string>
     <string name="transfer_import_recovered">Foi anulada uma importação de definições que tinha sido interrompida</string>
     <!-- XMP sidecars (forum t=51630) -->
     <string name="settings_read_xmp_sidecars">Ler ficheiros XMP associados</string>

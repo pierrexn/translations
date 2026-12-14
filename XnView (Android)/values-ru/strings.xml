@@ -79,7 +79,7 @@
     <string name="edit_date_target_exif_gps">EXIF GPS DateStamp</string>
     <string name="edit_date_target_xmp_create">XMP CreateDate</string>
     <string name="edit_date_source_now">Сейчас</string>
-    <string name="edit_date_source_file_mtime">Изменение файла</string>
+    <string name="edit_date_source_file_mtime">Дата изменения файла</string>
     <string name="edit_date_source_exif_taken">EXIF DateTimeOriginal</string>
     <string name="edit_date_source_exif_modify">EXIF ModifyDate</string>
     <string name="edit_date_source_exif_digitized">EXIF DigitizedDate</string>
@@ -242,7 +242,7 @@
     <string name="field_label_make">Производитель</string>
     <string name="field_label_model">Модель камеры</string>
     <string name="field_label_lens">Объектив</string>
-    <string name="field_label_software">Программа</string>
+    <string name="field_label_software">Программное обеспечение</string>
     <string name="field_label_user_comment">Комментарий пользователя</string>
     <string name="field_label_date_taken">Дата съёмки</string>
     <string name="field_label_date_digitized">Дата оцифровки</string>
@@ -259,7 +259,7 @@
     <string name="field_label_keywords">Ключевые слова</string>
     <string name="field_label_byline">Автор</string>
     <string name="field_label_byline_title">Должность автора</string>
-    <string name="field_label_credit">Источник материала</string>
+    <string name="field_label_credit">Указание авторства</string>
     <string name="field_label_source">Источник</string>
     <string name="field_label_program">Программа</string>
     <string name="field_label_object_name">Название документа</string>
@@ -321,8 +321,8 @@
     <string name="crop_aspect_original">Как у оригинала</string>
     <string name="crop_unreadable">Этот формат нельзя кадрировать: не удалось определить размер изображения.</string>
     <string name="crop_result_size">%1$d × %2$d → %3$d × %4$d px</string>
-    <string name="crop_tab_crop">Обрезать</string>
-    <string name="crop_tab_rotate">Повернуть</string>
+    <string name="crop_tab_crop">Кадрирование</string>
+    <string name="crop_tab_rotate">Поворот</string>
     <string name="crop_rotate_free">Свободно</string>
     <string name="crop_rotate_angle">%1$.1f°</string>
     <string name="crop_rotate_reset">Сбросить поворот</string>
@@ -354,7 +354,7 @@
     <string name="edit_histogram_toggle">Переключиться между яркостью и RGB</string>
     <string name="edit_reset_adjustment">Сбросить эту настройку</string>
     <string name="edit_apply">Применить</string>
-    <string name="edit_discard_title">Отклонить изменения?</string>
+    <string name="edit_discard_title">Не сохранять изменения?</string>
     <string name="edit_discard_text">Выполненные коррекции будут потеряны.</string>
     <string name="edit_discard_confirm">Не сохранять</string>
     <string name="edit_close">Закрыть редактор</string>
@@ -406,7 +406,7 @@
     <string name="compare_toggle_orientation">Сменить направление разделителя</string>
     <string name="compare_swap_sides">Поменять изображения местами</string>
     <string name="compare_toggle_histograms">Показать гистограммы</string>
-    <string name="compare_toggle_clipping">Показать клиппинг</string>
+    <string name="compare_toggle_clipping">Показать пересветы и провалы</string>
     <string name="compare_histogram_enlarge">Увеличить гистограмму</string>
     <string name="compare_histogram_shrink">Уменьшить гистограмму</string>
     <string name="compare_identical">100% совпадение</string>
@@ -416,6 +416,24 @@
     <string name="compare_name_crc">%1$s · CRC %2$s</string>
     <string name="compare_diff_map">Карта различий</string>
     <string name="compare_comparing">Сравнение…</string>
+    <string name="compare_details">Подробности</string>
+    <string name="compare_details_differences_only">Только различия</string>
+    <string name="compare_details_all_fields">Все поля</string>
+    <string name="compare_details_loading">Чтение метаданных…</string>
+    <string name="compare_details_no_differences">Различий нет</string>
+    <string name="compare_details_different">Отличается</string>
+    <string name="compare_details_no_value">Нет значения</string>
+    <string name="compare_details_expanded">Развёрнуто</string>
+    <string name="compare_details_collapsed">Свёрнуто</string>
+    <string name="compare_details_camera">Камера</string>
+    <string name="compare_details_serial_number">Серийный номер</string>
+    <string name="compare_details_shutter_speed">Выдержка</string>
+    <string name="compare_details_flash">Вспышка</string>
+    <string name="compare_details_white_balance">Баланс белого</string>
+    <string name="compare_details_flash_fired">Сработала</string>
+    <string name="compare_details_flash_not_fired">Не сработала</string>
+    <string name="compare_details_white_balance_auto">Авто</string>
+    <string name="compare_details_white_balance_manual">Ручной</string>
     <!-- Пакетное переименование -->
     <string name="rename_title">Переименовать</string>
     <string name="rename_apply_count">Переименовать (%1$d)</string>
@@ -424,7 +442,7 @@
     <string name="rename_add_field">Вставить поле метаданных</string>
     <string name="rename_clear_pattern">Очистить шаблон</string>
     <string name="rename_counter_start">Начальное значение</string>
-    <string name="rename_counter_digits">Разрядов</string>
+    <string name="rename_counter_digits">Число разрядов</string>
     <string name="rename_counter_insert">Вставить</string>
     <string name="rename_progress_title">Переименование…</string>
     <string name="restore_progress_title">Восстановление…</string>
@@ -579,7 +597,7 @@
     <string name="source_removable">Съёмный накопитель</string>
     <!-- A removable volume's name, then its id ("1234-ABCD") telling it from a volume of the same name. -->
     <string name="source_volume_with_id">%1$s (%2$s)</string>
-    <string name="volume_removed">Устройство «%1$s» отключено</string>
+    <string name="volume_removed">Отключено: %1$s</string>
     <string name="volume_unavailable">Эта папка находится на неподключённом накопителе</string>
     <string name="source_pictures">Изображения</string>
     <string name="source_downloads">Загрузки</string>
@@ -595,6 +613,7 @@
     <string name="source_label_search">Поиск</string>
     <string name="drawer_favorites">Избранное</string>
     <string name="drawer_bookmarks">Закладки</string>
+    <string name="bookmark_rename_title">Переименовать закладку</string>
     <string name="drawer_folders">Папки</string>
     <string name="drawer_tags">Теги</string>
     <string name="drawer_all_media">Галерея</string>
@@ -634,10 +653,10 @@
     <string name="filter_chip_filename">Имя</string>
     <string name="filter_chip_image_width">Ширина</string>
     <string name="filter_chip_image_height">Высота</string>
-    <string name="filter_orientation_square">Квадрат</string>
+    <string name="filter_orientation_square">Квадратные</string>
     <string name="filter_orientation_landscape">Горизонтальные</string>
     <string name="filter_orientation_portrait">Вертикальные</string>
-    <string name="filter_orientation_panorama">Панорама</string>
+    <string name="filter_orientation_panorama">Панорамные</string>
     <string name="filter_filename_hint">Поиск по имени файла…</string>
     <string name="filter_text_search_hint">Поиск…</string>
     <string name="filter_filename_mode_is">Совпадает</string>
@@ -786,7 +805,7 @@
     <string name="empty_state">Нет файлов</string>
     <string name="status_indexing">Индексация галереи… %1$d/%2$d</string>
     <string name="status_toggle_labels">Показать или скрыть подписи</string>
-    <string name="status_toggle_info">Показать или скрыть информационное поле</string>
+    <string name="status_toggle_info">Показать или скрыть информационный блок</string>
     <plurals name="entry_image_count">
         <item quantity="one">%1$d изображение</item>
         <item quantity="few">%1$d изображения</item>
@@ -809,6 +828,7 @@
     <!-- Просмотр -->
     <string name="viewer_title">Сведения</string>
     <string name="viewer_long_press_hint">Удерживайте, чтобы показать или скрыть информацию</string>
+    <string name="viewer_brightness_level">Яркость %1$d%%</string>
     <string name="viewer_toggle_info">Показать или скрыть информацию</string>
     <string name="viewer_previous_file">Предыдущий файл</string>
     <string name="viewer_next_file">Следующий файл</string>
@@ -909,6 +929,8 @@
     <string name="settings_badge_tags">Теги</string>
     <string name="settings_badge_favorite">Избранное</string>
     <string name="settings_badge_rating">Оценка</string>
+    <string name="settings_badge_format">Формат файла</string>
+    <string name="settings_badge_format_summary">В виде списка: HEIC, RAW, WEBP…</string>
     <string name="settings_labels">Подписи миниатюр</string>
     <string name="settings_center_labels">Выравнивать подписи по центру</string>
     <string name="settings_section_general">Общие</string>
@@ -924,6 +946,10 @@
     <string name="settings_thumbnail_corner_small">Небольшое</string>
     <string name="settings_thumbnail_corner_medium">Среднее</string>
     <string name="settings_thumbnail_corner_large">Большое</string>
+    <string name="settings_thumbnail_text_size">Размер текста на миниатюрах</string>
+    <string name="settings_thumbnail_text_normal">Обычный</string>
+    <string name="settings_thumbnail_text_large">Крупный</string>
+    <string name="settings_thumbnail_text_larger">Очень крупный</string>
     <string name="settings_folder_thumbnail_count">Превью папки</string>
     <string name="settings_folder_thumbnail_count_one">Одна миниатюра</string>
     <string name="settings_folder_thumbnail_count_four">Четыре миниатюры (2×2)</string>
@@ -937,12 +963,12 @@
     <string name="settings_show_hidden">Показывать скрытые файлы</string>
     <string name="settings_preserve_dates">Сохранять даты файлов при изменении</string>
     <string name="settings_keep_edit_backups">Сохранять оригинал при перезаписи</string>
-    <string name="settings_keep_edit_backups_hint">30 дней в «Резервных копиях»</string>
+    <string name="settings_keep_edit_backups_hint">Хранится 30 дней в «Резервных копиях»</string>
     <string name="settings_always_rename_copies">Всегда переименовывать копии</string>
     <string name="settings_always_rename_copies_hint">Копия получает номер, даже если её имя свободно</string>
     <string name="settings_analytics">Анонимная статистика и отчёты о сбоях</string>
     <string name="settings_overlay_transparency">Прозрачность подложки</string>
-    <string name="settings_details_fit_width">Показывать изображение в «Сведениях» целиком</string>
+    <string name="settings_details_fit_width">Изображение в «Сведениях» без обрезки</string>
     <string name="settings_details_fit_width_summary">Вписывает изображение в верхнюю половину экрана, не обрезая его</string>
     <string name="settings_loop_videos">Повторять видео</string>
     <string name="settings_loop_videos_summary">Видео начинается заново после окончания. Кнопка повтора в плеере тоже меняет этот параметр; слайд-шоу всё равно переходит дальше</string>
@@ -963,6 +989,8 @@
     <string name="viewer_tap_back">Закрыть просмотр</string>
     <string name="settings_advance_after_rating">Переходить к следующему изображению после оценки</string>
     <string name="settings_advance_after_rating_summary">Относится к звёздам панели быстрых действий, которая появляется при касании изображения</string>
+    <string name="settings_brightness_gesture">Яркость свайпом</string>
+    <string name="settings_brightness_gesture_summary">Проведите вверх или вниз у левого края в полноэкранном режиме</string>
     <string name="quick_rating_remove">Снять оценку</string>
     <string name="quick_rating_toggle">Показать или скрыть панель быстрых действий</string>
     <plurals name="quick_rating_rate">
@@ -1035,7 +1063,7 @@
     <string name="settings_type_label_reset_one">По умолчанию</string>
     <string name="settings_type_label_preview">Пример подписи</string>
     <string name="color_wheel">Цветовой круг</string>
-    <string name="color_wheel_state">Тон %1$d градусов, насыщенность %2$d процентов</string>
+    <string name="color_wheel_state">Тон: %1$d°, насыщенность: %2$d%%</string>
     <string name="color_brightness">Яркость</string>
     <string name="color_hex">Шестнадцатеричный код</string>
     <string name="color_value_percent">%1$d%%</string>
@@ -1052,7 +1080,7 @@
     <string name="search_value_clear">Очистить это значение</string>
     <string name="search_value_select">Выбрать значение</string>
     <string name="search_size_unit">Единица размера</string>
-    <string name="search_date_with_time">С временем</string>
+    <string name="search_date_with_time">С указанием времени</string>
     <string name="search_date_pick">Выбрать дату</string>
     <string name="search_date_clear">Очистить дату</string>
     <string name="search_date_hint">ГГГГ-ММ-ДД</string>
@@ -1151,8 +1179,8 @@
     <string name="watermark_draw_undo">Отменить последний штрих</string>
     <string name="watermark_draw_clear">Очистить рисунок</string>
     <string name="watermark_pixels_unit">px</string>
-    <string name="watermark_size_smaller">Уже на %1$d px</string>
-    <string name="watermark_size_larger">Шире на %1$d px</string>
+    <string name="watermark_size_smaller">Сузить на %1$d px</string>
+    <string name="watermark_size_larger">Расширить на %1$d px</string>
     <string name="watermark_size_fixed_hint">Высота следует пропорциям водяного знака; одна и та же ширина на каждом изображении пакета.</string>
     <string name="watermark_size_readout">Водяной знак: %1$d × %2$d px</string>
     <string name="watermark_color_custom">Другой цвет…</string>
@@ -1172,7 +1200,7 @@
     <string name="draw_tool_eraser">Ластик</string>
     <string name="draw_tool_blur">Размытие</string>
     <string name="draw_tool_pixelate">Пикселизация</string>
-    <string name="draw_tool_obscure">Скрыть</string>
+    <string name="draw_tool_obscure">Маскировка</string>
     <string name="draw_tool_line">Линия</string>
     <string name="draw_tool_rect">Прямоугольник</string>
     <string name="draw_tool_oval">Овал</string>
@@ -1193,7 +1221,7 @@
     <string name="draw_line_style">Стиль линии</string>
     <string name="draw_style_solid">Сплошная</string>
     <string name="draw_style_dashed">Штриховая</string>
-    <string name="draw_style_dotted">Пунктирная</string>
+    <string name="draw_style_dotted">Точечная</string>
     <string name="draw_style_dash_dot">Штрихпунктирная</string>
     <string name="draw_style_zigzag">Зигзаг</string>
     <string name="draw_align_start">По левому краю</string>
@@ -1271,6 +1299,7 @@
     <string name="remote_video_unplayable">Не удаётся воспроизвести это видео.</string>
     <string name="remote_video_no_seek">Этот сервер передаёт только файлы целиком, поэтому это видео можно воспроизвести только с начала, без перемотки.</string>
     <string name="remote_video_play_from_start">Воспроизвести с начала</string>
+    <string name="cd_play_video">Воспроизвести видео</string>
     <string name="remote_file_too_large">Файл %1$s слишком велик для просмотра по сети (больше %2$d МБ).</string>
     <string name="remote_not_an_image">%1$s — не изображение, которое может показать XnView.</string>
     <string name="remote_open_copying">Загрузка из сетевого расположения…</string>
@@ -1305,6 +1334,10 @@
     <string name="remote_nearby_media_none">Медиасерверы поблизости не найдены. Некоторые сети блокируют поиск: введите адрес выше.</string>
     <string name="remote_err_not_local_network">Этот адрес не в вашей локальной сети. Открыть можно только медиасерверы локальной сети.</string>
     <string name="remote_err_no_space">На этом устройстве недостаточно свободного места, чтобы загрузить этот файл.</string>
+    <string name="remote_copy_to_device">Копировать на устройство</string>
+    <string name="remote_copy_err_no_space">На этом устройстве недостаточно свободного места для этих файлов.</string>
+    <string name="remote_copy_err_destination">В папку назначения больше нельзя записывать.</string>
+    <string name="remote_copy_err_write">Не удалось сохранить файл на этом устройстве.</string>
     <string name="remote_type_webdav">WebDAV / Nextcloud</string>
     <string name="remote_field_webdav_url_hint">https://cloud.example.com или http:// только в локальной сети (http://192.168.1.10:5005)</string>
     <string name="remote_field_webdav_folder">Папка (необязательно)</string>
@@ -1388,6 +1421,7 @@
     <string name="transfer_undone">Импорт отменён</string>
     <string name="transfer_undo_failed">Не удалось отменить импорт</string>
     <string name="transfer_no_file_picker">На этом устройстве нет приложения для выбора файлов</string>
+    <string name="folder_pick_no_picker">На этом устройстве нет приложения для выбора папок</string>
     <string name="transfer_import_recovered">Прерванный импорт настроек был отменён</string>
     <!-- XMP sidecars (forum t=51630) -->
     <string name="settings_read_xmp_sidecars">Читать XMP-файлы сопровождения</string>

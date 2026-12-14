@@ -402,6 +402,24 @@
     <string name="compare_name_crc">%1$s · CRC %2$s</string>
     <string name="compare_diff_map">Difference map</string>
     <string name="compare_comparing">Comparing…</string>
+    <string name="compare_details">Details</string>
+    <string name="compare_details_differences_only">Differences only</string>
+    <string name="compare_details_all_fields">All fields</string>
+    <string name="compare_details_loading">Reading metadata…</string>
+    <string name="compare_details_no_differences">No differences</string>
+    <string name="compare_details_different">Different</string>
+    <string name="compare_details_no_value">No value</string>
+    <string name="compare_details_expanded">Expanded</string>
+    <string name="compare_details_collapsed">Collapsed</string>
+    <string name="compare_details_camera">Camera</string>
+    <string name="compare_details_serial_number">Serial number</string>
+    <string name="compare_details_shutter_speed">Shutter speed</string>
+    <string name="compare_details_flash">Flash</string>
+    <string name="compare_details_white_balance">White balance</string>
+    <string name="compare_details_flash_fired">Fired</string>
+    <string name="compare_details_flash_not_fired">Did not fire</string>
+    <string name="compare_details_white_balance_auto">Auto</string>
+    <string name="compare_details_white_balance_manual">Manual</string>
     <!-- Batch rename screen + outcomes -->
     <string name="rename_title">Rename</string>
     <string name="rename_apply_count">Rename (%1$d)</string>
@@ -577,6 +595,7 @@
     <string name="source_label_search">Search</string>
     <string name="drawer_favorites">Favorites</string>
     <string name="drawer_bookmarks">Bookmarks</string>
+    <string name="bookmark_rename_title">Rename bookmark</string>
     <string name="drawer_folders">Folders</string>
     <string name="drawer_tags">Tags</string>
     <string name="drawer_all_media">Gallery</string>
@@ -785,6 +804,7 @@
     <!-- Viewer -->
     <string name="viewer_title">Details</string>
     <string name="viewer_long_press_hint">Long-press to show or hide the information</string>
+    <string name="viewer_brightness_level">Brightness %1$d%%</string>
     <string name="viewer_toggle_info">Show or hide the information</string>
     <string name="viewer_previous_file">Previous file</string>
     <string name="viewer_next_file">Next file</string>
@@ -881,6 +901,7 @@
     <string name="language_dutch" translatable="false">Nederlands</string>
     <string name="language_russian" translatable="false">Русский</string>
     <string name="language_polish" translatable="false">Polski</string>
+    <string name="language_chinese_traditional" translatable="false">繁體中文</string>
     <string name="startup_view_last_used">Last used</string>
     <string name="startup_view_albums">Albums</string>
     <string name="startup_view_gallery">Gallery</string>
@@ -896,6 +917,8 @@
     <string name="settings_badge_tags">Tags</string>
     <string name="settings_badge_favorite">Favorites</string>
     <string name="settings_badge_rating">Rating</string>
+    <string name="settings_badge_format">File format</string>
+    <string name="settings_badge_format_summary">In list view: HEIC, RAW, WEBP…</string>
     <string name="settings_labels">Thumbnail\'s labels</string>
     <string name="settings_center_labels">Center label text</string>
     <string name="settings_type_label_colors">Label’s color</string>
@@ -921,6 +944,10 @@
     <string name="settings_thumbnail_corner_small">Small</string>
     <string name="settings_thumbnail_corner_medium">Medium</string>
     <string name="settings_thumbnail_corner_large">Large</string>
+    <string name="settings_thumbnail_text_size">Thumbnail text size</string>
+    <string name="settings_thumbnail_text_normal">Normal</string>
+    <string name="settings_thumbnail_text_large">Large</string>
+    <string name="settings_thumbnail_text_larger">Extra large</string>
     <string name="settings_folder_thumbnail_count">Folder preview</string>
     <string name="settings_folder_thumbnail_count_one">Single thumbnail</string>
     <string name="settings_folder_thumbnail_count_four">Four thumbnails (2×2)</string>
@@ -939,7 +966,7 @@
     <string name="settings_always_rename_copies_hint">A copy is numbered even when its name is free</string>
     <string name="settings_analytics">Anonymous analytics and crash reports</string>
     <string name="settings_overlay_transparency">Overlay transparency</string>
-    <string name="settings_details_fit_width">Show the whole Details image</string>
+    <string name="settings_details_fit_width">Uncropped Details picture</string>
     <string name="settings_details_fit_width_summary">Fits the picture in the top half of the screen instead of cropping it</string>
     <string name="settings_loop_videos">Loop videos</string>
     <string name="settings_loop_videos_summary">Each video starts over when it ends. The player\'s repeat button switches this too; slideshows still move on</string>
@@ -960,6 +987,8 @@
     <string name="viewer_tap_back">Close the viewer</string>
     <string name="settings_advance_after_rating">Go to the next image after rating</string>
     <string name="settings_advance_after_rating_summary">Applies to the stars of the quick actions bar a tap shows over the picture</string>
+    <string name="settings_brightness_gesture">Adjust brightness with a swipe</string>
+    <string name="settings_brightness_gesture_summary">Swipe up or down along the left edge in full screen</string>
     <!-- Fullscreen quick actions bar: what a screen reader says for each value. -->
     <string name="quick_rating_remove">Remove rating</string>
     <string name="quick_rating_toggle">Show or hide the quick actions bar</string>
@@ -1262,6 +1291,7 @@
     <string name="remote_video_unplayable">This video cannot be played.</string>
     <string name="remote_video_no_seek">This server only sends whole files, so this video can only be played from its start, without seeking.</string>
     <string name="remote_video_play_from_start">Play from the start</string>
+    <string name="cd_play_video">Play video</string>
     <string name="remote_file_too_large">%1$s is too large to preview over the network (over %2$d MB).</string>
     <string name="remote_not_an_image">%1$s is not an image XnView can show.</string>
     <string name="remote_open_copying">Downloading from the network location…</string>
@@ -1296,6 +1326,10 @@
     <string name="remote_nearby_media_none">No media server found nearby. Some networks block the search: type the address above.</string>
     <string name="remote_err_not_local_network">This address is not on your local network. Only media servers on the local network can be opened.</string>
     <string name="remote_err_no_space">There is not enough free storage on this device to download this file.</string>
+    <string name="remote_copy_to_device">Copy to device</string>
+    <string name="remote_copy_err_no_space">There is not enough free storage on this device for these files.</string>
+    <string name="remote_copy_err_destination">The destination folder can no longer be written to.</string>
+    <string name="remote_copy_err_write">A file could not be written on this device.</string>
     <string name="remote_type_smb_short" translatable="false">SMB</string>
     <string name="remote_type_dlna_short" translatable="false">DLNA</string>
     <string name="remote_type_webdav_short" translatable="false">WebDAV</string>
@@ -1380,6 +1414,7 @@
     <string name="transfer_undone">Import undone</string>
     <string name="transfer_undo_failed">Could not undo the import</string>
     <string name="transfer_no_file_picker">No app to choose a file on this device</string>
+    <string name="folder_pick_no_picker">No app to choose a folder on this device</string>
     <string name="transfer_import_recovered">An import of settings that was interrupted has been undone</string>
     <!-- XMP sidecars (forum t=51630) -->
     <string name="settings_read_xmp_sidecars">Read XMP sidecars</string>

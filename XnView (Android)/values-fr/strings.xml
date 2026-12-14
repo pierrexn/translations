@@ -33,7 +33,7 @@
     <string name="action_compare">Comparer</string>
     <string name="action_convert_resize">Convertir / Redimensionner</string>
     <string name="action_resize">Redimensionner</string>
-    <string name="action_tag">Tag</string>
+    <string name="action_tag">Étiquettes</string>
     <string name="action_delete">Supprimer</string>
     <string name="action_share">Partager</string>
     <string name="action_pin_album">Épingler</string>
@@ -96,7 +96,7 @@
     <string name="edit_rating_title">Notation</string>
     <string name="edit_rating_apply">Appliquer</string>
     <string name="edit_rating_mixed">Les notes diffèrent dans la sélection — choisissez-en une pour toutes</string>
-    <string name="cd_rating_star">Noter %1$d</string>
+    <string name="cd_rating_star">Attribuer la note %1$d</string>
     <string name="cd_rating_clear">Retirer la notation</string>
     <!-- Retour après écriture de la notation dans les fichiers. -->
     <plurals name="rating_write_success">
@@ -112,7 +112,7 @@
     <string name="rating_write_title">Application de la note…</string>
     <string name="action_color_label">Étiquette de couleur</string>
     <string name="action_set_metadata_short">Modifier</string>
-    <string name="color_label_mixed">Étiquettes différentes — choisissez-en une</string>
+    <string name="color_label_mixed">Étiquettes de couleur différentes — choisissez-en une</string>
     <string name="color_label_none">Aucune</string>
     <string name="color_label_red">Rouge</string>
     <string name="color_label_yellow">Jaune</string>
@@ -123,11 +123,11 @@
     <string name="color_label_grey">Gris</string>
     <string name="color_label_black">Noir</string>
     <string name="color_label_white">Blanc</string>
-    <string name="label_write_title">Application de l\'étiquette…</string>
+    <string name="label_write_title">Application de l\'étiquette de couleur…</string>
     <string name="label_write_cleared">Étiquette de couleur retirée</string>
     <plurals name="label_write_success">
-        <item quantity="one">%1$d fichier étiqueté</item>
-        <item quantity="other">%1$d fichiers étiquetés</item>
+        <item quantity="one">Étiquette de couleur appliquée à %1$d fichier</item>
+        <item quantity="other">Étiquette de couleur appliquée à %1$d fichiers</item>
     </plurals>
     <string name="date_write_title">Application des dates…</string>
     <string name="tags_write_title">Application des étiquettes…</string>
@@ -402,6 +402,24 @@
     <string name="compare_name_crc">%1$s · CRC %2$s</string>
     <string name="compare_diff_map">Carte des différences</string>
     <string name="compare_comparing">Comparaison…</string>
+    <string name="compare_details">Détails</string>
+    <string name="compare_details_differences_only">Différences uniquement</string>
+    <string name="compare_details_all_fields">Tous les champs</string>
+    <string name="compare_details_loading">Lecture des métadonnées…</string>
+    <string name="compare_details_no_differences">Aucune différence</string>
+    <string name="compare_details_different">Différent</string>
+    <string name="compare_details_no_value">Aucune valeur</string>
+    <string name="compare_details_expanded">Développé</string>
+    <string name="compare_details_collapsed">Réduit</string>
+    <string name="compare_details_camera">Appareil photo</string>
+    <string name="compare_details_serial_number">Numéro de série</string>
+    <string name="compare_details_shutter_speed">Vitesse d\'obturation</string>
+    <string name="compare_details_flash">Flash</string>
+    <string name="compare_details_white_balance">Balance des blancs</string>
+    <string name="compare_details_flash_fired">Déclenché</string>
+    <string name="compare_details_flash_not_fired">Non déclenché</string>
+    <string name="compare_details_white_balance_auto">Automatique</string>
+    <string name="compare_details_white_balance_manual">Manuelle</string>
     <!-- Écran de renommage par lot + résultats -->
     <string name="rename_title">Renommer</string>
     <string name="rename_apply_count">Renommer (%1$d)</string>
@@ -435,7 +453,7 @@
     <string name="folder_picker_shortcuts">Raccourcis</string>
     <!-- Toasts de résultat conversion / redimensionnement -->
     <string name="convert_result_success">%1$d converti(s)</string>
-    <string name="convert_result_partial">%1$d converti(s), %2$d échec(s)</string>
+    <string name="convert_result_partial">%1$d converti(s), %2$d en échec</string>
     <string name="convert_result_skipped">%1$d converti(s), %2$d ignoré(s)</string>
     <string name="convert_result_none">Rien à convertir</string>
     <string name="convert_result_error">Échec de la conversion</string>
@@ -485,7 +503,7 @@
     <string name="tags_group_all">Toutes les étiquettes</string>
     <string name="tags_add_new">Ajouter « %1$s »</string>
     <string name="tags_apply">Appliquer</string>
-    <string name="tags_display_chips">Chips</string>
+    <string name="tags_display_chips">Pastilles</string>
     <string name="tags_display_one_column">1 colonne</string>
     <string name="tags_display_columns">%1$d colonnes</string>
     <string name="tags_choose_group">Choisir un groupe</string>
@@ -514,31 +532,31 @@
     <string name="slideshow_fit_fill">Remplir</string>
     <string name="slideshow_transition_label">Transition</string>
     <string name="slideshow_transition_duration">Durée de la transition</string>
-    <string name="slideshow_transition_dissolve">Dissoudre</string>
-    <string name="slideshow_transition_push">Repousser</string>
+    <string name="slideshow_transition_dissolve">Fondu enchaîné</string>
+    <string name="slideshow_transition_push">Poussée</string>
     <string name="slideshow_transition_zoom_fade">Zoom fondu</string>
     <string name="slideshow_transition_parallax">Glissement parallaxe</string>
-    <string name="slideshow_transition_fade_black">Fondu noir</string>
+    <string name="slideshow_transition_fade_black">Fondu au noir</string>
     <string name="slideshow_transition_fade_blur">Fondu flou</string>
     <string name="slideshow_transition_iris">Iris</string>
     <string name="slideshow_transition_page_turn">Tourner la page</string>
     <string name="slideshow_transition_door">Ouverture de porte</string>
     <string name="slideshow_transition_random">Aléatoire</string>
     <string name="slideshow_group_transition">Transition</string>
-    <string name="slideshow_transition_none">Aucun</string>
+    <string name="slideshow_transition_none">Aucune</string>
     <string name="slideshow_ken_burns">Effet Ken Burns</string>
     <string name="slideshow_video_label">Lecture des vidéos</string>
     <string name="slideshow_video_skip">Passer</string>
-    <string name="slideshow_video_muted">Jouer sans son</string>
-    <string name="slideshow_video_sound">Jouer avec son</string>
+    <string name="slideshow_video_muted">Lire sans le son</string>
+    <string name="slideshow_video_sound">Lire avec le son</string>
     <string name="slideshow_show_info">Montrer les informations</string>
     <string name="slideshow_info_position">Position des infos</string>
-    <string name="slideshow_info_top_left">Haut gauche</string>
-    <string name="slideshow_info_top_center">Haut centré</string>
-    <string name="slideshow_info_top_right">Haut droite</string>
-    <string name="slideshow_info_bottom_left">Bas gauche</string>
-    <string name="slideshow_info_bottom_center">Bas centré</string>
-    <string name="slideshow_info_bottom_right">Bas droite</string>
+    <string name="slideshow_info_top_left">En haut à gauche</string>
+    <string name="slideshow_info_top_center">En haut au centre</string>
+    <string name="slideshow_info_top_right">En haut à droite</string>
+    <string name="slideshow_info_bottom_left">En bas à gauche</string>
+    <string name="slideshow_info_bottom_center">En bas au centre</string>
+    <string name="slideshow_info_bottom_right">En bas à droite</string>
 
     <!-- Bottom sheet de redimensionnement -->
     <string name="resize_mode_label">Mode</string>
@@ -568,17 +586,18 @@
     <string name="source_pictures">Images</string>
     <string name="source_downloads">Téléchargements</string>
     <string name="source_dcim">DCIM</string>
-    <string name="drawer_ratings">Notations</string>
+    <string name="drawer_ratings">Notes</string>
     <plurals name="rating_album_stars">
         <item quantity="one">%d étoile</item>
         <item quantity="other">%d étoiles</item>
     </plurals>
-    <string name="rating_album_unrated">Pas de notation</string>
+    <string name="rating_album_unrated">Sans notation</string>
     <string name="source_label_search">Recherche</string>
     <string name="drawer_favorites">Favoris</string>
     <string name="drawer_bookmarks">Signets</string>
+    <string name="bookmark_rename_title">Renommer le signet</string>
     <string name="drawer_folders">Dossiers</string>
-    <string name="drawer_tags">Tags</string>
+    <string name="drawer_tags">Étiquettes</string>
     <string name="drawer_all_media">Galerie</string>
     <string name="drawer_albums">Albums</string>
     <string name="drawer_bookmarks_section">Signets</string>
@@ -596,7 +615,7 @@
     <string name="sheet_filter_section_gps">Géolocalisation</string>
     <string name="sheet_filter_gps_present">Avec GPS</string>
     <string name="sheet_filter_gps_absent">Sans GPS</string>
-    <string name="sheet_filter_text_hint">Cherche dans le nom, le chemin et les métadonnées…</string>
+    <string name="sheet_filter_text_hint">Rechercher dans le nom, le chemin et les métadonnées…</string>
     <string name="filter_screen_title">Filtres</string>
     <string name="filter_advanced_title">Filtre avancé</string>
     <string name="filter_advanced_title_year">Année</string>
@@ -723,7 +742,7 @@
     <string name="all_files_startup_message">Accordez à XnView l\'accès à tous les fichiers pour lister tous les dossiers — y compris ceux contenant un fichier .nomedia et les cartes SD — et modifier vos fichiers sans demander d\'autorisation pour chacun. Vous pourrez l\'accorder plus tard dans Paramètres &gt; Général.</string>
     <string name="all_files_offer_grant">Accorder l\'accès</string>
     <string name="all_files_offer_per_file">Demander par fichier</string>
-    <string name="metadata_write_unsupported_format">Rien enregistré : les fichiers %1$s ne peuvent pas encore stocker de métadonnées</string>
+    <string name="metadata_write_unsupported_format">Rien d\'enregistré : les fichiers %1$s ne peuvent pas encore stocker de métadonnées</string>
     <string name="write_needs_all_files_access">Pour modifier les fichiers de ce dossier, XnView a besoin de l\'accès à tous les fichiers. Autorisez-le, puis réappliquez.</string>
     <string name="write_all_files_granted_apply_again">Accès à tous les fichiers accordé. Réappliquez la modification.</string>
     <string name="write_saf_grant_wrong_folder">Ce dossier ne contient pas les fichiers sélectionnés. Choisissez le dossier qui les contient (ou la racine de la carte).</string>
@@ -732,7 +751,7 @@
 
     <!-- Bandeau affiché quand l'utilisateur n'a donné qu'un accès « limité » aux photos. -->
     <string name="limited_media_access_message">Accès limité aux photos — seules vos photos sélectionnées sont affichées.</string>
-    <string name="limited_media_access_select">Sélectionner</string>
+    <string name="limited_media_access_select">Choisir des photos</string>
     <string name="limited_media_access_allow_all">Tout autoriser</string>
 
     <!-- États -->
@@ -782,6 +801,7 @@
     <!-- Visionneuse -->
     <string name="viewer_title">Détails</string>
     <string name="viewer_long_press_hint">Appui long pour afficher ou masquer les informations</string>
+    <string name="viewer_brightness_level">Luminosité %1$d %%</string>
     <string name="viewer_toggle_info">Afficher ou masquer les informations</string>
     <string name="viewer_previous_file">Fichier précédent</string>
     <string name="viewer_next_file">Fichier suivant</string>
@@ -805,7 +825,7 @@
     <string name="viewer_label_icc_model">Modèle</string>
     <string name="viewer_label_icc_copyright">Copyright</string>
     <string name="viewer_label_icc_size">Taille du profil</string>
-    <string name="viewer_label_icc_gain_map">Gain map HDR</string>
+    <string name="viewer_label_icc_gain_map">Carte de gain HDR</string>
     <string name="viewer_label_folder">Dossier</string>
     <string name="viewer_label_file_name">Nom du fichier</string>
     <string name="viewer_label_file_size">Taille du fichier</string>
@@ -874,14 +894,16 @@
     <string name="startup_view_favorites">Favoris</string>
     <string name="startup_view_bookmarks">Signets</string>
     <string name="settings_info_box">Boîte d\'information sur la vignette</string>
-    <string name="settings_info_box_content">Overlay</string>
+    <string name="settings_info_box_content">Surimpression</string>
     <string name="info_box_slot_left">Ligne %1$d, gauche</string>
     <string name="info_box_slot_right">Ligne %1$d, droite</string>
     <string name="field_picker_none">Aucun</string>
     <string name="settings_badge_gps">GPS</string>
-    <string name="settings_badge_tags">Tags</string>
+    <string name="settings_badge_tags">Étiquettes</string>
     <string name="settings_badge_favorite">Favoris</string>
-    <string name="settings_badge_rating">Notation</string>
+    <string name="settings_badge_rating">Note</string>
+    <string name="settings_badge_format">Format de fichier</string>
+    <string name="settings_badge_format_summary">En vue liste : HEIC, RAW, WEBP…</string>
     <string name="settings_labels">Libellés des vignettes</string>
     <string name="settings_center_labels">Centrer le texte des libellés</string>
     <string name="settings_type_label_colors">Couleur des libellés</string>
@@ -907,6 +929,10 @@
     <string name="settings_thumbnail_corner_small">Petit</string>
     <string name="settings_thumbnail_corner_medium">Moyen</string>
     <string name="settings_thumbnail_corner_large">Grand</string>
+    <string name="settings_thumbnail_text_size">Taille du texte des vignettes</string>
+    <string name="settings_thumbnail_text_normal">Normale</string>
+    <string name="settings_thumbnail_text_large">Grande</string>
+    <string name="settings_thumbnail_text_larger">Très grande</string>
     <string name="settings_folder_thumbnail_count">Aperçu des dossiers</string>
     <string name="settings_folder_thumbnail_count_one">Une vignette</string>
     <string name="settings_folder_thumbnail_count_four">Quatre vignettes (2×2)</string>
@@ -918,14 +944,14 @@
     <string name="settings_network_video_thumbnails_wifi">Wi-Fi seulement</string>
     <string name="settings_network_video_thumbnails_always">Toujours</string>
     <string name="settings_show_hidden">Afficher les fichiers cachés</string>
-    <string name="settings_preserve_dates">Conserver les dates lors de l\'édition</string>
+    <string name="settings_preserve_dates">Conserver les dates des fichiers lors de la modification</string>
     <string name="settings_keep_edit_backups">Conserver l\'original lors d\'un écrasement</string>
     <string name="settings_keep_edit_backups_hint">Gardé 30 jours dans Sauvegardes</string>
     <string name="settings_always_rename_copies">Toujours renommer les copies</string>
     <string name="settings_always_rename_copies_hint">Une copie est numérotée même si son nom est libre</string>
     <string name="settings_analytics">Statistiques anonymes et rapports de plantage</string>
     <string name="settings_overlay_transparency">Transparence des surimpressions</string>
-    <string name="settings_details_fit_width">Image entière dans Détails</string>
+    <string name="settings_details_fit_width">Image non recadrée dans Détails</string>
     <string name="settings_details_fit_width_summary">Ajuste l\'image dans la moitié haute de l\'écran au lieu de la recadrer</string>
     <string name="settings_loop_videos">Lire les vidéos en boucle</string>
     <string name="settings_loop_videos_summary">Chaque vidéo reprend au début quand elle se termine. Le bouton Répéter du lecteur modifie aussi ce réglage ; le diaporama passe toujours à la suite</string>
@@ -943,9 +969,11 @@
     <string name="viewer_tap_rating_bar">Barre d\'actions rapides</string>
     <string name="viewer_tap_previous_next">Fichier précédent / suivant</string>
     <string name="viewer_tap_details">Détails de la photo</string>
-    <string name="viewer_tap_back">Fermer le visionneur</string>
+    <string name="viewer_tap_back">Fermer la visionneuse</string>
     <string name="settings_advance_after_rating">Passer à l\'image suivante après la notation</string>
     <string name="settings_advance_after_rating_summary">S\'applique aux étoiles de la barre d\'actions rapides qu\'affiche un appui sur la photo</string>
+    <string name="settings_brightness_gesture">Régler la luminosité d\'un glissement</string>
+    <string name="settings_brightness_gesture_summary">Glissez vers le haut ou le bas le long du bord gauche, en plein écran</string>
     <string name="quick_rating_remove">Retirer la notation</string>
     <string name="quick_rating_toggle">Afficher ou masquer la barre d\'actions rapides</string>
     <plurals name="quick_rating_rate">
@@ -1063,7 +1091,7 @@
     <string name="filter_categories_title">Catégories affichées</string>
     <string name="filter_categories_action">Choisir les catégories affichées</string>
     <string name="filter_categories_show_all">Tout afficher</string>
-    <string name="filter_categories_kept_active">Reste affiché : un filtre est actif</string>
+    <string name="filter_categories_kept_active">Reste affichée : un filtre est actif</string>
     <string name="filter_categories_state_hidden">Certaines catégories sont masquées</string>
     <string name="filter_category_orientation">Orientation</string>
     <!-- Watermark editor -->
@@ -1135,7 +1163,7 @@
     <string name="draw_tool_highlighter">Surligneur</string>
     <string name="draw_tool_eraser">Gomme</string>
     <string name="draw_tool_blur">Flou</string>
-    <string name="draw_tool_pixelate">Pixels</string>
+    <string name="draw_tool_pixelate">Pixellisation</string>
     <string name="draw_tool_obscure">Masquer</string>
     <string name="draw_tool_line">Ligne</string>
     <string name="draw_tool_rect">Rectangle</string>
@@ -1222,7 +1250,7 @@
     <string name="remote_err_path_not_found">Ce dossier ou fichier n\'existe plus sur le serveur.</string>
     <string name="remote_err_access_denied">Vous n\'êtes pas autorisé à ouvrir cet élément.</string>
     <string name="remote_err_connection_lost">La connexion au serveur a été perdue.</string>
-    <string name="remote_err_too_large">Ce fichier est trop volumineux pour être affiché par le réseau.</string>
+    <string name="remote_err_too_large">Ce fichier est trop volumineux pour être affiché via le réseau.</string>
     <string name="remote_err_not_supported">Le serveur ne le permet pas.</string>
     <string name="remote_err_unknown">Impossible d\'accéder à cet emplacement pour le moment.</string>
     <string name="remote_retry">Réessayer</string>
@@ -1235,7 +1263,8 @@
     <string name="remote_video_unplayable">Impossible de lire cette vidéo.</string>
     <string name="remote_video_no_seek">Ce serveur n\'envoie que des fichiers entiers, cette vidéo ne peut donc être lue que depuis le début, sans déplacement dans la lecture.</string>
     <string name="remote_video_play_from_start">Lire depuis le début</string>
-    <string name="remote_file_too_large">%1$s est trop volumineux pour être affiché par le réseau (plus de %2$d Mo).</string>
+    <string name="cd_play_video">Lire la vidéo</string>
+    <string name="remote_file_too_large">%1$s est trop volumineux pour être affiché via le réseau (plus de %2$d Mo).</string>
     <string name="remote_not_an_image">%1$s n\'est pas une image affichable par XnView.</string>
     <string name="remote_open_copying">Téléchargement depuis l\'emplacement réseau…</string>
     <string name="remote_open_progress">%1$s sur %2$s</string>
@@ -1269,6 +1298,10 @@
     <string name="remote_nearby_media_none">Aucun serveur multimédia trouvé à proximité. Certains réseaux bloquent la recherche : saisissez l\'adresse ci-dessus.</string>
     <string name="remote_err_not_local_network">Cette adresse n\'est pas sur votre réseau local. Seuls les serveurs multimédias du réseau local peuvent être ouverts.</string>
     <string name="remote_err_no_space">L\'espace de stockage libre sur cet appareil est insuffisant pour télécharger ce fichier.</string>
+    <string name="remote_copy_to_device">Copier sur l\'appareil</string>
+    <string name="remote_copy_err_no_space">L\'espace de stockage libre sur cet appareil est insuffisant pour ces fichiers.</string>
+    <string name="remote_copy_err_destination">Le dossier de destination n\'est plus accessible en écriture.</string>
+    <string name="remote_copy_err_write">Un fichier n\'a pas pu être enregistré sur cet appareil.</string>
     <string name="remote_type_webdav">WebDAV / Nextcloud</string>
     <string name="remote_field_webdav_url_hint">https://cloud.exemple.fr, ou http:// sur le réseau local uniquement (http://192.168.1.10:5005)</string>
     <string name="remote_field_webdav_folder">Dossier (facultatif)</string>
@@ -1334,8 +1367,8 @@
     <string name="transfer_section_folders_summary">Albums masqués et épinglés, dossiers masqués, couvertures, tri par dossier</string>
     <string name="transfer_section_favorites">Favoris et signets</string>
     <string name="transfer_section_favorites_summary">Dossiers et albums en signet, images favorites</string>
-    <string name="transfer_section_tags">Tags, filtres et recherche</string>
-    <string name="transfer_section_tags_summary">Groupes de tags, filtres récents, dernière recherche avancée</string>
+    <string name="transfer_section_tags">Étiquettes, filtres et recherche</string>
+    <string name="transfer_section_tags_summary">Groupes d\'étiquettes, filtres récents, dernière recherche avancée</string>
     <string name="transfer_section_network">Emplacements réseau</string>
     <string name="transfer_section_network_summary">Serveurs et partages, sans leurs mots de passe : ils vous seront redemandés</string>
     <string name="transfer_exported">Paramètres exportés</string>
@@ -1350,10 +1383,11 @@
     <string name="transfer_undone">Import annulé</string>
     <string name="transfer_undo_failed">Impossible d\'annuler l\'import</string>
     <string name="transfer_no_file_picker">Aucune application pour choisir un fichier sur cet appareil</string>
+    <string name="folder_pick_no_picker">Aucune application pour choisir un dossier sur cet appareil</string>
     <string name="transfer_import_recovered">Un import de paramètres interrompu a été annulé</string>
     <!-- XMP sidecars (forum t=51630) -->
     <string name="settings_read_xmp_sidecars">Lire les sidecars XMP</string>
-    <string name="settings_read_xmp_sidecars_hint">Dans les dossiers, un fichier photo.xmp ou photo.jpg.xmp posé à côté d\'une image remplace sa note, son label et ses légendes ; ces images passent en lecture seule</string>
+    <string name="settings_read_xmp_sidecars_hint">Dans les dossiers, un fichier photo.xmp ou photo.jpg.xmp posé à côté d\'une image remplace sa note, son étiquette de couleur et ses légendes ; ces images passent en lecture seule</string>
     <string name="badge_xmp_sidecar">Métadonnées lues depuis un sidecar XMP</string>
     <string name="metadata_write_sidecar_read_only">Ces métadonnées sont lues depuis un sidecar XMP, en lecture seule</string>
     <plurals name="metadata_write_sidecar_skipped">

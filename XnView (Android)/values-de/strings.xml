@@ -68,7 +68,7 @@
     <!-- Edit date screen -->
     <string name="edit_date_title">Datum und Uhrzeit bearbeiten</string>
     <string name="edit_date_mode_pick">Benutzerdefiniert</string>
-    <string name="edit_date_mode_copy">Kopie</string>
+    <string name="edit_date_mode_copy">Kopieren</string>
     <string name="edit_date_mode_shift">Versatz</string>
     <string name="edit_date_pick_date_label">Datum</string>
     <string name="edit_date_pick_time_label">Uhrzeit</string>
@@ -296,7 +296,7 @@
     <string name="convert_lossless">Verlustfrei</string>
     <string name="convert_estimate_size">Dateigröße schätzen</string>
     <string name="convert_estimate_computing">Wird geschätzt…</string>
-    <string name="convert_estimate_failed">Diese Datei kann nicht geschätzt werden</string>
+    <string name="convert_estimate_failed">Die Größe dieser Datei kann nicht geschätzt werden</string>
     <string name="convert_estimate_percent">%1$d%% des Originals</string>
     <string name="convert_estimate_compare">Vergleichen</string>
     <!-- Crop editor -->
@@ -389,7 +389,7 @@
     <string name="fileop_skipped_in_place">%1$d bereits im Zielordner</string>
     <!-- A/B image comparison -->
     <string name="compare_title">Vergleichen</string>
-    <string name="compare_toggle_orientation">Ausrichtung des Trenners umschalten</string>
+    <string name="compare_toggle_orientation">Ausrichtung der Trennlinie umschalten</string>
     <string name="compare_swap_sides">Bilder vertauschen</string>
     <string name="compare_toggle_histograms">Histogramme anzeigen</string>
     <string name="compare_toggle_clipping">Beschneidung anzeigen</string>
@@ -402,6 +402,24 @@
     <string name="compare_name_crc">%1$s · CRC %2$s</string>
     <string name="compare_diff_map">Differenzkarte</string>
     <string name="compare_comparing">Vergleich läuft…</string>
+    <string name="compare_details">Details</string>
+    <string name="compare_details_differences_only">Nur Unterschiede</string>
+    <string name="compare_details_all_fields">Alle Felder</string>
+    <string name="compare_details_loading">Metadaten werden gelesen…</string>
+    <string name="compare_details_no_differences">Keine Unterschiede</string>
+    <string name="compare_details_different">Unterschiedlich</string>
+    <string name="compare_details_no_value">Kein Wert</string>
+    <string name="compare_details_expanded">Ausgeklappt</string>
+    <string name="compare_details_collapsed">Eingeklappt</string>
+    <string name="compare_details_camera">Kamera</string>
+    <string name="compare_details_serial_number">Seriennummer</string>
+    <string name="compare_details_shutter_speed">Verschlusszeit</string>
+    <string name="compare_details_flash">Blitz</string>
+    <string name="compare_details_white_balance">Weißabgleich</string>
+    <string name="compare_details_flash_fired">Ausgelöst</string>
+    <string name="compare_details_flash_not_fired">Nicht ausgelöst</string>
+    <string name="compare_details_white_balance_auto">Automatisch</string>
+    <string name="compare_details_white_balance_manual">Manuell</string>
     <!-- Batch rename screen + outcomes -->
     <string name="rename_title">Umbenennen</string>
     <string name="rename_apply_count">Umbenennen (%1$d)</string>
@@ -429,7 +447,7 @@
     <string name="folder_picker_new_folder_name">Ordnername</string>
     <string name="folder_picker_create">Erstellen</string>
     <string name="folder_picker_create_failed">Ordner konnte nicht erstellt werden</string>
-    <string name="folder_picker_hidden_name">Ein führender Punkt blendet den Ordner aus — aktiviere zuerst Versteckte Dateien anzeigen</string>
+    <string name="folder_picker_hidden_name">Ein führender Punkt blendet den Ordner aus — aktivieren Sie zuerst „Versteckte Dateien anzeigen“</string>
     <string name="folder_picker_up">Übergeordneter Ordner</string>
     <string name="folder_picker_empty">Keine Unterordner</string>
     <string name="folder_picker_shortcuts">Schnellzugriff</string>
@@ -575,6 +593,7 @@
     <string name="source_label_search">Suche</string>
     <string name="drawer_favorites">Favoriten</string>
     <string name="drawer_bookmarks">Lesezeichen</string>
+    <string name="bookmark_rename_title">Lesezeichen umbenennen</string>
     <string name="drawer_folders">Ordner</string>
     <string name="drawer_tags">Tags</string>
     <string name="drawer_all_media">Galerie</string>
@@ -713,9 +732,9 @@
     <string name="view_options">Ansichtsoptionen</string>
 
     <!-- Permissions -->
-    <string name="permission_rationale">Zum Durchsuchen deiner Bilder ist Zugriff auf deine Fotos erforderlich.</string>
+    <string name="permission_rationale">Zum Durchsuchen Ihrer Bilder ist Zugriff auf Ihre Fotos erforderlich.</string>
     <string name="permission_grant">Zugriff gewähren</string>
-    <string name="permission_blocked_rationale">Der Zugriff auf Fotos ist für XnView deaktiviert. Erlaube ihn in den App-Einstellungen, um deine Bilder zu durchsuchen.</string>
+    <string name="permission_blocked_rationale">Der Zugriff auf Fotos ist für XnView deaktiviert. Erlauben Sie ihn in den App-Einstellungen, um Ihre Bilder zu durchsuchen.</string>
     <string name="permission_open_settings">Einstellungen öffnen</string>
     <string name="all_files_access_grant">Zugriff gewähren</string>
     <string name="all_files_access_later">Nicht jetzt</string>
@@ -724,9 +743,9 @@
     <string name="all_files_offer_grant">Zugriff gewähren</string>
     <string name="all_files_offer_per_file">Pro Datei fragen</string>
     <string name="metadata_write_unsupported_format">Nichts gespeichert: Dateien im Format %1$s können noch keine Metadaten speichern</string>
-    <string name="write_needs_all_files_access">Um Dateien in diesem Ordner zu bearbeiten, benötigt XnView Zugriff auf alle Dateien. Gewähre den Zugriff und wende die Änderung dann erneut an.</string>
+    <string name="write_needs_all_files_access">Um Dateien in diesem Ordner zu bearbeiten, benötigt XnView Zugriff auf alle Dateien. Gewähren Sie den Zugriff und wenden Sie die Änderung dann erneut an.</string>
     <string name="write_all_files_granted_apply_again">Zugriff auf alle Dateien gewährt. Wenden Sie die Änderung erneut an.</string>
-    <string name="write_saf_grant_wrong_folder">Dieser Ordner enthält die ausgewählten Dateien nicht. Wähle den Ordner, in dem sie liegen (oder das Stammverzeichnis der Karte).</string>
+    <string name="write_saf_grant_wrong_folder">Dieser Ordner enthält die ausgewählten Dateien nicht. Wählen Sie den Ordner, in dem sie liegen (oder das Stammverzeichnis der Karte).</string>
     <string name="diag_storage_title">Speicherdiagnose</string>
     <string name="folder_picker_grant_saf">Schreibzugriff gewähren</string>
 
@@ -783,6 +802,7 @@
     <!-- Viewer -->
     <string name="viewer_title">Details</string>
     <string name="viewer_long_press_hint">Lange drücken, um die Informationen ein- oder auszublenden</string>
+    <string name="viewer_brightness_level">Helligkeit %1$d %%</string>
     <string name="viewer_toggle_info">Informationen ein- oder ausblenden</string>
     <string name="viewer_previous_file">Vorherige Datei</string>
     <string name="viewer_next_file">Nächste Datei</string>
@@ -883,6 +903,8 @@
     <string name="settings_badge_tags">Tags</string>
     <string name="settings_badge_favorite">Favoriten</string>
     <string name="settings_badge_rating">Bewertung</string>
+    <string name="settings_badge_format">Dateiformat</string>
+    <string name="settings_badge_format_summary">In der Listenansicht: HEIC, RAW, WEBP…</string>
     <string name="settings_labels">Beschriftungen der Miniaturansichten</string>
     <string name="settings_center_labels">Beschriftungstext zentrieren</string>
     <string name="settings_type_label_colors">Farbe der Beschriftung</string>
@@ -902,12 +924,16 @@
     <string name="settings_thumbnail_fit">Darstellung der Miniaturansichten</string>
     <string name="settings_thumbnail_fit_fill">Füllen (zuschneiden)</string>
     <string name="settings_thumbnail_fit_whole">Ganzes Bild</string>
-    <string name="settings_thumbnail_fit_hint">Album- und Ordnercover füllen ihre Kachel immer aus.</string>
+    <string name="settings_thumbnail_fit_hint">Titelbilder von Alben und Ordnern füllen ihre Kachel immer aus.</string>
     <string name="settings_thumbnail_corner_radius">Abgerundete Ecken</string>
     <string name="settings_thumbnail_corner_none">Keine</string>
     <string name="settings_thumbnail_corner_small">Klein</string>
     <string name="settings_thumbnail_corner_medium">Mittel</string>
     <string name="settings_thumbnail_corner_large">Groß</string>
+    <string name="settings_thumbnail_text_size">Textgröße der Miniaturansichten</string>
+    <string name="settings_thumbnail_text_normal">Normal</string>
+    <string name="settings_thumbnail_text_large">Groß</string>
+    <string name="settings_thumbnail_text_larger">Sehr groß</string>
     <string name="settings_folder_thumbnail_count">Ordnervorschau</string>
     <string name="settings_folder_thumbnail_count_one">Eine Miniaturansicht</string>
     <string name="settings_folder_thumbnail_count_four">Vier Miniaturansichten (2×2)</string>
@@ -926,7 +952,7 @@
     <string name="settings_always_rename_copies_hint">Eine Kopie wird nummeriert, auch wenn ihr Name frei ist</string>
     <string name="settings_analytics">Anonyme Statistiken und Absturzberichte</string>
     <string name="settings_overlay_transparency">Overlay-Transparenz</string>
-    <string name="settings_details_fit_width">Ganzes Bild in Details zeigen</string>
+    <string name="settings_details_fit_width">Unbeschnittenes Bild in Details</string>
     <string name="settings_details_fit_width_summary">Passt das Bild in die obere Bildschirmhälfte ein, statt es zuzuschneiden</string>
     <string name="settings_loop_videos">Videos in Endlosschleife abspielen</string>
     <string name="settings_loop_videos_summary">Jedes Video beginnt am Ende wieder von vorn. Die Wiederholen-Taste des Players ändert diese Einstellung ebenfalls; die Diashow geht trotzdem weiter</string>
@@ -947,6 +973,8 @@
     <string name="viewer_tap_back">Betrachter schließen</string>
     <string name="settings_advance_after_rating">Nach dem Bewerten zum nächsten Bild</string>
     <string name="settings_advance_after_rating_summary">Gilt für die Sterne der Schnellaktionsleiste, die ein Tippen auf das Bild einblendet</string>
+    <string name="settings_brightness_gesture">Helligkeit per Wischgeste</string>
+    <string name="settings_brightness_gesture_summary">Im Vollbild am linken Rand nach oben oder unten wischen</string>
     <string name="quick_rating_remove">Bewertung entfernen</string>
     <string name="quick_rating_toggle">Schnellaktionsleiste ein- oder ausblenden</string>
     <plurals name="quick_rating_rate">
@@ -1044,9 +1072,9 @@
     <string name="search_method_contains">enthält</string>
     <string name="search_method_between">zwischen</string>
     <string name="search_method_date_until">bis zu diesem Tag einschließlich</string>
-    <string name="search_method_date_before">streng vor diesem Tag</string>
+    <string name="search_method_date_before">vor diesem Tag</string>
     <string name="search_method_date_from">ab diesem Tag</string>
-    <string name="search_method_date_after">streng nach diesem Tag</string>
+    <string name="search_method_date_after">nach diesem Tag</string>
     <string name="search_method_date_between">zwischen</string>
     <string name="search_method_date_on">an diesem Tag</string>
     <string name="search_method_date_not_on">nicht an diesem Tag</string>
@@ -1238,6 +1266,7 @@
     <string name="remote_video_unplayable">Dieses Video kann nicht abgespielt werden.</string>
     <string name="remote_video_no_seek">Dieser Server sendet nur ganze Dateien, daher kann dieses Video nur von Anfang an und ohne Spulen abgespielt werden.</string>
     <string name="remote_video_play_from_start">Von Anfang an abspielen</string>
+    <string name="cd_play_video">Video abspielen</string>
     <string name="remote_file_too_large">%1$s ist zu groß für eine Vorschau über das Netzwerk (über %2$d MB).</string>
     <string name="remote_not_an_image">%1$s ist kein Bild, das XnView anzeigen kann.</string>
     <string name="remote_open_copying">Wird vom Netzwerk-Speicherort heruntergeladen…</string>
@@ -1272,6 +1301,10 @@
     <string name="remote_nearby_media_none">Kein Medienserver in der Nähe gefunden. Manche Netzwerke blockieren die Suche: Geben Sie die Adresse oben ein.</string>
     <string name="remote_err_not_local_network">Diese Adresse liegt nicht in Ihrem lokalen Netzwerk. Nur Medienserver im lokalen Netzwerk können geöffnet werden.</string>
     <string name="remote_err_no_space">Auf diesem Gerät ist nicht genug Speicherplatz frei, um diese Datei herunterzuladen.</string>
+    <string name="remote_copy_to_device">Auf Gerät kopieren</string>
+    <string name="remote_copy_err_no_space">Auf diesem Gerät ist nicht genug Speicherplatz für diese Dateien frei.</string>
+    <string name="remote_copy_err_destination">In den Zielordner kann nicht mehr geschrieben werden.</string>
+    <string name="remote_copy_err_write">Eine Datei konnte nicht auf diesem Gerät gespeichert werden.</string>
     <string name="remote_type_webdav">WebDAV / Nextcloud</string>
     <string name="remote_field_webdav_url_hint">https://cloud.example.com, oder http:// nur im lokalen Netzwerk (http://192.168.1.10:5005)</string>
     <string name="remote_field_webdav_folder">Ordner (optional)</string>
@@ -1346,13 +1379,14 @@
     <string name="transfer_imported">Einstellungen importiert</string>
     <string name="transfer_import_unchanged">Nichts zu importieren: Ihre Einstellungen entsprechen bereits dieser Datei</string>
     <string name="transfer_import_failed">Import fehlgeschlagen: Es wurde nichts geändert</string>
-    <string name="transfer_import_failed_partly">Import teilweise fehlgeschlagen: Stellen Sie Ihre Einstellungen in den Einstellungen mit Letzten Import rückgängig machen wieder her</string>
+    <string name="transfer_import_failed_partly">Import teilweise fehlgeschlagen: Stellen Sie Ihre Einstellungen unter Einstellungen mit „Letzten Import rückgängig machen“ wieder her</string>
     <string name="transfer_file_unreadable">Diese Datei kann nicht gelesen werden</string>
     <string name="transfer_file_foreign">Dies ist keine XnView-Einstellungsdatei</string>
     <string name="transfer_file_empty">Diese Datei enthält keine Einstellungen, die diese XnView-Version lesen kann</string>
     <string name="transfer_undone">Import rückgängig gemacht</string>
     <string name="transfer_undo_failed">Der Import konnte nicht rückgängig gemacht werden</string>
     <string name="transfer_no_file_picker">Auf diesem Gerät gibt es keine App zur Dateiauswahl</string>
+    <string name="folder_pick_no_picker">Auf diesem Gerät gibt es keine App zur Ordnerauswahl</string>
     <string name="transfer_import_recovered">Ein unterbrochener Import von Einstellungen wurde rückgängig gemacht</string>
     <!-- XMP sidecars (forum t=51630) -->
     <string name="settings_read_xmp_sidecars">XMP-Filialdateien lesen</string>
@@ -1365,8 +1399,8 @@
     </plurals>
     <string name="viewer_label_xmp_sidecar">XMP-Filialdatei</string>
     <plurals name="fileop_sidecars_not_followed">
-        <item quantity="one">%1$d XMP-Filialdatei konnte ihrem Bild nicht folgen</item>
-        <item quantity="other">%1$d XMP-Filialdateien konnten ihren Bildern nicht folgen</item>
+        <item quantity="one">%1$d XMP-Filialdatei konnte nicht zusammen mit ihrem Bild verarbeitet werden</item>
+        <item quantity="other">%1$d XMP-Filialdateien konnten nicht zusammen mit ihren Bildern verarbeitet werden</item>
     </plurals>
     <!-- Comic books (CBZ/CBR/CB7/CBT) opened in the viewer -->
     <string name="comic_page_unreadable">Diese Seite konnte nicht gelesen werden.</string>

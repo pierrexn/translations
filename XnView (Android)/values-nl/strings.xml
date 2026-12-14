@@ -93,7 +93,7 @@
     <!-- Waarderingspaneel -->
     <string name="edit_rating_title">Waardering</string>
     <string name="edit_rating_apply">Toepassen</string>
-    <string name="edit_rating_mixed">De waarderingen in de selectie verschillen — kies er een voor alle</string>
+    <string name="edit_rating_mixed">De waarderingen in de selectie verschillen — kies er één voor alle</string>
     <string name="cd_rating_star">Waardering %1$d geven</string>
     <string name="cd_rating_clear">Waardering wissen</string>
     <!-- Resultaat na het schrijven van de waardering naar de bestanden. -->
@@ -129,7 +129,7 @@
     </plurals>
     <string name="date_write_title">Datums toepassen…</string>
     <string name="tags_write_title">Tags toepassen…</string>
-    <string name="fields_write_title">Metagegevens toepassen…</string>
+    <string name="fields_write_title">Metadata toepassen…</string>
     <string name="rating_write_progress">%1$d / %2$d</string>
     <string name="rating_write_cancelled_partial">Geannuleerd — %1$d opgeslagen</string>
     <!-- Rotate / flip through the EXIF orientation tag. -->
@@ -145,8 +145,8 @@
     <string name="orientation_write_permission_denied">Toestemming geweigerd — oriëntatie ongewijzigd</string>
     <string name="orientation_write_cancelled_partial">Geannuleerd — %1$d gewijzigd</string>
     <plurals name="orientation_write_success">
-        <item quantity="one">Oriëntatie gewijzigd van %1$d bestand</item>
-        <item quantity="other">Oriëntatie gewijzigd van %1$d bestanden</item>
+        <item quantity="one">Oriëntatie van %1$d bestand gewijzigd</item>
+        <item quantity="other">Oriëntatie van %1$d bestanden gewijzigd</item>
     </plurals>
     <string name="orientation_write_partial">%1$d gewijzigd, %2$d overgeslagen (niet-ondersteund formaat)</string>
     <string name="orientation_write_partial_failed">%1$d gewijzigd, %2$d mislukt</string>
@@ -384,7 +384,7 @@
     <string name="copy_cancelled_partial">Geannuleerd — %1$d gekopieerd</string>
     <string name="move_cancelled_partial">Geannuleerd — %1$d verplaatst</string>
     <string name="move_cancelled_sources_kept">Geannuleerd — %1$d verplaatst, %2$d gekopieerd (origineel behouden)</string>
-    <string name="fileop_skipped_in_place">%1$d staan al in de doelmap</string>
+    <string name="fileop_skipped_in_place">%1$d al in de doelmap</string>
     <!-- A/B-vergelijking -->
     <string name="compare_title">Vergelijken</string>
     <string name="compare_toggle_orientation">Richting van de scheiding omwisselen</string>
@@ -400,6 +400,24 @@
     <string name="compare_name_crc">%1$s · CRC %2$s</string>
     <string name="compare_diff_map">Verschilkaart</string>
     <string name="compare_comparing">Bezig met vergelijken…</string>
+    <string name="compare_details">Details</string>
+    <string name="compare_details_differences_only">Alleen verschillen</string>
+    <string name="compare_details_all_fields">Alle velden</string>
+    <string name="compare_details_loading">Metadata lezen…</string>
+    <string name="compare_details_no_differences">Geen verschillen</string>
+    <string name="compare_details_different">Verschillend</string>
+    <string name="compare_details_no_value">Geen waarde</string>
+    <string name="compare_details_expanded">Uitgevouwen</string>
+    <string name="compare_details_collapsed">Samengevouwen</string>
+    <string name="compare_details_camera">Camera</string>
+    <string name="compare_details_serial_number">Serienummer</string>
+    <string name="compare_details_shutter_speed">Sluitertijd</string>
+    <string name="compare_details_flash">Flitser</string>
+    <string name="compare_details_white_balance">Witbalans</string>
+    <string name="compare_details_flash_fired">Afgegaan</string>
+    <string name="compare_details_flash_not_fired">Niet afgegaan</string>
+    <string name="compare_details_white_balance_auto">Automatisch</string>
+    <string name="compare_details_white_balance_manual">Handmatig</string>
     <!-- Namen in bulk wijzigen -->
     <string name="rename_title">Naam wijzigen</string>
     <string name="rename_apply_count">Naam wijzigen (%1$d)</string>
@@ -506,11 +524,11 @@
     <string name="slideshow_shuffle">Willekeurig</string>
     <string name="slideshow_keep_screen_on">Scherm aan houden</string>
     <string name="slideshow_fit_label">Weergavemodus</string>
-    <string name="slideshow_fit_fit">Passend</string>
-    <string name="slideshow_fit_fill">Vullend</string>
+    <string name="slideshow_fit_fit">Passend maken</string>
+    <string name="slideshow_fit_fill">Vullen</string>
     <string name="slideshow_transition_label">Overgang</string>
     <string name="slideshow_transition_duration">Duur van de overgang</string>
-    <string name="slideshow_transition_dissolve">Vervagen</string>
+    <string name="slideshow_transition_dissolve">Overvloeien</string>
     <string name="slideshow_transition_push">Duwen</string>
     <string name="slideshow_transition_zoom_fade">Vervagen met zoom</string>
     <string name="slideshow_transition_parallax">Parallaxschuif</string>
@@ -573,6 +591,7 @@
     <string name="source_label_search">Zoekopdracht</string>
     <string name="drawer_favorites">Favorieten</string>
     <string name="drawer_bookmarks">Bladwijzers</string>
+    <string name="bookmark_rename_title">Naam van bladwijzer wijzigen</string>
     <string name="drawer_folders">Mappen</string>
     <string name="drawer_tags">Tags</string>
     <string name="drawer_all_media">Galerij</string>
@@ -715,8 +734,8 @@
     <string name="permission_open_settings">Instellingen openen</string>
     <string name="all_files_access_grant">Toegang verlenen</string>
     <string name="all_files_access_later">Niet nu</string>
-    <string name="all_files_offer_message">XnView kan uw bestanden bewerken zonder telkens toestemming te vragen als u toegang tot alle bestanden verleent. Anders wordt per bestand om toestemming gevraagd. U kunt dit later verlenen via Instellingen &gt; Algemeen.</string>
-    <string name="all_files_startup_message">Geef XnView toegang tot alle bestanden om elke map te tonen — ook mappen met een .nomedia-bestand en SD-kaarten — en uw bestanden te bewerken zonder voor elk bestand om toestemming te vragen. U kunt dit later verlenen via Instellingen &gt; Algemeen.</string>
+    <string name="all_files_offer_message">XnView kan je bestanden bewerken zonder telkens toestemming te vragen als je toegang tot alle bestanden verleent. Anders wordt per bestand om toestemming gevraagd. Je kunt dit later verlenen via Instellingen &gt; Algemeen.</string>
+    <string name="all_files_startup_message">Geef XnView toegang tot alle bestanden om elke map te tonen — ook mappen met een .nomedia-bestand en SD-kaarten — en je bestanden te bewerken zonder voor elk bestand om toestemming te vragen. Je kunt dit later verlenen via Instellingen &gt; Algemeen.</string>
     <string name="all_files_offer_grant">Toegang verlenen</string>
     <string name="all_files_offer_per_file">Per bestand vragen</string>
     <string name="write_needs_all_files_access">Om bestanden in deze map te bewerken heeft XnView toegang tot alle bestanden nodig. Verleen die toegang en pas het opnieuw toe.</string>
@@ -777,6 +796,7 @@
     <!-- Weergave -->
     <string name="viewer_title">Details</string>
     <string name="viewer_long_press_hint">Houd ingedrukt om de informatie te tonen of te verbergen</string>
+    <string name="viewer_brightness_level">Helderheid %1$d%%</string>
     <string name="viewer_toggle_info">Informatie tonen of verbergen</string>
     <string name="viewer_previous_file">Vorig bestand</string>
     <string name="viewer_next_file">Volgend bestand</string>
@@ -877,6 +897,8 @@
     <string name="settings_badge_tags">Tags</string>
     <string name="settings_badge_favorite">Favorieten</string>
     <string name="settings_badge_rating">Waardering</string>
+    <string name="settings_badge_format">Bestandsformaat</string>
+    <string name="settings_badge_format_summary">In lijstweergave: HEIC, RAW, WEBP…</string>
     <string name="settings_labels">Labels van de miniaturen</string>
     <string name="settings_center_labels">Labeltekst centreren</string>
     <string name="settings_section_general">Algemeen</string>
@@ -892,6 +914,10 @@
     <string name="settings_thumbnail_corner_small">Klein</string>
     <string name="settings_thumbnail_corner_medium">Middel</string>
     <string name="settings_thumbnail_corner_large">Groot</string>
+    <string name="settings_thumbnail_text_size">Tekstgrootte van miniaturen</string>
+    <string name="settings_thumbnail_text_normal">Normaal</string>
+    <string name="settings_thumbnail_text_large">Groot</string>
+    <string name="settings_thumbnail_text_larger">Zeer groot</string>
     <string name="settings_folder_thumbnail_count">Voorbeeld van de map</string>
     <string name="settings_folder_thumbnail_count_one">Eén miniatuur</string>
     <string name="settings_folder_thumbnail_count_four">Vier miniaturen (2×2)</string>
@@ -910,7 +936,7 @@
     <string name="settings_always_rename_copies_hint">Een kopie krijgt een nummer, ook als de naam vrij is</string>
     <string name="settings_analytics">Anonieme statistieken en crashrapporten</string>
     <string name="settings_overlay_transparency">Transparantie van de overlay</string>
-    <string name="settings_details_fit_width">Hele afbeelding tonen in Details</string>
+    <string name="settings_details_fit_width">Onbijgesneden afbeelding in Details</string>
     <string name="settings_details_fit_width_summary">Past de afbeelding in de bovenste helft van het scherm in plaats van die bij te snijden</string>
     <string name="settings_loop_videos">Video\'s herhalen</string>
     <string name="settings_loop_videos_summary">Elke video begint opnieuw zodra hij is afgelopen. De herhaalknop van de speler wijzigt deze instelling ook; de diavoorstelling gaat gewoon door</string>
@@ -931,6 +957,8 @@
     <string name="viewer_tap_back">Viewer sluiten</string>
     <string name="settings_advance_after_rating">Na het waarderen naar de volgende afbeelding</string>
     <string name="settings_advance_after_rating_summary">Geldt voor de sterren van de balk met snelle acties die een tik op de afbeelding toont</string>
+    <string name="settings_brightness_gesture">Helderheid regelen met vegen</string>
+    <string name="settings_brightness_gesture_summary">Veeg omhoog of omlaag langs de linkerrand in volledig scherm</string>
     <string name="quick_rating_remove">Waardering wissen</string>
     <string name="quick_rating_toggle">Balk met snelle acties tonen of verbergen</string>
     <plurals name="quick_rating_rate">
@@ -1001,7 +1029,7 @@
     <string name="settings_type_label_reset_one">Standaard</string>
     <string name="settings_type_label_preview">Voorbeeldlabel</string>
     <string name="color_wheel">Kleurenwiel</string>
-    <string name="color_wheel_state">Tint %1$d graden, verzadiging %2$d procent</string>
+    <string name="color_wheel_state">Kleurtoon %1$d graden, verzadiging %2$d procent</string>
     <string name="color_brightness">Helderheid</string>
     <string name="color_hex">Hexcode</string>
     <string name="color_value_percent">%1$d%%</string>
@@ -1083,8 +1111,8 @@
     <string name="watermark_draw">Tekenen…</string>
     <string name="watermark_opacity">Dekking</string>
     <string name="watermark_percent_value">%1$d%%</string>
-    <string name="watermark_placement_anchored">Enkel</string>
-    <string name="watermark_placement_tiled">Betegeld</string>
+    <string name="watermark_placement_anchored">Eenmalig</string>
+    <string name="watermark_placement_tiled">Herhaald</string>
     <string name="watermark_anchor_top_start">Linksboven</string>
     <string name="watermark_anchor_top_center">Middenboven</string>
     <string name="watermark_anchor_top_end">Rechtsboven</string>
@@ -1155,7 +1183,7 @@
     <string name="draw_outline">Omtrek</string>
     <string name="draw_fill_none">Geen vulling</string>
     <string name="draw_line_style">Lijnstijl</string>
-    <string name="draw_style_solid">Doorlopend</string>
+    <string name="draw_style_solid">Doorgetrokken</string>
     <string name="draw_style_dashed">Gestreept</string>
     <string name="draw_style_dotted">Gestippeld</string>
     <string name="draw_style_dash_dot">Streep-punt</string>
@@ -1194,7 +1222,7 @@
     <string name="remote_field_domain">Domein (optioneel)</string>
     <string name="remote_field_password">Wachtwoord</string>
     <string name="remote_field_password_keep">Laat leeg om het opgeslagen wachtwoord te behouden</string>
-    <string name="remote_field_password_stored">Alleen versleuteld op dit apparaat opgeslagen</string>
+    <string name="remote_field_password_stored">Versleuteld en alleen op dit apparaat opgeslagen</string>
     <string name="remote_password_show">Wachtwoord tonen</string>
     <string name="remote_password_hide">Wachtwoord verbergen</string>
     <string name="remote_section_share">Gedeelde map</string>
@@ -1235,6 +1263,7 @@
     <string name="remote_video_unplayable">Deze video kan niet worden afgespeeld.</string>
     <string name="remote_video_no_seek">Deze server verstuurt alleen volledige bestanden, dus deze video kan alleen vanaf het begin worden afgespeeld, zonder door te spoelen.</string>
     <string name="remote_video_play_from_start">Vanaf het begin afspelen</string>
+    <string name="cd_play_video">Video afspelen</string>
     <string name="remote_file_too_large">%1$s is te groot voor een voorbeeld via het netwerk (meer dan %2$d MB).</string>
     <string name="remote_not_an_image">%1$s is geen afbeelding die XnView kan tonen.</string>
     <string name="remote_open_copying">Downloaden vanaf de netwerklocatie…</string>
@@ -1247,7 +1276,7 @@
     <string name="edit_with_no_app">Geen enkele app op dit apparaat kan afbeeldingen bewerken.</string>
     <string name="edit_with_failed">Deze afbeelding kon niet worden geopend om te bewerken.</string>
     <string name="remote_password_title">Wachtwoord voor %1$s</string>
-    <string name="remote_password_required">Voer het wachtwoord van gebruiker %1$s in. Het wordt alleen versleuteld op dit apparaat opgeslagen.</string>
+    <string name="remote_password_required">Voer het wachtwoord van gebruiker %1$s in. Het wordt versleuteld en alleen op dit apparaat opgeslagen.</string>
     <string name="remote_password_rejected">De server heeft het wachtwoord van gebruiker %1$s geweigerd. Voer het opnieuw in.</string>
     <string name="remote_save_failed">De locatie kon niet worden opgeslagen. Controleer de vrije opslagruimte.</string>
     <string name="remote_password_connect">Verbinden</string>
@@ -1269,6 +1298,10 @@
     <string name="remote_nearby_media_none">Geen mediaserver in de buurt gevonden. Sommige netwerken blokkeren het zoeken: voer het adres hierboven in.</string>
     <string name="remote_err_not_local_network">Dit adres ligt niet op het lokale netwerk. Alleen mediaservers op het lokale netwerk kunnen worden geopend.</string>
     <string name="remote_err_no_space">Er is niet genoeg vrije opslagruimte op dit apparaat om dit bestand te downloaden.</string>
+    <string name="remote_copy_to_device">Naar apparaat kopiëren</string>
+    <string name="remote_copy_err_no_space">Er is niet genoeg vrije opslagruimte op dit apparaat voor deze bestanden.</string>
+    <string name="remote_copy_err_destination">Er kan niet meer naar de doelmap worden geschreven.</string>
+    <string name="remote_copy_err_write">Een bestand kon niet op dit apparaat worden opgeslagen.</string>
     <string name="remote_type_webdav">WebDAV / Nextcloud</string>
     <string name="remote_field_webdav_url_hint">https://cloud.example.com, of http:// alleen op het lokale netwerk (http://192.168.1.10:5005)</string>
     <string name="remote_field_webdav_folder">Map (optioneel)</string>
@@ -1279,7 +1312,7 @@
     <string name="remote_nextcloud_waiting">Rond het aanmelden af in de browser en kom dan hier terug.</string>
     <string name="remote_nextcloud_signed_in">Aangemeld als %1$s. Sla op om deze locatie te bewaren.</string>
     <string name="remote_nextcloud_no_browser">Er is geen browser geïnstalleerd om mee aan te melden.</string>
-    <string name="remote_field_app_password_browser">App-wachtwoord gemaakt bij het aanmelden, versleuteld opgeslagen op alleen dit apparaat</string>
+    <string name="remote_field_app_password_browser">App-wachtwoord gemaakt bij het aanmelden, versleuteld en alleen op dit apparaat opgeslagen</string>
     <string name="remote_section_certificate">Servercertificaat</string>
     <string name="remote_err_certificate_untrusted">Dit apparaat vertrouwt het certificaat van de server niet: het is zelfondertekend of uitgegeven voor een andere naam.</string>
     <string name="remote_err_certificate_changed">Het certificaat van de server is gewijzigd sinds je het vertrouwde. Als jij het niet hebt gewijzigd, onderschept iemand mogelijk de verbinding.</string>
@@ -1350,6 +1383,7 @@
     <string name="transfer_undone">Import ongedaan gemaakt</string>
     <string name="transfer_undo_failed">Kan de import niet ongedaan maken</string>
     <string name="transfer_no_file_picker">Geen app om bestanden te kiezen op dit apparaat</string>
+    <string name="folder_pick_no_picker">Geen app om mappen te kiezen op dit apparaat</string>
     <string name="transfer_import_recovered">Een onderbroken import van instellingen is ongedaan gemaakt</string>
     <!-- XMP sidecars (forum t=51630) -->
     <string name="settings_read_xmp_sidecars">XMP-sidecars lezen</string>
@@ -1362,8 +1396,8 @@
     </plurals>
     <string name="viewer_label_xmp_sidecar">XMP-sidecar</string>
     <plurals name="fileop_sidecars_not_followed">
-        <item quantity="one">%1$d XMP-sidecar kon zijn foto niet volgen</item>
-        <item quantity="other">%1$d XMP-sidecars konden hun foto\'s niet volgen</item>
+        <item quantity="one">%1$d XMP-sidecar kon niet samen met de foto worden verwerkt</item>
+        <item quantity="other">%1$d XMP-sidecars konden niet samen met hun foto\'s worden verwerkt</item>
     </plurals>
     <!-- Comic books (CBZ/CBR/CB7/CBT) opened in the viewer -->
     <string name="comic_page_unreadable">Deze pagina kon niet worden gelezen.</string>

@@ -79,7 +79,7 @@
     <string name="edit_date_target_exif_gps">EXIF GPS DateStamp</string>
     <string name="edit_date_target_xmp_create">XMP CreateDate</string>
     <string name="edit_date_source_now">Adesso</string>
-    <string name="edit_date_source_file_mtime">Modifica del file</string>
+    <string name="edit_date_source_file_mtime">Data di modifica del file</string>
     <string name="edit_date_source_exif_taken">EXIF DateTimeOriginal</string>
     <string name="edit_date_source_exif_modify">EXIF ModifyDate</string>
     <string name="edit_date_source_exif_digitized">EXIF DigitizedDate</string>
@@ -93,8 +93,8 @@
     <!-- Pannello valutazione -->
     <string name="edit_rating_title">Valutazione</string>
     <string name="edit_rating_apply">Applica</string>
-    <string name="edit_rating_mixed">I voti della selezione sono diversi: scegline uno per tutte</string>
-    <string name="cd_rating_star">Assegna %1$d</string>
+    <string name="edit_rating_mixed">Le valutazioni della selezione sono diverse: scegline una da applicare a tutti</string>
+    <string name="cd_rating_star">Imposta la valutazione a %1$d</string>
     <string name="cd_rating_clear">Rimuovi la valutazione</string>
     <!-- Esito della scrittura della valutazione nei file. -->
     <plurals name="rating_write_success">
@@ -142,7 +142,7 @@
     <string name="rotate_confirm_text">Cambia solo l’orientamento, nessuna ricodifica.</string>
     <string name="orientation_write_title">Modifica dell’orientamento…</string>
     <string name="orientation_write_error">Impossibile modificare l’orientamento</string>
-    <string name="orientation_write_permission_denied">Permesso negato — orientamento invariato</string>
+    <string name="orientation_write_permission_denied">Autorizzazione negata — orientamento invariato</string>
     <string name="orientation_write_cancelled_partial">Annullato — %1$d modificati</string>
     <plurals name="orientation_write_success">
         <item quantity="one">Orientamento modificato su %1$d file</item>
@@ -245,7 +245,7 @@
     <string name="field_label_keywords">Parole chiave</string>
     <string name="field_label_byline">Autore</string>
     <string name="field_label_byline_title">Qualifica dell\'autore</string>
-    <string name="field_label_credit">Credito</string>
+    <string name="field_label_credit">Crediti</string>
     <string name="field_label_source">Fonte</string>
     <string name="field_label_program">Programma</string>
     <string name="field_label_object_name">Titolo del documento</string>
@@ -309,7 +309,7 @@
     <string name="crop_tab_rotate">Ruota</string>
     <string name="crop_rotate_free">Libero</string>
     <string name="crop_rotate_angle">%1$.1f°</string>
-    <string name="crop_rotate_reset">Annulla la rotazione</string>
+    <string name="crop_rotate_reset">Reimposta la rotazione</string>
     <string name="action_adjust">Modifica</string>
     <string name="action_edit_with">Modifica con…</string>
     <string name="action_watermark">Filigrana</string>
@@ -336,7 +336,7 @@
     <string name="edit_histogram_luminance">Istogramma di luminanza</string>
     <string name="edit_histogram_rgb">Istogramma RGB</string>
     <string name="edit_histogram_toggle">Passa da luminanza a RGB e viceversa</string>
-    <string name="edit_reset_adjustment">Ripristina questa regolazione</string>
+    <string name="edit_reset_adjustment">Reimposta questa regolazione</string>
     <string name="edit_apply">Applica</string>
     <string name="edit_discard_title">Scartare le modifiche?</string>
     <string name="edit_discard_text">Le regolazioni effettuate andranno perse.</string>
@@ -400,6 +400,24 @@
     <string name="compare_name_crc">%1$s · CRC %2$s</string>
     <string name="compare_diff_map">Mappa delle differenze</string>
     <string name="compare_comparing">Confronto in corso…</string>
+    <string name="compare_details">Dettagli</string>
+    <string name="compare_details_differences_only">Solo differenze</string>
+    <string name="compare_details_all_fields">Tutti i campi</string>
+    <string name="compare_details_loading">Lettura dei metadati…</string>
+    <string name="compare_details_no_differences">Nessuna differenza</string>
+    <string name="compare_details_different">Diverso</string>
+    <string name="compare_details_no_value">Nessun valore</string>
+    <string name="compare_details_expanded">Espanso</string>
+    <string name="compare_details_collapsed">Compresso</string>
+    <string name="compare_details_camera">Fotocamera</string>
+    <string name="compare_details_serial_number">Numero di serie</string>
+    <string name="compare_details_shutter_speed">Tempo di scatto</string>
+    <string name="compare_details_flash">Flash</string>
+    <string name="compare_details_white_balance">Bilanciamento del bianco</string>
+    <string name="compare_details_flash_fired">Scattato</string>
+    <string name="compare_details_flash_not_fired">Non scattato</string>
+    <string name="compare_details_white_balance_auto">Automatico</string>
+    <string name="compare_details_white_balance_manual">Manuale</string>
     <!-- Rinomina in blocco -->
     <string name="rename_title">Rinomina</string>
     <string name="rename_apply_count">Rinomina (%1$d)</string>
@@ -412,10 +430,10 @@
     <string name="rename_counter_insert">Inserisci</string>
     <string name="rename_progress_title">Rinomina in corso…</string>
     <string name="restore_progress_title">Ripristino…</string>
-    <string name="restore_result">%1$d ripristinato/i</string>
-    <string name="restore_result_partial">%1$d ripristinato/i, %2$d non riusciti</string>
-    <string name="restore_result_none">Nulla ripristinato</string>
-    <string name="restore_cancelled_partial">Annullato — %1$d ripristinato/i</string>
+    <string name="restore_result">%1$d ripristinati</string>
+    <string name="restore_result_partial">%1$d ripristinati, %2$d non riusciti</string>
+    <string name="restore_result_none">Nessun file ripristinato</string>
+    <string name="restore_cancelled_partial">Annullato — %1$d ripristinati</string>
     <string name="rename_batch_result">%1$d rinominati</string>
     <string name="rename_batch_partial">%1$d rinominati, %2$d non riusciti</string>
     <string name="rename_batch_none">Nessun file rinominato</string>
@@ -573,6 +591,7 @@
     <string name="source_label_search">Ricerca</string>
     <string name="drawer_favorites">Preferiti</string>
     <string name="drawer_bookmarks">Segnalibri</string>
+    <string name="bookmark_rename_title">Rinomina segnalibro</string>
     <string name="drawer_folders">Cartelle</string>
     <string name="drawer_tags">Tag</string>
     <string name="drawer_all_media">Galleria</string>
@@ -777,6 +796,7 @@
     <!-- Visualizzatore -->
     <string name="viewer_title">Dettagli</string>
     <string name="viewer_long_press_hint">Tieni premuto per mostrare o nascondere le informazioni</string>
+    <string name="viewer_brightness_level">Luminosità %1$d%%</string>
     <string name="viewer_toggle_info">Mostra o nascondi le informazioni</string>
     <string name="viewer_previous_file">File precedente</string>
     <string name="viewer_next_file">File successivo</string>
@@ -869,7 +889,7 @@
     <string name="startup_view_favorites">Preferiti</string>
     <string name="startup_view_bookmarks">Segnalibri</string>
     <string name="settings_info_box">Riquadro informativo sulla miniatura</string>
-    <string name="settings_info_box_content">Overlay</string>
+    <string name="settings_info_box_content">Sovrimpressione</string>
     <string name="info_box_slot_left">Riga %1$d, sinistra</string>
     <string name="info_box_slot_right">Riga %1$d, destra</string>
     <string name="field_picker_none">Nessuno</string>
@@ -877,6 +897,8 @@
     <string name="settings_badge_tags">Tag</string>
     <string name="settings_badge_favorite">Preferiti</string>
     <string name="settings_badge_rating">Valutazione</string>
+    <string name="settings_badge_format">Formato file</string>
+    <string name="settings_badge_format_summary">Nella vista elenco: HEIC, RAW, WEBP…</string>
     <string name="settings_labels">Etichette delle miniature</string>
     <string name="settings_center_labels">Centra il testo delle etichette</string>
     <string name="settings_section_general">Generale</string>
@@ -892,6 +914,10 @@
     <string name="settings_thumbnail_corner_small">Piccoli</string>
     <string name="settings_thumbnail_corner_medium">Medi</string>
     <string name="settings_thumbnail_corner_large">Grandi</string>
+    <string name="settings_thumbnail_text_size">Dimensione del testo delle miniature</string>
+    <string name="settings_thumbnail_text_normal">Normale</string>
+    <string name="settings_thumbnail_text_large">Grande</string>
+    <string name="settings_thumbnail_text_larger">Molto grande</string>
     <string name="settings_folder_thumbnail_count">Anteprima della cartella</string>
     <string name="settings_folder_thumbnail_count_one">Una miniatura</string>
     <string name="settings_folder_thumbnail_count_four">Quattro miniature (2×2)</string>
@@ -910,7 +936,7 @@
     <string name="settings_always_rename_copies_hint">Una copia viene numerata anche se il suo nome è libero</string>
     <string name="settings_analytics">Statistiche anonime e segnalazioni di crash</string>
     <string name="settings_overlay_transparency">Trasparenza della sovrimpressione</string>
-    <string name="settings_details_fit_width">Immagine intera in Dettagli</string>
+    <string name="settings_details_fit_width">Immagine non ritagliata in Dettagli</string>
     <string name="settings_details_fit_width_summary">Adatta l\'immagine alla metà superiore dello schermo invece di ritagliarla</string>
     <string name="settings_loop_videos">Riproduci i video in loop</string>
     <string name="settings_loop_videos_summary">Ogni video ricomincia quando finisce. Anche il pulsante Ripeti del lettore cambia questa impostazione; la presentazione va comunque avanti</string>
@@ -931,6 +957,8 @@
     <string name="viewer_tap_back">Chiudi il visualizzatore</string>
     <string name="settings_advance_after_rating">Passa all\'immagine successiva dopo la valutazione</string>
     <string name="settings_advance_after_rating_summary">Vale per le stelle della barra delle azioni rapide mostrata da un tocco sulla foto</string>
+    <string name="settings_brightness_gesture">Regola la luminosità scorrendo</string>
+    <string name="settings_brightness_gesture_summary">Scorri in alto o in basso lungo il bordo sinistro a schermo intero</string>
     <string name="quick_rating_remove">Rimuovi la valutazione</string>
     <string name="quick_rating_toggle">Mostra o nascondi la barra delle azioni rapide</string>
     <plurals name="quick_rating_rate">
@@ -993,7 +1021,7 @@
     <!-- Colori delle etichette per formato e selettore di colore -->
     <string name="filter_other">Altro</string>
     <string name="convert_result_error_partial">%1$d convertiti, poi la conversione non è riuscita</string>
-    <string name="convert_result_original_not_kept">originale non salvato, conservato come file nascosto nella sua cartella</string>
+    <string name="convert_result_original_not_kept">originale non messo in Backup, conservato come file nascosto nella sua cartella</string>
     <string name="metadata_write_unsupported_format">Non è stato salvato nulla: i file %1$s non possono ancora contenere metadati</string>
     <string name="settings_type_label_colors">Colore delle etichette</string>
     <string name="settings_type_label_colors_hint">Sfondo dell\'etichetta mostrata sotto ogni miniatura, per formato di file.</string>
@@ -1235,6 +1263,7 @@
     <string name="remote_video_unplayable">Impossibile riprodurre questo video.</string>
     <string name="remote_video_no_seek">Questo server invia solo file interi, quindi questo video può essere riprodotto solo dall\'inizio, senza spostarsi al suo interno.</string>
     <string name="remote_video_play_from_start">Riproduci dall\'inizio</string>
+    <string name="cd_play_video">Riproduci il video</string>
     <string name="remote_file_too_large">%1$s è troppo grande per l\'anteprima in rete (oltre %2$d MB).</string>
     <string name="remote_not_an_image">%1$s non è un\'immagine che XnView può mostrare.</string>
     <string name="remote_open_copying">Download dalla posizione di rete…</string>
@@ -1269,6 +1298,10 @@
     <string name="remote_nearby_media_none">Nessun server multimediale trovato nelle vicinanze. Alcune reti bloccano la ricerca: inserisci l\'indirizzo qui sopra.</string>
     <string name="remote_err_not_local_network">Questo indirizzo non è nella tua rete locale. Si possono aprire solo i server multimediali della rete locale.</string>
     <string name="remote_err_no_space">Spazio di archiviazione libero insufficiente su questo dispositivo per scaricare il file.</string>
+    <string name="remote_copy_to_device">Copia sul dispositivo</string>
+    <string name="remote_copy_err_no_space">Spazio di archiviazione libero insufficiente su questo dispositivo per questi file.</string>
+    <string name="remote_copy_err_destination">Non è più possibile scrivere nella cartella di destinazione.</string>
+    <string name="remote_copy_err_write">Non è stato possibile salvare un file su questo dispositivo.</string>
     <string name="remote_type_webdav">WebDAV / Nextcloud</string>
     <string name="remote_field_webdav_url_hint">https://cloud.example.com, oppure http:// solo sulla rete locale (http://192.168.1.10:5005)</string>
     <string name="remote_field_webdav_folder">Cartella (facoltativa)</string>
@@ -1350,6 +1383,7 @@
     <string name="transfer_undone">Importazione annullata</string>
     <string name="transfer_undo_failed">Impossibile annullare l\'importazione</string>
     <string name="transfer_no_file_picker">Nessuna app per scegliere file su questo dispositivo</string>
+    <string name="folder_pick_no_picker">Nessuna app per scegliere cartelle su questo dispositivo</string>
     <string name="transfer_import_recovered">È stata annullata un\'importazione di impostazioni interrotta</string>
     <!-- XMP sidecars (forum t=51630) -->
     <string name="settings_read_xmp_sidecars">Leggi i file XMP collaterali</string>

@@ -363,8 +363,8 @@
     <string name="edit_curve_reset">Zresetuj tę krzywą</string>
     <string name="edit_curve_channel_rgb">RGB</string>
     <string name="edit_curve_channel_red">R</string>
-    <string name="edit_curve_channel_green">Z</string>
-    <string name="edit_curve_channel_blue">N</string>
+    <string name="edit_curve_channel_green">G</string>
+    <string name="edit_curve_channel_blue">B</string>
     <string name="edit_curve_channel_rgb_name">Wszystkie kanały</string>
     <string name="edit_curve_channel_red_name">Kanał czerwony</string>
     <string name="edit_curve_channel_green_name">Kanał zielony</string>
@@ -406,7 +406,7 @@
     <string name="compare_toggle_orientation">Zmień orientację suwaka</string>
     <string name="compare_swap_sides">Zamień obrazy miejscami</string>
     <string name="compare_toggle_histograms">Pokaż histogramy</string>
-    <string name="compare_toggle_clipping">Pokaż przycięcie</string>
+    <string name="compare_toggle_clipping">Pokaż obcięte światła i cienie</string>
     <string name="compare_histogram_enlarge">Powiększ histogram</string>
     <string name="compare_histogram_shrink">Pomniejsz histogram</string>
     <string name="compare_identical">100% identyczne</string>
@@ -416,6 +416,24 @@
     <string name="compare_name_crc">%1$s · CRC %2$s</string>
     <string name="compare_diff_map">Mapa różnic</string>
     <string name="compare_comparing">Porównywanie…</string>
+    <string name="compare_details">Szczegóły</string>
+    <string name="compare_details_differences_only">Tylko różnice</string>
+    <string name="compare_details_all_fields">Wszystkie pola</string>
+    <string name="compare_details_loading">Odczytywanie metadanych…</string>
+    <string name="compare_details_no_differences">Brak różnic</string>
+    <string name="compare_details_different">Różni się</string>
+    <string name="compare_details_no_value">Brak wartości</string>
+    <string name="compare_details_expanded">Rozwinięte</string>
+    <string name="compare_details_collapsed">Zwinięte</string>
+    <string name="compare_details_camera">Aparat</string>
+    <string name="compare_details_serial_number">Numer seryjny</string>
+    <string name="compare_details_shutter_speed">Czas naświetlania</string>
+    <string name="compare_details_flash">Lampa błyskowa</string>
+    <string name="compare_details_white_balance">Balans bieli</string>
+    <string name="compare_details_flash_fired">Błysnęła</string>
+    <string name="compare_details_flash_not_fired">Nie błysnęła</string>
+    <string name="compare_details_white_balance_auto">Automatyczny</string>
+    <string name="compare_details_white_balance_manual">Ręczny</string>
     <!-- Zbiorcza zmiana nazw -->
     <string name="rename_title">Zmień nazwę</string>
     <string name="rename_apply_count">Zmień nazwę (%1$d)</string>
@@ -530,7 +548,7 @@
     <string name="slideshow_fit_fill">Wypełnij</string>
     <string name="slideshow_transition_label">Przejście</string>
     <string name="slideshow_transition_duration">Czas trwania przejścia</string>
-    <string name="slideshow_transition_dissolve">Rozmycie</string>
+    <string name="slideshow_transition_dissolve">Przenikanie</string>
     <string name="slideshow_transition_push">Przesunięcie</string>
     <string name="slideshow_transition_zoom_fade">Zanikanie z zoomem</string>
     <string name="slideshow_transition_parallax">Przesuw paralaksy</string>
@@ -595,6 +613,7 @@
     <string name="source_label_search">Wyszukiwanie</string>
     <string name="drawer_favorites">Ulubione</string>
     <string name="drawer_bookmarks">Zakładki</string>
+    <string name="bookmark_rename_title">Zmień nazwę zakładki</string>
     <string name="drawer_folders">Foldery</string>
     <string name="drawer_tags">Tagi</string>
     <string name="drawer_all_media">Galeria</string>
@@ -809,6 +828,7 @@
     <!-- Podgląd -->
     <string name="viewer_title">Szczegóły</string>
     <string name="viewer_long_press_hint">Przytrzymaj, aby pokazać lub ukryć informacje</string>
+    <string name="viewer_brightness_level">Jasność %1$d%%</string>
     <string name="viewer_toggle_info">Pokaż lub ukryj informacje</string>
     <string name="viewer_previous_file">Poprzedni plik</string>
     <string name="viewer_next_file">Następny plik</string>
@@ -909,6 +929,8 @@
     <string name="settings_badge_tags">Tagi</string>
     <string name="settings_badge_favorite">Ulubione</string>
     <string name="settings_badge_rating">Ocena</string>
+    <string name="settings_badge_format">Format pliku</string>
+    <string name="settings_badge_format_summary">W widoku listy: HEIC, RAW, WEBP…</string>
     <string name="settings_labels">Etykiety miniatur</string>
     <string name="settings_center_labels">Wyśrodkuj tekst etykiet</string>
     <string name="settings_section_general">Ogólne</string>
@@ -924,6 +946,10 @@
     <string name="settings_thumbnail_corner_small">Małe</string>
     <string name="settings_thumbnail_corner_medium">Średnie</string>
     <string name="settings_thumbnail_corner_large">Duże</string>
+    <string name="settings_thumbnail_text_size">Rozmiar tekstu na miniaturach</string>
+    <string name="settings_thumbnail_text_normal">Normalny</string>
+    <string name="settings_thumbnail_text_large">Duży</string>
+    <string name="settings_thumbnail_text_larger">Bardzo duży</string>
     <string name="settings_folder_thumbnail_count">Podgląd folderu</string>
     <string name="settings_folder_thumbnail_count_one">Jedna miniatura</string>
     <string name="settings_folder_thumbnail_count_four">Cztery miniatury (2×2)</string>
@@ -942,7 +968,7 @@
     <string name="settings_always_rename_copies_hint">Kopia jest numerowana, nawet gdy jej nazwa jest wolna</string>
     <string name="settings_analytics">Anonimowe statystyki i raporty o awariach</string>
     <string name="settings_overlay_transparency">Przezroczystość nakładki</string>
-    <string name="settings_details_fit_width">Cały obraz w Szczegółach</string>
+    <string name="settings_details_fit_width">Nieprzycięty obraz w Szczegółach</string>
     <string name="settings_details_fit_width_summary">Dopasowuje obraz do górnej połowy ekranu zamiast go przycinać</string>
     <string name="settings_loop_videos">Odtwarzaj filmy w pętli</string>
     <string name="settings_loop_videos_summary">Film zaczyna się od nowa po zakończeniu. Przycisk powtarzania w odtwarzaczu też zmienia to ustawienie; pokaz slajdów i tak przechodzi dalej</string>
@@ -963,6 +989,8 @@
     <string name="viewer_tap_back">Zamknij przeglądarkę</string>
     <string name="settings_advance_after_rating">Przejdź do następnego obrazu po ocenie</string>
     <string name="settings_advance_after_rating_summary">Dotyczy gwiazdek paska szybkich akcji wyświetlanego po dotknięciu obrazu</string>
+    <string name="settings_brightness_gesture">Jasność przesunięciem palca</string>
+    <string name="settings_brightness_gesture_summary">Przesuń w górę lub w dół przy lewej krawędzi w trybie pełnoekranowym</string>
     <string name="quick_rating_remove">Usuń ocenę</string>
     <string name="quick_rating_toggle">Pokaż lub ukryj pasek szybkich akcji</string>
     <plurals name="quick_rating_rate">
@@ -1015,7 +1043,7 @@
     <string name="hidden_albums_empty">Brak ukrytych albumów. Przytrzymaj album, aby go ukryć.</string>
     <string name="hidden_albums_show">Pokaż %1$s</string>
     <string name="settings_hidden_folders">Ukryte foldery</string>
-    <string name="hidden_folders_show_all">Pokaż wszystko</string>
+    <string name="hidden_folders_show_all">Pokaż wszystkie</string>
     <string name="hidden_folders_empty">Brak ukrytych folderów. Przytrzymaj folder w pamięci urządzenia, aby go ukryć.</string>
     <string name="hidden_folders_show">Pokaż %1$s</string>
     <string name="settings_all_files_access">Dostęp do wszystkich plików</string>
@@ -1035,7 +1063,7 @@
     <string name="settings_type_label_reset_one">Domyślny</string>
     <string name="settings_type_label_preview">Przykładowa etykieta</string>
     <string name="color_wheel">Koło kolorów</string>
-    <string name="color_wheel_state">Barwa %1$d stopni, nasycenie %2$d procent</string>
+    <string name="color_wheel_state">Barwa: %1$d°, nasycenie: %2$d procent</string>
     <string name="color_brightness">Jasność</string>
     <string name="color_hex">Kod szesnastkowy</string>
     <string name="color_value_percent">%1$d%%</string>
@@ -1075,9 +1103,9 @@
     <string name="search_method_contains">zawiera</string>
     <string name="search_method_between">między</string>
     <string name="search_method_date_until">do tego dnia włącznie</string>
-    <string name="search_method_date_before">ściśle przed tym dniem</string>
+    <string name="search_method_date_before">przed tym dniem (bez niego)</string>
     <string name="search_method_date_from">od tego dnia</string>
-    <string name="search_method_date_after">ściśle po tym dniu</string>
+    <string name="search_method_date_after">po tym dniu (bez niego)</string>
     <string name="search_method_date_between">między</string>
     <string name="search_method_date_on">tego dnia</string>
     <string name="search_method_date_not_on">nie tego dnia</string>
@@ -1117,7 +1145,7 @@
     <string name="watermark_draw">Rysuj…</string>
     <string name="watermark_opacity">Krycie</string>
     <string name="watermark_percent_value">%1$d%%</string>
-    <string name="watermark_placement_anchored">Pojedynczy</string>
+    <string name="watermark_placement_anchored">Pojedynczo</string>
     <string name="watermark_placement_tiled">Kafelkowo</string>
     <string name="watermark_anchor_top_start">Góra po lewej</string>
     <string name="watermark_anchor_top_center">Góra na środku</string>
@@ -1172,7 +1200,7 @@
     <string name="draw_tool_eraser">Gumka</string>
     <string name="draw_tool_blur">Rozmycie</string>
     <string name="draw_tool_pixelate">Pikselizacja</string>
-    <string name="draw_tool_obscure">Ukryj</string>
+    <string name="draw_tool_obscure">Zamazanie</string>
     <string name="draw_tool_line">Linia</string>
     <string name="draw_tool_rect">Prostokąt</string>
     <string name="draw_tool_oval">Elipsa</string>
@@ -1271,6 +1299,7 @@
     <string name="remote_video_unplayable">Nie można odtworzyć tego filmu.</string>
     <string name="remote_video_no_seek">Ten serwer wysyła tylko całe pliki, dlatego ten film można odtworzyć tylko od początku, bez przewijania.</string>
     <string name="remote_video_play_from_start">Odtwórz od początku</string>
+    <string name="cd_play_video">Odtwórz wideo</string>
     <string name="remote_file_too_large">Plik %1$s jest za duży, by wyświetlić podgląd przez sieć (ponad %2$d MB).</string>
     <string name="remote_not_an_image">%1$s nie jest obrazem, który XnView może wyświetlić.</string>
     <string name="remote_open_copying">Pobieranie z lokalizacji sieciowej…</string>
@@ -1305,6 +1334,10 @@
     <string name="remote_nearby_media_none">Nie znaleziono serwera multimediów w pobliżu. Niektóre sieci blokują wyszukiwanie: wpisz adres powyżej.</string>
     <string name="remote_err_not_local_network">Ten adres nie należy do sieci lokalnej. Otwierać można tylko serwery multimediów z sieci lokalnej.</string>
     <string name="remote_err_no_space">Na tym urządzeniu brakuje wolnego miejsca, aby pobrać ten plik.</string>
+    <string name="remote_copy_to_device">Kopiuj na urządzenie</string>
+    <string name="remote_copy_err_no_space">Na tym urządzeniu brakuje wolnego miejsca na te pliki.</string>
+    <string name="remote_copy_err_destination">Nie można już zapisywać w folderze docelowym.</string>
+    <string name="remote_copy_err_write">Nie udało się zapisać pliku na tym urządzeniu.</string>
     <string name="remote_type_webdav">WebDAV / Nextcloud</string>
     <string name="remote_field_webdav_url_hint">https://cloud.example.com lub http:// tylko w sieci lokalnej (http://192.168.1.10:5005)</string>
     <string name="remote_field_webdav_folder">Folder (opcjonalnie)</string>
@@ -1388,6 +1421,7 @@
     <string name="transfer_undone">Cofnięto import</string>
     <string name="transfer_undo_failed">Nie można cofnąć importu</string>
     <string name="transfer_no_file_picker">Brak aplikacji do wybierania plików na tym urządzeniu</string>
+    <string name="folder_pick_no_picker">Brak aplikacji do wybierania folderów na tym urządzeniu</string>
     <string name="transfer_import_recovered">Cofnięto przerwany import ustawień</string>
     <!-- XMP sidecars (forum t=51630) -->
     <string name="settings_read_xmp_sidecars">Odczytuj pliki XMP sidecar</string>
@@ -1402,10 +1436,10 @@
     </plurals>
     <string name="viewer_label_xmp_sidecar">Plik XMP sidecar</string>
     <plurals name="fileop_sidecars_not_followed">
-        <item quantity="one">%1$d plik XMP sidecar nie mógł podążyć za zdjęciem</item>
-        <item quantity="few">%1$d pliki XMP sidecar nie mogły podążyć za zdjęciami</item>
-        <item quantity="many">%1$d plików XMP sidecar nie mogło podążyć za zdjęciami</item>
-        <item quantity="other">%1$d pliku XMP sidecar nie mogło podążyć za zdjęciami</item>
+        <item quantity="one">%1$d plik XMP sidecar nie został przetworzony razem ze zdjęciem</item>
+        <item quantity="few">%1$d pliki XMP sidecar nie zostały przetworzone razem ze zdjęciami</item>
+        <item quantity="many">%1$d plików XMP sidecar nie zostało przetworzonych razem ze zdjęciami</item>
+        <item quantity="other">%1$d pliku XMP sidecar nie zostało przetworzone razem ze zdjęciami</item>
     </plurals>
     <!-- Comic books (CBZ/CBR/CB7/CBT) opened in the viewer -->
     <string name="comic_page_unreadable">Nie udało się odczytać tej strony.</string>
