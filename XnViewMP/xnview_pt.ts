@@ -441,7 +441,7 @@
     <message>
         <location filename="ActionPanelItem.cpp" line="70"/>
         <source>Enable/Disable this action</source>
-        <translation type="unfinished"></translation>
+        <translation>Activar/Desactivar esta operação</translation>
     </message>
 </context>
 <context>
@@ -1180,12 +1180,12 @@ Deseja apagar o favorito &quot;%1&quot;?</translation>
     <message>
         <location filename="CompareWidget.cpp" line="610"/>
         <source>Previous file</source>
-        <translation type="unfinished"></translation>
+        <translation>Ficheiro anterior</translation>
     </message>
     <message>
         <location filename="CompareWidget.cpp" line="614"/>
         <source>Next file</source>
-        <translation type="unfinished">Ficheiro seguinte</translation>
+        <translation>Ficheiro seguinte</translation>
     </message>
     <message>
         <location filename="CompareWidget.cpp" line="620"/>
@@ -1299,213 +1299,213 @@ Deseja apagar o favorito &quot;%1&quot;?</translation>
     <message>
         <location filename="ContentCredentials.cpp" line="237"/>
         <source>file too large</source>
-        <translation type="unfinished"></translation>
+        <translation>ficheiro demasiado grande</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="302"/>
         <source>Not verified (Content Credentials add-on not installed)</source>
-        <translation type="unfinished"></translation>
+        <translation>Não verificado (falta instalar a extensão de Credenciais de Conteúdo)</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="304"/>
         <source>Not verified: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Não verificado: %1</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="306"/>
         <source>Invalid</source>
-        <translation type="unfinished"></translation>
+        <translation>Inválido</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="308"/>
         <source>Valid, unknown signer</source>
-        <translation type="unfinished"></translation>
+        <translation>Válido, assinatura desconhecida</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="310"/>
         <source>Valid, trusted signer</source>
-        <translation type="unfinished"></translation>
+        <translation>Válido, assinatura reconhecida</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="318"/>
         <source>Modified after signing</source>
-        <translation type="unfinished"></translation>
+        <translation>Modificado depois da assinatura</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="320"/>
         <source>Altered assertion</source>
-        <translation type="unfinished"></translation>
+        <translation>Afirmação alterada</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="322"/>
         <source>Unknown signer</source>
-        <translation type="unfinished"></translation>
+        <translation>Assinatura desconhecida</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="324"/>
         <source>Certificate expired</source>
-        <translation type="unfinished"></translation>
+        <translation>Certificado caducado</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="326"/>
         <source>Certificate revoked</source>
-        <translation type="unfinished"></translation>
+        <translation>Certificado revogado</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="328"/>
         <source>Invalid signature</source>
-        <translation type="unfinished"></translation>
+        <translation>Assinatura inválida</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="330"/>
         <source>Missing or altered history</source>
-        <translation type="unfinished"></translation>
+        <translation>Histórico em falta ou alterado</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="340"/>
         <source>Created</source>
-        <translation type="unfinished"></translation>
+        <translation>Criado</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="341"/>
         <source>Opened</source>
-        <translation type="unfinished"></translation>
+        <translation>Aberto</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="342"/>
         <source>Edited</source>
-        <translation type="unfinished"></translation>
+        <translation>Editado</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="343"/>
         <source>Metadata edited</source>
-        <translation type="unfinished"></translation>
+        <translation>Metadados editados</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="344"/>
         <source>Color adjustments</source>
-        <translation type="unfinished"></translation>
+        <translation>Ajustes de cor</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="345"/>
         <source>Cropped</source>
-        <translation type="unfinished"></translation>
+        <translation>Recortado</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="346"/>
         <source>Resized</source>
-        <translation type="unfinished"></translation>
+        <translation>Redimensionado</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="347"/>
         <source>Orientation changed</source>
-        <translation type="unfinished"></translation>
+        <translation>Orientação alterada</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="348"/>
         <source>Filtered</source>
-        <translation type="unfinished"></translation>
+        <translation>Filtrado</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="349"/>
         <source>Drawing</source>
-        <translation type="unfinished">Desenho</translation>
+        <translation>Desenho</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="350"/>
         <source>Placed</source>
-        <translation type="unfinished"></translation>
+        <translation>Colocado</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="351"/>
         <source>Removed</source>
-        <translation type="unfinished"></translation>
+        <translation>Removido</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="352"/>
         <source>Converted</source>
-        <translation type="unfinished"></translation>
+        <translation>Convertido</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="353"/>
         <source>Transcoded</source>
-        <translation type="unfinished"></translation>
+        <translation>Transcodificado</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="354"/>
         <source>Repackaged</source>
-        <translation type="unfinished"></translation>
+        <translation>Recondicionado</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="355"/>
         <source>Published</source>
-        <translation type="unfinished"></translation>
+        <translation>Publicado</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="356"/>
         <source>Redacted</source>
-        <translation type="unfinished"></translation>
+        <translation>Ocultado</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="370"/>
         <source>Generated by AI</source>
-        <translation type="unfinished"></translation>
+        <translation>Gerado por IA</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="371"/>
         <source>Edited with AI</source>
-        <translation type="unfinished"></translation>
+        <translation>Editado com IA</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="372"/>
         <source>Composite including AI</source>
-        <translation type="unfinished"></translation>
+        <translation>Combinação incluindo IA</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="373"/>
         <source>Algorithmic media</source>
-        <translation type="unfinished"></translation>
+        <translation>Conteúdos algorítmicos</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="374"/>
         <source>Digital capture</source>
-        <translation type="unfinished"></translation>
+        <translation>Captura digital</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="375"/>
         <source>Computational capture</source>
-        <translation type="unfinished"></translation>
+        <translation>Captura computacional</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="376"/>
         <source>Composite capture</source>
-        <translation type="unfinished"></translation>
+        <translation>Captura combinada</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="377"/>
         <source>Composite</source>
-        <translation type="unfinished"></translation>
+        <translation>Combinação</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="378"/>
         <source>Screen capture</source>
-        <translation type="unfinished"></translation>
+        <translation>Captura de ecrã</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="379"/>
         <source>Digital creation</source>
-        <translation type="unfinished"></translation>
+        <translation>Criação digital</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="380"/>
         <location filename="ContentCredentials.cpp" line="381"/>
         <source>Scanned film</source>
-        <translation type="unfinished"></translation>
+        <translation>Filme digitalizado</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="382"/>
         <source>Scanned print</source>
-        <translation type="unfinished"></translation>
+        <translation>Material impresso digitalizado</translation>
     </message>
 </context>
 <context>
@@ -2250,7 +2250,7 @@ Deseja apagar o favorito &quot;%1&quot;?</translation>
     <message>
         <location filename="DlgPlugins.h" line="92"/>
         <source>Update</source>
-        <translation type="unfinished">Actualizar</translation>
+        <translation>Actualizar</translation>
     </message>
     <message>
         <location filename="DlgPlugins.h" line="106"/>
@@ -4470,7 +4470,7 @@ As actuais definições serão substituídas.</translation>
         <location filename="ConvertLogModel.cpp" line="462"/>
         <location filename="DlgConvert.cpp" line="4609"/>
         <source>Original kept: converted file was larger (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Original mantido: o ficheiro convertido era maior (%1)</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="465"/>
@@ -4525,7 +4525,7 @@ As actuais definições serão substituídas.</translation>
     <message>
         <location filename="ConvertLogModel.cpp" line="495"/>
         <source>Original kept, converted file larger:</source>
-        <translation type="unfinished"></translation>
+        <translation>Original mantido, ficheiro convertido maior:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="496"/>
@@ -4633,13 +4633,13 @@ As actuais definições serão substituídas.</translation>
     <message>
         <location filename="DlgConvert.cpp" line="582"/>
         <source>Copy to clipboard</source>
-        <translation type="unfinished">Copiar para Área de Transferência</translation>
+        <translation>Copiar para área de transferência</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1341"/>
         <location filename="DlgConvert.cpp" line="3825"/>
         <source>Current settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Definições actuais</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1604"/>
