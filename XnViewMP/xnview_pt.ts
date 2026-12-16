@@ -236,7 +236,7 @@
     <message>
         <location filename="AboutWidget.cpp" line="222"/>
         <source>Read</source>
-        <translation>Ler</translation>
+        <translation>Leitura</translation>
     </message>
     <message>
         <location filename="AboutWidget.cpp" line="222"/>
@@ -1444,7 +1444,7 @@ Deseja apagar o favorito &quot;%1&quot;?</translation>
     <message>
         <location filename="ContentCredentials.cpp" line="356"/>
         <source>Redacted</source>
-        <translation>Ocultado</translation>
+        <translation>Tapado</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="370"/>
@@ -2134,7 +2134,7 @@ Deseja apagar o favorito &quot;%1&quot;?</translation>
         <location filename="DlgConvert.cpp" line="993"/>
         <location filename="DlgFilter.cpp" line="80"/>
         <source>Spread</source>
-        <translation>Espalhamento</translation>
+        <translation>Desdobramento</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="994"/>
@@ -3532,7 +3532,7 @@ Deseja substituí-lo?</translation>
         <location filename="DlgCapture.ui" line="238"/>
         <source>Copy to clipboard</source>
         <oldsource>Copy in clipboard</oldsource>
-        <translation>Copiar para Área de Transferência</translation>
+        <translation>Copiar para área de transferência</translation>
     </message>
 </context>
 <context>
@@ -4155,7 +4155,7 @@ Gostaria de passar à página de download?</translation>
     <message>
         <location filename="DlgConvert.cpp" line="3474"/>
         <source>Overwrite</source>
-        <translation>Gravar por cima</translation>
+        <translation>Substituir</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3475"/>
@@ -4165,7 +4165,7 @@ Do you want to overwrite it?</source>
         <oldsource>Output file exists already, do you want to overwrite it?</oldsource>
         <translation>O ficheiro de destino já existe. 
 
-Deseja gravar por cima?</translation>
+Deseja substituir?</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3486"/>
@@ -4644,19 +4644,21 @@ As actuais definições serão substituídas.</translation>
     <message>
         <location filename="DlgConvert.cpp" line="1604"/>
         <source>Reload preset</source>
-        <translation type="unfinished"></translation>
+        <translation>Recarregar a pré-configuração</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1604"/>
         <source>The preset &quot;%1&quot; has been modified.
 
 Reload it and discard the changes?</source>
-        <translation type="unfinished"></translation>
+        <translation>A pré-configuração &quot;%1&quot; foi modificada.
+
+Recarregá-la sem as alterações?</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3028"/>
         <source>Reload</source>
-        <translation type="unfinished">Recarregar</translation>
+        <translation>Recarregar</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3697"/>
@@ -5437,7 +5439,7 @@ Deseja continuar?</translation>
     <message>
         <location filename="DlgConvert.ui" line="715"/>
         <source>Use this output for all active presets</source>
-        <translation type="unfinished"></translation>
+        <translation>Usar esta saída para todas as pré-configurações</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="800"/>
@@ -5889,7 +5891,7 @@ Deseja continuar?</translation>
         <location filename="DlgConvert.ui" line="354"/>
         <location filename="DlgConvert-old.ui" line="752"/>
         <source>Apply actions</source>
-        <translation>Aplicar</translation>
+        <translation>Aplicar operações</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="658"/>
@@ -7390,32 +7392,32 @@ Deseja continuar?</translation>
     <message>
         <location filename="DlgConvertText.ui" line="256"/>
         <source>Repeat</source>
-        <translation type="unfinished"></translation>
+        <translation>Repetir</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="264"/>
         <source>None</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhum</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="269"/>
         <source>Tile</source>
-        <translation type="unfinished"></translation>
+        <translation>Mosaico</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="274"/>
         <source>Staggered tile</source>
-        <translation type="unfinished"></translation>
+        <translation>Mosaico escalonado</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="282"/>
         <source>X spacing</source>
-        <translation type="unfinished"></translation>
+        <translation>Espaçamento X</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="296"/>
         <source>Y spacing</source>
-        <translation type="unfinished"></translation>
+        <translation>Espaçamento Y</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="339"/>
@@ -7702,12 +7704,12 @@ Deseja continuar?</translation>
     <message>
         <location filename="DlgConvertWatermark.ui" line="180"/>
         <source>Spacing</source>
-        <translation type="unfinished">Espaçamento</translation>
+        <translation>Espaçamento</translation>
     </message>
     <message>
         <location filename="DlgConvertWatermark.ui" line="215"/>
         <source>Staggered</source>
-        <translation type="unfinished"></translation>
+        <translation>Escalonado</translation>
     </message>
     <message>
         <location filename="DlgConvertWatermark.ui" line="240"/>
@@ -7910,7 +7912,7 @@ Deseja continuar?</translation>
     <message>
         <location filename="DlgCropSize.ui" line="58"/>
         <source>Defaults</source>
-        <translation>Pré-definição</translation>
+        <translation>Pré-definições</translation>
     </message>
 </context>
 <context>
@@ -8505,7 +8507,7 @@ Deseja continuar?</translation>
     <message>
         <location filename="DlgEditEXIF.ui" line="525"/>
         <source>Write</source>
-        <translation>Escrever</translation>
+        <translation>Gravar</translation>
     </message>
 </context>
 <context>
@@ -8702,7 +8704,7 @@ Please make sure that files are not read-only!</source>
         <oldsource>An error occured during processing. 
 Please make sure that files are not read-only!</oldsource>
         <translation>Houve um erro durante o processamento. 
-Por favor verifique se os ficheiros não estão protegidos!</translation>
+Por favor verifique se os ficheiros não são só de leitura!</translation>
     </message>
     <message>
         <location filename="DlgEditXMP.cpp" line="484"/>
@@ -9510,12 +9512,12 @@ Por favor tente, abrindo o programa como administrador.</translation>
     <message>
         <location filename="DlgFileReplace.cpp" line="116"/>
         <source>The destination contains already a folder with same name, what do you want to do?</source>
-        <translation>O destino já contém uma pasta com o memso nome, que pretende fazer?</translation>
+        <translation>O destino já contém uma pasta com o mesmo nome, que pretende fazer?</translation>
     </message>
     <message>
         <location filename="DlgFileReplace.cpp" line="119"/>
         <source>Overwrite</source>
-        <translation>Gravar por cima</translation>
+        <translation>Substituir</translation>
     </message>
     <message>
         <location filename="DlgFileReplace.cpp" line="223"/>
@@ -9718,7 +9720,7 @@ Por favor tente, abrindo o programa como administrador.</translation>
     <message>
         <location filename="DlgFtp.ui" line="72"/>
         <source>Overwrite</source>
-        <translation>Gravar por cima</translation>
+        <translation>Substituir</translation>
     </message>
     <message>
         <location filename="DlgFtp.ui" line="79"/>
@@ -10340,7 +10342,7 @@ Please make sure that files are not read-only!</source>
         <oldsource>An error occured during processing. 
 Please make sure that files are not read-only!</oldsource>
         <translation>Houve um erro durante o processamento. 
-Por favor verifique se os ficheiros não estão protegidos!</translation>
+Por favor verifique se os ficheiros não são só de leitura!</translation>
     </message>
     <message>
         <location filename="DlgIptc.cpp" line="1688"/>
@@ -10630,7 +10632,7 @@ Por favor verifique se os ficheiros não estão protegidos!</translation>
     <message>
         <location filename="DlgKeywordProperties.cpp" line="39"/>
         <source>This parent is already a child of current category!</source>
-        <translation>Esta categoria está num nível abaixo da actual categoria!</translation>
+        <translation>Esta categoria está já num nível abaixo da actual categoria!</translation>
     </message>
 </context>
 <context>
@@ -10866,165 +10868,168 @@ Por favor verifique se os ficheiros não estão protegidos!</translation>
     <message>
         <location filename="DlgPeople.ui" line="14"/>
         <source>Search Faces</source>
-        <translation type="unfinished"></translation>
+        <translation>Localizar rostos</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="36"/>
         <source>Stop</source>
-        <translation type="unfinished">Parar</translation>
+        <translation>Parar</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="121"/>
         <source>Apply</source>
-        <translation type="unfinished">Aplicar</translation>
+        <translation>Aplicar</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="131"/>
         <source>Hide face</source>
-        <translation type="unfinished"></translation>
+        <translation>Ocultar rosto</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="141"/>
         <location filename="DlgPeople.cpp" line="790"/>
         <location filename="DlgPeople.cpp" line="861"/>
         <source>Not a face</source>
-        <translation type="unfinished"></translation>
+        <translation>Não é um rosto</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="166"/>
         <source>Ctrl+S</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+S</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="169"/>
         <source>Write...</source>
-        <translation type="unfinished">Gravar...</translation>
+        <translation>Gravar...</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="303"/>
         <source>Grouping faces needs the latest version of the FaceTag add-on.
 Update it now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Para agrupar rostos é necessária a última versão da extensão FaceTag.
+Actualizá-la agora?</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="355"/>
         <source>Clear the name</source>
-        <translation type="unfinished"></translation>
+        <translation>Apagar o nome</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="356"/>
         <source>This is %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Isto é %1</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="356"/>
         <source>This is not %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Isto não é %1</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="370"/>
         <source>Show again</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar de novo</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="370"/>
         <source>Not this person</source>
-        <translation type="unfinished"></translation>
+        <translation>Não esta pessoa</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="410"/>
         <source>Names have been given to faces.
 
 Do you want to write them?</source>
-        <translation type="unfinished"></translation>
+        <translation>Foram atribuídos nomes a rostos.
+
+Deseja gravá-los?</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="526"/>
         <source>Analysing photos: %1 / %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Analisando fotos: %1 / %2</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="528"/>
         <source>%n photo(s) analysed</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n foto analisada</numerusform>
+            <numerusform>%n fotos analisadas</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="528"/>
         <source>%n face(s) to name</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n rosto ainda para nomear</numerusform>
+            <numerusform>%n rostos ainda para nomear</numerusform>
         </translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="786"/>
         <location filename="DlgPeople.cpp" line="859"/>
         <source>Hidden</source>
-        <translation type="unfinished"></translation>
+        <translation>Ocultado</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="802"/>
         <source>Can&apos;t be compared</source>
-        <translation type="unfinished"></translation>
+        <translation>Não pode ser comparado</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="827"/>
         <source>Looking for faces...</source>
-        <translation type="unfinished"></translation>
+        <translation>Localizando rostos...</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="827"/>
         <source>No face to name.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nenhum rosto para nomear.</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="857"/>
         <source>%n face(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n rosto</numerusform>
+            <numerusform>%n rostos</numerusform>
         </translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="863"/>
         <source>Named: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nomeados: %1</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="865"/>
         <source>Suggestion: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Sugestão: %1</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="867"/>
         <source>Who is it?</source>
-        <translation type="unfinished"></translation>
+        <translation>Quem é esta pessoa?</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="1284"/>
         <source>%n file(s) to write</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n ficheiro para gravar</numerusform>
+            <numerusform>%n ficheiros para gravar</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="1295"/>
         <source>Write the face regions of %n file(s)?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Gravar as regiões de rostos de %n ficheiro?</numerusform>
+            <numerusform>Gravar as regiões de rostos de %n ficheiros?</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="1363"/>
         <source>%n face(s) not named: the person is already in the photo.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n rosto não nomeado: a pessoa já se encontra identificada na foto.</numerusform>
+            <numerusform>%n rostos não nomeados: a pessoa já se encontra identificada na foto.</numerusform>
         </translation>
     </message>
 </context>
@@ -11038,7 +11043,7 @@ Do you want to write them?</source>
     <message>
         <location filename="DlgPlugins.cpp" line="76"/>
         <source>Restart XnView MP to use the updated add-ons and plugins.</source>
-        <translation type="unfinished"></translation>
+        <translation>Reiniciar o XnView MP para poder utilizar as extensões e plugins actualizados.</translation>
     </message>
 </context>
 <context>
@@ -11046,7 +11051,7 @@ Do you want to write them?</source>
     <message>
         <location filename="DlgPlugins.ui" line="14"/>
         <source>AddOns &amp; Plugins</source>
-        <translation>Suplementos e Plugins</translation>
+        <translation>Extensões e Plugins</translation>
     </message>
     <message>
         <location filename="DlgPlugins.ui" line="24"/>
@@ -11801,7 +11806,7 @@ Do you want to write them?</source>
     <message>
         <location filename="DlgReadWriteSettings.ui" line="27"/>
         <source>Read</source>
-        <translation>Ler</translation>
+        <translation>Leitura</translation>
     </message>
     <message>
         <location filename="DlgReadWriteSettings.ui" line="37"/>
@@ -12809,7 +12814,7 @@ Prefere retirá-los?</translation>
     <message>
         <location filename="DlgSettingsBrowser.cpp" line="400"/>
         <source>Reset list to default?</source>
-        <translation>Voltar à lista por defeito?</translation>
+        <translation>Voltar à lista pré-definida?</translation>
     </message>
     <message>
         <location filename="DlgSettingsBrowser.cpp" line="591"/>
@@ -12867,7 +12872,7 @@ Prefere retirá-los?</translation>
     <message>
         <location filename="DlgSettingsBrowser.ui" line="125"/>
         <source>Keep the rating filter when changing folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Manter o filtro de classificações quando muda de pasta</translation>
     </message>
     <message>
         <location filename="DlgSettingsBrowser.ui" line="214"/>
@@ -13189,8 +13194,8 @@ Color labels, Keywords may be deleted.
 
 Do you want to check for affected entries first?</source>
         <oldsource>Warning! This operation may delete some database entries with assigned ratings/colors/keywords. Do you want to check for affected entries first?</oldsource>
-        <translation>Alguns registos da base de dados com classificações, cores 
-e/ou palavras-chave atribuídas, podem ser eliminados.
+        <translation>Alguns registos da base de dados com atribuição de classificações, 
+Rótulos de cores, Palavras-chave, podem ser eliminados.
 
 Deseja verificá-los primeiro?</translation>
     </message>
@@ -13207,7 +13212,7 @@ Do you want to remove entries assigned to a Category?</source>
 (If information are exported into embedded or sidecar metadata, you&apos;ll be able to re-import them later)
 
 Do you want to remove entries assigned to a category?</oldsource>
-        <translation>Registos de catálogo com categorias, classificação e rótulo de cor serão eliminados. 
+        <translation>Registos de catálogo com Categorias, Classificação e Rótulo de cor serão eliminados. 
 
 Se a informação for exportada para metadados, integrados ou em sidecar, 
 poderá importá-los de novo mais tarde.
@@ -13674,12 +13679,12 @@ Miniatura</translation>
     <message>
         <location filename="DlgSettingsFormat.ui" line="131"/>
         <source>Read</source>
-        <translation>Ler</translation>
+        <translation>Leitura</translation>
     </message>
     <message>
         <location filename="DlgSettingsFormat.ui" line="153"/>
         <source>Write</source>
-        <translation>Gravar</translation>
+        <translation>Gravação</translation>
     </message>
 </context>
 <context>
@@ -14414,7 +14419,7 @@ Miniatura</translation>
     <message>
         <location filename="DlgSettingsInterface.cpp" line="1214"/>
         <source>This shortcut is already assigned for </source>
-        <translation>Este atalho já está atribuído </translation>
+        <translation>Este atalho já está atribuído para </translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.cpp" line="1230"/>
@@ -14425,7 +14430,7 @@ Do you want to reassign?</source>
         <translation>%1 já está atribuído a:
 %2
 
-Pretende reatribuir?</translation>
+Pretende redefinir?</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.cpp" line="1279"/>
@@ -14663,7 +14668,7 @@ Pretende reatribuir?</translation>
         <location filename="DlgSettingsInterface.ui" line="1118"/>
         <location filename="DlgSettingsInterface.ui" line="1345"/>
         <source>Defaults</source>
-        <translation>Pré-definição</translation>
+        <translation>Pré-definidos</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="672"/>
@@ -15239,7 +15244,7 @@ Pretende reatribuir?</translation>
     <message>
         <location filename="DlgSettingsKeywords.ui" line="684"/>
         <source>Rating labels</source>
-        <translation>Etiquetas de classificação</translation>
+        <translation>Rótulos de classificação</translation>
     </message>
     <message>
         <location filename="DlgSettingsKeywords.ui" line="840"/>
@@ -15256,7 +15261,7 @@ Pretende reatribuir?</translation>
     <message>
         <location filename="DlgSettingsKeywords.ui" line="1057"/>
         <source>Read (separated by ,)</source>
-        <translation>Ler (separar por ,)</translation>
+        <translation>Leitura (separados por ,)</translation>
     </message>
     <message>
         <location filename="DlgSettingsKeywords.ui" line="430"/>
@@ -15276,13 +15281,13 @@ Pretende reatribuir?</translation>
     <message>
         <location filename="DlgSettingsKeywords.ui" line="1064"/>
         <source>Write</source>
-        <translation>Escrever</translation>
+        <translation>Gravação</translation>
     </message>
     <message>
         <location filename="DlgSettingsKeywords.ui" line="540"/>
         <source>Use UTF-8 to write IPTC fields</source>
         <oldsource>Use utf8 to write IPTC fields</oldsource>
-        <translation>Usar UTF-8 para escrever nos campos IPTC</translation>
+        <translation>Usar UTF-8 para preencher os campos IPTC</translation>
     </message>
 </context>
 <context>
@@ -15389,7 +15394,7 @@ Pretende reatribuir?</translation>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="948"/>
         <source>When the mouse is over a thumbnail, the colour labels are shown on its top and the rating stars on its bottom: a single click sets them. Replaces the rating/label popup menus.</source>
-        <translation>Quando o rato passa por uma miniatura, as cores são identificadas acima e as estrelas de classificação abaixo: basta um clique para defini-los. Substitui os menus popup de classificação/etiqueta.</translation>
+        <translation>Quando o rato passa por uma miniatura, as cores são identificadas acima e as estrelas de classificação abaixo: basta um clique para defini-los. Substitui os menus popup de classificação/rótulo.</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="951"/>
@@ -15410,57 +15415,57 @@ Pretende reatribuir?</translation>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1238"/>
         <source>Details</source>
-        <translation type="unfinished">Detalhes</translation>
+        <translation>Detalhes</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1244"/>
         <source>Lines under the filename in Browser &gt; View &gt; View as &gt; Thumbnails + Details.</source>
-        <translation type="unfinished"></translation>
+        <translation>Linhas abaixo do nome de ficheiro em Browser &gt; Ver &gt; Ver como &gt; Miniaturas + Detalhes.</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1256"/>
         <source>Filter</source>
-        <translation type="unfinished">Filtro</translation>
+        <translation>Filtro</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1266"/>
         <source>Use \t for a tab character, \n for a line break</source>
-        <translation type="unfinished"></translation>
+        <translation>Usar \t para tabulação, \n para quebra de linha</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1310"/>
         <source>Insert the selected field in the selected cell</source>
-        <translation type="unfinished"></translation>
+        <translation>Inserir o campo seleccionado na célula seleccionada</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1349"/>
         <source>Add a line</source>
-        <translation type="unfinished"></translation>
+        <translation>Adicionar uma linha</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1356"/>
         <source>Remove the selected line</source>
-        <translation type="unfinished"></translation>
+        <translation>Remover a linha seleccionada</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1367"/>
         <source>Move up</source>
-        <translation type="unfinished">Deslocar para cima</translation>
+        <translation>Deslocar para cima</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1377"/>
         <source>Move down</source>
-        <translation type="unfinished">Deslocar para baixo</translation>
+        <translation>Deslocar para baixo</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1400"/>
         <source>Default</source>
-        <translation type="unfinished"></translation>
+        <translation>Pré-definido</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1467"/>
         <source>Label colors</source>
-        <translation>Cores das etiquetas</translation>
+        <translation>Cores dos rótulos</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1473"/>
@@ -15490,7 +15495,7 @@ Pretende reatribuir?</translation>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1576"/>
         <source>Default color</source>
-        <translation>Cor por defeito</translation>
+        <translation>Cor pré-definida</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="52"/>
@@ -15663,7 +15668,7 @@ Pretende reatribuir?</translation>
         <location filename="DlgSettingsThumbnail.ui" line="985"/>
         <source>Browser › View › View as › Thumbnails + Labels</source>
         <oldsource>Browser - Thumbnail</oldsource>
-        <translation>Browser &gt; Ver &gt; Ver como &gt; Miniaturas + Etiquetas</translation>
+        <translation>Browser &gt; Ver &gt; Ver como &gt; Miniaturas + Rótulos</translation>
     </message>
 </context>
 <context>
@@ -15865,7 +15870,7 @@ Pretende reatribuir?</translation>
         <location filename="DlgSettingsView.ui" line="183"/>
         <source>Show Rating &amp;&amp; Color labels</source>
         <oldsource>Show Rating &amp;&amp; Label color</oldsource>
-        <translation>Mostrar Classificação &amp;&amp; rótulos de Cor</translation>
+        <translation>Mostrar Classificação &amp;&amp; Rótulos de cor</translation>
     </message>
     <message>
         <location filename="DlgSettingsView.ui" line="153"/>
@@ -16628,7 +16633,7 @@ Pretende reatribuir?</translation>
     <message>
         <location filename="DlgStartupWizard.ui" line="56"/>
         <source>Default</source>
-        <translation></translation>
+        <translation>Pré-definição</translation>
     </message>
     <message>
         <location filename="DlgStartupWizard.ui" line="61"/>
@@ -16866,17 +16871,17 @@ Pretende reatribuir?</translation>
     <message>
         <location filename="DlgTagPhoto.ui" line="108"/>
         <source>Detect faces on open</source>
-        <translation type="unfinished"></translation>
+        <translation>Detectar rostos ao abrir</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.ui" line="138"/>
         <source>Use the proposed names (shown in italic) for the unnamed faces</source>
-        <translation type="unfinished"></translation>
+        <translation>usar os nomes propostos (em itálico) para os rostos por identificar</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.ui" line="141"/>
         <source>Accept suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>Aceitar sugestões</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.ui" line="151"/>
@@ -16897,12 +16902,12 @@ Pretende reatribuir?</translation>
     <message>
         <location filename="DlgTagPhoto.ui" line="175"/>
         <source>Ctrl+Enter: write and go to the next file</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Enter: gravar e passar ao ficheiro seguinte</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.ui" line="178"/>
         <source>Write when changing file</source>
-        <translation type="unfinished"></translation>
+        <translation>Gravar enquanto altera o ficheiro</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.ui" line="333"/>
@@ -16919,19 +16924,22 @@ Pretende reatribuir?</translation>
         <location filename="DlgTagPhoto.cpp" line="86"/>
         <source>Name suggestions need the latest version of the FaceTag add-on.
 Update it now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Para a sugestão de nomes é necessária a última versão da extensão FaceTag.
+Actualizá-la agora?</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.cpp" line="307"/>
         <source>%1 is already the name of another face of this photo.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 já é o nome doutro rosto nesta foto.</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.cpp" line="385"/>
         <source>Face regions of this file have been modified.
 
 Do you want to write them?</source>
-        <translation type="unfinished"></translation>
+        <translation>As zonas de rostos neste ficheiro foram modificadas.
+
+Deseja gravá-las?</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.cpp" line="475"/>
@@ -17098,7 +17106,7 @@ Deseja continuar?</translation>
         <location filename="DlgTimestamp.ui" line="555"/>
         <source>Write to all files</source>
         <oldsource>Write all</oldsource>
-        <translation>Gravar tudo</translation>
+        <translation>Gravar em todos os ficheiros</translation>
     </message>
 </context>
 <context>
@@ -17122,7 +17130,7 @@ Deseja continuar?</translation>
     <message>
         <location filename="DlgTransfer.cpp" line="260"/>
         <source>Write</source>
-        <translation>Escrever</translation>
+        <translation>Gravar</translation>
     </message>
 </context>
 <context>
@@ -18938,7 +18946,7 @@ Deseja apagar o favorito &quot;%1&quot;?</translation>
     <message>
         <location filename="ItemModel.cpp" line="1055"/>
         <source>Comment, annotation</source>
-        <translation type="unfinished"></translation>
+        <translation>Comentário, anotação</translation>
     </message>
     <message>
         <location filename="ItemModel.cpp" line="1057"/>
@@ -20177,7 +20185,7 @@ Deseja continuar?</translation>
         <location filename="TemplateData.cpp" line="2776"/>
         <location filename="TemplateData.cpp" line="2829"/>
         <source>Caption writer</source>
-        <translation>Autor</translation>
+        <translation>Autor da descrição</translation>
     </message>
     <message>
         <location filename="EditXMPWidget.cpp" line="137"/>
@@ -20787,62 +20795,62 @@ Deseja continuar?</translation>
     <message>
         <location filename="InfoPropertiesView.cpp" line="319"/>
         <source>Content Credentials</source>
-        <translation type="unfinished"></translation>
+        <translation>Credenciais de Conteúdo</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="322"/>
         <source>Status</source>
-        <translation type="unfinished"></translation>
+        <translation>Estado</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="334"/>
         <source>Issues</source>
-        <translation type="unfinished"></translation>
+        <translation>Questões</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="341"/>
         <source>Signed by</source>
-        <translation type="unfinished"></translation>
+        <translation>Assinado por</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="346"/>
         <source>Signed on</source>
-        <translation type="unfinished"></translation>
+        <translation>Assinado em</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="349"/>
         <source>Software</source>
-        <translation type="unfinished">Software</translation>
+        <translation>Software</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="351"/>
         <source>Source</source>
-        <translation type="unfinished">Origem</translation>
+        <translation>Código-fonte</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="357"/>
         <source>Actions</source>
-        <translation type="unfinished">Operações</translation>
+        <translation>Operações</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="360"/>
         <source>Ingredients</source>
-        <translation type="unfinished"></translation>
+        <translation>Ingredientes</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="362"/>
         <source>Manifests</source>
-        <translation type="unfinished"></translation>
+        <translation>Manifestos</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="364"/>
         <source>Active manifest</source>
-        <translation type="unfinished"></translation>
+        <translation>Manifesto activo</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="365"/>
         <source>Size</source>
-        <translation type="unfinished">Tamanho</translation>
+        <translation>Tamanho</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="540"/>
@@ -21755,7 +21763,7 @@ Deseja continuar?</translation>
     <message>
         <location filename="BrowserMenu.h" line="518"/>
         <source>Set Color label</source>
-        <translation>Aplicar etiqueta de cor</translation>
+        <translation>Aplicar Rótulo de cor</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="519"/>
@@ -21811,7 +21819,7 @@ Deseja continuar?</translation>
     <message>
         <location filename="BrowserMenu.h" line="683"/>
         <source>Search faces...</source>
-        <translation type="unfinished"></translation>
+        <translation>Localizar rostos...</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="687"/>
@@ -22814,7 +22822,7 @@ Deseja continuar?</translation>
     <message>
         <location filename="BrowserMenu.h" line="667"/>
         <source>Copy to clipboard</source>
-        <translation>Copiar para Área de Transferência</translation>
+        <translation>Copiar para área de transferência</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="668"/>
@@ -22855,7 +22863,7 @@ Deseja continuar?</translation>
     <message>
         <location filename="BrowserMenu.h" line="682"/>
         <source>Edit face tag...</source>
-        <translation>Editar etiqueta facial...</translation>
+        <translation>Editar etiqueta de rosto...</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="686"/>
@@ -23834,7 +23842,7 @@ Deseja continuar?</translation>
     <message>
         <location filename="ViewMenu.h" line="541"/>
         <source>Copy to clipboard</source>
-        <translation>Copiar para Área de Transferência</translation>
+        <translation>Copiar para área de transferência</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="542"/>
@@ -23985,7 +23993,7 @@ Deseja continuar?</translation>
     <message>
         <location filename="ViewMenu.h" line="420"/>
         <source>Set Color label</source>
-        <translation>Aplicar etiqueta de cor</translation>
+        <translation>Aplicar rótulo de cor</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="460"/>
@@ -24607,13 +24615,15 @@ Deseja continuar?</translation>
         <location filename="MyHistogram.cpp" line="277"/>
         <source>Displays values on a linear scale, allowing extremely high peaks to be clipped (Photoshop-style). 
 Best for most images.</source>
-        <translation type="unfinished"></translation>
+        <translation>Apresenta valores numa escala linear, permitindo cortar picos extremamente altos (estilo Photoshop). 
+Ideal para a maior parte das imagens.</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="278"/>
         <source>Compresses high peaks to keep them within the scale, making lower values more visible (asinh stretching). 
 Best for astrophotography and HDR images.</source>
-        <translation type="unfinished"></translation>
+        <translation>Comprime picos elevados para mantê-los dentro da escala, aumentando a visibilidade de valores mais baixos (ampliação asinh). 
+Ideal para astrofotografia e imagens HDR.</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="279"/>
@@ -25821,7 +25831,7 @@ Pode mudá-lo em Definições &gt; Catálogo.</translation>
     <message>
         <location filename="qtotherdialog.ui" line="16"/>
         <source>File Already Exists</source>
-        <translation>O ficheiro já existe</translation>
+        <translation>O Ficheiro Já Existe</translation>
     </message>
     <message>
         <location filename="qtotherdialog.ui" line="64"/>
@@ -25894,12 +25904,12 @@ Pode mudá-lo em Definições &gt; Catálogo.</translation>
     <message>
         <location filename="qtoverwritedialog.ui" line="197"/>
         <source>Overwrite</source>
-        <translation>Gravar por cima</translation>
+        <translation>Substituir</translation>
     </message>
     <message>
         <location filename="qtoverwritedialog.ui" line="204"/>
         <source>Overwrite All</source>
-        <translation>Gravar por cima em todos</translation>
+        <translation>Substituir todos</translation>
     </message>
     <message>
         <location filename="qtoverwritedialog.ui" line="211"/>
@@ -26174,12 +26184,12 @@ Pode mudá-lo em Definições &gt; Catálogo.</translation>
     <message>
         <location filename="TagEntryDelegate.h" line="125"/>
         <source>Accept: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Aceitar: %1</translation>
     </message>
     <message>
         <location filename="TagEntryDelegate.h" line="130"/>
         <source>Reject</source>
-        <translation type="unfinished"></translation>
+        <translation>Rejeitar</translation>
     </message>
 </context>
 <context>
@@ -26261,7 +26271,7 @@ Pode mudá-lo em Definições &gt; Catálogo.</translation>
     <message>
         <location filename="ToolbarSearch.cpp" line="178"/>
         <source>Thumbnail&apos;s labels</source>
-        <translation>Etiquetas das miniaturas</translation>
+        <translation>Rótulos das miniaturas</translation>
     </message>
     <message>
         <location filename="ToolbarSearch.cpp" line="190"/>
@@ -26672,8 +26682,8 @@ Quer manter as miniaturas?
         <source>Catalog is disabled
 Metadata (check, ratings/colour labels and other file details)
 will not be saved to the database.</source>
-        <translation>O catálogo está desativado
-Metadados (marcações, classificações/etiquetas de cor e outros detalhes do ficheiro)
+        <translation>O catálogo está desactivado
+Metadados (marcações, classificações/rótulos de cor e outros detalhes do ficheiro)
 não serão gravados na base de dados.</translation>
     </message>
     <message>
