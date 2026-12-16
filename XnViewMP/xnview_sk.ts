@@ -374,7 +374,7 @@
     <message>
         <location filename="ViewWindow.cpp" line="881"/>
         <source>Click to hide</source>
-        <translation type="unfinished"></translation>
+        <translation>Skryť kliknutím</translation>
     </message>
     <message>
         <location filename="ViewWindow.cpp" line="1752"/>
@@ -421,12 +421,12 @@
     <message>
         <location filename="ViewWindow.cpp" line="4302"/>
         <source>Expand canvas</source>
-        <translation type="unfinished"></translation>
+        <translation>Rozšíriť plátno</translation>
     </message>
     <message>
         <location filename="ViewWindow.cpp" line="4302"/>
         <source>Do you want to expand the canvas?</source>
-        <translation type="unfinished"></translation>
+        <translation>Prajete si rozšíriť plátno?</translation>
     </message>
     <message>
         <location filename="ViewWindow.cpp" line="4729"/>
@@ -439,7 +439,7 @@
     <message>
         <location filename="ActionPanelItem.cpp" line="70"/>
         <source>Enable/Disable this action</source>
-        <translation type="unfinished"></translation>
+        <translation>Zapnúť/vypnúť túto akciu</translation>
     </message>
 </context>
 <context>
@@ -448,12 +448,12 @@
         <location filename="AddressBar.cpp" line="123"/>
         <location filename="AddressBar.cpp" line="767"/>
         <source>Clear history</source>
-        <translation type="unfinished"></translation>
+        <translation>Vymazať históriu</translation>
     </message>
     <message>
         <location filename="AddressBar.cpp" line="1198"/>
         <source>Remove &quot;%1&quot; from the history?</source>
-        <translation type="unfinished"></translation>
+        <translation>Odstrániť „%1“ z histórie?</translation>
     </message>
 </context>
 <context>
@@ -588,7 +588,7 @@ Chcete odstrániť obľúbenú položku &quot;% 1&quot;?</translation>
     <message>
         <location filename="BoxUploader.cpp" line="40"/>
         <source>The file is too large to be uploaded (50 MB maximum).</source>
-        <translation type="unfinished"></translation>
+        <translation>Súbor je príliš veľký na nahratie (maximálne 50 MB).</translation>
     </message>
 </context>
 <context>
@@ -597,22 +597,22 @@ Chcete odstrániť obľúbenú položku &quot;% 1&quot;?</translation>
         <location filename="AddressBar.cpp" line="655"/>
         <location filename="AddressBar.cpp" line="689"/>
         <source>No subfolders</source>
-        <translation type="unfinished"></translation>
+        <translation>Žiadne podpriečinky</translation>
     </message>
     <message>
         <location filename="AddressBar.cpp" line="759"/>
         <source>Copy path</source>
-        <translation type="unfinished"></translation>
+        <translation>Skopírovať cestu</translation>
     </message>
     <message>
         <location filename="AddressBar.cpp" line="762"/>
         <source>Paste path</source>
-        <translation type="unfinished"></translation>
+        <translation>Vložiť cestu</translation>
     </message>
     <message>
         <location filename="AddressBar.cpp" line="764"/>
         <source>Edit path</source>
-        <translation type="unfinished"></translation>
+        <translation>Upraviť cestu</translation>
     </message>
 </context>
 <context>
@@ -697,7 +697,7 @@ Chcete odstrániť obľúbenú položku &quot;% 1&quot;?</translation>
     <message>
         <location filename="BrowserWindow.cpp" line="2123"/>
         <source>Collapse all trees</source>
-        <translation type="unfinished"></translation>
+        <translation>Zatvoriť všetky stromy</translation>
     </message>
     <message>
         <location filename="BrowserWindow.cpp" line="2348"/>
@@ -722,12 +722,12 @@ Chcete odstrániť obľúbenú položku &quot;% 1&quot;?</translation>
     <message>
         <location filename="BrowserWindow.cpp" line="4145"/>
         <source>Delete item</source>
-        <translation type="unfinished"></translation>
+        <translation>Odstrániť položku</translation>
     </message>
     <message>
         <location filename="BrowserWindow.cpp" line="4146"/>
         <source>Are you sure to delete &apos;%1&apos;?</source>
-        <translation type="unfinished"></translation>
+        <translation>Naozaj chcete odstrániť „%1“?</translation>
     </message>
     <message numerus="yes">
         <location filename="BrowserWindow.cpp" line="4153"/>
@@ -926,7 +926,7 @@ Chcete odstrániť obľúbenú položku &quot;% 1&quot;?</translation>
     <message>
         <location filename="CategorySets.cpp" line="107"/>
         <source>Show parent category</source>
-        <translation type="unfinished"></translation>
+        <translation>Zobraziť nadradenú kategóriu</translation>
     </message>
     <message>
         <location filename="CategorySets.cpp" line="206"/>
@@ -1169,7 +1169,7 @@ Chcete odstrániť obľúbenú položku &quot;% 1&quot;?</translation>
     <message>
         <location filename="CompareWidget.cpp" line="58"/>
         <source>Clipping</source>
-        <translation type="unfinished"></translation>
+        <translation>Orezávanie</translation>
     </message>
     <message>
         <location filename="CompareWidget.cpp" line="610"/>
@@ -1293,112 +1293,112 @@ Chcete odstrániť obľúbenú položku &quot;% 1&quot;?</translation>
     <message>
         <location filename="ContentCredentials.cpp" line="237"/>
         <source>file too large</source>
-        <translation type="unfinished"></translation>
+        <translation>súbor je príliš veľký</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="302"/>
         <source>Not verified (Content Credentials add-on not installed)</source>
-        <translation type="unfinished"></translation>
+        <translation>Neoverené (doplnok Content Credentials nie je nainštalovaný)</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="304"/>
         <source>Not verified: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Neoverené: %1</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="306"/>
         <source>Invalid</source>
-        <translation type="unfinished"></translation>
+        <translation>Neplatné</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="308"/>
         <source>Valid, unknown signer</source>
-        <translation type="unfinished"></translation>
+        <translation>Platné, neznámy podpisujúci</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="310"/>
         <source>Valid, trusted signer</source>
-        <translation type="unfinished"></translation>
+        <translation>Platné, dôveryhodný podpisujúci</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="318"/>
         <source>Modified after signing</source>
-        <translation type="unfinished"></translation>
+        <translation>Zmenené po podpísaní</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="320"/>
         <source>Altered assertion</source>
-        <translation type="unfinished"></translation>
+        <translation>Zmenené tvrdenie</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="322"/>
         <source>Unknown signer</source>
-        <translation type="unfinished"></translation>
+        <translation>Neznámy podpisovateľ</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="324"/>
         <source>Certificate expired</source>
-        <translation type="unfinished"></translation>
+        <translation>Certifikát vypršal</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="326"/>
         <source>Certificate revoked</source>
-        <translation type="unfinished"></translation>
+        <translation>Certifikát bol odňatý</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="328"/>
         <source>Invalid signature</source>
-        <translation type="unfinished"></translation>
+        <translation>Neplatný podpis</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="330"/>
         <source>Missing or altered history</source>
-        <translation type="unfinished"></translation>
+        <translation>Chýbajúca alebo pozmenená história</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="340"/>
         <source>Created</source>
-        <translation type="unfinished"></translation>
+        <translation>Vytvorené</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="341"/>
         <source>Opened</source>
-        <translation type="unfinished"></translation>
+        <translation>Otvorené</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="342"/>
         <source>Edited</source>
-        <translation type="unfinished"></translation>
+        <translation>Upravené</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="343"/>
         <source>Metadata edited</source>
-        <translation type="unfinished"></translation>
+        <translation>Metadáta upravené</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="344"/>
         <source>Color adjustments</source>
-        <translation type="unfinished"></translation>
+        <translation>Úpravy farieb</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="345"/>
         <source>Cropped</source>
-        <translation type="unfinished"></translation>
+        <translation>Orezané</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="346"/>
         <source>Resized</source>
-        <translation type="unfinished"></translation>
+        <translation>Zmenená veľkosť</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="347"/>
         <source>Orientation changed</source>
-        <translation type="unfinished"></translation>
+        <translation>Zmenená orientácia</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="348"/>
         <source>Filtered</source>
-        <translation type="unfinished"></translation>
+        <translation>Filtrované</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="349"/>
@@ -1408,57 +1408,57 @@ Chcete odstrániť obľúbenú položku &quot;% 1&quot;?</translation>
     <message>
         <location filename="ContentCredentials.cpp" line="350"/>
         <source>Placed</source>
-        <translation type="unfinished"></translation>
+        <translation>Umiestnené</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="351"/>
         <source>Removed</source>
-        <translation type="unfinished"></translation>
+        <translation>Odstránené</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="352"/>
         <source>Converted</source>
-        <translation type="unfinished"></translation>
+        <translation>Skonvertované</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="353"/>
         <source>Transcoded</source>
-        <translation type="unfinished"></translation>
+        <translation>Prekódované</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="354"/>
         <source>Repackaged</source>
-        <translation type="unfinished"></translation>
+        <translation>Prebalené</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="355"/>
         <source>Published</source>
-        <translation type="unfinished"></translation>
+        <translation>Zverejnené</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="356"/>
         <source>Redacted</source>
-        <translation type="unfinished"></translation>
+        <translation>Zredigované</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="370"/>
         <source>Generated by AI</source>
-        <translation type="unfinished"></translation>
+        <translation>Vytvorené pomocou UI</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="371"/>
         <source>Edited with AI</source>
-        <translation type="unfinished"></translation>
+        <translation>Upravené pomocou UI</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="372"/>
         <source>Composite including AI</source>
-        <translation type="unfinished"></translation>
+        <translation>Kompozit obsahujúci UI</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="373"/>
         <source>Algorithmic media</source>
-        <translation type="unfinished"></translation>
+        <translation>Algoritmické médiá</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="374"/>
