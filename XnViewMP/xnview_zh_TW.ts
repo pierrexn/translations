@@ -2621,7 +2621,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="DlgArchive.ui" line="20"/>
         <source>Please enter the full path of the archive file</source>
-        <translation>請輸入 封存/壓縮檔 的完整路徑</translation>
+        <translation>請輸入 封存檔/壓縮檔 的完整路徑</translation>
     </message>
     <message>
         <location filename="DlgArchive.ui" line="41"/>
@@ -2633,12 +2633,12 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <location filename="DlgArchive.cpp" line="97"/>
         <source>Creating archive, please wait...</source>
         <oldsource>Creating archive, please wait... </oldsource>
-        <translation>封存/壓縮檔 建立中, 請稍候...</translation>
+        <translation>封存檔/壓縮檔 建立中, 請稍候...</translation>
     </message>
     <message>
         <location filename="DlgArchive.cpp" line="118"/>
         <source>Archive file</source>
-        <translation>封存/壓縮檔</translation>
+        <translation>封存檔/壓縮檔</translation>
     </message>
 </context>
 <context>
@@ -13145,7 +13145,7 @@ Do you want to remove entries assigned to a category?</oldsource>
         <translation>注意！此動作將會移除 &apos;資料庫&apos; 中已指派有 &apos;類別、評分標籤、顏色標籤&apos; 的紀錄.
 
 若相關資訊已有匯出到 &apos;主檔案內嵌&apos; 或 &apos;XMP並行檔案 裡&apos; 的後製資料中, 
-您便可以之後再由檔案重新匯入它們.
+您便可以之後再由檔案重新匯入它們至資料庫中.
 
 您確定要移除 &apos;已指派且儲存在資料庫裡的&apos; 項目紀錄嗎？</translation>
     </message>
@@ -13394,7 +13394,7 @@ Thumbnail</source>
     <message>
         <location filename="DlgSettingsFilelist.cpp" line="292"/>
         <source>Archives</source>
-        <translation>封存/壓縮檔</translation>
+        <translation>封存檔/壓縮檔</translation>
     </message>
     <message>
         <location filename="DlgSettingsFilelist.cpp" line="293"/>
@@ -21609,7 +21609,7 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="BrowserMenu.h" line="81"/>
         <source>Archives</source>
-        <translation>封存/壓縮檔</translation>
+        <translation>封存檔/壓縮檔</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="82"/>
@@ -22619,7 +22619,7 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="BrowserMenu.h" line="624"/>
         <source>Archive...</source>
-        <translation>封存/壓縮檔...</translation>
+        <translation>封存檔/壓縮檔...</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="625"/>
@@ -26531,7 +26531,7 @@ Do you want to keep the thumbnails?
     <message>
         <location filename="xnview.cpp" line="501"/>
         <source>You need to update the catalog (Settings&gt;Catalog&gt;Update metadatas) if you want to use new node in &apos;Catalog Filter&apos;. </source>
-        <translation>若您想要使用 &apos;資料庫篩選器&apos; 中的新增項目, 則您需要先更新資料庫 (設定 &gt; 資料庫 &gt; 維護 &gt; 由 &apos;列表裡全部或已選取之路徑&apos; 更新 &apos;資料庫&apos; 裡的後製資料). </translation>
+        <translation>若您想要使用 &apos;資料庫篩選器&apos; 中的新增項目, 則您需要先更新資料庫 (設定 &gt; 資料庫 &gt; 維護 &gt; 由 &apos;列表&apos; 更新 &apos;資料庫&apos; 的後製資料). </translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="897"/>
