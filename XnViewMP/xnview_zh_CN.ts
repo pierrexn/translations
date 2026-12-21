@@ -13514,7 +13514,7 @@ Thumbnail</source>
     <message>
         <location filename="DlgSettingsFilelist.ui" line="104"/>
         <source>Sorting</source>
-        <translation>排序</translation>
+        <translation>分类</translation>
     </message>
     <message>
         <location filename="DlgSettingsFilelist.ui" line="134"/>
