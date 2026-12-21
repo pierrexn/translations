@@ -1463,7 +1463,7 @@ Chcete odstrániť obľúbenú položku &quot;% 1&quot;?</translation>
     <message>
         <location filename="ContentCredentials.cpp" line="374"/>
         <source>Digital capture</source>
-        <translation type="unfinished"></translation>
+        <translation>Digitálne snímanie</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="375"/>
