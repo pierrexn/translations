@@ -9966,8 +9966,8 @@ The internal folder structure will be flattered. </oldsource>
         <location filename="DlgImport.ui" line="278"/>
         <source>Here the files will be transfered.
 Subfolders will be created. </source>
-        <translation>这里的文件将被移动
-将创建子文件夹</translation>
+        <translation>文件将传输到此处。
+将创建子文件夹。 </translation>
     </message>
     <message>
         <location filename="DlgImport.ui" line="89"/>
@@ -21073,9 +21073,9 @@ Do you want to continue?</source>
         <oldsource>The picture will be converted in 8 bits per component. 
 
 Do you want to continue?</oldsource>
-        <translation>这个图片会被转换为8bit。
+        <translation>图像将转换为 24 位 RGB（每个通道 8 位）。
 
-确定要继续吗？</translation>
+是否继续？</translation>
     </message>
     <message>
         <location filename="ItemProcess.cpp" line="510"/>
@@ -26643,7 +26643,7 @@ will not be saved to the database.</source>
 (Error: % 1)
 Please contact the developer.</source>
         <translation>更新缓存数据库时出现问题：
-(错误：%1）
+（错误：%1）
 请联系开发人员。</translation>
     </message>
     <message>
