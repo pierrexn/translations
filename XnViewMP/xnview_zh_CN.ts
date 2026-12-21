@@ -2185,7 +2185,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="DlgConvert.cpp" line="2888"/>
         <source>Stylize</source>
-        <translation>风格化</translation>
+        <translation>造型</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="2889"/>
