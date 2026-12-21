@@ -2185,7 +2185,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="DlgConvert.cpp" line="2888"/>
         <source>Stylize</source>
-        <translation>造型</translation>
+        <translation>风格化</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="2889"/>
@@ -4159,7 +4159,7 @@ Do you want to overwrite it?</source>
         <location filename="DlgConvert.cpp" line="3739"/>
         <source>%n hour(s) and </source>
         <translation>
-            <numerusform>%n小时和</numerusform>
+            <numerusform>%n 小时和 </numerusform>
         </translation>
     </message>
     <message>
@@ -4357,7 +4357,8 @@ Reload it and discard the changes?</source>
         <location filename="DlgConvert.cpp" line="3068"/>
         <source>This file is not a valid preset:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>此文件不是有效的预设：
+%1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3107"/>
@@ -4369,7 +4370,8 @@ Reload it and discard the changes?</source>
         <location filename="DlgConvert.cpp" line="3107"/>
         <source>Unable to write the file:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>无法写入文件：
+%1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3330"/>
@@ -5129,17 +5131,17 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertCanvas.ui" line="58"/>
         <source>Photo 5x7 inches (13x18 cm)</source>
-        <translation>照片  5x7英寸 （13x18 厘米）</translation>
+        <translation>照片 5x7 英寸 （13x18 厘米）</translation>
     </message>
     <message>
         <location filename="DlgConvertCanvas.ui" line="63"/>
         <source>Photo 6x8 inches (15x20 cm)</source>
-        <translation>照片  6x8英寸 （15x20 厘米）</translation>
+        <translation>照片 6x8 英寸 （15x20 厘米）</translation>
     </message>
     <message>
         <location filename="DlgConvertCanvas.ui" line="68"/>
         <source>Photo 8x10 inches (20x25 cm)</source>
-        <translation>照片  8x10英寸 （20x25 厘米）</translation>
+        <translation>照片 8x10 英寸 （20x25 厘米）</translation>
     </message>
     <message>
         <location filename="DlgConvertCanvas.ui" line="116"/>
@@ -6966,22 +6968,22 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertResize.ui" line="50"/>
         <source>Photo 4x6 inches (10x15 cm)</source>
-        <translation>照片  4x6英寸 （10x15 厘米）</translation>
+        <translation>照片 4x6 英寸 （10x15 厘米）</translation>
     </message>
     <message>
         <location filename="DlgConvertResize.ui" line="55"/>
         <source>Photo 5x7 inches (13x18 cm)</source>
-        <translation>照片  5x7英寸 （13x18 厘米）</translation>
+        <translation>照片 5x7 英寸 （13x18 厘米）</translation>
     </message>
     <message>
         <location filename="DlgConvertResize.ui" line="60"/>
         <source>Photo 6x8 inches (15x20 cm)</source>
-        <translation>照片  6x8英寸 （15x20 厘米）</translation>
+        <translation>照片 6x8 英寸 （15x20 厘米）</translation>
     </message>
     <message>
         <location filename="DlgConvertResize.ui" line="65"/>
         <source>Photo 8x10 inches (20x25 cm)</source>
-        <translation>照片  8x10英寸 （20x25 厘米）</translation>
+        <translation>照片 8x10 英寸 （20x25 厘米）</translation>
     </message>
     <message>
         <location filename="DlgConvertResize.ui" line="113"/>
@@ -13138,7 +13140,8 @@ Color labels, Keywords may be deleted.
 
 Do you want to check for affected entries first?</source>
         <oldsource>Warning! This operation may delete some database entries with assigned ratings/colors/keywords. Do you want to check for affected entries first?</oldsource>
-        <translation>部分带有评级、颜色标签或关键词的数据库条目可能会被删除。
+        <translation>部分带有评级、颜色标签或关键词的
+数据库条目可能会被删除。
 
 是否先查看受影响的条目？</translation>
     </message>
@@ -13157,7 +13160,8 @@ Do you want to remove entries assigned to a Category?</source>
 Do you want to remove entries assigned to a category?</oldsource>
         <translation>带有分类、评级和颜色标签的缓存数据库条目将被移除。
 
-如果这些信息已导出为嵌入式元数据或写入附属元数据文件，稍后可以重新导入。
+如果这些信息已导出为嵌入式元数据或写入附属元数据文件，
+稍后可以重新导入。
 
 是否移除已分配分类的条目？</translation>
     </message>
@@ -13514,7 +13518,7 @@ Thumbnail</source>
     <message>
         <location filename="DlgSettingsFilelist.ui" line="104"/>
         <source>Sorting</source>
-        <translation>分类</translation>
+        <translation>排序</translation>
     </message>
     <message>
         <location filename="DlgSettingsFilelist.ui" line="134"/>
@@ -13589,7 +13593,7 @@ Thumbnail</source>
     <message>
         <location filename="DlgSettingsFormat.ui" line="42"/>
         <source>Choose the formats which you use for saving.</source>
-        <translation>选择文件的存储格式</translation>
+        <translation>选择文件的存储格式。</translation>
     </message>
     <message>
         <location filename="DlgSettingsFormat.ui" line="80"/>
@@ -14361,7 +14365,7 @@ Thumbnail</source>
     <message>
         <location filename="DlgSettingsInterface.cpp" line="1214"/>
         <source>This shortcut is already assigned for </source>
-        <translation>此快捷键已被指定给</translation>
+        <translation>此快捷键已被指定给 </translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.cpp" line="1230"/>
@@ -16878,7 +16882,9 @@ Update it now?</source>
         <source>Face regions of this file have been modified.
 
 Do you want to write them?</source>
-        <translation type="unfinished"></translation>
+        <translation>此文件的人脸区域已修改。
+
+是否写入这些人脸区域？</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.cpp" line="475"/>
@@ -18903,7 +18909,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="ItemModel.cpp" line="1071"/>
         <source>Bits</source>
-        <translation type="unfinished"></translation>
+        <translation>位数</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="623"/>
@@ -21067,7 +21073,9 @@ Do you want to continue?</source>
         <oldsource>The picture will be converted in 8 bits per component. 
 
 Do you want to continue?</oldsource>
-        <translation type="unfinished">这个图片会被转换为8bit。确定要继续吗？</translation>
+        <translation>这个图片会被转换为8bit。
+
+确定要继续吗？</translation>
     </message>
     <message>
         <location filename="ItemProcess.cpp" line="510"/>
@@ -25888,7 +25896,7 @@ You can change it in Settings › Catalog.</oldsource>
     <message>
         <location filename="ReadSettingsWidget.cpp" line="38"/>
         <source>Camera RAW</source>
-        <translation>Camera RAW</translation>
+        <translation>相机 RAW</translation>
     </message>
 </context>
 <context>
@@ -26554,6 +26562,7 @@ You can change it in Settings › Catalog.</oldsource>
 Do you want to keep the thumbnails?
  (If you choose YES, the upgrade process will be slow)</source>
         <translation>XnViewMP 将更新缓存数据库。此过程可能会持续一段时间。
+
 是否要保留缩略图？
 （若选“是”，则更新过程将需要较长时间）</translation>
     </message>
@@ -26620,7 +26629,8 @@ Do you want to keep the thumbnails?
 Metadata (check, ratings/colour labels and other file details)
 will not be saved to the database.</source>
         <translation>缓存数据库已禁用。
-元数据（勾选状态、评级/颜色标签及其他文件信息）将不会保存到数据库。</translation>
+元数据（勾选状态、评级/颜色标签及其他文件信息）
+将不会保存到数据库。</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="983"/>
@@ -26632,8 +26642,8 @@ will not be saved to the database.</source>
         <source>There is a problem to update Catalog:
 (Error: % 1)
 Please contact the developer.</source>
-        <translation type="unfinished">更新缓存数据库时出现问题：
-(错误：% 1）
+        <translation>更新缓存数据库时出现问题：
+(错误：%1）
 请联系开发人员。</translation>
     </message>
     <message>
