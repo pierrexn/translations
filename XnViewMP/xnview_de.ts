@@ -9408,7 +9408,7 @@ Bitte versuchen Sie, mit Administratorrechten zu starten.</translation>
     <message>
         <location filename="DlgFileReplace.ui" line="14"/>
         <source>File conflict</source>
-        <translation type="unfinished"></translation>
+        <translation>Dateikonflikt</translation>
     </message>
     <message>
         <location filename="DlgFileReplace.ui" line="286"/>
@@ -9418,7 +9418,7 @@ Bitte versuchen Sie, mit Administratorrechten zu starten.</translation>
     <message>
         <location filename="DlgFileReplace.ui" line="494"/>
         <source>Do this for &amp;all conflicts</source>
-        <translation type="unfinished"></translation>
+        <translation>Dies für &amp;alle Konflikte ausführen</translation>
     </message>
     <message>
         <location filename="DlgFileReplace.ui" line="524"/>
@@ -11472,7 +11472,7 @@ Möchten Sie sie schreiben?</translation>
     <message>
         <location filename="DlgProcess.ui" line="150"/>
         <source>Load last used settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Zuletzt verwendete Einstellungen laden</translation>
     </message>
     <message>
         <location filename="DlgProcess.ui" line="157"/>
@@ -14834,7 +14834,7 @@ Möchten Sie neu zuweisen?</translation>
     <message>
         <location filename="DlgSettingsInterface.ui" line="2166"/>
         <source>Zoom &amp;&amp; pan: move like a magnifier</source>
-        <translation type="unfinished"></translation>
+        <translation>Vergrößern &amp;&amp; verschieben: sich wie mit einer Lupe bewegen</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="2177"/>
@@ -18440,15 +18440,15 @@ Möchten Sie den Favoriten &quot;%1&quot; löschen?</translation>
     <message numerus="yes">
         <location filename="FileOperation.cpp" line="917"/>
         <source>%n item(s) could not be deleted. They may be in use (opened in a viewer tab or in another application).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n Element konnte nicht gelöscht werden. Möglicherweise ist es in Verwendung (in einem Betrachter-Tab oder einer anderen Anwendung geöffnet).</numerusform>
+            <numerusform>%n Elemente konnten nicht gelöscht werden. Möglicherweise werden sie gerade verwendet (sind in einem Betrachter-Tab oder einer anderen Anwendung geöffnet).</numerusform>
         </translation>
     </message>
     <message>
         <location filename="FileOperation.cpp" line="921"/>
         <source>Delete items</source>
-        <translation type="unfinished">Dateien löschen</translation>
+        <translation>Dateien löschen</translation>
     </message>
 </context>
 <context>
@@ -26537,7 +26537,9 @@ Wollen Sie die Miniaturbilder beibehalten?
         <source>There is a problem to update Catalog:
 (Error: %1)
 Please contact the developer.</source>
-        <translation type="unfinished"></translation>
+        <translation>Es gibt ein Problem bei der Aktualisierung des Katalogs:
+(Fehler: %1)
+Bitte wenden Sie sich an den Entwickler.</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="497"/>
