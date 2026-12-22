@@ -35,6 +35,11 @@
     <string name="action_delete">Удалить</string>
     <string name="action_share">Поделиться</string>
     <string name="action_pin_album">Закрепить</string>
+    <string name="action_favorite">Избранное</string>
+    <string name="action_bookmark">Закладка</string>
+    <string name="action_remove_bookmark">Удалить закладку</string>
+    <string name="bookmarks_added">Добавлено в закладки</string>
+    <string name="bookmarks_removed">Удалено из закладок</string>
     <string name="action_hide_album">Скрыть</string>
     <string name="action_choose_cover">Выбрать обложку…</string>
     <string name="action_automatic_cover">Автоматическая обложка</string>
@@ -928,6 +933,8 @@
     <string name="settings_badge_gps">GPS</string>
     <string name="settings_badge_tags">Теги</string>
     <string name="settings_badge_favorite">Избранное</string>
+    <string name="settings_badge_bookmark_summary">На папках и альбомах</string>
+    <string name="settings_badge_pin">Закреплённые альбомы</string>
     <string name="settings_badge_rating">Оценка</string>
     <string name="settings_badge_format">Формат файла</string>
     <string name="settings_badge_format_summary">В виде списка: HEIC, RAW, WEBP…</string>
@@ -967,7 +974,16 @@
     <string name="settings_always_rename_copies">Всегда переименовывать копии</string>
     <string name="settings_always_rename_copies_hint">Копия получает номер, даже если её имя свободно</string>
     <string name="settings_analytics">Анонимная статистика и отчёты о сбоях</string>
+    <string name="settings_overlay">Оверлей</string>
+    <string name="settings_overlay_text_size">Размер текста</string>
+    <string name="settings_overlay_text_color">Цвет текста</string>
+    <string name="settings_overlay_background_color">Цвет подложки</string>
+    <string name="settings_overlay_font_default">По умолчанию</string>
     <string name="settings_overlay_transparency">Прозрачность подложки</string>
+    <string name="settings_transparency_background">Фон прозрачных областей</string>
+    <string name="transparency_mode_color">Однотонный</string>
+    <string name="transparency_mode_checkerboard">Шахматка</string>
+    <string name="settings_transparency_color">Цвет фона</string>
     <string name="settings_details_fit_width">Изображение в «Сведениях» без обрезки</string>
     <string name="settings_details_fit_width_summary">Вписывает изображение в верхнюю половину экрана, не обрезая его</string>
     <string name="settings_loop_videos">Повторять видео</string>

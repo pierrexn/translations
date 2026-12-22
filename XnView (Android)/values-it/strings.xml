@@ -35,6 +35,11 @@
     <string name="action_delete">Elimina</string>
     <string name="action_share">Condividi</string>
     <string name="action_pin_album">Fissa</string>
+    <string name="action_favorite">Preferito</string>
+    <string name="action_bookmark">Segnalibro</string>
+    <string name="action_remove_bookmark">Rimuovi segnalibro</string>
+    <string name="bookmarks_added">Aggiunto ai segnalibri</string>
+    <string name="bookmarks_removed">Rimosso dai segnalibri</string>
     <string name="action_hide_album">Nascondi</string>
     <string name="action_choose_cover">Scegli copertina…</string>
     <string name="action_automatic_cover">Copertina automatica</string>
@@ -896,6 +901,8 @@
     <string name="settings_badge_gps">GPS</string>
     <string name="settings_badge_tags">Tag</string>
     <string name="settings_badge_favorite">Preferiti</string>
+    <string name="settings_badge_bookmark_summary">Su cartelle e album</string>
+    <string name="settings_badge_pin">Album fissati</string>
     <string name="settings_badge_rating">Valutazione</string>
     <string name="settings_badge_format">Formato file</string>
     <string name="settings_badge_format_summary">Nella vista elenco: HEIC, RAW, WEBP…</string>
@@ -935,7 +942,16 @@
     <string name="settings_always_rename_copies">Rinomina sempre le copie</string>
     <string name="settings_always_rename_copies_hint">Una copia viene numerata anche se il suo nome è libero</string>
     <string name="settings_analytics">Statistiche anonime e segnalazioni di crash</string>
+    <string name="settings_overlay">Sovrimpressione</string>
+    <string name="settings_overlay_text_size">Dimensione del testo</string>
+    <string name="settings_overlay_text_color">Colore del testo</string>
+    <string name="settings_overlay_background_color">Colore di sfondo</string>
+    <string name="settings_overlay_font_default">Predefinito</string>
     <string name="settings_overlay_transparency">Trasparenza della sovrimpressione</string>
+    <string name="settings_transparency_background">Sfondo delle aree trasparenti</string>
+    <string name="transparency_mode_color">Tinta unita</string>
+    <string name="transparency_mode_checkerboard">Scacchiera</string>
+    <string name="settings_transparency_color">Colore di sfondo</string>
     <string name="settings_details_fit_width">Immagine non ritagliata in Dettagli</string>
     <string name="settings_details_fit_width_summary">Adatta l\'immagine alla metà superiore dello schermo invece di ritagliarla</string>
     <string name="settings_loop_videos">Riproduci i video in loop</string>

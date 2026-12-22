@@ -35,6 +35,11 @@
     <string name="action_delete">Eliminar</string>
     <string name="action_share">Partilhar</string>
     <string name="action_pin_album">Fixar</string>
+    <string name="action_favorite">Favorito</string>
+    <string name="action_bookmark">Marcador</string>
+    <string name="action_remove_bookmark">Remover marcador</string>
+    <string name="bookmarks_added">Adicionado aos marcadores</string>
+    <string name="bookmarks_removed">Removido dos marcadores</string>
     <string name="action_hide_album">Ocultar</string>
     <string name="action_choose_cover">Escolher capa…</string>
     <string name="action_automatic_cover">Capa automática</string>
@@ -896,6 +901,8 @@
     <string name="settings_badge_gps">GPS</string>
     <string name="settings_badge_tags">Etiquetas</string>
     <string name="settings_badge_favorite">Favoritos</string>
+    <string name="settings_badge_bookmark_summary">Em pastas e álbuns</string>
+    <string name="settings_badge_pin">Álbuns fixados</string>
     <string name="settings_badge_rating">Classificação</string>
     <string name="settings_badge_format">Formato de ficheiro</string>
     <string name="settings_badge_format_summary">Na vista de lista: HEIC, RAW, WEBP…</string>
@@ -935,7 +942,16 @@
     <string name="settings_always_rename_copies">Mudar sempre o nome das cópias</string>
     <string name="settings_always_rename_copies_hint">Uma cópia é numerada mesmo que o nome esteja livre</string>
     <string name="settings_analytics">Estatísticas anónimas e relatórios de falhas</string>
+    <string name="settings_overlay">Sobreposição</string>
+    <string name="settings_overlay_text_size">Tamanho do texto</string>
+    <string name="settings_overlay_text_color">Cor do texto</string>
+    <string name="settings_overlay_background_color">Cor de fundo</string>
+    <string name="settings_overlay_font_default">Predefinido</string>
     <string name="settings_overlay_transparency">Transparência da sobreposição</string>
+    <string name="settings_transparency_background">Fundo das áreas transparentes</string>
+    <string name="transparency_mode_color">Cor sólida</string>
+    <string name="transparency_mode_checkerboard">Xadrez</string>
+    <string name="settings_transparency_color">Cor de fundo</string>
     <string name="settings_details_fit_width">Imagem sem recorte em Detalhes</string>
     <string name="settings_details_fit_width_summary">Ajusta a imagem à metade superior do ecrã em vez de a recortar</string>
     <string name="settings_loop_videos">Reproduzir vídeos em ciclo</string>

@@ -35,6 +35,11 @@
     <string name="action_delete">削除</string>
     <string name="action_share">共有</string>
     <string name="action_pin_album">ピン留め</string>
+    <string name="action_favorite">お気に入り</string>
+    <string name="action_bookmark">ブックマーク</string>
+    <string name="action_remove_bookmark">ブックマークを削除</string>
+    <string name="bookmarks_added">ブックマークに追加しました</string>
+    <string name="bookmarks_removed">ブックマークから削除しました</string>
     <string name="action_hide_album">非表示</string>
     <string name="action_choose_cover">カバー写真を選択…</string>
     <string name="action_automatic_cover">カバー写真を自動にする</string>
@@ -880,6 +885,8 @@
     <string name="settings_badge_gps">GPS</string>
     <string name="settings_badge_tags">タグ</string>
     <string name="settings_badge_favorite">お気に入り</string>
+    <string name="settings_badge_bookmark_summary">フォルダーとアルバムに表示</string>
+    <string name="settings_badge_pin">ピン留めしたアルバム</string>
     <string name="settings_badge_rating">評価</string>
     <string name="settings_badge_format">ファイル形式</string>
     <string name="settings_badge_format_summary">リスト表示時：HEIC、RAW、WEBP など</string>
@@ -919,7 +926,16 @@
     <string name="settings_always_rename_copies">コピーを常に名前変更</string>
     <string name="settings_always_rename_copies_hint">同じ名前が空いていてもコピーに番号を付けます</string>
     <string name="settings_analytics">匿名の利用統計とクラッシュレポート</string>
+    <string name="settings_overlay">重ね表示</string>
+    <string name="settings_overlay_text_size">文字サイズ</string>
+    <string name="settings_overlay_text_color">文字の色</string>
+    <string name="settings_overlay_background_color">背景の色</string>
+    <string name="settings_overlay_font_default">既定</string>
     <string name="settings_overlay_transparency">重ね表示の透明度</string>
+    <string name="settings_transparency_background">透明部分の背景</string>
+    <string name="transparency_mode_color">単色</string>
+    <string name="transparency_mode_checkerboard">市松模様</string>
+    <string name="settings_transparency_color">背景の色</string>
     <string name="settings_details_fit_width">詳細画面で画像を切り抜かない</string>
     <string name="settings_details_fit_width_summary">切り抜かずに、画面の上半分に画像全体を収めます</string>
     <string name="settings_loop_videos">動画をループ再生</string>

@@ -35,6 +35,11 @@
     <string name="action_delete">Usuń</string>
     <string name="action_share">Udostępnij</string>
     <string name="action_pin_album">Przypnij</string>
+    <string name="action_favorite">Ulubione</string>
+    <string name="action_bookmark">Zakładka</string>
+    <string name="action_remove_bookmark">Usuń zakładkę</string>
+    <string name="bookmarks_added">Dodano do zakładek</string>
+    <string name="bookmarks_removed">Usunięto z zakładek</string>
     <string name="action_hide_album">Ukryj</string>
     <string name="action_choose_cover">Wybierz okładkę…</string>
     <string name="action_automatic_cover">Automatyczna okładka</string>
@@ -928,6 +933,8 @@
     <string name="settings_badge_gps">GPS</string>
     <string name="settings_badge_tags">Tagi</string>
     <string name="settings_badge_favorite">Ulubione</string>
+    <string name="settings_badge_bookmark_summary">Na folderach i albumach</string>
+    <string name="settings_badge_pin">Przypięte albumy</string>
     <string name="settings_badge_rating">Ocena</string>
     <string name="settings_badge_format">Format pliku</string>
     <string name="settings_badge_format_summary">W widoku listy: HEIC, RAW, WEBP…</string>
@@ -967,7 +974,16 @@
     <string name="settings_always_rename_copies">Zawsze zmieniaj nazwy kopii</string>
     <string name="settings_always_rename_copies_hint">Kopia jest numerowana, nawet gdy jej nazwa jest wolna</string>
     <string name="settings_analytics">Anonimowe statystyki i raporty o awariach</string>
+    <string name="settings_overlay">Nakładka</string>
+    <string name="settings_overlay_text_size">Rozmiar tekstu</string>
+    <string name="settings_overlay_text_color">Kolor tekstu</string>
+    <string name="settings_overlay_background_color">Kolor tła</string>
+    <string name="settings_overlay_font_default">Domyślna</string>
     <string name="settings_overlay_transparency">Przezroczystość nakładki</string>
+    <string name="settings_transparency_background">Tło obszarów przezroczystych</string>
+    <string name="transparency_mode_color">Jednolity kolor</string>
+    <string name="transparency_mode_checkerboard">Szachownica</string>
+    <string name="settings_transparency_color">Kolor tła</string>
     <string name="settings_details_fit_width">Nieprzycięty obraz w Szczegółach</string>
     <string name="settings_details_fit_width_summary">Dopasowuje obraz do górnej połowy ekranu zamiast go przycinać</string>
     <string name="settings_loop_videos">Odtwarzaj filmy w pętli</string>

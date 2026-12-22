@@ -36,6 +36,11 @@
     <string name="action_delete">刪除</string>
     <string name="action_share">分享</string>
     <string name="action_pin_album">釘選</string>
+    <string name="action_favorite">最愛</string>
+    <string name="action_bookmark">書籤</string>
+    <string name="action_remove_bookmark">移除書籤</string>
+    <string name="bookmarks_added">已加入書籤</string>
+    <string name="bookmarks_removed">已從書籤移除</string>
     <string name="action_hide_album">隱藏</string>
     <string name="action_choose_cover">選擇封面…</string>
     <string name="action_automatic_cover">自動封面</string>
@@ -54,7 +59,7 @@
     <string name="action_more">更多</string>
     <string name="action_unavailable">不適用於目前的選取項目</string>
     <string name="actions_group_file">檔案</string>
-    <string name="actions_group_metadata">後製資料</string>
+    <string name="actions_group_metadata">中繼資料</string>
     <string name="actions_group_tools">工具</string>
     <string name="actions_group_image">影像</string>
     <string name="actions_group_album">相簿</string>
@@ -126,7 +131,7 @@
     </plurals>
     <string name="date_write_title">正在套用日期…</string>
     <string name="tags_write_title">正在套用標記…</string>
-    <string name="fields_write_title">正在套用後製資料…</string>
+    <string name="fields_write_title">正在套用中繼資料…</string>
     <string name="rating_write_progress">%1$d / %2$d</string>
     <string name="rating_write_cancelled_partial">已取消 —— 已儲存 %1$d 項</string>
     <!-- Rotate / flip through the EXIF orientation tag. -->
@@ -171,8 +176,8 @@
     <string name="tags_write_permission_denied">權限不足 —— 標記未儲存</string>
     <string name="tags_write_cancelled_partial">已取消 —— 已儲存 %1$d 項</string>
     <!-- Set-metadata editor (batch EXIF / IPTC / XMP field editing). -->
-    <string name="action_set_metadata">後製資料</string>
-    <string name="set_metadata_title">設定後製資料</string>
+    <string name="action_set_metadata">中繼資料</string>
+    <string name="set_metadata_title">設定中繼資料</string>
     <string name="set_metadata_hint_single">變更的欄位將會套用。若值為空，則會從檔案中移除該欄位。</string>
     <string name="set_metadata_hint_multi">已勾選的欄位將套用至每個檔案。若值為空，則會移除該欄位。</string>
     <plurals name="set_metadata_apply_count">
@@ -192,10 +197,10 @@
     <string name="database_clear_thumbnails_summary">當您瀏覽時會重新產生縮圖。</string>
     <string name="database_clear_thumbnails_confirm">刪除所有快取縮圖？當您瀏覽時，這些縮圖將會重新產生。</string>
     <string name="database_clear_cache">清空快取</string>
-    <string name="database_clear_cache_summary">清空並重建資料庫中的後製資料紀錄.</string>
-    <string name="database_clear_cache_confirm">要清空資料庫中的後製資料嗎？檔案內嵌的評分標籤與關鍵字仍會保留; 資料庫將從頭重建, 若媒體庫龐大, 可能需要一些時間.</string>
+    <string name="database_clear_cache_summary">清空並重建資料庫中的中繼資料紀錄。</string>
+    <string name="database_clear_cache_confirm">要清空資料庫中的中繼資料嗎？檔案內嵌的評分與關鍵字仍會保留；資料庫將從頭重建，若媒體庫龐大，可能需要一些時間。</string>
     <string name="database_stat_files">檔案</string>
-    <string name="database_stat_extracted">已擷取後製資料</string>
+    <string name="database_stat_extracted">已擷取中繼資料</string>
     <string name="database_stat_extracted_value">%1$d / %2$d</string>
     <string name="database_stat_folders">資料夾</string>
     <string name="database_stat_size">資料庫大小</string>
@@ -268,8 +273,8 @@
     <string name="fields_write_partial_full">已更新 %1$d 項，%2$d 項失敗，已跳過 %3$d 項</string>
     <string name="fields_write_no_iptc_target">無任何儲存：IPTC 欄位僅存在於 JPEG 檔案中</string>
     <string name="fields_write_partial_iptc">已更新 %1$d 項，%2$d 個檔案略過了 IPTC 欄位（僅限 JPEG）</string>
-    <string name="fields_write_error">無法儲存後製資料</string>
-    <string name="fields_write_permission_denied">權限不足 —— 無法儲存後製資料</string>
+    <string name="fields_write_error">無法儲存中繼資料</string>
+    <string name="fields_write_permission_denied">權限不足 —— 無法儲存中繼資料</string>
     <string name="fields_write_cancelled_partial">已取消 —— 已儲存 %1$d 項</string>
     <!-- Convert bottom sheet -->
     <string name="convert_format_label">格式</string>
@@ -389,7 +394,7 @@
     <string name="compare_details">詳細資料</string>
     <string name="compare_details_differences_only">僅顯示差異</string>
     <string name="compare_details_all_fields">所有欄位</string>
-    <string name="compare_details_loading">正在讀取後製資料…</string>
+    <string name="compare_details_loading">正在讀取中繼資料…</string>
     <string name="compare_details_no_differences">沒有差異</string>
     <string name="compare_details_different">不同</string>
     <string name="compare_details_no_value">無數值</string>
@@ -409,7 +414,7 @@
     <string name="rename_apply_count">重新命名 (%1$d)</string>
     <string name="rename_token_name">名稱</string>
     <string name="rename_token_counter">計數器</string>
-    <string name="rename_add_field">插入後製資料欄位</string>
+    <string name="rename_add_field">插入中繼資料欄位</string>
     <string name="rename_clear_pattern">清除命名規則</string>
     <string name="rename_counter_start">起始值</string>
     <string name="rename_counter_digits">位數</string>
@@ -471,7 +476,7 @@
     <!-- Ongoing-batch notification (foreground service) -->
     <string name="notification_channel_batch">進行中的作業</string>
     <string name="convert_notification_title">轉換影像</string>
-    <string name="metadata_write_notification_title">正在儲存後製資料</string>
+    <string name="metadata_write_notification_title">正在儲存中繼資料</string>
     <string name="notification_progress_count">%1$d / %2$d</string>
     <!-- Convert sheet notice when notifications are off (Android 13+) -->
     <string name="batch_notifications_off">已關閉通知：進度與「取消」按鈕將不會在應用程式外顯示。</string>
@@ -594,7 +599,7 @@
     <string name="sheet_filter_section_gps">地理位置</string>
     <string name="sheet_filter_gps_present">有 GPS</string>
     <string name="sheet_filter_gps_absent">無 GPS</string>
-    <string name="sheet_filter_text_hint">在名稱、路徑、後製資料中搜尋…</string>
+    <string name="sheet_filter_text_hint">在名稱、路徑與中繼資料中搜尋…</string>
     <string name="filter_screen_title">篩選</string>
     <string name="filter_advanced_title">進階篩選</string>
     <string name="filter_advanced_title_year">年份</string>
@@ -626,7 +631,7 @@
     <string name="filter_filename_mode_not_contains">不包含</string>
     <string name="filter_filename_mode_starts_with">開頭為</string>
     <string name="filter_filename_mode_not_starts_with">開頭不為</string>
-    <string name="sheet_filter_section_metadata">後製資料</string>
+    <string name="sheet_filter_section_metadata">中繼資料</string>
     <string name="filter_chip_camera_model">型號</string>
     <string name="filter_chip_image_title">標題</string>
     <string name="filter_chip_image_description">描述</string>
@@ -641,9 +646,9 @@
     <string name="filter_size_value_hint">大小</string>
     <string name="filter_advanced_add">新增</string>
     <string name="filter_advanced_add_value">新增篩選值</string>
-    <string name="filter_metadata_field_title">後製資料欄位</string>
-    <string name="filter_metadata_field_pick_title">選擇後製資料欄位</string>
-    <string name="filter_metadata_field_add">依後製資料欄位篩選</string>
+    <string name="filter_metadata_field_title">中繼資料欄位</string>
+    <string name="filter_metadata_field_pick_title">選擇中繼資料欄位</string>
+    <string name="filter_metadata_field_add">依中繼資料欄位篩選</string>
     <string name="filter_chip_edit_action">編輯篩選</string>
     <string name="filter_advanced_edit">更新</string>
     <string name="filter_advanced_no_values">無值</string>
@@ -717,7 +722,7 @@
     <string name="all_files_startup_message">授權 XnView 存取所有檔案，以便列出所有資料夾（包含含有 .nomedia 檔案的資料夾及 SD 卡），並可免除針對每個檔案個別要求權限許可。您也可在之後至「設定 &gt; 一般」中，授權其存取所有檔案。</string>
     <string name="all_files_offer_grant">授予存取權</string>
     <string name="all_files_offer_per_file">每個檔案皆詢問</string>
-    <string name="metadata_write_unsupported_format">未儲存任何內容: %1$s 檔案尚無法儲存後製資料</string>
+    <string name="metadata_write_unsupported_format">未儲存任何內容：%1$s 檔案尚無法儲存中繼資料</string>
     <string name="write_needs_all_files_access">若要編輯此資料夾中的檔案，XnView 需要「存取所有檔案」的權限。請授予此權限，然後再次嘗試。</string>
     <string name="write_all_files_granted_apply_again">已授予「存取所有檔案」的權限。請再次套用編輯。</string>
     <string name="write_saf_grant_wrong_folder">該資料夾不包含所選檔案。請選擇存放這些檔案的資料夾（或記憶卡根目錄）。</string>
@@ -799,7 +804,7 @@
     <string name="viewer_label_modified_date">修改日期</string>
     <string name="viewer_label_create_date">建立日期</string>
     <string name="viewer_label_dimensions">尺寸</string>
-    <string name="viewer_filter_hint">篩選後製資料…</string>
+    <string name="viewer_filter_hint">篩選中繼資料…</string>
     <string name="viewer_entry_unreadable">無法開啟 %1$s：分享此項目的應用程式未提供可讀取的檔案。</string>
     <!-- Settings -->
     <string name="settings_title">設定</string>
@@ -878,6 +883,8 @@
     <string name="settings_badge_gps">GPS</string>
     <string name="settings_badge_tags">標記</string>
     <string name="settings_badge_favorite">最愛</string>
+    <string name="settings_badge_bookmark_summary">顯示於資料夾與相簿</string>
+    <string name="settings_badge_pin">已釘選的相簿</string>
     <string name="settings_badge_rating">評分</string>
     <string name="settings_badge_format">檔案格式</string>
     <string name="settings_badge_format_summary">清單檢視中：HEIC、RAW、WEBP 等</string>
@@ -927,7 +934,16 @@
     <string name="settings_always_rename_copies">一律重新命名副本</string>
     <string name="settings_always_rename_copies_hint">即使名稱未被佔用，副本仍會被編號</string>
     <string name="settings_analytics">匿名分析與當機報告</string>
+    <string name="settings_overlay">資訊疊加</string>
+    <string name="settings_overlay_text_size">文字大小</string>
+    <string name="settings_overlay_text_color">文字顏色</string>
+    <string name="settings_overlay_background_color">背景顏色</string>
+    <string name="settings_overlay_font_default">預設</string>
     <string name="settings_overlay_transparency">疊加透明度</string>
+    <string name="settings_transparency_background">透明區域背景</string>
+    <string name="transparency_mode_color">純色</string>
+    <string name="transparency_mode_checkerboard">棋盤格</string>
+    <string name="settings_transparency_color">背景顏色</string>
     <string name="settings_details_fit_width">詳細資料畫面顯示完整影像</string>
     <string name="settings_details_fit_width_summary">將影像調整至符合螢幕上半部，而非進行裁切</string>
     <string name="settings_loop_videos">循環播放影片</string>
@@ -1328,7 +1344,7 @@
     <string name="file_kind_document">文件</string>
     <string name="file_kind_spreadsheet">試算表</string>
     <string name="file_kind_presentation">簡報</string>
-    <string name="file_kind_sidecar">後製資料並行檔案</string>
+    <string name="file_kind_sidecar">中繼資料附屬檔案</string>
     <string name="file_kind_folder">資料夾</string>
     <string name="file_kind_unknown">檔案</string>
     <string name="settings_section_backup">設定備份</string>
@@ -1370,16 +1386,16 @@
     <string name="transfer_no_file_picker">此裝置上沒有可用於選擇檔案的應用程式</string>
     <string name="transfer_import_recovered">已還原先前中斷的「設定匯入」作業</string>
     <!-- XMP sidecars (forum t=51630) -->
-    <string name="settings_read_xmp_sidecars">讀取 XMP並行檔案</string>
+    <string name="settings_read_xmp_sidecars">讀取 XMP 附屬檔案</string>
     <string name="settings_read_xmp_sidecars_hint">在資料夾中，影像旁的 photo.xmp 或 photo.jpg.xmp 檔案會覆蓋該影像的評分、標籤與說明；這類影像將變為唯讀。</string>
-    <string name="badge_xmp_sidecar">從 XMP並行檔案 讀取的後製資料</string>
-    <string name="metadata_write_sidecar_read_only">此後製資料讀取自 XMP並行檔案, 且為唯讀</string>
+    <string name="badge_xmp_sidecar">從 XMP 附屬檔案讀取的中繼資料</string>
+    <string name="metadata_write_sidecar_read_only">此中繼資料讀取自 XMP 附屬檔案，為唯讀</string>
     <plurals name="metadata_write_sidecar_skipped">
-        <item quantity="other">已跳過 %1$d 個檔案（唯讀的 XMP並行檔案）</item>
+        <item quantity="other">已跳過 %1$d 個檔案（唯讀的 XMP 附屬檔案）</item>
     </plurals>
-    <string name="viewer_label_xmp_sidecar">XMP並行檔案</string>
+    <string name="viewer_label_xmp_sidecar">XMP 附屬檔案</string>
     <plurals name="fileop_sidecars_not_followed">
-        <item quantity="other">%1$d 個 XMP並行檔案 未能與其影像一併處理</item>
+        <item quantity="other">%1$d 個 XMP 附屬檔案未能與其影像一併處理</item>
     </plurals>
     <!-- Comic books (CBZ/CBR/CB7/CBT) opened in the viewer -->
     <string name="comic_page_unreadable">無法讀取此頁面。</string>

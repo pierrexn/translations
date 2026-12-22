@@ -35,6 +35,11 @@
     <string name="action_delete">Verwijderen</string>
     <string name="action_share">Delen</string>
     <string name="action_pin_album">Vastzetten</string>
+    <string name="action_favorite">Favoriet</string>
+    <string name="action_bookmark">Bladwijzer</string>
+    <string name="action_remove_bookmark">Bladwijzer verwijderen</string>
+    <string name="bookmarks_added">Toegevoegd aan bladwijzers</string>
+    <string name="bookmarks_removed">Verwijderd uit bladwijzers</string>
     <string name="action_hide_album">Verbergen</string>
     <string name="action_choose_cover">Omslag kiezen…</string>
     <string name="action_automatic_cover">Automatische omslag</string>
@@ -896,6 +901,8 @@
     <string name="settings_badge_gps">GPS</string>
     <string name="settings_badge_tags">Tags</string>
     <string name="settings_badge_favorite">Favorieten</string>
+    <string name="settings_badge_bookmark_summary">Op mappen en albums</string>
+    <string name="settings_badge_pin">Vastgezette albums</string>
     <string name="settings_badge_rating">Waardering</string>
     <string name="settings_badge_format">Bestandsformaat</string>
     <string name="settings_badge_format_summary">In lijstweergave: HEIC, RAW, WEBP…</string>
@@ -935,7 +942,16 @@
     <string name="settings_always_rename_copies">Kopieën altijd hernoemen</string>
     <string name="settings_always_rename_copies_hint">Een kopie krijgt een nummer, ook als de naam vrij is</string>
     <string name="settings_analytics">Anonieme statistieken en crashrapporten</string>
+    <string name="settings_overlay">Overlay</string>
+    <string name="settings_overlay_text_size">Tekstgrootte</string>
+    <string name="settings_overlay_text_color">Tekstkleur</string>
+    <string name="settings_overlay_background_color">Achtergrondkleur</string>
+    <string name="settings_overlay_font_default">Standaard</string>
     <string name="settings_overlay_transparency">Transparantie van de overlay</string>
+    <string name="settings_transparency_background">Achtergrond bij transparantie</string>
+    <string name="transparency_mode_color">Effen kleur</string>
+    <string name="transparency_mode_checkerboard">Schaakbord</string>
+    <string name="settings_transparency_color">Achtergrondkleur</string>
     <string name="settings_details_fit_width">Onbijgesneden afbeelding in Details</string>
     <string name="settings_details_fit_width_summary">Past de afbeelding in de bovenste helft van het scherm in plaats van die bij te snijden</string>
     <string name="settings_loop_videos">Video\'s herhalen</string>

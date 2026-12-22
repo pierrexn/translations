@@ -35,6 +35,11 @@
     <string name="action_delete">Eliminar</string>
     <string name="action_share">Compartir</string>
     <string name="action_pin_album">Fijar</string>
+    <string name="action_favorite">Favorito</string>
+    <string name="action_bookmark">Marcador</string>
+    <string name="action_remove_bookmark">Quitar marcador</string>
+    <string name="bookmarks_added">Añadido a marcadores</string>
+    <string name="bookmarks_removed">Quitado de marcadores</string>
     <string name="action_hide_album">Ocultar</string>
     <string name="action_choose_cover">Elegir portada…</string>
     <string name="action_automatic_cover">Portada automática</string>
@@ -896,6 +901,8 @@
     <string name="settings_badge_gps">GPS</string>
     <string name="settings_badge_tags">Etiquetas</string>
     <string name="settings_badge_favorite">Favoritos</string>
+    <string name="settings_badge_bookmark_summary">En carpetas y álbumes</string>
+    <string name="settings_badge_pin">Álbumes fijados</string>
     <string name="settings_badge_rating">Valoración</string>
     <string name="settings_badge_format">Formato de archivo</string>
     <string name="settings_badge_format_summary">En la vista de lista: HEIC, RAW, WEBP…</string>
@@ -935,7 +942,16 @@
     <string name="settings_always_rename_copies">Renombrar siempre las copias</string>
     <string name="settings_always_rename_copies_hint">Una copia se numera aunque su nombre esté libre</string>
     <string name="settings_analytics">Estadísticas anónimas e informes de fallos</string>
+    <string name="settings_overlay">Superposición</string>
+    <string name="settings_overlay_text_size">Tamaño del texto</string>
+    <string name="settings_overlay_text_color">Color del texto</string>
+    <string name="settings_overlay_background_color">Color de fondo</string>
+    <string name="settings_overlay_font_default">Predeterminada</string>
     <string name="settings_overlay_transparency">Transparencia de la superposición</string>
+    <string name="settings_transparency_background">Fondo de las zonas transparentes</string>
+    <string name="transparency_mode_color">Color sólido</string>
+    <string name="transparency_mode_checkerboard">Damero</string>
+    <string name="settings_transparency_color">Color de fondo</string>
     <string name="settings_details_fit_width">Imagen sin recortar en Detalles</string>
     <string name="settings_details_fit_width_summary">Ajusta la imagen a la mitad superior de la pantalla en lugar de recortarla</string>
     <string name="settings_loop_videos">Reproducir vídeos en bucle</string>

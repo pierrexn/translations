@@ -37,6 +37,11 @@
     <string name="action_delete">Löschen</string>
     <string name="action_share">Teilen</string>
     <string name="action_pin_album">Anheften</string>
+    <string name="action_favorite">Favorit</string>
+    <string name="action_bookmark">Lesezeichen</string>
+    <string name="action_remove_bookmark">Lesezeichen entfernen</string>
+    <string name="bookmarks_added">Zu den Lesezeichen hinzugefügt</string>
+    <string name="bookmarks_removed">Aus den Lesezeichen entfernt</string>
     <string name="action_hide_album">Ausblenden</string>
     <string name="action_choose_cover">Titelbild wählen…</string>
     <string name="action_automatic_cover">Automatisches Titelbild</string>
@@ -902,6 +907,8 @@
     <string name="settings_badge_gps">GPS</string>
     <string name="settings_badge_tags">Tags</string>
     <string name="settings_badge_favorite">Favoriten</string>
+    <string name="settings_badge_bookmark_summary">Auf Ordnern und Alben</string>
+    <string name="settings_badge_pin">Angeheftete Alben</string>
     <string name="settings_badge_rating">Bewertung</string>
     <string name="settings_badge_format">Dateiformat</string>
     <string name="settings_badge_format_summary">In der Listenansicht: HEIC, RAW, WEBP…</string>
@@ -951,7 +958,16 @@
     <string name="settings_always_rename_copies">Kopien immer umbenennen</string>
     <string name="settings_always_rename_copies_hint">Eine Kopie wird nummeriert, auch wenn ihr Name frei ist</string>
     <string name="settings_analytics">Anonyme Statistiken und Absturzberichte</string>
+    <string name="settings_overlay">Overlay</string>
+    <string name="settings_overlay_text_size">Textgröße</string>
+    <string name="settings_overlay_text_color">Textfarbe</string>
+    <string name="settings_overlay_background_color">Hintergrundfarbe</string>
+    <string name="settings_overlay_font_default">Standard</string>
     <string name="settings_overlay_transparency">Overlay-Transparenz</string>
+    <string name="settings_transparency_background">Hintergrund bei Transparenz</string>
+    <string name="transparency_mode_color">Einfarbig</string>
+    <string name="transparency_mode_checkerboard">Schachbrett</string>
+    <string name="settings_transparency_color">Hintergrundfarbe</string>
     <string name="settings_details_fit_width">Unbeschnittenes Bild in Details</string>
     <string name="settings_details_fit_width_summary">Passt das Bild in die obere Bildschirmhälfte ein, statt es zuzuschneiden</string>
     <string name="settings_loop_videos">Videos in Endlosschleife abspielen</string>
