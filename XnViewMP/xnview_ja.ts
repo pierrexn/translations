@@ -273,84 +273,84 @@
 <context>
     <name>AbstractViewWindow</name>
     <message>
-        <location filename="ViewWindow.cpp" line="1575"/>
+        <location filename="ViewWindow.cpp" line="1578"/>
         <source>Frame %1/%2</source>
         <translation>フレーム %1/%2</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="1578"/>
+        <location filename="ViewWindow.cpp" line="1581"/>
         <source>Icon %1/%2</source>
         <translation>アイコン %1/%2</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="1580"/>
+        <location filename="ViewWindow.cpp" line="1583"/>
         <source>Page %1/%2</source>
         <translation>ページ %1/%2</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="2203"/>
+        <location filename="ViewWindow.cpp" line="2206"/>
         <source>Customize toolbar...</source>
         <translation>ツールバーをカスタマイズ...</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="2465"/>
-        <location filename="ViewWindow.cpp" line="2471"/>
-        <location filename="ViewWindow.cpp" line="2475"/>
+        <location filename="ViewWindow.cpp" line="2468"/>
+        <location filename="ViewWindow.cpp" line="2474"/>
+        <location filename="ViewWindow.cpp" line="2478"/>
         <source>Delete items</source>
         <translation>項目を削除</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="2465"/>
+        <location filename="ViewWindow.cpp" line="2468"/>
         <source>Would you like to discard your edits and delete 
 &quot;%1&quot;?</source>
         <translation>編集内容を破棄して
 「%1」を削除しますか？</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="2471"/>
+        <location filename="ViewWindow.cpp" line="2474"/>
         <source>Are you sure to delete 
 &quot;%1&quot;?</source>
         <translation>&quot;%1&quot;
 を削除してよろしいですか？</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="2475"/>
+        <location filename="ViewWindow.cpp" line="2478"/>
         <source>Are you sure to delete 
 &quot;%1&quot; (%2 items)?</source>
         <translation>%2個のうち、&quot;%1&quot;ファイルを削除してよろしいですか？</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3194"/>
+        <location filename="ViewWindow.cpp" line="3204"/>
         <source>The file &lt;%1&gt; is read-only. Please choose another file name.</source>
         <translation>ファイル&lt;%1&gt; は読み込み専用です。他のファイル名を選択してください。</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3202"/>
+        <location filename="ViewWindow.cpp" line="3212"/>
         <source>Confirm Save</source>
         <translation>保存の確認</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3203"/>
+        <location filename="ViewWindow.cpp" line="3213"/>
         <source>&lt;%1&gt; already exists!</source>
         <translation>&lt;%1&gt; はすでに存在します！</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3203"/>
+        <location filename="ViewWindow.cpp" line="3213"/>
         <source>Do you want to overwrite it?</source>
         <translation>上書きしてよろしいですか？</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="4729"/>
+        <location filename="ViewWindow.cpp" line="4753"/>
         <source>Number of unique colors: %1</source>
         <translation>色の種類数：%1</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="259"/>
+        <location filename="ViewWindow.cpp" line="261"/>
         <source>Save changed file</source>
         <translation>変更を保存</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="260"/>
+        <location filename="ViewWindow.cpp" line="262"/>
         <source>Do you want to save changes to
 &quot;%1&quot;?</source>
         <oldsource>Do you want to save changes to
@@ -360,84 +360,84 @@
 に変更を保存しますか？</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="263"/>
+        <location filename="ViewWindow.cpp" line="265"/>
         <source>Save &amp;as...</source>
         <translation>ファイル名をつけて保存(&amp;A)...</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="271"/>
+        <location filename="ViewWindow.cpp" line="273"/>
         <source>&amp;Save</source>
         <translation>保存(&amp;S)</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="272"/>
+        <location filename="ViewWindow.cpp" line="274"/>
         <source>&amp;Don&apos;t Save</source>
         <translation>保存しない(&amp;D)</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="275"/>
+        <location filename="ViewWindow.cpp" line="277"/>
         <source>Don&apos;t ask again</source>
         <translation>次回から確認しない</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="881"/>
+        <location filename="ViewWindow.cpp" line="883"/>
         <source>Click to hide</source>
         <translation>クリックして非表示にする</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="1752"/>
-        <location filename="ViewWindow.cpp" line="1771"/>
+        <location filename="ViewWindow.cpp" line="1755"/>
+        <location filename="ViewWindow.cpp" line="1774"/>
         <source>&lt; Empty &gt;</source>
         <translation>&lt; 空 &gt;</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3181"/>
-        <location filename="ViewWindow.cpp" line="3194"/>
+        <location filename="ViewWindow.cpp" line="3191"/>
+        <location filename="ViewWindow.cpp" line="3204"/>
         <source>Save</source>
         <translation>保存</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3181"/>
+        <location filename="ViewWindow.cpp" line="3191"/>
         <source>Image will be converted to 24-bit RGB (8bits per channel)</source>
         <translation>画像は24ビットRGB（各チャンネル8ビット）に変換されます</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3227"/>
-        <location filename="ViewWindow.cpp" line="3363"/>
-        <location filename="ViewWindow.cpp" line="3414"/>
+        <location filename="ViewWindow.cpp" line="3237"/>
+        <location filename="ViewWindow.cpp" line="3373"/>
+        <location filename="ViewWindow.cpp" line="3424"/>
         <source>Saving image...</source>
         <oldsource>Saving picture...</oldsource>
         <translation>画像の保存...</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3229"/>
-        <location filename="ViewWindow.cpp" line="3416"/>
+        <location filename="ViewWindow.cpp" line="3239"/>
+        <location filename="ViewWindow.cpp" line="3426"/>
         <source>Error</source>
         <translation>エラー</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3229"/>
-        <location filename="ViewWindow.cpp" line="3416"/>
+        <location filename="ViewWindow.cpp" line="3239"/>
+        <location filename="ViewWindow.cpp" line="3426"/>
         <source>An error occurred during saving!</source>
         <translation>保存中にエラーが発生しました！</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3506"/>
+        <location filename="ViewWindow.cpp" line="3516"/>
         <source>Properties</source>
         <translation>プロパティ</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="4302"/>
+        <location filename="ViewWindow.cpp" line="4326"/>
         <source>Expand canvas</source>
         <translation>キャンバスを拡張</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="4302"/>
+        <location filename="ViewWindow.cpp" line="4326"/>
         <source>Do you want to expand the canvas?</source>
         <translation>キャンバスを拡張しますか？</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="4729"/>
+        <location filename="ViewWindow.cpp" line="4753"/>
         <source>Colors count</source>
         <translation>色数</translation>
     </message>
@@ -517,30 +517,30 @@
 <context>
     <name>BaseViewWindow</name>
     <message>
-        <location filename="ViewWindow.cpp" line="3986"/>
-        <location filename="ViewWindow.cpp" line="5240"/>
+        <location filename="ViewWindow.cpp" line="3997"/>
+        <location filename="ViewWindow.cpp" line="5264"/>
         <source>Error</source>
         <translation>エラー</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3986"/>
-        <location filename="ViewWindow.cpp" line="5231"/>
-        <location filename="ViewWindow.cpp" line="5240"/>
+        <location filename="ViewWindow.cpp" line="3997"/>
+        <location filename="ViewWindow.cpp" line="5255"/>
+        <location filename="ViewWindow.cpp" line="5264"/>
         <source>File can&apos;t be loaded!</source>
         <translation>ファイルが読み込めません！</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="5231"/>
+        <location filename="ViewWindow.cpp" line="5255"/>
         <source>For viewing and converting PDF/PS/EPS/AI files, XnView MP requires Ghostscript %1 to be installed on your system.</source>
         <translation>PDF/PS/EPS/AIファイルを閲覧、変換するにはGhostscript %1がシステムにインストールされている必要があります。</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="5232"/>
+        <location filename="ViewWindow.cpp" line="5256"/>
         <source>Please visit the %1 for more information.</source>
         <translation>より詳細な情報な %1 をご覧ください。</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="5244"/>
+        <location filename="ViewWindow.cpp" line="5268"/>
         <source>&lt; Empty &gt;</source>
         <translation>&lt; 空 &gt;</translation>
     </message>
@@ -726,35 +726,35 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>このフォルダーは存在しません！</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="3888"/>
+        <location filename="BrowserWindow.cpp" line="3889"/>
         <source>Favorite name:</source>
         <translation>お気に入り名:</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4145"/>
+        <location filename="BrowserWindow.cpp" line="4146"/>
         <source>Delete item</source>
         <translation>アイテムを削除</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4146"/>
+        <location filename="BrowserWindow.cpp" line="4147"/>
         <source>Are you sure to delete &apos;%1&apos;?</source>
         <translation>「%1」を削除しますか？</translation>
     </message>
     <message numerus="yes">
-        <location filename="BrowserWindow.cpp" line="4153"/>
+        <location filename="BrowserWindow.cpp" line="4154"/>
         <source>Are you sure to delete these %n item(s)?</source>
         <translation>
             <numerusform>%n個のファイルを削除してよろしいですか？</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4241"/>
+        <location filename="BrowserWindow.cpp" line="4246"/>
         <source>The files cannot be renamed, an error occurred.</source>
         <translation>ファイルの名前が変更できません。エラーが発生しました。</translation>
     </message>
     <message>
         <location filename="BrowserWindow.cpp" line="3651"/>
-        <location filename="BrowserWindow.cpp" line="4241"/>
+        <location filename="BrowserWindow.cpp" line="4246"/>
         <source>Error</source>
         <translation>エラー</translation>
     </message>
@@ -789,49 +789,49 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>&lt;ファイル&gt;</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4136"/>
+        <location filename="BrowserWindow.cpp" line="4137"/>
         <source>Delete items &amp; companions</source>
         <translation>項目と付随ファイルを削除</translation>
     </message>
     <message numerus="yes">
-        <location filename="BrowserWindow.cpp" line="4137"/>
+        <location filename="BrowserWindow.cpp" line="4138"/>
         <source>Are you sure to delete these %n item(s) - %1 item(s) selected?</source>
         <translation>
             <numerusform>これらの%n個のファイル-選択された%1ファイルを削除してよろしいですか？</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4671"/>
+        <location filename="BrowserWindow.cpp" line="4676"/>
         <source>Search...</source>
         <translation>検索...</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4672"/>
+        <location filename="BrowserWindow.cpp" line="4677"/>
         <source>Add to favorites...</source>
         <translation>お気に入りに追加...</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4675"/>
+        <location filename="BrowserWindow.cpp" line="4680"/>
         <source>Start slideshow</source>
         <translation>スライドショーを始める</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4677"/>
+        <location filename="BrowserWindow.cpp" line="4682"/>
         <source>Open in file manager</source>
         <translation>ファイルマネージャーで開く</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4680"/>
+        <location filename="BrowserWindow.cpp" line="4685"/>
         <source>Properties</source>
         <translation>プロパティ</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4787"/>
+        <location filename="BrowserWindow.cpp" line="4792"/>
         <source>Load filelist</source>
         <translation>ファイルリストを読み込む</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4152"/>
+        <location filename="BrowserWindow.cpp" line="4153"/>
         <source>Delete items</source>
         <translation>項目を削除</translation>
     </message>
@@ -853,17 +853,17 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>&lt;b&gt;一致条件&lt;/b&gt;&lt;br&gt;OR - 選択したいずれかの項目に一致（または）&lt;br&gt;AND - 選択したすべての項目に一致（かつ）</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4669"/>
+        <location filename="BrowserWindow.cpp" line="4674"/>
         <source>Show files in subfolders</source>
         <translation>サブフォルダーのファイルを表示</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4617"/>
+        <location filename="BrowserWindow.cpp" line="4622"/>
         <source>Delete folder</source>
         <translation>フォルダーを削除</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4617"/>
+        <location filename="BrowserWindow.cpp" line="4622"/>
         <source>Are you sure to delete this folder?</source>
         <translation>このフォルダーを削除してよろしいですか？</translation>
     </message>
@@ -1565,7 +1565,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>色深度を変更</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2880"/>
+        <location filename="DlgConvert.cpp" line="2881"/>
         <location filename="DlgConvertProcess.h" line="375"/>
         <source>Adjust</source>
         <translatorcomment>TXT_AdjustTitle</translatorcomment>
@@ -1965,295 +1965,295 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>右</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="929"/>
+        <location filename="DlgConvert.cpp" line="930"/>
         <source>Automatic levels</source>
         <translation>自動レベル</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="930"/>
+        <location filename="DlgConvert.cpp" line="931"/>
         <source>Automatic contrast</source>
         <translation>自動コントラスト</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="931"/>
+        <location filename="DlgConvert.cpp" line="932"/>
         <source>Negative</source>
         <translatorcomment>TXT_String_Negative</translatorcomment>
         <translation>ネガ（反転）</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="932"/>
+        <location filename="DlgConvert.cpp" line="933"/>
         <source>Desaturate</source>
         <translation>彩度を下げる</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="935"/>
+        <location filename="DlgConvert.cpp" line="936"/>
         <source>Logarithmic LUT</source>
         <oldsource>Logarithmic lut</oldsource>
         <translatorcomment>TXT_String_Logarithmic_Lut</translatorcomment>
         <translation>対数LUT</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="937"/>
+        <location filename="DlgConvert.cpp" line="938"/>
         <source>Normalize</source>
         <translation>正規化</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="941"/>
+        <location filename="DlgConvert.cpp" line="942"/>
         <source>Equalize</source>
         <translation>均等化</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="942"/>
+        <location filename="DlgConvert.cpp" line="943"/>
         <location filename="Dlg1SliderPanel.h" line="87"/>
         <source>Sepia</source>
         <translatorcomment>TXT_String_Sepia</translatorcomment>
         <translation>セピア</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="943"/>
+        <location filename="DlgConvert.cpp" line="944"/>
         <location filename="Dlg1SliderPanel.h" line="69"/>
         <source>Solarize</source>
         <translatorcomment>TXT_String_Solarize</translatorcomment>
         <translation>ソラリゼーション</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="952"/>
+        <location filename="DlgConvert.cpp" line="953"/>
         <source>Exposure</source>
         <translation>露光</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="960"/>
+        <location filename="DlgConvert.cpp" line="961"/>
         <location filename="DlgFilter.cpp" line="47"/>
         <source>Enhance detail</source>
         <translatorcomment>TXT_String_Enhance_Detail</translatorcomment>
         <translation>細部強調</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="961"/>
+        <location filename="DlgConvert.cpp" line="962"/>
         <location filename="DlgFilter.cpp" line="48"/>
         <source>Enhance focus</source>
         <translatorcomment>TXT_String_Enhance_Focus</translatorcomment>
         <translation>フォーカス強調</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="962"/>
+        <location filename="DlgConvert.cpp" line="963"/>
         <location filename="DlgFilter.cpp" line="49"/>
         <source>Enhance edges</source>
         <translatorcomment>TXT_String_Enhance_Edges</translatorcomment>
         <translation>エッジ強調</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="963"/>
+        <location filename="DlgConvert.cpp" line="964"/>
         <location filename="DlgFilter.cpp" line="50"/>
         <source>Focus restoration</source>
         <translatorcomment>TXT_String_Focus_Restoration</translatorcomment>
         <translation>フォーカス復元</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="965"/>
+        <location filename="DlgConvert.cpp" line="966"/>
         <location filename="DlgFilter.cpp" line="57"/>
         <source>Emboss</source>
         <translatorcomment>TXT_String_Emboss</translatorcomment>
         <translation>エンボス</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="966"/>
+        <location filename="DlgConvert.cpp" line="967"/>
         <location filename="DlgFilter.cpp" line="58"/>
         <source>Emboss more</source>
         <translatorcomment>TXT_String_Emboss_More</translatorcomment>
         <translation>エンボス(強)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="967"/>
+        <location filename="DlgConvert.cpp" line="968"/>
         <location filename="DlgFilter.cpp" line="41"/>
         <source>Average</source>
         <translatorcomment>TXT_String_Average</translatorcomment>
         <translation>平均</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="968"/>
-        <location filename="DlgConvert.cpp" line="2881"/>
+        <location filename="DlgConvert.cpp" line="969"/>
+        <location filename="DlgConvert.cpp" line="2882"/>
         <location filename="DlgFilter.cpp" line="42"/>
         <source>Blur</source>
         <translatorcomment>TXT_String_Blur</translatorcomment>
         <translation>ぼかし</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="969"/>
+        <location filename="DlgConvert.cpp" line="970"/>
         <location filename="DlgFilter.cpp" line="43"/>
         <source>Soften</source>
         <translatorcomment>TXT_String_Soften</translatorcomment>
         <translation>ソフト化</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="970"/>
+        <location filename="DlgConvert.cpp" line="971"/>
         <location filename="DlgFilter.cpp" line="44"/>
         <source>Gaussian blur</source>
         <translatorcomment>TXT_String_Gaussian_Blur</translatorcomment>
         <translation>ガウスぼかし</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="971"/>
+        <location filename="DlgConvert.cpp" line="972"/>
         <location filename="DlgFilter.cpp" line="59"/>
         <source>Maximum</source>
         <translatorcomment>TXT_String_Maximum</translatorcomment>
         <translation>明るさの最大値</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="972"/>
+        <location filename="DlgConvert.cpp" line="973"/>
         <location filename="DlgFilter.cpp" line="60"/>
         <source>Minimum</source>
         <translatorcomment>TXT_String_Minimum</translatorcomment>
         <translation>明るさの最小値</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="973"/>
+        <location filename="DlgConvert.cpp" line="974"/>
         <location filename="DlgFilter.cpp" line="61"/>
         <source>Median box</source>
         <translatorcomment>TXT_String_Median_Box</translatorcomment>
         <translation>明るさの中間値(箱型)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="974"/>
+        <location filename="DlgConvert.cpp" line="975"/>
         <location filename="DlgFilter.cpp" line="62"/>
         <source>Median cross</source>
         <translatorcomment>TXT_String_Median_Cross</translatorcomment>
         <translation>明るさの中間値(十字型)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="975"/>
+        <location filename="DlgConvert.cpp" line="976"/>
         <location filename="DlgFilter.cpp" line="56"/>
         <source>Sharpen</source>
         <translatorcomment>TXT_String_Sharpen</translatorcomment>
         <translation>シャープ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="977"/>
+        <location filename="DlgConvert.cpp" line="978"/>
         <location filename="DlgFilter.cpp" line="64"/>
         <source>Reduce noise</source>
         <translatorcomment>TXT_String_Reduce_Noise</translatorcomment>
         <translation>ノイズ低減</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="986"/>
+        <location filename="DlgConvert.cpp" line="987"/>
         <location filename="DlgFilter.cpp" line="73"/>
         <source>Mosaic</source>
         <translation>モザイク</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="987"/>
+        <location filename="DlgConvert.cpp" line="988"/>
         <location filename="DlgFilter.cpp" line="74"/>
         <source>Slice</source>
         <translatorcomment>TXT_String_Slice</translatorcomment>
         <translation>スライス</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="988"/>
+        <location filename="DlgConvert.cpp" line="989"/>
         <location filename="DlgFilter.cpp" line="75"/>
         <source>Tile</source>
         <translatorcomment>TXT_String_Tile</translatorcomment>
         <translation>タイル</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="989"/>
+        <location filename="DlgConvert.cpp" line="990"/>
         <location filename="DlgFilter.cpp" line="76"/>
         <source>Shear</source>
         <translatorcomment>TXT_String_Shear</translatorcomment>
         <translation>剪断</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="990"/>
+        <location filename="DlgConvert.cpp" line="991"/>
         <location filename="DlgFilter.cpp" line="77"/>
         <source>Oil painting</source>
         <translatorcomment>TXT_String_Oil_Painting</translatorcomment>
         <translation>油絵</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="991"/>
+        <location filename="DlgConvert.cpp" line="992"/>
         <location filename="DlgFilter.cpp" line="78"/>
         <source>Oil painting 2</source>
         <translation>油絵２</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="992"/>
+        <location filename="DlgConvert.cpp" line="993"/>
         <location filename="DlgFilter.cpp" line="79"/>
         <source>Swirl</source>
         <translatorcomment>TXT_String_Swirl</translatorcomment>
         <translation>渦巻き</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="993"/>
+        <location filename="DlgConvert.cpp" line="994"/>
         <location filename="DlgFilter.cpp" line="80"/>
         <source>Spread</source>
         <translatorcomment>TXT_String_Spread</translatorcomment>
         <translation>拡散</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="994"/>
+        <location filename="DlgConvert.cpp" line="995"/>
         <location filename="DlgFilter.cpp" line="81"/>
         <source>Lens</source>
         <translatorcomment>TXT_String_Lens</translatorcomment>
         <translation>レンズ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="997"/>
+        <location filename="DlgConvert.cpp" line="998"/>
         <location filename="DlgFilter.cpp" line="84"/>
         <source>Band</source>
         <translation>バンド</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1010"/>
+        <location filename="DlgConvert.cpp" line="1011"/>
         <location filename="DlgFilter.cpp" line="97"/>
         <source>Pointillize</source>
         <translation>点描化</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2879"/>
+        <location filename="DlgConvert.cpp" line="2880"/>
         <source>Add</source>
         <translation>追加</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2882"/>
+        <location filename="DlgConvert.cpp" line="2883"/>
         <source>Channel</source>
         <translation>チャンネル</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2883"/>
+        <location filename="DlgConvert.cpp" line="2884"/>
         <source>Enhance</source>
         <translation>補正</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2884"/>
+        <location filename="DlgConvert.cpp" line="2885"/>
         <source>Frame</source>
         <translation>フレーム</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2885"/>
+        <location filename="DlgConvert.cpp" line="2886"/>
         <source>Metadata</source>
         <translation>メタデータ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2886"/>
+        <location filename="DlgConvert.cpp" line="2887"/>
         <source>Noise</source>
         <translation>ノイズ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2887"/>
+        <location filename="DlgConvert.cpp" line="2888"/>
         <source>Pixelate</source>
         <translation>ピクセルレート</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2888"/>
+        <location filename="DlgConvert.cpp" line="2889"/>
         <source>Stylize</source>
         <translation>スタイル調整</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2889"/>
+        <location filename="DlgConvert.cpp" line="2890"/>
         <source>Transform</source>
         <translation>変換</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2890"/>
+        <location filename="DlgConvert.cpp" line="2891"/>
         <source>Video</source>
         <translation>動画</translation>
     </message>
@@ -2278,7 +2278,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>もっとぼかす</translation>
     </message>
     <message>
-        <location filename="DlgFilter.cpp" line="331"/>
+        <location filename="DlgFilter.cpp" line="334"/>
         <source>Effect</source>
         <translation>エフェクト</translation>
     </message>
@@ -4107,12 +4107,12 @@ Do you want to overwrite it?</oldsource>
 <context>
     <name>DlgConvert</name>
     <message>
-        <location filename="DlgConvert.cpp" line="1790"/>
+        <location filename="DlgConvert.cpp" line="1791"/>
         <source>_result</source>
         <translation>_結果</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2229"/>
+        <location filename="DlgConvert.cpp" line="2230"/>
         <source>&lt;br&gt;XnConvert is provided as freeware for private (non commercial), or educational use, including non-profit organization. &lt;br&gt;Company must purchase licenses to be able to use it.&lt;br&gt;&lt;br&gt;You are granted the right to use and to make an unlimited number of copies of these software.&lt;br&gt;&lt;br&gt;These software are provided &quot;as-is&quot;.&lt;br&gt;No warranty of any kind is expressed or implied.&lt;br&gt;The author will not be liable for data loss, damages, loss of profits or any other kind of loss while using or misusing this software.&lt;br&gt;&lt;br&gt;Any suggestions, feedback and comments are welcome. </source>
         <oldsource>&lt;br&gt;XnConvert is provided as freeware&lt;br&gt;&lt;br&gt;You are granted the right to use and to make an unlimited number of copies of these software.&lt;br&gt;&lt;br&gt;These software are provided &quot;as-is&quot;.&lt;br&gt;No warranty of any kind is expressed or implied.&lt;br&gt;The author will not be liable for data loss, damages, loss of profits or any other kind of loss while using or misusing this software.&lt;br&gt;&lt;br&gt;Any suggestions, feedback and comments are welcome. </oldsource>
         <translatorcomment>XnConvertはフリーウェアとして提供されます。
@@ -4125,18 +4125,18 @@ Do you want to overwrite it?</oldsource>
         <translation>&lt;br&gt;XnConvert はフリーウェアとして提供されています。&lt;br&gt;&lt;br&gt;このソフトウェアは自由に使用でき、コピーも無制限に作成できます。&lt;br&gt;&lt;br&gt;本ソフトウェアは「現状のまま」提供されます。&lt;br&gt;明示・黙示を問わず、いかなる保証も行いません。&lt;br&gt;本ソフトウェアの使用または誤使用により発生したデータ損失、損害、利益の損失、その他いかなる損失についても、作者は一切の責任を負いません。&lt;br&gt;&lt;br&gt;ご意見・ご要望・フィードバックを歓迎します。&lt;br&gt; </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2413"/>
+        <location filename="DlgConvert.cpp" line="2414"/>
         <source>Please restart application.</source>
         <oldsource>Please restart XnConvert</oldsource>
         <translation>アプリを再起動してください。</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2435"/>
+        <location filename="DlgConvert.cpp" line="2436"/>
         <source>New version</source>
         <translation>新しいバージョン</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2436"/>
+        <location filename="DlgConvert.cpp" line="2437"/>
         <source>The %1 version of XnConvert is available. 
 
 Do you want to go on the download page?</source>
@@ -4146,46 +4146,46 @@ Do you want to go on the download page?</source>
 ダウンロードページを開きますか？</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2595"/>
-        <location filename="DlgConvert.cpp" line="2604"/>
+        <location filename="DlgConvert.cpp" line="2596"/>
+        <location filename="DlgConvert.cpp" line="2605"/>
         <source>Actions</source>
         <translation>処理</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2724"/>
+        <location filename="DlgConvert.cpp" line="2725"/>
         <source>Load image...</source>
         <translation>画像読み込み...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2737"/>
+        <location filename="DlgConvert.cpp" line="2738"/>
         <source>Use image from input files</source>
         <translation>入力ファイルからの画像を使用</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2769"/>
+        <location filename="DlgConvert.cpp" line="2770"/>
         <source>Export script</source>
         <translatorcomment>TXT_SeqConvert_Export</translatorcomment>
         <translation>スクリプトをエクスポート</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3219"/>
+        <location filename="DlgConvert.cpp" line="3220"/>
         <source>Input: %n file(s)</source>
         <translation>
             <numerusform>入力:%nファイル</numerusform>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3269"/>
+        <location filename="DlgConvert.cpp" line="3270"/>
         <source>Choose ZIP filename</source>
         <translation>ZIPファイル名を選択してください</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3474"/>
+        <location filename="DlgConvert.cpp" line="3475"/>
         <source>Overwrite</source>
         <translation>上書き</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3475"/>
+        <location filename="DlgConvert.cpp" line="3476"/>
         <source>Output file already exist. 
 
 Do you want to overwrite it?</source>
@@ -4195,61 +4195,61 @@ Do you want to overwrite it?</source>
 上書きしてよろしいですか？</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3486"/>
+        <location filename="DlgConvert.cpp" line="3487"/>
         <source>: saved</source>
         <translation>：保存済み</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3512"/>
+        <location filename="DlgConvert.cpp" line="3513"/>
         <source>Uploading image(s) to server...</source>
         <translation>サーバーへ画像をアップロード...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3555"/>
-        <location filename="DlgConvert.cpp" line="3557"/>
+        <location filename="DlgConvert.cpp" line="3556"/>
+        <location filename="DlgConvert.cpp" line="3558"/>
         <source>[Finished]</source>
         <translation>[終了]</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3732"/>
+        <location filename="DlgConvert.cpp" line="3733"/>
         <source>%n second(s) remaining</source>
         <translation>
             <numerusform>残り%n秒</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3735"/>
-        <location filename="DlgConvert.cpp" line="3739"/>
+        <location filename="DlgConvert.cpp" line="3736"/>
+        <location filename="DlgConvert.cpp" line="3740"/>
         <source>%n minute(s) remaining</source>
         <translation>
             <numerusform>残り%n分</numerusform>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3739"/>
+        <location filename="DlgConvert.cpp" line="3740"/>
         <source>%n hour(s) and </source>
         <translation>
             <numerusform>%n時間と </numerusform>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="532"/>
-        <location filename="DlgConvert.cpp" line="1283"/>
+        <location filename="DlgConvert.cpp" line="533"/>
+        <location filename="DlgConvert.cpp" line="1284"/>
         <source>Same as original</source>
         <translation>元のものと同様に</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1113"/>
+        <location filename="DlgConvert.cpp" line="1114"/>
         <source>Convert with XnConvert</source>
         <translation>XnConvertで変換</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="583"/>
+        <location filename="DlgConvert.cpp" line="584"/>
         <source>Save log as...</source>
         <translation>ログを保存...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1151"/>
+        <location filename="DlgConvert.cpp" line="1152"/>
         <source>Export log</source>
         <translation>ログをエクスポート</translation>
     </message>
@@ -4304,7 +4304,7 @@ Do you want to overwrite it?</source>
     </message>
     <message numerus="yes">
         <location filename="ConvertLogModel.cpp" line="411"/>
-        <location filename="DlgConvert.cpp" line="3762"/>
+        <location filename="DlgConvert.cpp" line="3763"/>
         <source>%n error(s)</source>
         <translation type="unfinished">
             <numerusform></numerusform>
@@ -4313,7 +4313,7 @@ Do you want to overwrite it?</source>
     <message numerus="yes">
         <location filename="ConvertLogModel.cpp" line="446"/>
         <location filename="ConvertLogModel.cpp" line="557"/>
-        <location filename="DlgConvert.cpp" line="3759"/>
+        <location filename="DlgConvert.cpp" line="3760"/>
         <source>%n file(s)</source>
         <translation type="unfinished">
             <numerusform>%n ファイル</numerusform>
@@ -4321,7 +4321,7 @@ Do you want to overwrite it?</source>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="462"/>
-        <location filename="DlgConvert.cpp" line="4609"/>
+        <location filename="DlgConvert.cpp" line="4660"/>
         <source>Original kept: converted file was larger (%1)</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4332,31 +4332,31 @@ Do you want to overwrite it?</source>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="494"/>
-        <location filename="DlgConvert.cpp" line="4687"/>
+        <location filename="DlgConvert.cpp" line="4738"/>
         <source>Input files:</source>
         <translation>入力ファイル:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="494"/>
-        <location filename="DlgConvert.cpp" line="4688"/>
+        <location filename="DlgConvert.cpp" line="4739"/>
         <source>Extracted pages:</source>
         <translation>抽出したページ:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="494"/>
-        <location filename="DlgConvert.cpp" line="4691"/>
+        <location filename="DlgConvert.cpp" line="4742"/>
         <source>New files:</source>
         <translation>新規ファイル:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="494"/>
-        <location filename="DlgConvert.cpp" line="4693"/>
+        <location filename="DlgConvert.cpp" line="4744"/>
         <source>Overwritten:</source>
         <translation>上書き:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="495"/>
-        <location filename="DlgConvert.cpp" line="4695"/>
+        <location filename="DlgConvert.cpp" line="4746"/>
         <source>Skipped:</source>
         <translation>スキップ：</translation>
     </message>
@@ -4392,7 +4392,7 @@ Do you want to overwrite it?</source>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="546"/>
-        <location filename="DlgConvert.cpp" line="3757"/>
+        <location filename="DlgConvert.cpp" line="3758"/>
         <source>Stopped</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4412,7 +4412,7 @@ Do you want to overwrite it?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3863"/>
+        <location filename="DlgConvert.cpp" line="3912"/>
         <source>The &apos;Delete original&apos; option is enabled
 
 Do you want to continue?</source>
@@ -4421,245 +4421,230 @@ Do you want to continue?</source>
 続行しますか？</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3873"/>
+        <location filename="DlgConvert.cpp" line="3922"/>
         <source>Output filename</source>
         <translation>出力ファイル名</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3602"/>
+        <location filename="DlgConvert.cpp" line="3603"/>
         <source>uploaded</source>
         <translation>アップロード済み</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="582"/>
+        <location filename="DlgConvert.cpp" line="583"/>
         <source>Copy to clipboard</source>
         <translation type="unfinished">クリップボードにコピー</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="636"/>
+        <location filename="DlgConvert.cpp" line="637"/>
         <source>Hide presets</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="675"/>
+        <location filename="DlgConvert.cpp" line="676"/>
         <source>Show presets</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1271"/>
+        <location filename="DlgConvert.cpp" line="1272"/>
         <source>Unreadable preset</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1281"/>
+        <location filename="DlgConvert.cpp" line="1282"/>
         <source>no action</source>
         <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="1281"/>
+        <location filename="DlgConvert.cpp" line="1282"/>
         <source>%n action(s)</source>
         <translation type="unfinished">
             <numerusform></numerusform>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="867"/>
-        <location filename="DlgConvert.cpp" line="1292"/>
+        <location filename="DlgConvert.cpp" line="868"/>
+        <location filename="DlgConvert.cpp" line="1293"/>
         <source>Source folder</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1300"/>
-        <source>ZIP: %1</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="DlgConvert.cpp" line="1302"/>
-        <source>Email: %1</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="DlgConvert.cpp" line="1304"/>
-        <source>FTP: %1</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="DlgConvert.cpp" line="1316"/>
-        <location filename="DlgConvert.cpp" line="3817"/>
-        <location filename="DlgConvert.cpp" line="3852"/>
+        <location filename="DlgConvert.cpp" line="1317"/>
+        <location filename="DlgConvert.cpp" line="3818"/>
+        <location filename="DlgConvert.cpp" line="3901"/>
         <source>Presets</source>
         <translation type="unfinished">プリセット</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="1337"/>
+        <location filename="DlgConvert.cpp" line="1338"/>
         <source>%n preset(s)</source>
         <translation type="unfinished">
             <numerusform></numerusform>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1526"/>
-        <location filename="DlgConvert.cpp" line="1584"/>
-        <location filename="DlgConvert.cpp" line="3068"/>
-        <location filename="DlgConvert.cpp" line="3087"/>
+        <location filename="DlgConvert.cpp" line="1527"/>
+        <location filename="DlgConvert.cpp" line="1585"/>
+        <location filename="DlgConvert.cpp" line="3069"/>
+        <location filename="DlgConvert.cpp" line="3088"/>
         <source>Load preset</source>
         <translation type="unfinished">プリセットの読み込み</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1526"/>
+        <location filename="DlgConvert.cpp" line="1527"/>
         <source>Unable to read the preset:
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1581"/>
+        <location filename="DlgConvert.cpp" line="1582"/>
         <source>The preset &quot;%1&quot; has been modified.
 
 Load &quot;%2&quot; and discard the changes?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1582"/>
+        <location filename="DlgConvert.cpp" line="1583"/>
         <source>Load the preset &quot;%1&quot;?
 
 The current settings will be replaced.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1604"/>
+        <location filename="DlgConvert.cpp" line="1605"/>
         <source>Reload preset</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1604"/>
+        <location filename="DlgConvert.cpp" line="1605"/>
         <source>The preset &quot;%1&quot; has been modified.
 
 Reload it and discard the changes?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1705"/>
+        <location filename="DlgConvert.cpp" line="1706"/>
         <source>Load preset...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1707"/>
+        <location filename="DlgConvert.cpp" line="1708"/>
         <source>Export for NConvert...</source>
         <translation type="unfinished">NConvert用にエクスポート...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1709"/>
+        <location filename="DlgConvert.cpp" line="1710"/>
         <source>Sort by name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2730"/>
+        <location filename="DlgConvert.cpp" line="2731"/>
         <source>Remove file from filelist</source>
         <translation>ファイルリストからファイルを削除</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2775"/>
+        <location filename="DlgConvert.cpp" line="2776"/>
         <source>Would you like to export filenames, too?</source>
         <translation>ファイル名もエクスポートしますか？</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3028"/>
+        <location filename="DlgConvert.cpp" line="3029"/>
         <source>Load</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3028"/>
+        <location filename="DlgConvert.cpp" line="3029"/>
         <source>Reload</source>
         <translation type="unfinished">再読み込み</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3029"/>
+        <location filename="DlgConvert.cpp" line="3030"/>
         <source>Remove from list</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3068"/>
+        <location filename="DlgConvert.cpp" line="3069"/>
         <source>This file is not a valid preset:
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3107"/>
-        <location filename="DlgConvert.cpp" line="3142"/>
+        <location filename="DlgConvert.cpp" line="3108"/>
+        <location filename="DlgConvert.cpp" line="3143"/>
         <source>Save preset</source>
         <translation type="unfinished">プリセットを保存</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3107"/>
+        <location filename="DlgConvert.cpp" line="3108"/>
         <source>Unable to write the file:
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3181"/>
-        <location filename="DlgConvert.cpp" line="3185"/>
+        <location filename="DlgConvert.cpp" line="3182"/>
+        <location filename="DlgConvert.cpp" line="3186"/>
         <source>Parameters</source>
         <translation>パラメータ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3330"/>
+        <location filename="DlgConvert.cpp" line="3331"/>
         <source>Cancel batch processing</source>
         <translation>一括処理をキャンセル</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3330"/>
+        <location filename="DlgConvert.cpp" line="3331"/>
         <source>Do you want to cancel current batch processing?</source>
         <translation>一括処理をキャンセルしてよろしいですか？</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3757"/>
+        <location filename="DlgConvert.cpp" line="3758"/>
         <source>%1 / %2 files</source>
         <translation type="unfinished">%1 / %2 ファイル</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3767"/>
+        <location filename="DlgConvert.cpp" line="3768"/>
         <source>Started %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3767"/>
+        <location filename="DlgConvert.cpp" line="3768"/>
         <source>%1 elapsed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3769"/>
+        <location filename="DlgConvert.cpp" line="3770"/>
         <source>%1 remaining (end %2)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3808"/>
+        <location filename="DlgConvert.cpp" line="3809"/>
         <source>%1: may replace the original files, also read by the other presets</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3813"/>
+        <location filename="DlgConvert.cpp" line="3814"/>
         <source>%1 and %2: same folder, filename and format</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3817"/>
+        <location filename="DlgConvert.cpp" line="3818"/>
         <source>Do you want to continue?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3852"/>
+        <location filename="DlgConvert.cpp" line="3901"/>
         <source>The preset &apos;%1&apos; can&apos;t be read, or its output is not a folder.
 
 ZIP, email and FTP outputs are not possible with several presets.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4668"/>
+        <location filename="DlgConvert.cpp" line="4719"/>
         <source>Loading error(s):</source>
         <translation>読み込みエラー:</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4676"/>
+        <location filename="DlgConvert.cpp" line="4727"/>
         <source>Saving error(s):</source>
         <translation>保存エラー:</translation>
     </message>
@@ -4679,66 +4664,66 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
         <translation>ファイルサイズ比：</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3610"/>
+        <location filename="DlgConvert.cpp" line="3611"/>
         <source>not an image</source>
         <oldsource>not a picture</oldsource>
         <translation>画像ではありません</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3613"/>
+        <location filename="DlgConvert.cpp" line="3614"/>
         <source>open error</source>
         <translation>オープンエラー</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3616"/>
+        <location filename="DlgConvert.cpp" line="3617"/>
         <source>create error</source>
         <translation>作成エラー</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3619"/>
+        <location filename="DlgConvert.cpp" line="3620"/>
         <source>has read-only attribute, and can&apos;t be overwritten!</source>
         <translation>読み込み専用のため、上書きできません！</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3622"/>
+        <location filename="DlgConvert.cpp" line="3623"/>
         <source>skipped, file already exists!</source>
         <translatorcomment>skipped, file already exists!</translatorcomment>
         <translation>スキップしました。ファイルがすでに存在します！</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3624"/>
+        <location filename="DlgConvert.cpp" line="3625"/>
         <source>failed</source>
         <translation>失敗</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4568"/>
+        <location filename="DlgConvert.cpp" line="4619"/>
         <source>loading</source>
         <translation>読み込み中</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4583"/>
+        <location filename="DlgConvert.cpp" line="4634"/>
         <source>loaded</source>
         <translation>読み込み</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4613"/>
+        <location filename="DlgConvert.cpp" line="4664"/>
         <source>saved</source>
         <translation>保存</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3696"/>
+        <location filename="DlgConvert.cpp" line="3697"/>
         <source>Overwrite file</source>
         <oldsource>Overwrite file?</oldsource>
         <translation>ファイルの上書き</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1341"/>
-        <location filename="DlgConvert.cpp" line="3825"/>
+        <location filename="DlgConvert.cpp" line="1342"/>
+        <location filename="DlgConvert.cpp" line="3874"/>
         <source>Current settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3697"/>
+        <location filename="DlgConvert.cpp" line="3698"/>
         <source>Destination already has a file named: 
 %1
 
@@ -4751,32 +4736,32 @@ Do you want to overwrite it?</oldsource>
 上書きしてよろしいですか？</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3699"/>
+        <location filename="DlgConvert.cpp" line="3700"/>
         <source>Yes to &amp;all</source>
         <translation>すべてはい(&amp;A)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3700"/>
+        <location filename="DlgConvert.cpp" line="3701"/>
         <source>&amp;Yes</source>
         <translation>はい(&amp;Y)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3701"/>
+        <location filename="DlgConvert.cpp" line="3702"/>
         <source>&amp;No</source>
         <translation>いいえ(&amp;N)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3702"/>
+        <location filename="DlgConvert.cpp" line="3703"/>
         <source>&amp;Rename</source>
         <translation>名前の変更(&amp;R)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3703"/>
+        <location filename="DlgConvert.cpp" line="3704"/>
         <source>&amp;Cancel</source>
         <translation>キャンセル(&amp;C)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3873"/>
+        <location filename="DlgConvert.cpp" line="3922"/>
         <source>Output filename will be the same for all converted files. 
 
 Do you want to continue?</source>
@@ -4785,7 +4770,7 @@ Do you want to continue?</source>
 続けてよろしいですか？</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3896"/>
+        <location filename="DlgConvert.cpp" line="3947"/>
         <source>You have the option &apos;keep original file if result is larger&apos; and some actions. 
 
 Do you want to continue?</source>
@@ -4794,13 +4779,13 @@ Do you want to continue?</source>
 続行しますか？</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4047"/>
+        <location filename="DlgConvert.cpp" line="4098"/>
         <source>The &apos;Use multiple CPU Cores&apos; setting was disabled. This setting can&apos;t be combined with &apos;Ask&apos; mode or multipage PDF files.</source>
         <oldsource>The &apos;Use CPU Cores&apos; setting was disabled. This setting can&apos;t be combined with &apos;Ask&apos; mode or multipage PDF files.</oldsource>
         <translation>「複数CPUコアを使用」設定は無効化されました。この設定は「確認」モードや複数ページのPDF と併用できません。</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3881"/>
+        <location filename="DlgConvert.cpp" line="3848"/>
         <source>Choose output pathname</source>
         <translation>出力パス名を選択してください</translation>
     </message>
@@ -6083,7 +6068,7 @@ Do you want to continue?</source>
         <translation>変換</translation>
     </message>
     <message>
-        <location filename="Helper.cpp" line="531"/>
+        <location filename="Helper.cpp" line="532"/>
         <source>&amp;Options</source>
         <translation>オプション(&amp;O)</translation>
     </message>
@@ -9472,108 +9457,106 @@ Please try to start with admin rights.</source>
         <translation>置換</translation>
     </message>
     <message>
-        <location filename="DlgFileReplace.ui" line="93"/>
-        <location filename="DlgFileReplace.ui" line="304"/>
+        <location filename="DlgFileReplace.ui" line="120"/>
+        <location filename="DlgFileReplace.ui" line="389"/>
         <source>Delete</source>
         <translation>削除</translation>
     </message>
     <message>
-        <location filename="DlgFileReplace.ui" line="123"/>
+        <location filename="DlgFileReplace.ui" line="195"/>
         <source>Zoom out</source>
         <translation>縮小</translation>
     </message>
     <message>
-        <location filename="DlgFileReplace.ui" line="137"/>
+        <location filename="DlgFileReplace.ui" line="212"/>
         <source>Zoom in</source>
         <translation>拡大</translation>
     </message>
     <message>
-        <location filename="DlgFileReplace.ui" line="151"/>
+        <location filename="DlgFileReplace.ui" line="229"/>
         <source>Original zoom</source>
         <translation>元のズーム</translation>
     </message>
     <message>
-        <location filename="DlgFileReplace.ui" line="165"/>
+        <location filename="DlgFileReplace.ui" line="246"/>
         <source>Best fit</source>
         <translation>ズーム調整</translation>
     </message>
     <message>
-        <location filename="DlgFileReplace.ui" line="192"/>
+        <location filename="DlgFileReplace.ui" line="166"/>
         <source>Status</source>
         <translation>ステータス</translation>
     </message>
     <message>
-        <location filename="DlgFileReplace.ui" line="228"/>
+        <location filename="DlgFileReplace.ui" line="14"/>
+        <source>File conflict</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgFileReplace.ui" line="286"/>
         <source>With</source>
         <translation>→</translation>
     </message>
     <message>
-        <location filename="DlgFileReplace.ui" line="352"/>
+        <location filename="DlgFileReplace.ui" line="494"/>
+        <source>Do this for &amp;all conflicts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgFileReplace.ui" line="524"/>
         <source>Re&amp;name</source>
         <oldsource>Rename</oldsource>
         <translation>名前の変更(&amp;N)</translation>
     </message>
     <message>
-        <location filename="DlgFileReplace.ui" line="362"/>
+        <location filename="DlgFileReplace.ui" line="437"/>
         <source>New name:</source>
         <translation>新しい名前:</translation>
     </message>
     <message>
-        <location filename="DlgFileReplace.ui" line="432"/>
+        <location filename="DlgFileReplace.ui" line="514"/>
         <source>&amp;Replace</source>
         <translation>置換(&amp;R)</translation>
     </message>
     <message>
-        <location filename="DlgFileReplace.ui" line="442"/>
-        <source>Replace &amp;all</source>
-        <oldsource>Replace all</oldsource>
-        <translation>すべて置換(&amp;A)</translation>
-    </message>
-    <message>
-        <location filename="DlgFileReplace.ui" line="449"/>
+        <location filename="DlgFileReplace.ui" line="534"/>
         <source>&amp;Skip</source>
         <translation>スキップ(&amp;S)</translation>
     </message>
     <message>
-        <location filename="DlgFileReplace.cpp" line="118"/>
+        <location filename="DlgFileReplace.cpp" line="138"/>
         <source>Skip</source>
         <translation>スキップ</translation>
     </message>
     <message>
-        <location filename="DlgFileReplace.ui" line="459"/>
-        <source>Skip a&amp;ll</source>
-        <oldsource>Skip all</oldsource>
-        <translation>すべてスキップ(&amp;L)</translation>
-    </message>
-    <message>
-        <location filename="DlgFileReplace.ui" line="479"/>
+        <location filename="DlgFileReplace.ui" line="560"/>
         <source>Cancel</source>
         <translation>キャンセル</translation>
     </message>
     <message>
-        <location filename="DlgFileReplace.cpp" line="114"/>
+        <location filename="DlgFileReplace.cpp" line="134"/>
         <source>Folder conflict</source>
         <translation>フォルダーの競合</translation>
     </message>
     <message>
-        <location filename="DlgFileReplace.cpp" line="116"/>
+        <location filename="DlgFileReplace.cpp" line="136"/>
         <source>The destination contains already a folder with same name, what do you want to do?</source>
         <translation>保存先にはすでに同じ名前のフォルダーが存在します。どうしますか？</translation>
     </message>
     <message>
-        <location filename="DlgFileReplace.cpp" line="119"/>
+        <location filename="DlgFileReplace.cpp" line="139"/>
         <source>Overwrite</source>
         <translation>上書き</translation>
     </message>
     <message>
-        <location filename="DlgFileReplace.cpp" line="223"/>
-        <location filename="DlgFileReplace.cpp" line="236"/>
+        <location filename="DlgFileReplace.cpp" line="251"/>
+        <location filename="DlgFileReplace.cpp" line="264"/>
         <source>Delete file</source>
         <translation>ファイルを削除</translation>
     </message>
     <message>
-        <location filename="DlgFileReplace.cpp" line="223"/>
-        <location filename="DlgFileReplace.cpp" line="236"/>
+        <location filename="DlgFileReplace.cpp" line="251"/>
+        <location filename="DlgFileReplace.cpp" line="264"/>
         <source>Are you sure to delete this file?</source>
         <translation>このファイルを削除してよろしいですか？</translation>
     </message>
@@ -10950,11 +10933,6 @@ Please make sure that files are not read-only!</oldsource>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="166"/>
-        <source>Ctrl+S</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="DlgPeople.ui" line="169"/>
         <source>Write...</source>
         <translation type="unfinished">書き込み...</translation>
     </message>
@@ -11519,36 +11497,36 @@ Do you want to write them?</source>
 <context>
     <name>DlgProcess</name>
     <message>
-        <location filename="DlgProcess.cpp" line="53"/>
+        <location filename="DlgProcess.cpp" line="52"/>
         <source>Zoom out</source>
         <translatorcomment>0.60</translatorcomment>
         <translation>縮小</translation>
     </message>
     <message>
-        <location filename="DlgProcess.cpp" line="55"/>
+        <location filename="DlgProcess.cpp" line="54"/>
         <source>Zoom in</source>
         <translatorcomment>0.60</translatorcomment>
         <translation>拡大</translation>
     </message>
     <message>
-        <location filename="DlgProcess.cpp" line="57"/>
+        <location filename="DlgProcess.cpp" line="56"/>
         <source>Zoom 100%</source>
         <translatorcomment>0.60</translatorcomment>
         <translation>ズーム100%</translation>
     </message>
     <message>
-        <location filename="DlgProcess.cpp" line="59"/>
+        <location filename="DlgProcess.cpp" line="58"/>
         <source>Best fit</source>
         <translatorcomment>0.60</translatorcomment>
         <translation>ズーム調整</translation>
     </message>
     <message>
-        <location filename="DlgProcess.cpp" line="296"/>
+        <location filename="DlgProcess.cpp" line="295"/>
         <source>&lt;Last Used&gt;</source>
         <translation>&lt;最後に使用&gt;</translation>
     </message>
     <message>
-        <location filename="DlgProcess.cpp" line="296"/>
+        <location filename="DlgProcess.cpp" line="295"/>
         <source>&lt;Default&gt;</source>
         <translation>&lt;デフォルト&gt;</translation>
     </message>
@@ -11571,23 +11549,28 @@ Do you want to write them?</source>
         <translation>プリセットを削除</translation>
     </message>
     <message>
-        <location filename="DlgProcess.ui" line="78"/>
+        <location filename="DlgProcess.ui" line="88"/>
         <source>Apply to image</source>
         <oldsource>Apply to original</oldsource>
         <translation>画像に適用</translation>
     </message>
     <message>
-        <location filename="DlgProcess.ui" line="89"/>
+        <location filename="DlgProcess.ui" line="78"/>
         <source>Preview</source>
         <translation>プレビュー</translation>
     </message>
     <message>
-        <location filename="DlgProcess.ui" line="167"/>
+        <location filename="DlgProcess.ui" line="150"/>
+        <source>Load last used settings</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgProcess.ui" line="157"/>
         <source>Apply</source>
         <translation>適用</translation>
     </message>
     <message>
-        <location filename="DlgProcess.ui" line="174"/>
+        <location filename="DlgProcess.ui" line="164"/>
         <source>Undo</source>
         <translation>元に戻す</translation>
     </message>
@@ -11919,12 +11902,12 @@ Please install it via Tools › Plugins</source>
 <context>
     <name>DlgRename</name>
     <message>
-        <location filename="DlgRename.cpp" line="890"/>
+        <location filename="DlgRename.cpp" line="904"/>
         <source>(%1 files)</source>
         <translation>(%1 ファイル)</translation>
     </message>
     <message>
-        <location filename="DlgRename.cpp" line="381"/>
+        <location filename="DlgRename.cpp" line="395"/>
         <source>Companion renaming</source>
         <translation>付随ファイルの名前を変更</translation>
     </message>
@@ -11939,7 +11922,7 @@ Please install it via Tools › Plugins</source>
         <translation>閉じる</translation>
     </message>
     <message>
-        <location filename="DlgRename.cpp" line="381"/>
+        <location filename="DlgRename.cpp" line="395"/>
         <source>Companion files are detected in filelist, they are automatically renamed to follow master filename. 
 
 Do you want to remove them?</source>
@@ -11948,33 +11931,33 @@ Do you want to remove them?</source>
 削除しますか？</translation>
     </message>
     <message>
-        <location filename="DlgRename.cpp" line="1374"/>
-        <location filename="DlgRename.cpp" line="1381"/>
+        <location filename="DlgRename.cpp" line="1388"/>
+        <location filename="DlgRename.cpp" line="1395"/>
         <source>Save preset</source>
         <translation>プリセットを保存</translation>
     </message>
     <message>
-        <location filename="DlgRename.cpp" line="1374"/>
+        <location filename="DlgRename.cpp" line="1388"/>
         <source>Preset name:</source>
         <translation>プリセット名:</translation>
     </message>
     <message>
-        <location filename="DlgRename.cpp" line="1382"/>
+        <location filename="DlgRename.cpp" line="1396"/>
         <source>Preset &apos;%1&apos; already exists. Overwrite?</source>
         <translation>プリセット「%1」は既に存在します。上書きしますか？</translation>
     </message>
     <message>
-        <location filename="DlgRename.cpp" line="1405"/>
+        <location filename="DlgRename.cpp" line="1419"/>
         <source>Delete preset</source>
         <translation>プリセットを削除</translation>
     </message>
     <message>
-        <location filename="DlgRename.cpp" line="1406"/>
+        <location filename="DlgRename.cpp" line="1420"/>
         <source>Delete preset &apos;%1&apos;?</source>
         <translation>プリセット「%1」を削除しますか？</translation>
     </message>
     <message>
-        <location filename="DlgRename.cpp" line="1434"/>
+        <location filename="DlgRename.cpp" line="1448"/>
         <source>Do you want to delete all your name templates?</source>
         <oldsource>Do you want to delete all your template&apos;s name?</oldsource>
         <translation>すべてのテンプレートを削除してよろしいですか？</translation>
@@ -14452,28 +14435,28 @@ Thumbnail</source>
         <translation>ビューアーモード</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.cpp" line="867"/>
-        <location filename="DlgSettingsInterface.cpp" line="887"/>
+        <location filename="DlgSettingsInterface.cpp" line="869"/>
+        <location filename="DlgSettingsInterface.cpp" line="889"/>
         <source>Set Icon...</source>
         <translation>アイコンを設定...</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.cpp" line="1065"/>
+        <location filename="DlgSettingsInterface.cpp" line="1067"/>
         <source>Set label</source>
         <translation>ラベルを設定</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.cpp" line="1066"/>
+        <location filename="DlgSettingsInterface.cpp" line="1068"/>
         <source>Label:</source>
         <translation>ラベル：</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.cpp" line="1214"/>
+        <location filename="DlgSettingsInterface.cpp" line="1216"/>
         <source>This shortcut is already assigned for </source>
         <translation>このショートカットはすでに割り当てられています: </translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.cpp" line="1230"/>
+        <location filename="DlgSettingsInterface.cpp" line="1232"/>
         <source>%1 is already assigned to:
 %2
 
@@ -14484,22 +14467,22 @@ Do you want to reassign?</source>
 割り当て直しますか？</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.cpp" line="1279"/>
+        <location filename="DlgSettingsInterface.cpp" line="1281"/>
         <source>Load toolbar</source>
         <translation>ツールバーを読み込み</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.cpp" line="1297"/>
+        <location filename="DlgSettingsInterface.cpp" line="1299"/>
         <source>Save toolbar</source>
         <translation>ツールバーを保存</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.cpp" line="1353"/>
+        <location filename="DlgSettingsInterface.cpp" line="1355"/>
         <source>Load shortcuts</source>
         <translation>ショートカットの読み込み</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.cpp" line="1384"/>
+        <location filename="DlgSettingsInterface.cpp" line="1386"/>
         <source>Save shortcuts</source>
         <translation>ショートカットの保存</translation>
     </message>
@@ -14549,13 +14532,13 @@ Do you want to reassign?</source>
         <location filename="DlgSettingsInterface.ui" line="1978"/>
         <location filename="DlgSettingsInterface.ui" line="2028"/>
         <location filename="DlgSettingsInterface.ui" line="2107"/>
-        <location filename="DlgSettingsInterface.ui" line="2180"/>
-        <location filename="DlgSettingsInterface.ui" line="2212"/>
-        <location filename="DlgSettingsInterface.ui" line="2244"/>
-        <location filename="DlgSettingsInterface.ui" line="2290"/>
-        <location filename="DlgSettingsInterface.ui" line="2421"/>
-        <location filename="DlgSettingsInterface.ui" line="2470"/>
-        <location filename="DlgSettingsInterface.ui" line="2506"/>
+        <location filename="DlgSettingsInterface.ui" line="2187"/>
+        <location filename="DlgSettingsInterface.ui" line="2219"/>
+        <location filename="DlgSettingsInterface.ui" line="2251"/>
+        <location filename="DlgSettingsInterface.ui" line="2297"/>
+        <location filename="DlgSettingsInterface.ui" line="2428"/>
+        <location filename="DlgSettingsInterface.ui" line="2477"/>
+        <location filename="DlgSettingsInterface.ui" line="2513"/>
         <source>Do nothing</source>
         <translation>何もしない</translation>
     </message>
@@ -14620,10 +14603,10 @@ Do you want to reassign?</source>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1411"/>
-        <location filename="DlgSettingsInterface.ui" line="2200"/>
-        <location filename="DlgSettingsInterface.ui" line="2232"/>
-        <location filename="DlgSettingsInterface.ui" line="2264"/>
-        <location filename="DlgSettingsInterface.ui" line="2310"/>
+        <location filename="DlgSettingsInterface.ui" line="2207"/>
+        <location filename="DlgSettingsInterface.ui" line="2239"/>
+        <location filename="DlgSettingsInterface.ui" line="2271"/>
+        <location filename="DlgSettingsInterface.ui" line="2317"/>
         <source>Horizontal scroll</source>
         <oldsource>Scroll left/right</oldsource>
         <translation>横スクロール</translation>
@@ -14631,10 +14614,10 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1416"/>
         <location filename="DlgSettingsInterface.ui" line="1446"/>
-        <location filename="DlgSettingsInterface.ui" line="2185"/>
-        <location filename="DlgSettingsInterface.ui" line="2217"/>
-        <location filename="DlgSettingsInterface.ui" line="2249"/>
-        <location filename="DlgSettingsInterface.ui" line="2295"/>
+        <location filename="DlgSettingsInterface.ui" line="2192"/>
+        <location filename="DlgSettingsInterface.ui" line="2224"/>
+        <location filename="DlgSettingsInterface.ui" line="2256"/>
+        <location filename="DlgSettingsInterface.ui" line="2302"/>
         <source>Previous/next file</source>
         <translation>前の/次のファイル</translation>
     </message>
@@ -14668,10 +14651,10 @@ Do you want to reassign?</source>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1441"/>
-        <location filename="DlgSettingsInterface.ui" line="2190"/>
-        <location filename="DlgSettingsInterface.ui" line="2222"/>
-        <location filename="DlgSettingsInterface.ui" line="2254"/>
-        <location filename="DlgSettingsInterface.ui" line="2300"/>
+        <location filename="DlgSettingsInterface.ui" line="2197"/>
+        <location filename="DlgSettingsInterface.ui" line="2229"/>
+        <location filename="DlgSettingsInterface.ui" line="2261"/>
+        <location filename="DlgSettingsInterface.ui" line="2307"/>
         <source>Vertical scroll</source>
         <oldsource>Scroll up/down</oldsource>
         <translation>縦スクロール</translation>
@@ -14690,7 +14673,7 @@ Do you want to reassign?</source>
         <location filename="DlgSettingsInterface.ui" line="1629"/>
         <location filename="DlgSettingsInterface.ui" line="1931"/>
         <location filename="DlgSettingsInterface.ui" line="2093"/>
-        <location filename="DlgSettingsInterface.ui" line="2325"/>
+        <location filename="DlgSettingsInterface.ui" line="2332"/>
         <source>No modifier</source>
         <translation>修飾キーなし</translation>
     </message>
@@ -14933,86 +14916,91 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1799"/>
         <location filename="DlgSettingsInterface.ui" line="1941"/>
-        <location filename="DlgSettingsInterface.ui" line="2318"/>
+        <location filename="DlgSettingsInterface.ui" line="2325"/>
         <source>Ctrl</source>
         <translation>Ctrl</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1569"/>
         <location filename="DlgSettingsInterface.ui" line="1961"/>
-        <location filename="DlgSettingsInterface.ui" line="2279"/>
+        <location filename="DlgSettingsInterface.ui" line="2286"/>
         <source>Alt</source>
         <translation>Alt</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1639"/>
         <location filename="DlgSettingsInterface.ui" line="1951"/>
-        <location filename="DlgSettingsInterface.ui" line="2272"/>
+        <location filename="DlgSettingsInterface.ui" line="2279"/>
         <source>Shift</source>
         <translation>Shift</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2170"/>
+        <location filename="DlgSettingsInterface.ui" line="2166"/>
+        <source>Zoom &amp;&amp; pan: move like a magnifier</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgSettingsInterface.ui" line="2177"/>
         <source>Wheel</source>
         <translation>ホイール</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2195"/>
-        <location filename="DlgSettingsInterface.ui" line="2227"/>
-        <location filename="DlgSettingsInterface.ui" line="2259"/>
-        <location filename="DlgSettingsInterface.ui" line="2305"/>
+        <location filename="DlgSettingsInterface.ui" line="2202"/>
+        <location filename="DlgSettingsInterface.ui" line="2234"/>
+        <location filename="DlgSettingsInterface.ui" line="2266"/>
+        <location filename="DlgSettingsInterface.ui" line="2312"/>
         <source>Zoom in/out</source>
         <translation>拡大/縮小</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2393"/>
+        <location filename="DlgSettingsInterface.ui" line="2400"/>
         <source>Double click</source>
         <oldsource>Doublie click</oldsource>
         <translation>ダブルクリック</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2442"/>
+        <location filename="DlgSettingsInterface.ui" line="2449"/>
         <source>Middle click</source>
         <translation>中ボタンクリック</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2478"/>
+        <location filename="DlgSettingsInterface.ui" line="2485"/>
         <source>Enter</source>
         <translation>Enterキー</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2401"/>
-        <location filename="DlgSettingsInterface.ui" line="2450"/>
-        <location filename="DlgSettingsInterface.ui" line="2486"/>
+        <location filename="DlgSettingsInterface.ui" line="2408"/>
+        <location filename="DlgSettingsInterface.ui" line="2457"/>
+        <location filename="DlgSettingsInterface.ui" line="2493"/>
         <source>Browser ↔ Fullscreen | Viewer ↔ Fullscreen</source>
         <oldsource>Browser &lt;&gt; Fullscreen | Viewer &lt;&gt; Fullscreen</oldsource>
         <translation>ブラウザー ↔ 全画面表示 | ビューアー ↔ 全画面表示</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2379"/>
+        <location filename="DlgSettingsInterface.ui" line="2386"/>
         <source>Switching modes</source>
         <translation>モードの切り替え</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2406"/>
-        <location filename="DlgSettingsInterface.ui" line="2455"/>
-        <location filename="DlgSettingsInterface.ui" line="2491"/>
+        <location filename="DlgSettingsInterface.ui" line="2413"/>
+        <location filename="DlgSettingsInterface.ui" line="2462"/>
+        <location filename="DlgSettingsInterface.ui" line="2498"/>
         <source>Browser ↔ Viewer</source>
         <oldsource>Browser &lt;&gt; Viewer</oldsource>
         <translation>ブラウザー ↔ ビューアー</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2411"/>
-        <location filename="DlgSettingsInterface.ui" line="2460"/>
-        <location filename="DlgSettingsInterface.ui" line="2496"/>
+        <location filename="DlgSettingsInterface.ui" line="2418"/>
+        <location filename="DlgSettingsInterface.ui" line="2467"/>
+        <location filename="DlgSettingsInterface.ui" line="2503"/>
         <source>Browser → Fullscreen → Viewer</source>
         <oldsource>Browser &gt; Fullscreen &gt; Viewer</oldsource>
         <translation>ブラウザー → 全画面表示 → ビューアー</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2416"/>
-        <location filename="DlgSettingsInterface.ui" line="2465"/>
-        <location filename="DlgSettingsInterface.ui" line="2501"/>
+        <location filename="DlgSettingsInterface.ui" line="2423"/>
+        <location filename="DlgSettingsInterface.ui" line="2472"/>
+        <location filename="DlgSettingsInterface.ui" line="2508"/>
         <source>Browser → Viewer → Fullscreen</source>
         <oldsource>Browser &gt; Viewer &gt; Fullscreen</oldsource>
         <translation>ブラウザー → ビューアー → 全画面表示</translation>
@@ -18553,6 +18541,21 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     </message>
 </context>
 <context>
+    <name>FileOperation</name>
+    <message numerus="yes">
+        <location filename="FileOperation.cpp" line="917"/>
+        <source>%n item(s) could not be deleted. They may be in use (opened in a viewer tab or in another application).</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="FileOperation.cpp" line="921"/>
+        <source>Delete items</source>
+        <translation type="unfinished">項目を削除</translation>
+    </message>
+</context>
+<context>
     <name>FilterView</name>
     <message>
         <location filename="ThumbInfo.cpp" line="162"/>
@@ -18685,7 +18688,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="InfoPropertiesView.cpp" line="112"/>
         <location filename="InfoPropertiesView.cpp" line="611"/>
-        <location filename="ItemModel.cpp" line="1061"/>
+        <location filename="ItemModel.cpp" line="1060"/>
         <location filename="SearchField.cpp" line="45"/>
         <location filename="TemplateData.cpp" line="2639"/>
         <location filename="TemplateData.cpp" line="2662"/>
@@ -18696,7 +18699,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="InfoPropertiesView.cpp" line="113"/>
         <location filename="InfoPropertiesView.cpp" line="612"/>
-        <location filename="ItemModel.cpp" line="1063"/>
+        <location filename="ItemModel.cpp" line="1062"/>
         <location filename="SearchField.cpp" line="46"/>
         <location filename="TemplateData.cpp" line="2640"/>
         <location filename="TemplateData.cpp" line="2663"/>
@@ -18752,7 +18755,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="133"/>
-        <location filename="ItemModel.cpp" line="1065"/>
+        <location filename="ItemModel.cpp" line="1064"/>
         <location filename="TemplateData.cpp" line="2643"/>
         <location filename="TemplateData.cpp" line="2665"/>
         <source>DPI</source>
@@ -18761,7 +18764,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="138"/>
-        <location filename="ItemModel.cpp" line="1041"/>
+        <location filename="ItemModel.cpp" line="1040"/>
         <source>Print size</source>
         <translation>印刷サイズ</translation>
     </message>
@@ -18979,13 +18982,13 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>著作権</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1039"/>
+        <location filename="ItemModel.cpp" line="1038"/>
         <source>Properties</source>
         <translatorcomment>TXT_String_Infos_Properties</translatorcomment>
         <translation>プロパティ</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1045"/>
+        <location filename="ItemModel.cpp" line="1044"/>
         <location filename="SearchField.cpp" line="38"/>
         <location filename="TemplateData.cpp" line="2847"/>
         <source>Rating</source>
@@ -18993,42 +18996,42 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>評価</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1047"/>
+        <location filename="ItemModel.cpp" line="1046"/>
         <source>Colour label</source>
         <translatorcomment>TXT_String_Color_Label</translatorcomment>
         <translation>カラーラベル</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1049"/>
+        <location filename="ItemModel.cpp" line="1048"/>
         <source>Check</source>
         <translation>チェック</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1055"/>
+        <location filename="ItemModel.cpp" line="1054"/>
         <source>Comment, annotation</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1057"/>
+        <location filename="ItemModel.cpp" line="1056"/>
         <source>Path</source>
         <translation>パス</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1071"/>
+        <location filename="ItemModel.cpp" line="1070"/>
         <source>Bits</source>
         <translation>ビット</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="623"/>
         <location filename="InfoPropertiesView.cpp" line="663"/>
-        <location filename="ItemModel.cpp" line="1051"/>
+        <location filename="ItemModel.cpp" line="1050"/>
         <location filename="SearchField.cpp" line="50"/>
         <location filename="TemplateData.cpp" line="2642"/>
         <source>Comment</source>
         <translation>コメント</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1059"/>
+        <location filename="ItemModel.cpp" line="1058"/>
         <location filename="SearchField.cpp" line="48"/>
         <location filename="TemplateData.cpp" line="2652"/>
         <source>Ratio</source>
@@ -19045,7 +19048,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>ファイルの種類</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1067"/>
+        <location filename="ItemModel.cpp" line="1066"/>
         <source>Extension</source>
         <translation>拡張子</translation>
     </message>
@@ -19095,7 +19098,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>フィールド（数）</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1069"/>
+        <location filename="ItemModel.cpp" line="1068"/>
         <location filename="SearchField.cpp" line="37"/>
         <location filename="TemplateData.cpp" line="2851"/>
         <source>Categories</source>
@@ -19119,7 +19122,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <location filename="EditXMPWidget.cpp" line="374"/>
         <location filename="IptcEditBase.cpp" line="83"/>
         <location filename="IptcEditBase.cpp" line="115"/>
-        <location filename="ItemModel.cpp" line="1053"/>
+        <location filename="ItemModel.cpp" line="1052"/>
         <location filename="SearchField.cpp" line="49"/>
         <location filename="TemplateData.cpp" line="2873"/>
         <source>Annotation</source>
@@ -21177,52 +21180,52 @@ Do you want to continue?</source>
 <context>
     <name>ItemModel</name>
     <message>
-        <location filename="ItemModel.cpp" line="1025"/>
+        <location filename="ItemModel.cpp" line="1024"/>
         <source>Name</source>
         <translation>名前</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1027"/>
+        <location filename="ItemModel.cpp" line="1026"/>
         <source>Size</source>
         <translation>サイズ</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1023"/>
+        <location filename="ItemModel.cpp" line="1022"/>
         <source>No.</source>
         <translation>No.</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1029"/>
+        <location filename="ItemModel.cpp" line="1028"/>
         <source>Info</source>
         <translation>情報</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1031"/>
+        <location filename="ItemModel.cpp" line="1030"/>
         <source>Modified date</source>
         <translation>更新日付</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1033"/>
+        <location filename="ItemModel.cpp" line="1032"/>
         <source>Created date</source>
         <translation>作成日付</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1035"/>
+        <location filename="ItemModel.cpp" line="1034"/>
         <source>EXIF Date Taken</source>
         <translation>EXIF撮影日時</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1037"/>
+        <location filename="ItemModel.cpp" line="1036"/>
         <source>EXIF Date Modified</source>
         <translation>EXIF更新日時</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="1043"/>
+        <location filename="ItemModel.cpp" line="1042"/>
         <source>Type</source>
         <translation>種類</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="5168"/>
+        <location filename="ItemModel.cpp" line="5170"/>
         <source>New Folder %1</source>
         <translation>新規フォルダー %1</translation>
     </message>
@@ -21559,8 +21562,8 @@ Do you want to continue?</oldsource>
 <context>
     <name>MainMenu</name>
     <message>
-        <location filename="MainMenu.cpp" line="567"/>
-        <location filename="MainMenu.cpp" line="588"/>
+        <location filename="MainMenu.cpp" line="583"/>
+        <location filename="MainMenu.cpp" line="604"/>
         <source>ToolBar %1</source>
         <translation>ツールバー %1</translation>
     </message>
@@ -22503,13 +22506,13 @@ Do you want to continue?</oldsource>
         <translation>開く...</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4652"/>
+        <location filename="BrowserWindow.cpp" line="4657"/>
         <location filename="BrowserMenu.h" line="431"/>
         <source>Cut</source>
         <translation>切り取り</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4654"/>
+        <location filename="BrowserWindow.cpp" line="4659"/>
         <location filename="BrowserMenu.h" line="433"/>
         <source>Copy</source>
         <translation>コピー</translation>
@@ -22520,7 +22523,7 @@ Do you want to continue?</oldsource>
         <translation>画像</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4656"/>
+        <location filename="BrowserWindow.cpp" line="4661"/>
         <location filename="BrowserMenu.h" line="438"/>
         <source>Paste</source>
         <translation>貼り付け</translation>
@@ -22559,19 +22562,19 @@ Do you want to continue?</oldsource>
         <translation>チェックしたファイルを選択</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4664"/>
+        <location filename="BrowserWindow.cpp" line="4669"/>
         <location filename="BrowserMenu.h" line="448"/>
         <source>Copy to...</source>
         <translation>フォルダーにコピー...</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4666"/>
+        <location filename="BrowserWindow.cpp" line="4671"/>
         <location filename="BrowserMenu.h" line="449"/>
         <source>Move to...</source>
         <translation>フォルダーに移動...</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4659"/>
+        <location filename="BrowserWindow.cpp" line="4664"/>
         <location filename="BrowserMenu.h" line="450"/>
         <source>Delete</source>
         <translatorcomment>TXT_TreeMenu_Delete</translatorcomment>
@@ -23122,13 +23125,13 @@ Do you want to continue?</oldsource>
         <translation>クイックフィルター</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4649"/>
+        <location filename="BrowserWindow.cpp" line="4654"/>
         <source>New Folder</source>
         <translatorcomment>0.60</translatorcomment>
         <translation>新しいフォルダー</translation>
     </message>
     <message>
-        <location filename="BrowserWindow.cpp" line="4661"/>
+        <location filename="BrowserWindow.cpp" line="4666"/>
         <source>Rename</source>
         <translatorcomment>0.60</translatorcomment>
         <translation>名前の変更</translation>
@@ -23142,100 +23145,100 @@ Do you want to continue?</oldsource>
 <context>
     <name>MenuGlobal</name>
     <message>
-        <location filename="xnview.cpp" line="1364"/>
+        <location filename="xnview.cpp" line="1387"/>
         <source>Quit</source>
         <translation>終了</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="1367"/>
+        <location filename="xnview.cpp" line="1390"/>
         <source>Website...</source>
         <oldsource>Visit XnView&apos;s Website...</oldsource>
         <translation>ウェブサイト...</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="1372"/>
+        <location filename="xnview.cpp" line="1395"/>
         <source>Make a donation...</source>
         <translation>寄付する...</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="1365"/>
+        <location filename="xnview.cpp" line="1388"/>
         <source>About</source>
         <translation>XnViewMPについて</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="1366"/>
+        <location filename="xnview.cpp" line="1389"/>
         <source>PlugIns...</source>
         <translation>プラグイン...</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="1368"/>
+        <location filename="xnview.cpp" line="1391"/>
         <source>Forum...</source>
         <translation>フォーラム...</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="1369"/>
+        <location filename="xnview.cpp" line="1392"/>
         <source>Technical Support...</source>
         <translation>テクニカルサポート...</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="1370"/>
+        <location filename="xnview.cpp" line="1393"/>
         <source>Report a Bug...</source>
         <oldsource>Report a Bug......</oldsource>
         <translation>バグを報告...</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="1371"/>
+        <location filename="xnview.cpp" line="1394"/>
         <source>Wiki...</source>
         <translation>Wiki...</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="1373"/>
+        <location filename="xnview.cpp" line="1396"/>
         <source>Check for update...</source>
         <translation>更新の確認...</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="1374"/>
+        <location filename="xnview.cpp" line="1397"/>
         <source>Registration...</source>
         <translation>登録...</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="1375"/>
+        <location filename="xnview.cpp" line="1398"/>
         <source>Purchase...</source>
         <translation>購入...</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="1385"/>
-        <location filename="xnview.cpp" line="1387"/>
+        <location filename="xnview.cpp" line="1408"/>
+        <location filename="xnview.cpp" line="1410"/>
         <source>Settings...</source>
         <translation>設定...</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="1391"/>
+        <location filename="xnview.cpp" line="1414"/>
         <source>Always on top</source>
         <translation>常に手前に表示</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="1393"/>
+        <location filename="xnview.cpp" line="1416"/>
         <source>Titlebar</source>
         <translation>タイトルバー</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="1394"/>
+        <location filename="xnview.cpp" line="1417"/>
         <source>Show</source>
         <translation>表示</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="1395"/>
+        <location filename="xnview.cpp" line="1418"/>
         <source>Bottom</source>
         <translation>最下部</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="1396"/>
+        <location filename="xnview.cpp" line="1419"/>
         <source>Compare open images</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="1397"/>
+        <location filename="xnview.cpp" line="1420"/>
         <source>Tab</source>
         <translation>タブ</translation>
     </message>
@@ -23378,43 +23381,43 @@ Do you want to continue?</oldsource>
 <context>
     <name>MenuView</name>
     <message>
-        <location filename="ViewMenu.h" line="366"/>
+        <location filename="ViewMenu.h" line="368"/>
         <source>No fit</source>
         <translatorcomment>TXT_NviewMenu_No_Fit</translatorcomment>
         <translation>サイズ合わせなし</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="367"/>
+        <location filename="ViewMenu.h" line="369"/>
         <source>Fit image to window</source>
         <translatorcomment>TXT_NviewMenu_Fit_Image_To_Window_All</translatorcomment>
         <translation>ウィンドウに合わせる</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="368"/>
+        <location filename="ViewMenu.h" line="370"/>
         <source>Fit image to window, large only</source>
         <translatorcomment>TXT_NviewMenu_Fit_Image_To_Window_Large_Only</translatorcomment>
         <translation>ウィンドウに合わせる（縮小のみ）</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="370"/>
+        <location filename="ViewMenu.h" line="372"/>
         <source>Fit image to window width</source>
         <translatorcomment>TXT_NviewMenu_Fit_Image_To_Window_Width</translatorcomment>
         <translation>ウィンドウの幅に合わせる</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="371"/>
+        <location filename="ViewMenu.h" line="373"/>
         <source>Fit image to window height</source>
         <translatorcomment>TXT_NviewMenu_Fit_Image_To_Window_Height</translatorcomment>
         <translation>ウィンドウの高さに合わせる</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="372"/>
+        <location filename="ViewMenu.h" line="374"/>
         <source>Fit image to window width or height</source>
         <translation>ウィンドウの幅または高さに合わせる</translation>
     </message>
     <message>
         <location filename="ViewCropAction.cpp" line="178"/>
-        <location filename="ViewMenu.h" line="355"/>
+        <location filename="ViewMenu.h" line="357"/>
         <source>Free</source>
         <translation>自由に</translation>
     </message>
@@ -23424,18 +23427,18 @@ Do you want to continue?</oldsource>
         <translation>上へ</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="343"/>
+        <location filename="ViewMenu.h" line="344"/>
         <source>Image content</source>
         <oldsource>Image</oldsource>
         <translation>画像</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="369"/>
+        <location filename="ViewMenu.h" line="371"/>
         <source>Fit image to window, small only</source>
         <translation>ウィンドウに合わせる（拡大のみ）</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="356"/>
+        <location filename="ViewMenu.h" line="358"/>
         <source>Same as image</source>
         <translatorcomment>TXT_NviewMenu_Same_As_Image</translatorcomment>
         <translation>画像と同様に</translation>
@@ -23509,957 +23512,958 @@ Do you want to continue?</oldsource>
         <translation>下へ</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="318"/>
+        <location filename="ViewMenu.h" line="319"/>
         <source>Open...</source>
         <translation>開く...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="319"/>
+        <location filename="ViewMenu.h" line="320"/>
         <source>Open with</source>
         <translation>…で開く</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="320"/>
+        <location filename="ViewMenu.h" line="321"/>
         <source>Recent files</source>
         <translation>最近使用したファイル</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="321"/>
+        <location filename="ViewMenu.h" line="322"/>
         <source>Browse</source>
         <translation>表示</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="322"/>
+        <location filename="ViewMenu.h" line="323"/>
         <source>Format settings...</source>
         <translation>形式の設定...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="325"/>
+        <location filename="ViewMenu.h" line="326"/>
         <source>Open in file manager</source>
         <oldsource>Open in file explorer</oldsource>
         <translation>ファイルマネージャーで開く</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="326"/>
+        <location filename="ViewMenu.h" line="327"/>
         <source>Reload</source>
         <translation>再読み込み</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="327"/>
+        <location filename="ViewMenu.h" line="328"/>
         <source>Save</source>
         <translation>保存</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="328"/>
+        <location filename="ViewMenu.h" line="329"/>
         <source>Save as...</source>
         <translatorcomment>TXT_NviewMenu_Save_As</translatorcomment>
         <translation>ファイル名を付けて保存...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="330"/>
+        <location filename="ViewMenu.h" line="331"/>
         <source>Save selection...</source>
         <translation>選択を保存...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="331"/>
+        <location filename="ViewMenu.h" line="332"/>
         <source>Print...</source>
         <translation>印刷...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="332"/>
+        <location filename="ViewMenu.h" line="333"/>
         <source>Print selection...</source>
         <translation>選択範囲を印刷...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="334"/>
+        <location filename="ViewMenu.h" line="335"/>
         <source>Close</source>
         <translation>閉じる</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="336"/>
+        <location filename="ViewMenu.h" line="337"/>
         <source>Undo</source>
         <translatorcomment>TXT_NviewMenu_Undo</translatorcomment>
         <translation>元に戻す</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="337"/>
+        <location filename="ViewMenu.h" line="338"/>
         <source>Redo</source>
         <translation>再実行</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="338"/>
+        <location filename="ViewMenu.h" line="339"/>
         <source>Cut</source>
         <translatorcomment>TXT_NviewMenu_Cut</translatorcomment>
         <translation>切り取り</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="339"/>
+        <location filename="ViewMenu.h" line="340"/>
         <source>Copy</source>
         <translatorcomment>TXT_NviewMenu_Copy</translatorcomment>
         <translation>コピー</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="340"/>
+        <location filename="ViewMenu.h" line="341"/>
         <source>Paste</source>
         <translation>貼り付け</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="344"/>
+        <location filename="ViewMenu.h" line="346"/>
         <source>Path</source>
         <translation>パス</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="345"/>
+        <location filename="ViewMenu.h" line="347"/>
         <source>Filename</source>
         <translation>ファイル名</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="346"/>
+        <location filename="ViewMenu.h" line="348"/>
         <source>Filename and path</source>
         <translation>パスとファイル名</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="347"/>
+        <location filename="ViewMenu.h" line="349"/>
         <source>Background color...</source>
         <translation>背景色...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="348"/>
+        <location filename="ViewMenu.h" line="350"/>
         <source>Crop...</source>
         <oldsource>Crop</oldsource>
         <translation>切り抜き...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="349"/>
+        <location filename="ViewMenu.h" line="351"/>
         <source>Add text...</source>
         <translation>文章を追加...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="350"/>
+        <location filename="ViewMenu.h" line="352"/>
         <source>Add watermark...</source>
         <oldsource>Watermark...</oldsource>
         <translation>透かしを追加...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="351"/>
+        <location filename="ViewMenu.h" line="353"/>
         <source>Spotlight...</source>
         <translation>スポットライト...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="352"/>
+        <location filename="ViewMenu.h" line="354"/>
         <source>Red-Eye correction</source>
         <oldsource>Red-Eyes reduction</oldsource>
         <translation>赤目補正</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="358"/>
+        <location filename="ViewMenu.h" line="360"/>
         <source>Select all</source>
         <translation>すべて選択</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="359"/>
+        <location filename="ViewMenu.h" line="361"/>
         <source>Select none</source>
         <translation>選択なし</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="360"/>
+        <location filename="ViewMenu.h" line="362"/>
         <source>Selection - swap width &amp;&amp; height</source>
         <translatorcomment>TXT_NviewMenu_Swap_Width_Height</translatorcomment>
         <translation>選択範囲 - 幅と高さを入れ替える</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="361"/>
+        <location filename="ViewMenu.h" line="363"/>
         <source>Save selection</source>
         <translation>選択を保存</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="362"/>
+        <location filename="ViewMenu.h" line="364"/>
         <source>Restore selection</source>
         <translation>選択を戻す</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="363"/>
+        <location filename="ViewMenu.h" line="365"/>
         <source>Selection - set ratio</source>
         <oldsource>Set selection ratio</oldsource>
         <translatorcomment>TXT_NviewMenu_Set_Selection_Ratio</translatorcomment>
         <translation>選択範囲 - 比率設定</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="364"/>
+        <location filename="ViewMenu.h" line="366"/>
         <source>Selection - set size</source>
         <oldsource>Set selection size</oldsource>
         <translatorcomment>TXT_NviewMenu_Set_Selection_Size</translatorcomment>
         <translation>選択範囲 - サイズ設定</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="373"/>
+        <location filename="ViewMenu.h" line="375"/>
         <source>Fit window to image</source>
         <translation>画像にウインドウを合わせる</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="374"/>
+        <location filename="ViewMenu.h" line="376"/>
         <source>Fit image to desktop</source>
         <translation>デスクトップに合わせる</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="376"/>
+        <location filename="ViewMenu.h" line="378"/>
         <source>Copy to...</source>
         <translatorcomment>TXT_NviewMenu_Copy_To</translatorcomment>
         <translation>フォルダーにコピー...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="377"/>
+        <location filename="ViewMenu.h" line="379"/>
         <source>Move to...</source>
         <translatorcomment>TXT_NviewMenu_Move_To</translatorcomment>
         <translation>フォルダーに移動...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="378"/>
+        <location filename="ViewMenu.h" line="380"/>
         <source>Delete...</source>
         <translatorcomment>TXT_NviewMenu_Delete</translatorcomment>
         <translation>削除...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="379"/>
+        <location filename="ViewMenu.h" line="381"/>
         <source>Rename...</source>
         <translatorcomment>TXT_NviewMenu_Rename</translatorcomment>
         <translation>名前の変更...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="457"/>
+        <location filename="ViewMenu.h" line="459"/>
         <source>Grid</source>
         <translation>グリッド</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="460"/>
+        <location filename="ViewMenu.h" line="462"/>
         <source>Play/Pause media</source>
         <translation>メディアを再生／一時停止</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="518"/>
+        <location filename="ViewMenu.h" line="520"/>
         <source>Remove Background</source>
         <translation>背景を削除</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="523"/>
+        <location filename="ViewMenu.h" line="525"/>
         <source>Rotate 90° right</source>
         <translation>90度右に回転</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="422"/>
+        <location filename="ViewMenu.h" line="424"/>
         <source>Previous file</source>
         <translation>前のファイル</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="423"/>
+        <location filename="ViewMenu.h" line="425"/>
         <source>Next file</source>
         <translation>次のファイル</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="424"/>
+        <location filename="ViewMenu.h" line="426"/>
         <source>First file</source>
         <translation>最初のファイル</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="425"/>
+        <location filename="ViewMenu.h" line="427"/>
         <source>Last file</source>
         <translation>最後のファイル</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="426"/>
+        <location filename="ViewMenu.h" line="428"/>
         <source>Random file</source>
         <translation>ランダムファイル</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="427"/>
+        <location filename="ViewMenu.h" line="429"/>
         <source>Previous page</source>
         <translatorcomment>TXT_NviewMenu_PagePrevious</translatorcomment>
         <translation>前のページへ</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="428"/>
+        <location filename="ViewMenu.h" line="430"/>
         <source>Next page</source>
         <translatorcomment>TXT_NviewMenu_PageNext</translatorcomment>
         <translation>次のページへ</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="429"/>
+        <location filename="ViewMenu.h" line="431"/>
         <source>First page</source>
         <translatorcomment>TXT_NviewMenu_PageFirst</translatorcomment>
         <translation>最初のページへ</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="430"/>
+        <location filename="ViewMenu.h" line="432"/>
         <source>Last page</source>
         <translatorcomment>TXT_NviewMenu_PageLast</translatorcomment>
         <translation>最後のページへ</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="435"/>
+        <location filename="ViewMenu.h" line="437"/>
         <source>Quick Slideshow</source>
         <translation>クイックスライドショー</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="437"/>
+        <location filename="ViewMenu.h" line="439"/>
         <source>Fullscreen</source>
         <translatorcomment>TXT_BrowseMenuFile_View_Fullscreen</translatorcomment>
         <translation>全画面表示</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="438"/>
+        <location filename="ViewMenu.h" line="440"/>
         <source>Real size</source>
         <translation>実サイズ</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="439"/>
+        <location filename="ViewMenu.h" line="441"/>
         <source>100%</source>
         <translation>100%</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="440"/>
+        <location filename="ViewMenu.h" line="442"/>
         <source>Zoom in</source>
         <translation>拡大</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="441"/>
+        <location filename="ViewMenu.h" line="443"/>
         <source>Zoom out</source>
         <translation>縮小</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="442"/>
+        <location filename="ViewMenu.h" line="444"/>
         <source>Lock zoom</source>
         <translation>ズーム固定</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="445"/>
+        <location filename="ViewMenu.h" line="447"/>
         <source>Zoom</source>
         <translatorcomment>TXT_TemplateMenu_Zoom</translatorcomment>
         <translation>ズーム</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="446"/>
+        <location filename="ViewMenu.h" line="345"/>
+        <location filename="ViewMenu.h" line="448"/>
         <source>File</source>
         <translatorcomment>TXT_NviewMenu_File</translatorcomment>
         <translation>ファイル</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="447"/>
+        <location filename="ViewMenu.h" line="449"/>
         <source>Page</source>
         <translation>ページ</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="448"/>
+        <location filename="ViewMenu.h" line="450"/>
         <source>Navigate to</source>
         <translation>ナビゲート先</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="449"/>
+        <location filename="ViewMenu.h" line="451"/>
         <source>Use transparent index (≤ 8bits)</source>
         <oldsource>Use transparent index (&lt;=8bits)</oldsource>
         <translatorcomment>TXT_NviewMenu_Use_Transparent_Index</translatorcomment>
         <translation>透過インデックスを使用（≦ 8ビット）</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="450"/>
+        <location filename="ViewMenu.h" line="452"/>
         <source>Use alpha channel</source>
         <translatorcomment>TXT_NviewMenu_Use_Alpha_Channel</translatorcomment>
         <translation>アルファチャンネルを使用</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="451"/>
+        <location filename="ViewMenu.h" line="453"/>
         <source>Show alpha</source>
         <translation>アルファ値を表示</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="452"/>
+        <location filename="ViewMenu.h" line="454"/>
         <source>Show red</source>
         <translation>赤色を表示</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="453"/>
+        <location filename="ViewMenu.h" line="455"/>
         <source>Show green</source>
         <translation>緑色を表示</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="454"/>
+        <location filename="ViewMenu.h" line="456"/>
         <source>Show blue</source>
         <translation>青色を表示</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="455"/>
+        <location filename="ViewMenu.h" line="457"/>
         <source>Show grid</source>
         <translatorcomment>TXT_NviewMenu_Show_Grid</translatorcomment>
         <translation>グリッド表示</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="456"/>
+        <location filename="ViewMenu.h" line="458"/>
         <source>Grid settings...</source>
         <translatorcomment>TXT_NviewMenu_Grid_Settings</translatorcomment>
         <translation>グリッドの設定...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="458"/>
+        <location filename="ViewMenu.h" line="460"/>
         <source>Show information</source>
         <translation>情報を表示</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="459"/>
+        <location filename="ViewMenu.h" line="461"/>
         <source>Show histogram</source>
         <translation>ヒストグラムを表示</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="461"/>
+        <location filename="ViewMenu.h" line="463"/>
         <source>Draw as Snapshot (icons only)</source>
         <oldsource>Icon snapshot on/off</oldsource>
         <translation>スナップショットとして描画（アイコンのみ）</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="462"/>
+        <location filename="ViewMenu.h" line="464"/>
         <source>Show colour information</source>
         <translatorcomment>TXT_NviewMenu_Display_Color</translatorcomment>
         <translation>色情報を表示</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="464"/>
+        <location filename="ViewMenu.h" line="466"/>
         <source>Toolbar</source>
         <oldsource>Use toolbar</oldsource>
         <translation>ツールバー</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="465"/>
+        <location filename="ViewMenu.h" line="467"/>
         <source>Status bar</source>
         <oldsource>Use statusbar</oldsource>
         <translation>ステータスバー</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="431"/>
+        <location filename="ViewMenu.h" line="433"/>
         <source>Pan to coordinates...</source>
         <oldsource>Go to x,y location...</oldsource>
         <translation>座標移動…</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="466"/>
+        <location filename="ViewMenu.h" line="468"/>
         <source>Show people&apos;s region</source>
         <translation>人物の領域を表示</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="479"/>
+        <location filename="ViewMenu.h" line="481"/>
         <source>Export...</source>
         <translation>エクスポート...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="480"/>
+        <location filename="ViewMenu.h" line="482"/>
         <source>Batch convert...</source>
         <translation>一括変換...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="775"/>
+        <location filename="ViewMenu.h" line="777"/>
         <source>Meta&amp;data</source>
         <oldsource>Metadata</oldsource>
         <translation>メタデータ(&amp;D)</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="776"/>
+        <location filename="ViewMenu.h" line="778"/>
         <source>Effect</source>
         <translation>エフェクト</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="486"/>
+        <location filename="ViewMenu.h" line="488"/>
         <source>Set as wallpaper...</source>
         <translation>壁紙に設定...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="329"/>
+        <location filename="ViewMenu.h" line="330"/>
         <source>Save a copy...</source>
         <translation>コピーを保存...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="333"/>
+        <location filename="ViewMenu.h" line="334"/>
         <source>Print opened images...</source>
         <translation>開いた画像をプリントする...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="341"/>
+        <location filename="ViewMenu.h" line="342"/>
         <source>Paste in selection</source>
         <translation>選択範囲に貼り付け</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="342"/>
+        <location filename="ViewMenu.h" line="343"/>
         <source>Clear selection</source>
         <translation>選択を解除</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="381"/>
+        <location filename="ViewMenu.h" line="383"/>
         <source>Check/Uncheck</source>
         <translation>チェック／解除</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="390"/>
+        <location filename="ViewMenu.h" line="392"/>
         <source>##rating## (go to next image)</source>
         <oldsource>Excellent (go to next image)</oldsource>
         <translation>##rating##（次の画像に移動）</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="408"/>
+        <location filename="ViewMenu.h" line="410"/>
         <source>##label## (go to next image)</source>
         <translation>##label## （次の画像に移動）</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="419"/>
+        <location filename="ViewMenu.h" line="421"/>
         <source>Set Rating</source>
         <translation>評価を設定</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="420"/>
+        <location filename="ViewMenu.h" line="422"/>
         <source>Set Color label</source>
         <translation>カラーラベルを設定</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="432"/>
+        <location filename="ViewMenu.h" line="434"/>
         <source>Center image</source>
         <translation>画像を中央に配置</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="467"/>
+        <location filename="ViewMenu.h" line="469"/>
         <source>Use anti-aliasing</source>
         <oldsource>Use antialiasing</oldsource>
         <translation>アンチエイリアシングを使用</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="468"/>
+        <location filename="ViewMenu.h" line="470"/>
         <source>Use transparency grid</source>
         <translation>透明グリッドを使用</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="469"/>
+        <location filename="ViewMenu.h" line="471"/>
         <source>Show channel</source>
         <translation>チャンネルを表示</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="470"/>
+        <location filename="ViewMenu.h" line="472"/>
         <source>Gamma</source>
         <translation>ガンマ値</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="472"/>
+        <location filename="ViewMenu.h" line="474"/>
         <source>Show clipping</source>
         <translation>クリッピングを表示</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="487"/>
+        <location filename="ViewMenu.h" line="489"/>
         <source>Properties...</source>
         <translation>プロパティ...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="488"/>
+        <location filename="ViewMenu.h" line="490"/>
         <source>Edit comment...</source>
         <oldsource>Set comment...</oldsource>
         <translation>コメント編集...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="489"/>
+        <location filename="ViewMenu.h" line="491"/>
         <source>Draw...</source>
         <translation>描画...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="490"/>
+        <location filename="ViewMenu.h" line="492"/>
         <source>Set DPI...</source>
         <translation>DPIの設定...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="491"/>
+        <location filename="ViewMenu.h" line="493"/>
         <source>Send by FTP...</source>
         <translation>FTPで送信...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="493"/>
+        <location filename="ViewMenu.h" line="495"/>
         <source>Change color depth...</source>
         <translation>色の深度を変更...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="494"/>
+        <location filename="ViewMenu.h" line="496"/>
         <source>Automatic levels</source>
         <translation>自動レベル</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="495"/>
+        <location filename="ViewMenu.h" line="497"/>
         <source>Automatic contrast</source>
         <translation>自動コントラスト</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="496"/>
+        <location filename="ViewMenu.h" line="498"/>
         <source>Negative</source>
         <translation>ネガ（反転）</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="497"/>
+        <location filename="ViewMenu.h" line="499"/>
         <source>Logarithmic LUT</source>
         <oldsource>Logarithmic lut</oldsource>
         <translation>対数LUT</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="498"/>
+        <location filename="ViewMenu.h" line="500"/>
         <source>Normalize</source>
         <translation>正規化</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="499"/>
+        <location filename="ViewMenu.h" line="501"/>
         <source>Equalize</source>
         <translation>均等化</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="500"/>
+        <location filename="ViewMenu.h" line="502"/>
         <source>Solarize...</source>
         <translation>ソラリゼーション...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="501"/>
+        <location filename="ViewMenu.h" line="503"/>
         <source>Posterize...</source>
         <translation>ポスタリゼーション...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="502"/>
+        <location filename="ViewMenu.h" line="504"/>
         <source>Sepia...</source>
         <translation>セピア...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="503"/>
+        <location filename="ViewMenu.h" line="505"/>
         <source>Old camera...</source>
         <translation>古いカメラ...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="504"/>
+        <location filename="ViewMenu.h" line="506"/>
         <source>Vignetting...</source>
         <translation>周辺減光...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="505"/>
+        <location filename="ViewMenu.h" line="507"/>
         <source>Enhance colors...</source>
         <translation>色調整...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="506"/>
+        <location filename="ViewMenu.h" line="508"/>
         <source>Levels...</source>
         <translation>レベル...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="508"/>
+        <location filename="ViewMenu.h" line="510"/>
         <source>User filter...</source>
         <translation>ユーザーフィルター...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="509"/>
+        <location filename="ViewMenu.h" line="511"/>
         <source>Shadow/Highlight...</source>
         <translation>シャドウ/ハイライト...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="513"/>
+        <location filename="ViewMenu.h" line="515"/>
         <source>Film simulation...</source>
         <translation>フィルムシミュレーション...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="514"/>
+        <location filename="ViewMenu.h" line="516"/>
         <source>Curves...</source>
         <translation>曲線...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="515"/>
+        <location filename="ViewMenu.h" line="517"/>
         <source>Desaturate</source>
         <translation>彩度を下げる</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="516"/>
+        <location filename="ViewMenu.h" line="518"/>
         <source>Offset...</source>
         <translation>オフセット...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="517"/>
+        <location filename="ViewMenu.h" line="519"/>
         <source>White Balance...</source>
         <translation>ホワイトバランス...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="519"/>
+        <location filename="ViewMenu.h" line="521"/>
         <source>Automatic crop...</source>
         <translation>自動切り抜き...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="520"/>
+        <location filename="ViewMenu.h" line="522"/>
         <source>Remove horizontal strip</source>
         <translation>横方向の帯を削除</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="521"/>
+        <location filename="ViewMenu.h" line="523"/>
         <source>Remove vertical strip</source>
         <translation>縦方向の帯を削除</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="526"/>
+        <location filename="ViewMenu.h" line="528"/>
         <source>Rotate...</source>
         <translation>回転...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="529"/>
+        <location filename="ViewMenu.h" line="531"/>
         <source>Automatic Deskew</source>
         <translation>自動傾き補正</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="530"/>
+        <location filename="ViewMenu.h" line="532"/>
         <source>Remove alpha channel</source>
         <translation>アルファチャンネルを削除</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="532"/>
+        <location filename="ViewMenu.h" line="534"/>
         <source>Resize...</source>
         <oldsource>Resize new...</oldsource>
         <translation>サイズ変更...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="533"/>
+        <location filename="ViewMenu.h" line="535"/>
         <source>Canvas resize...</source>
         <translation>キャンバスのサイズ変更...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="534"/>
+        <location filename="ViewMenu.h" line="536"/>
         <source>Map</source>
         <translation>マップ</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="535"/>
+        <location filename="ViewMenu.h" line="537"/>
         <source>Adjust</source>
         <translation>調整</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="536"/>
+        <location filename="ViewMenu.h" line="538"/>
         <source>Rotate</source>
         <translation>回転</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="537"/>
+        <location filename="ViewMenu.h" line="539"/>
         <source>Mirror</source>
         <translation>鏡映</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="538"/>
+        <location filename="ViewMenu.h" line="540"/>
         <source>Count colors used</source>
         <translation>使用されている色数をカウント</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="539"/>
+        <location filename="ViewMenu.h" line="541"/>
         <source>Swap color</source>
         <oldsource>Swap</oldsource>
         <translation>色交換</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="540"/>
+        <location filename="ViewMenu.h" line="542"/>
         <source>Extract channel</source>
         <translation>チャンネルを抽出</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="541"/>
+        <location filename="ViewMenu.h" line="543"/>
         <source>Copy to clipboard</source>
         <translation>クリップボードにコピー</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="542"/>
+        <location filename="ViewMenu.h" line="544"/>
         <source>Paste outside</source>
         <oldsource>Paste special</oldsource>
         <translation>外側に貼り付け</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="544"/>
+        <location filename="ViewMenu.h" line="546"/>
         <source>Adobe Photoshop Plugin...</source>
         <translation>Adobe Photoshop プラグイン...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="547"/>
+        <location filename="ViewMenu.h" line="549"/>
         <source>Edit IPTC...</source>
         <translation>IPTCを編集...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="548"/>
+        <location filename="ViewMenu.h" line="550"/>
         <source>Edit XMP...</source>
         <translation>XMPを編集...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="550"/>
+        <location filename="ViewMenu.h" line="552"/>
         <source>Clean metadata...</source>
         <translation>メタデータを消去...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="551"/>
+        <location filename="ViewMenu.h" line="553"/>
         <source>Join images...</source>
         <translation>画像を結合...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="552"/>
+        <location filename="ViewMenu.h" line="554"/>
         <source>Contact sheet...</source>
         <translation>コンタクトシート...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="553"/>
+        <location filename="ViewMenu.h" line="555"/>
         <source>Slideshow...</source>
         <translation>スライドショー...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="554"/>
+        <location filename="ViewMenu.h" line="556"/>
         <source>Send by email...</source>
         <translation>電子メールで送信...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="556"/>
+        <location filename="ViewMenu.h" line="558"/>
         <source>Rotate 90° right (lossless)</source>
         <translation>90度右に回転（ロスレス）</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="557"/>
+        <location filename="ViewMenu.h" line="559"/>
         <source>Rotate 90° left (lossless)</source>
         <translation>90度左に回転（ロスレス）</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="558"/>
+        <location filename="ViewMenu.h" line="560"/>
         <source>Rotate 180° (lossless)</source>
         <translation>180度回転（ロスレス）</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="561"/>
+        <location filename="ViewMenu.h" line="563"/>
         <source>Flip horizontally (lossless)</source>
         <translation>左右反転（ロスレス）</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="562"/>
+        <location filename="ViewMenu.h" line="564"/>
         <source>Flip vertically (lossless)</source>
         <translation>上下反転（ロスレス）</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="563"/>
+        <location filename="ViewMenu.h" line="565"/>
         <source>Crop (lossless)</source>
         <translation>切り抜き（ロスレス）</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="567"/>
+        <location filename="ViewMenu.h" line="569"/>
         <source>Paste as image</source>
         <translation>画像として貼り付け</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="571"/>
+        <location filename="ViewMenu.h" line="573"/>
         <source>Acquire (TWAIN)</source>
         <translation>取り込み（TWAIN）</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="572"/>
+        <location filename="ViewMenu.h" line="574"/>
         <source>Acquire into (TWAIN)...</source>
         <oldsource>Acquire into (TWAIN)......</oldsource>
         <translation>取り込み先を指定（TWAIN）…</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="575"/>
+        <location filename="ViewMenu.h" line="577"/>
         <source>Save All</source>
         <translation>すべて保存</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="549"/>
+        <location filename="ViewMenu.h" line="551"/>
         <source>Edit palette...</source>
         <oldsource>Edit colormap...</oldsource>
         <translation>パレットの編集...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="485"/>
+        <location filename="ViewMenu.h" line="487"/>
         <source>Open GPS location in</source>
         <translation>GPS位置を開く</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="507"/>
+        <location filename="ViewMenu.h" line="509"/>
         <source>Effect...</source>
         <translation>エフェクト...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="524"/>
+        <location filename="ViewMenu.h" line="526"/>
         <source>Rotate 180°</source>
         <oldsource>Rotate 180�</oldsource>
         <translation>180度回転</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="525"/>
+        <location filename="ViewMenu.h" line="527"/>
         <source>Rotate 90° left</source>
         <translation>90度左に回転</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="527"/>
+        <location filename="ViewMenu.h" line="529"/>
         <source>Flip horizontally</source>
         <translation>左右反転</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="528"/>
+        <location filename="ViewMenu.h" line="530"/>
         <source>Flip vertically</source>
         <translation>上下反転</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="559"/>
+        <location filename="ViewMenu.h" line="561"/>
         <source>Rotate based on EXIF orientation field</source>
         <translation>Exif方向情報に基づいて回転</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="560"/>
+        <location filename="ViewMenu.h" line="562"/>
         <source>Reset EXIF orientation field</source>
         <translation>Exif方向情報をリセット</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="564"/>
+        <location filename="ViewMenu.h" line="566"/>
         <source>Lossless transformations (JPEG)</source>
         <oldsource>JPEG lossless transformations</oldsource>
         <translation>ロスレス変換(JPEG)</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="566"/>
+        <location filename="ViewMenu.h" line="568"/>
         <source>Capture...</source>
         <translation>キャプチャ...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="568"/>
+        <location filename="ViewMenu.h" line="570"/>
         <source>Empty tab...</source>
         <translation>空のタブ...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="570"/>
+        <location filename="ViewMenu.h" line="572"/>
         <source>Select TWAIN source...</source>
         <translation>TWAINソースを選択...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="574"/>
+        <location filename="ViewMenu.h" line="576"/>
         <source>New image...</source>
         <translation>新規画像...</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="771"/>
+        <location filename="ViewMenu.h" line="773"/>
         <source>&amp;File</source>
         <translation>ファイル(&amp;F)</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="772"/>
+        <location filename="ViewMenu.h" line="774"/>
         <source>&amp;Edit</source>
         <oldsource>Edit</oldsource>
         <translatorcomment>TXT_NviewMenu_Edit</translatorcomment>
         <translation>編集(&amp;E)</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="773"/>
+        <location filename="ViewMenu.h" line="775"/>
         <source>&amp;View</source>
         <oldsource>View</oldsource>
         <translation>表示(&amp;V)</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="774"/>
+        <location filename="ViewMenu.h" line="776"/>
         <source>&amp;Image</source>
         <oldsource>Image</oldsource>
         <translation>画像(&amp;I)</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="777"/>
+        <location filename="ViewMenu.h" line="779"/>
         <source>&amp;Tools</source>
         <translation>ツール(&amp;T)</translation>
     </message>
     <message>
-        <location filename="ViewMenu.h" line="778"/>
+        <location filename="ViewMenu.h" line="780"/>
         <source>&amp;Help</source>
         <oldsource>Help</oldsource>
         <translation>ヘルプ(&amp;H)</translation>
@@ -24492,32 +24496,32 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="MyView.cpp" line="91"/>
         <location filename="MyView.cpp" line="108"/>
-        <location filename="ViewMenu.h" line="473"/>
+        <location filename="ViewMenu.h" line="475"/>
         <source>Shadows</source>
         <translation>黒潰れ</translation>
     </message>
     <message>
         <location filename="MyView.cpp" line="93"/>
         <location filename="MyView.cpp" line="111"/>
-        <location filename="ViewMenu.h" line="474"/>
+        <location filename="ViewMenu.h" line="476"/>
         <source>Highlights</source>
         <translation>白飛び</translation>
     </message>
     <message>
         <location filename="MyView.cpp" line="95"/>
-        <location filename="ViewMenu.h" line="476"/>
+        <location filename="ViewMenu.h" line="478"/>
         <source>Highlights (per channel)</source>
         <translation>白飛び（チャンネル別）</translation>
     </message>
     <message>
         <location filename="MyView.cpp" line="97"/>
-        <location filename="ViewMenu.h" line="475"/>
+        <location filename="ViewMenu.h" line="477"/>
         <source>Shadows + Highlights</source>
         <translation>黒潰れ＋白飛び</translation>
     </message>
     <message>
         <location filename="MyView.cpp" line="106"/>
-        <location filename="ViewMenu.h" line="477"/>
+        <location filename="ViewMenu.h" line="479"/>
         <source>Clipping warning</source>
         <translation>クリッピング警告</translation>
     </message>
@@ -24525,48 +24529,48 @@ Do you want to continue?</oldsource>
 <context>
     <name>Misc</name>
     <message>
-        <location filename="Helper.h" line="101"/>
+        <location filename="Helper.h" line="103"/>
         <source>inches</source>
         <translation>インチ</translation>
     </message>
     <message>
-        <location filename="Helper.h" line="106"/>
+        <location filename="Helper.h" line="108"/>
         <source>mm</source>
         <translation>mm</translation>
     </message>
     <message>
-        <location filename="Helper.h" line="112"/>
+        <location filename="Helper.h" line="114"/>
         <source>cm</source>
         <translation>cm</translation>
     </message>
     <message>
-        <location filename="Helper.h" line="121"/>
+        <location filename="Helper.h" line="123"/>
         <source>GiB</source>
         <translation>GiB</translation>
     </message>
     <message>
-        <location filename="Helper.h" line="126"/>
+        <location filename="Helper.h" line="128"/>
         <source>MiB</source>
         <translation>MiB</translation>
     </message>
     <message>
-        <location filename="Helper.h" line="131"/>
+        <location filename="Helper.h" line="133"/>
         <source>KiB</source>
         <translation>KiB</translation>
     </message>
     <message>
-        <location filename="Helper.h" line="136"/>
+        <location filename="Helper.h" line="138"/>
         <source>Bytes</source>
         <translation>バイト</translation>
     </message>
     <message>
-        <location filename="Helper.h" line="197"/>
+        <location filename="Helper.h" line="199"/>
         <source>Choose a directory</source>
         <translation>ディレクトリを選択</translation>
     </message>
     <message>
-        <location filename="Helper.h" line="211"/>
-        <location filename="Helper.h" line="221"/>
+        <location filename="Helper.h" line="213"/>
+        <location filename="Helper.h" line="223"/>
         <source>All Files</source>
         <translation>すべてのファイル</translation>
     </message>
@@ -24577,30 +24581,30 @@ Do you want to continue?</oldsource>
     </message>
     <message>
         <location filename="DlgIptc.cpp" line="1194"/>
-        <location filename="Helper.h" line="215"/>
+        <location filename="Helper.h" line="217"/>
         <source>Open Image</source>
         <translation>画像を開く</translation>
     </message>
     <message>
-        <location filename="Helper.h" line="225"/>
+        <location filename="Helper.h" line="227"/>
         <source>Open Image(s)</source>
         <translation>画像を開く</translation>
     </message>
     <message>
-        <location filename="Helper.cpp" line="427"/>
         <location filename="Helper.cpp" line="428"/>
+        <location filename="Helper.cpp" line="429"/>
         <source>Save File</source>
         <translation>ファイルを保存する</translation>
     </message>
     <message>
-        <location filename="Helper.cpp" line="563"/>
-        <location filename="Helper.cpp" line="644"/>
+        <location filename="Helper.cpp" line="564"/>
+        <location filename="Helper.cpp" line="645"/>
         <source>Save a copy</source>
         <translation>コピーを保存する</translation>
     </message>
     <message>
-        <location filename="Helper.cpp" line="563"/>
-        <location filename="Helper.cpp" line="644"/>
+        <location filename="Helper.cpp" line="564"/>
+        <location filename="Helper.cpp" line="645"/>
         <source>Save as</source>
         <translation>名前を付けて保存</translation>
     </message>
@@ -24659,12 +24663,12 @@ Do you want to continue?</oldsource>
         <translation>右下</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.cpp" line="1009"/>
+        <location filename="DlgSettingsInterface.cpp" line="1011"/>
         <source>Choose command</source>
         <translation>コマンドを選択</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.cpp" line="1041"/>
+        <location filename="DlgSettingsInterface.cpp" line="1043"/>
         <source>Choose icon</source>
         <translation>アイコンを選択</translation>
     </message>
@@ -25593,7 +25597,7 @@ You can change it in Settings › Catalog.</oldsource>
 <context>
     <name>PreviewInfo</name>
     <message>
-        <location filename="PreviewInfo.cpp" line="794"/>
+        <location filename="PreviewInfo.cpp" line="797"/>
         <source>Preview</source>
         <translation>プレビュー</translation>
     </message>
@@ -25604,11 +25608,6 @@ You can change it in Settings › Catalog.</oldsource>
         <location filename="PromoBanner.h" line="57"/>
         <source>XnView Gallery, our photo gallery for Android, is available on Google Play.</source>
         <translation>Android向けフォトギャラリーアプリ「XnView Gallery」はGoogle Playで入手できます。</translation>
-    </message>
-    <message>
-        <location filename="PromoBanner.h" line="62"/>
-        <source>QR code</source>
-        <translation>QRコード</translation>
     </message>
     <message>
         <location filename="PromoBanner.h" line="69"/>
@@ -25861,52 +25860,52 @@ You can change it in Settings › Catalog.</oldsource>
         <translation>%1 GB</translation>
     </message>
     <message>
-        <location filename="qtcopydialog.cpp" line="343"/>
+        <location filename="qtcopydialog.cpp" line="363"/>
         <source>100% of %1 (Done)</source>
         <translation>100% 中 %1 (完了)</translation>
     </message>
     <message>
-        <location filename="qtcopydialog.cpp" line="482"/>
+        <location filename="qtcopydialog.cpp" line="503"/>
         <source>%1 / %2 files</source>
         <translation>%1 / %2 ファイル</translation>
     </message>
     <message>
-        <location filename="qtcopydialog.cpp" line="490"/>
+        <location filename="qtcopydialog.cpp" line="511"/>
         <source>%1 / %2 dirs</source>
         <translation>%1 / %2 ディレクトリ</translation>
     </message>
     <message>
-        <location filename="qtcopydialog.cpp" line="508"/>
+        <location filename="qtcopydialog.cpp" line="529"/>
         <source>%1 of %2 completed</source>
         <translation>%2 中 %1 完了</translation>
     </message>
     <message>
-        <location filename="qtcopydialog.cpp" line="515"/>
+        <location filename="qtcopydialog.cpp" line="536"/>
         <source>Copying...</source>
         <translation>コピー中...</translation>
     </message>
     <message>
-        <location filename="qtcopydialog.cpp" line="515"/>
+        <location filename="qtcopydialog.cpp" line="536"/>
         <source>Moving...</source>
         <translation>移動中...</translation>
     </message>
     <message>
-        <location filename="qtcopydialog.cpp" line="517"/>
+        <location filename="qtcopydialog.cpp" line="538"/>
         <source>Done</source>
         <translation>完了</translation>
     </message>
     <message>
-        <location filename="qtcopydialog.cpp" line="518"/>
+        <location filename="qtcopydialog.cpp" line="539"/>
         <source>%1% of %2 (%3)</source>
         <translation>%2中%1 (%3)</translation>
     </message>
     <message>
-        <location filename="qtcopydialog.cpp" line="522"/>
+        <location filename="qtcopydialog.cpp" line="543"/>
         <source>0 B</source>
         <translation>0 B</translation>
     </message>
     <message>
-        <location filename="qtcopydialog.cpp" line="534"/>
+        <location filename="qtcopydialog.cpp" line="555"/>
         <source>%1/s ( %2 remaining )</source>
         <translation>%1/s (残り時間%2)</translation>
     </message>
@@ -25960,10 +25959,6 @@ You can change it in Settings › Catalog.</oldsource>
     <name>QtCopyDialogPrivate</name>
     <message>
         <location filename="qtcopydialog.cpp" line="184"/>
-        <location filename="qtcopydialog.cpp" line="245"/>
-        <location filename="qtcopydialog.cpp" line="250"/>
-        <location filename="qtcopydialog.cpp" line="255"/>
-        <location filename="qtcopydialog.cpp" line="260"/>
         <location filename="qtcopydialog.cpp" line="265"/>
         <location filename="qtcopydialog.cpp" line="270"/>
         <location filename="qtcopydialog.cpp" line="275"/>
@@ -25972,6 +25967,10 @@ You can change it in Settings › Catalog.</oldsource>
         <location filename="qtcopydialog.cpp" line="290"/>
         <location filename="qtcopydialog.cpp" line="295"/>
         <location filename="qtcopydialog.cpp" line="300"/>
+        <location filename="qtcopydialog.cpp" line="305"/>
+        <location filename="qtcopydialog.cpp" line="310"/>
+        <location filename="qtcopydialog.cpp" line="315"/>
+        <location filename="qtcopydialog.cpp" line="320"/>
         <source>Copy Warning</source>
         <translation>コピーエラー</translation>
     </message>
@@ -25981,63 +25980,63 @@ You can change it in Settings › Catalog.</oldsource>
         <translation>コピー元がありません。</translation>
     </message>
     <message>
-        <location filename="qtcopydialog.cpp" line="246"/>
+        <location filename="qtcopydialog.cpp" line="266"/>
         <source>Source file is a directory. Omitting source directory.</source>
         <translation>コピー元のファイルはディレクトリです。コピー元のディレクトリを削除します。</translation>
     </message>
     <message>
-        <location filename="qtcopydialog.cpp" line="251"/>
+        <location filename="qtcopydialog.cpp" line="271"/>
         <source>Source directory is a file. Omitting source file.</source>
         <translation>コピー元のディレクトリはファイルです。コピー元のファイルを削除します。</translation>
     </message>
     <message>
-        <location filename="qtcopydialog.cpp" line="256"/>
+        <location filename="qtcopydialog.cpp" line="276"/>
         <source>Destination path does not exist.</source>
         <oldsource>Path to destination does not exist.</oldsource>
         <translation>コピー先のパスは存在しません。</translation>
     </message>
     <message>
-        <location filename="qtcopydialog.cpp" line="261"/>
+        <location filename="qtcopydialog.cpp" line="281"/>
         <source>Cannot create destination directory.</source>
         <translation>コピー先のディレクトリを作成できません。</translation>
     </message>
     <message>
-        <location filename="qtcopydialog.cpp" line="266"/>
+        <location filename="qtcopydialog.cpp" line="286"/>
         <source>Cannot open source file. Please check permissions.</source>
         <translation>コピー元のファイルが開けません。権限をチェックしてください。</translation>
     </message>
     <message>
-        <location filename="qtcopydialog.cpp" line="271"/>
+        <location filename="qtcopydialog.cpp" line="291"/>
         <source>Cannot open destination file. Please check permissions.</source>
         <translation>コピー先のファイルを開けません。権限をチェックしてください。</translation>
     </message>
     <message>
-        <location filename="qtcopydialog.cpp" line="276"/>
+        <location filename="qtcopydialog.cpp" line="296"/>
         <source>Force: Cannot remove destination file.</source>
         <translation>強制:コピー先のファイルを削除できません。</translation>
     </message>
     <message>
-        <location filename="qtcopydialog.cpp" line="281"/>
+        <location filename="qtcopydialog.cpp" line="301"/>
         <source>Cannot create symbolic link targeting to source.</source>
         <translation>元のファイルへのシンボリックリンクを作成できません。</translation>
     </message>
     <message>
-        <location filename="qtcopydialog.cpp" line="286"/>
+        <location filename="qtcopydialog.cpp" line="306"/>
         <source>Cannot read source file.</source>
         <translation>コピー元のファイルが読み込めません。</translation>
     </message>
     <message>
-        <location filename="qtcopydialog.cpp" line="291"/>
+        <location filename="qtcopydialog.cpp" line="311"/>
         <source>Cannot write destination file.</source>
         <translation>コピー先のファイルが書き込めません。</translation>
     </message>
     <message>
-        <location filename="qtcopydialog.cpp" line="296"/>
+        <location filename="qtcopydialog.cpp" line="316"/>
         <source>Cannot remove source.</source>
         <translation>元のファイルを削除できません。</translation>
     </message>
     <message>
-        <location filename="qtcopydialog.cpp" line="301"/>
+        <location filename="qtcopydialog.cpp" line="321"/>
         <source>Error code: %1</source>
         <translation>エラーコード: %1</translation>
     </message>
@@ -26185,7 +26184,7 @@ You can change it in Settings › Catalog.</oldsource>
 <context>
     <name>Rename</name>
     <message>
-        <location filename="ItemModel.cpp" line="4761"/>
+        <location filename="ItemModel.cpp" line="4753"/>
         <source>An error has occurred during renaming!</source>
         <oldsource>An error occured during renaming!</oldsource>
         <translation>名前の変更時にエラーが発生しました！</translation>
@@ -26743,11 +26742,6 @@ You can change it in Settings › Catalog.</oldsource>
         <translation>HTTPエラー %1：%2</translation>
     </message>
     <message>
-        <location filename="WebUploader.cpp" line="321"/>
-        <source>URL</source>
-        <translation>URL</translation>
-    </message>
-    <message>
         <location filename="WebUploader.cpp" line="322"/>
         <source>Username</source>
         <translation>ユーザー名</translation>
@@ -26805,28 +26799,28 @@ You can change it in Settings › Catalog.</oldsource>
 <context>
     <name>xnview</name>
     <message>
-        <location filename="xnview.cpp" line="411"/>
-        <location filename="xnview.cpp" line="426"/>
-        <location filename="xnview.cpp" line="439"/>
+        <location filename="xnview.cpp" line="416"/>
+        <location filename="xnview.cpp" line="431"/>
+        <location filename="xnview.cpp" line="444"/>
         <source>Creating backup, please wait...</source>
         <oldsource>Creating backup, please wait... </oldsource>
         <translation>バックアップを作成中。お待ちください...</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="403"/>
-        <location filename="xnview.cpp" line="409"/>
-        <location filename="xnview.cpp" line="416"/>
+        <location filename="xnview.cpp" line="408"/>
+        <location filename="xnview.cpp" line="414"/>
+        <location filename="xnview.cpp" line="421"/>
         <source>Catalog</source>
         <translation>カタログ</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="403"/>
+        <location filename="xnview.cpp" line="408"/>
         <source>XnViewMP - Catalog has a more recent version number than the expected one</source>
         <translatorcomment>未完成</translatorcomment>
         <translation>XnViewMP - カタログは予期されたものより新しいバージョン番号です</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="409"/>
+        <location filename="xnview.cpp" line="414"/>
         <source>XnViewMP will upgrade the catalog. It may take a while. 
 
 Do you want to keep the thumbnails?
@@ -26837,64 +26831,71 @@ Do you want to keep the thumbnails?
 （「はい」を選択すると、アップグレードの処理が遅くなります）</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="413"/>
+        <location filename="xnview.cpp" line="418"/>
         <source>Upgrading catalog, please wait...</source>
         <oldsource>Upgrading catalog, please wait... </oldsource>
         <translation>カタログの更新中。お待ちください...</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="492"/>
+        <location filename="xnview.cpp" line="421"/>
+        <source>There is a problem to update Catalog:
+(Error: %1)
+Please contact the developer.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="xnview.cpp" line="497"/>
         <source>Catalog problem</source>
         <translation>カタログの問題</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="492"/>
+        <location filename="xnview.cpp" line="497"/>
         <source>There is a problem to open catalog, check your settings or folder used!</source>
         <translation>カタログを開く時に問題が発生しました。設定や使用しているフォルダをチェックしてください！</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="501"/>
+        <location filename="xnview.cpp" line="506"/>
         <source>Catalog update</source>
         <translation>カタログ更新</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="501"/>
+        <location filename="xnview.cpp" line="506"/>
         <source>You need to update the catalog (Settings&gt;Catalog&gt;Update metadatas) if you want to use new node in &apos;Catalog Filter&apos;. </source>
         <translation>「カタログフィルター」で新しいノードを使用するには、（設定&gt;カタログ&gt;メタデータを更新）でカタログを更新する必要があります。 </translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="897"/>
+        <location filename="xnview.cpp" line="920"/>
         <source>Application is up to date.</source>
         <oldsource>XnView MP is currently up to date.</oldsource>
         <translation>アプリは最新版です。</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="1656"/>
+        <location filename="xnview.cpp" line="1679"/>
         <source>Do you want to save session?</source>
         <translation>セッションを保存しますか？</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="2631"/>
+        <location filename="xnview.cpp" line="2654"/>
         <source>Compare</source>
         <translation type="unfinished">比較</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="2631"/>
+        <location filename="xnview.cpp" line="2654"/>
         <source>At least 2 images must be opened in tabs.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="2685"/>
+        <location filename="xnview.cpp" line="2708"/>
         <source>Tabs</source>
         <translation>タブ</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="2685"/>
+        <location filename="xnview.cpp" line="2708"/>
         <source>The tab bar is hidden, but tabs will still open. Set a tab limit in Settings&gt;Interface&gt;Tabs</source>
         <translation>タブバーは非表示ですが、タブは開きます。設定 &gt; インターフェイス &gt; タブ でタブ数の上限を設定できます。</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="3219"/>
+        <location filename="xnview.cpp" line="3218"/>
         <source>Catalog is disabled
 Metadata (check, ratings/colour labels and other file details)
 will not be saved to the database.</source>
@@ -26903,55 +26904,46 @@ will not be saved to the database.</source>
 データベースに保存されません。</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="983"/>
+        <location filename="xnview.cpp" line="1006"/>
         <source>Your previous session contains many loaded images, this can cause a slowdown!</source>
         <translation>以前のセッションには多くの画像が含まれています。速度低下の原因になる可能性があります！</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="416"/>
-        <source>There is a problem to update Catalog:
-(Error: % 1)
-Please contact the developer.</source>
-        <translation>カタログの更新中に問題が発生しました:
-(エラー: %1)
-開発者にお問い合わせください。</translation>
-    </message>
-    <message>
-        <location filename="xnview.cpp" line="983"/>
-        <location filename="xnview.cpp" line="1447"/>
-        <location filename="xnview.cpp" line="1463"/>
+        <location filename="xnview.cpp" line="1006"/>
+        <location filename="xnview.cpp" line="1470"/>
+        <location filename="xnview.cpp" line="1486"/>
         <source>Session</source>
         <translation>セッション</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="1578"/>
+        <location filename="xnview.cpp" line="1601"/>
         <source>Do you want to quit?</source>
         <translation>終了しますか？</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="1657"/>
+        <location filename="xnview.cpp" line="1680"/>
         <source>Saving many tabs may noticeably slow application reopening.</source>
         <oldsource>Saving many tabs may noticeably slow reopening XnView MP</oldsource>
         <translation>多くのタブを保存すると、アプリの再起動が遅くなる場合があります。</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="1663"/>
+        <location filename="xnview.cpp" line="1686"/>
         <source>Don&apos;t ask again</source>
         <oldsource>Do not ask again</oldsource>
         <translation>次回から確認しない</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="1156"/>
+        <location filename="xnview.cpp" line="1179"/>
         <source>Error</source>
         <translation>エラー</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="1156"/>
+        <location filename="xnview.cpp" line="1179"/>
         <source>File not found!</source>
         <translation>ファイルが見つかりません！</translation>
     </message>
     <message>
-        <location filename="xnview.cpp" line="1682"/>
+        <location filename="xnview.cpp" line="1705"/>
         <source>Do you want to save this session?</source>
         <translation>このセッションを保存しますか？</translation>
     </message>
