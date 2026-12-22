@@ -9418,7 +9418,7 @@ Essayez de relancer avec les droits administrateur.</translation>
     <message>
         <location filename="DlgFileReplace.ui" line="14"/>
         <source>File conflict</source>
-        <translation type="unfinished"></translation>
+        <translation>Conflit de fichiers</translation>
     </message>
     <message>
         <location filename="DlgFileReplace.ui" line="286"/>
@@ -9428,7 +9428,7 @@ Essayez de relancer avec les droits administrateur.</translation>
     <message>
         <location filename="DlgFileReplace.ui" line="494"/>
         <source>Do this for &amp;all conflicts</source>
-        <translation type="unfinished"></translation>
+        <translation>Faites cela pour tous les conflits</translation>
     </message>
     <message>
         <location filename="DlgFileReplace.ui" line="524"/>
@@ -11482,7 +11482,7 @@ Voulez-vous les écrire&#x202f;?</translation>
     <message>
         <location filename="DlgProcess.ui" line="150"/>
         <source>Load last used settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Charger les derniers paramètres utilisés</translation>
     </message>
     <message>
         <location filename="DlgProcess.ui" line="157"/>
@@ -18454,15 +18454,15 @@ Voulez-vous effacer le favori &quot;%1&quot;?</translation>
     <message numerus="yes">
         <location filename="FileOperation.cpp" line="917"/>
         <source>%n item(s) could not be deleted. They may be in use (opened in a viewer tab or in another application).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n élément n&apos;a pas pu être supprimé. Il est peut-être en cours d&apos;utilisation (ouvert dans un onglet de la visionneuse ou dans une autre application).</numerusform>
+            <numerusform>%n éléments n&apos;ont pas pu être supprimés. Ils sont peut-être en cours d&apos;utilisation (ouverts dans un onglet de la visionneuse ou dans une autre application).</numerusform>
         </translation>
     </message>
     <message>
         <location filename="FileOperation.cpp" line="921"/>
         <source>Delete items</source>
-        <translation type="unfinished">Suppression d&apos;objets</translation>
+        <translation>Supprimer des éléments</translation>
     </message>
 </context>
 <context>
@@ -26558,7 +26558,9 @@ Souhaitez-vous conserver les vignettes ?
         <source>There is a problem to update Catalog:
 (Error: %1)
 Please contact the developer.</source>
-        <translation type="unfinished"></translation>
+        <translation>Il y a un problème pour mettre à jour le catalogue&#xa0;:
+(Erreur&#xa0;: % 1)
+Veuillez contacter le développeur.</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="497"/>
