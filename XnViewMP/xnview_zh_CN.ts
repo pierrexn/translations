@@ -9401,7 +9401,7 @@ Please try to start with admin rights.</source>
     <message>
         <location filename="DlgFileReplace.ui" line="14"/>
         <source>File conflict</source>
-        <translation type="unfinished"></translation>
+        <translation>文件冲突</translation>
     </message>
     <message>
         <location filename="DlgFileReplace.ui" line="286"/>
