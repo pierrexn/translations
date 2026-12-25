@@ -447,7 +447,7 @@
     <message>
         <location filename="ActionPanelItem.cpp" line="70"/>
         <source>Enable/Disable this action</source>
-        <translation type="unfinished"></translation>
+        <translation>この操作を可／不可にする</translation>
     </message>
 </context>
 <context>
@@ -461,7 +461,7 @@
     <message>
         <location filename="AddressBar.cpp" line="1198"/>
         <source>Remove &quot;%1&quot; from the history?</source>
-        <translation type="unfinished"></translation>
+        <translation>履歴から「%1」を削除してよろしいですか？</translation>
     </message>
 </context>
 <context>
@@ -537,7 +537,7 @@
     <message>
         <location filename="ViewWindow.cpp" line="5256"/>
         <source>Please visit the %1 for more information.</source>
-        <translation>より詳細な情報な %1 をご覧ください。</translation>
+        <translation>より詳細な情報は%1をご覧ください。</translation>
     </message>
     <message>
         <location filename="ViewWindow.cpp" line="5268"/>
@@ -708,7 +708,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="BrowserWindow.cpp" line="2123"/>
         <source>Collapse all trees</source>
-        <translation type="unfinished"></translation>
+        <translation>すべてのツリーを畳む</translation>
     </message>
     <message>
         <location filename="BrowserWindow.cpp" line="2348"/>
@@ -933,7 +933,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="CategorySets.cpp" line="107"/>
         <source>Show parent category</source>
-        <translation type="unfinished"></translation>
+        <translation>親カテゴリーを表示</translation>
     </message>
     <message>
         <location filename="CategorySets.cpp" line="206"/>
@@ -1183,12 +1183,12 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="CompareWidget.cpp" line="610"/>
         <source>Previous file</source>
-        <translation type="unfinished">前のファイル</translation>
+        <translation>前のファイル</translation>
     </message>
     <message>
         <location filename="CompareWidget.cpp" line="614"/>
         <source>Next file</source>
-        <translation type="unfinished">次のファイル</translation>
+        <translation>次のファイル</translation>
     </message>
     <message>
         <location filename="CompareWidget.cpp" line="620"/>
@@ -1306,213 +1306,213 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="ContentCredentials.cpp" line="237"/>
         <source>file too large</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルが大きすぎます</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="302"/>
         <source>Not verified (Content Credentials add-on not installed)</source>
-        <translation type="unfinished"></translation>
+        <translation>未検証（Content Credentialsアドオンがインストールされていません）</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="304"/>
         <source>Not verified: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>未検証: %1</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="306"/>
         <source>Invalid</source>
-        <translation type="unfinished"></translation>
+        <translation>無効</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="308"/>
         <source>Valid, unknown signer</source>
-        <translation type="unfinished"></translation>
+        <translation>有効（署名者不明）</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="310"/>
         <source>Valid, trusted signer</source>
-        <translation type="unfinished"></translation>
+        <translation>有効（信頼できる署名者）</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="318"/>
         <source>Modified after signing</source>
-        <translation type="unfinished"></translation>
+        <translation>署名後に変更されています</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="320"/>
         <source>Altered assertion</source>
-        <translation type="unfinished"></translation>
+        <translation>アサーションが改変されています</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="322"/>
         <source>Unknown signer</source>
-        <translation type="unfinished"></translation>
+        <translation>不明な署名者</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="324"/>
         <source>Certificate expired</source>
-        <translation type="unfinished"></translation>
+        <translation>証明書の有効期限切れ</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="326"/>
         <source>Certificate revoked</source>
-        <translation type="unfinished"></translation>
+        <translation>証明書失効</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="328"/>
         <source>Invalid signature</source>
-        <translation type="unfinished"></translation>
+        <translation>無効な署名</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="330"/>
         <source>Missing or altered history</source>
-        <translation type="unfinished"></translation>
+        <translation>履歴が欠落しているか改変されています</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="340"/>
         <source>Created</source>
-        <translation type="unfinished"></translation>
+        <translation>作成済み</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="341"/>
         <source>Opened</source>
-        <translation type="unfinished"></translation>
+        <translation>開封済み</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="342"/>
         <source>Edited</source>
-        <translation type="unfinished"></translation>
+        <translation>編集済み</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="343"/>
         <source>Metadata edited</source>
-        <translation type="unfinished"></translation>
+        <translation>メタデータ編集済み</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="344"/>
         <source>Color adjustments</source>
-        <translation type="unfinished"></translation>
+        <translation>色調補正済み</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="345"/>
         <source>Cropped</source>
-        <translation type="unfinished"></translation>
+        <translation>トリミング済み</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="346"/>
         <source>Resized</source>
-        <translation type="unfinished"></translation>
+        <translation>サイズ変更済み</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="347"/>
         <source>Orientation changed</source>
-        <translation type="unfinished"></translation>
+        <translation>向き変更済み</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="348"/>
         <source>Filtered</source>
-        <translation type="unfinished"></translation>
+        <translation>フィルター適用済み</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="349"/>
         <source>Drawing</source>
-        <translation type="unfinished">素描</translation>
+        <translation>描画済み</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="350"/>
         <source>Placed</source>
-        <translation type="unfinished"></translation>
+        <translation>配置済み</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="351"/>
         <source>Removed</source>
-        <translation type="unfinished"></translation>
+        <translation>削除済み</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="352"/>
         <source>Converted</source>
-        <translation type="unfinished"></translation>
+        <translation>変換済み</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="353"/>
         <source>Transcoded</source>
-        <translation type="unfinished"></translation>
+        <translation>トランスコード済み</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="354"/>
         <source>Repackaged</source>
-        <translation type="unfinished"></translation>
+        <translation>再パッケージ化済み</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="355"/>
         <source>Published</source>
-        <translation type="unfinished"></translation>
+        <translation>公開済み</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="356"/>
         <source>Redacted</source>
-        <translation type="unfinished"></translation>
+        <translation>墨消し済み</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="370"/>
         <source>Generated by AI</source>
-        <translation type="unfinished"></translation>
+        <translation>AI生成済み</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="371"/>
         <source>Edited with AI</source>
-        <translation type="unfinished"></translation>
+        <translation>AI編集済み</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="372"/>
         <source>Composite including AI</source>
-        <translation type="unfinished"></translation>
+        <translation>AI生成コンテンツを含む合成画像</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="373"/>
         <source>Algorithmic media</source>
-        <translation type="unfinished"></translation>
+        <translation>アルゴリズム生成メディア</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="374"/>
         <source>Digital capture</source>
-        <translation type="unfinished"></translation>
+        <translation>デジタル撮影</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="375"/>
         <source>Computational capture</source>
-        <translation type="unfinished"></translation>
+        <translation>コンピュテーショナル撮影</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="376"/>
         <source>Composite capture</source>
-        <translation type="unfinished"></translation>
+        <translation>合成撮影</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="377"/>
         <source>Composite</source>
-        <translation type="unfinished"></translation>
+        <translation>合成</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="378"/>
         <source>Screen capture</source>
-        <translation type="unfinished"></translation>
+        <translation>スクリーンキャプチャ</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="379"/>
         <source>Digital creation</source>
-        <translation type="unfinished"></translation>
+        <translation>デジタル制作</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="380"/>
         <location filename="ContentCredentials.cpp" line="381"/>
         <source>Scanned film</source>
-        <translation type="unfinished"></translation>
+        <translation>フィルムのスキャン</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="382"/>
         <source>Scanned print</source>
-        <translation type="unfinished"></translation>
+        <translation>プリント写真のスキャン</translation>
     </message>
 </context>
 <context>
@@ -2303,7 +2303,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="DlgPlugins.h" line="92"/>
         <source>Update</source>
-        <translation type="unfinished">更新</translation>
+        <translation>更新</translation>
     </message>
     <message>
         <location filename="DlgPlugins.h" line="106"/>
@@ -2465,7 +2465,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <location filename="DBFilterModel.cpp" line="178"/>
         <location filename="DBFilterModel.cpp" line="198"/>
         <source>Location</source>
-        <translation type="unfinished">ロケーション</translation>
+        <translation>ロケーション</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="182"/>
@@ -2505,7 +2505,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="DBFilterModel.cpp" line="1867"/>
         <source>Other</source>
-        <translation type="unfinished">その他</translation>
+        <translation>その他</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2012"/>
@@ -4258,56 +4258,56 @@ Do you want to overwrite it?</source>
         <location filename="ConvertLogModel.cpp" line="443"/>
         <location filename="ConvertLogModel.cpp" line="454"/>
         <source>Page %1</source>
-        <translation type="unfinished">ページ %1</translation>
+        <translation>ページ %1</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="148"/>
         <location filename="ConvertLogModel.cpp" line="409"/>
         <source>Errors</source>
-        <translation type="unfinished"></translation>
+        <translation>エラー</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="182"/>
         <location filename="ConvertLogModel.cpp" line="572"/>
         <source>Original</source>
-        <translation type="unfinished">元のサイズ</translation>
+        <translation>元ファイル</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="364"/>
         <source>File</source>
-        <translation type="unfinished">ファイル</translation>
+        <translation>ファイル</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="364"/>
         <source>Output</source>
-        <translation type="unfinished">出力</translation>
+        <translation>出力</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="364"/>
         <source>Size</source>
-        <translation type="unfinished">サイズ</translation>
+        <translation>サイズ</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="364"/>
         <source>Ratio</source>
-        <translation type="unfinished">比率</translation>
+        <translation>比率</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="364"/>
         <source>Details</source>
-        <translation type="unfinished">詳細</translation>
+        <translation>詳細</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="403"/>
         <source>Summary</source>
-        <translation type="unfinished"></translation>
+        <translation>概要</translation>
     </message>
     <message numerus="yes">
         <location filename="ConvertLogModel.cpp" line="411"/>
         <location filename="DlgConvert.cpp" line="3763"/>
         <source>%n error(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>エラー%n件</numerusform>
         </translation>
     </message>
     <message numerus="yes">
@@ -4315,20 +4315,20 @@ Do you want to overwrite it?</source>
         <location filename="ConvertLogModel.cpp" line="557"/>
         <location filename="DlgConvert.cpp" line="3760"/>
         <source>%n file(s)</source>
-        <translation type="unfinished">
-            <numerusform>%n ファイル</numerusform>
+        <translation>
+            <numerusform>%nファイル</numerusform>
         </translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="462"/>
         <location filename="DlgConvert.cpp" line="4660"/>
         <source>Original kept: converted file was larger (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>変換後のファイルの方が大きいため、元のファイルを保持しました（%1）</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="465"/>
         <source>Waiting</source>
-        <translation type="unfinished"></translation>
+        <translation>待機中</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="494"/>
@@ -4363,53 +4363,53 @@ Do you want to overwrite it?</source>
     <message>
         <location filename="ConvertLogModel.cpp" line="495"/>
         <source>Errors:</source>
-        <translation type="unfinished"></translation>
+        <translation>エラー:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="495"/>
         <source>Original kept, converted file larger:</source>
-        <translation type="unfinished"></translation>
+        <translation>変換後のファイルが大きいため元ファイルを保持:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="496"/>
         <source>Total Duration:</source>
-        <translation>総時間:</translation>
+        <translation>総所要時間:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="542"/>
         <source>Loading...</source>
-        <translation type="unfinished"></translation>
+        <translation>読み込み中...</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="543"/>
         <source>Processing...</source>
-        <translation type="unfinished"></translation>
+        <translation>処理中...</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="544"/>
         <source>Saving...</source>
-        <translation type="unfinished"></translation>
+        <translation>保存中...</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="546"/>
         <location filename="DlgConvert.cpp" line="3758"/>
         <source>Stopped</source>
-        <translation type="unfinished"></translation>
+        <translation>停止</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="574"/>
         <source>Deleted: %1, kept: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>削除: %1、保持: %2</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="587"/>
         <source>Deleted</source>
-        <translation type="unfinished"></translation>
+        <translation>削除済み</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="587"/>
         <source>Kept</source>
-        <translation type="unfinished"></translation>
+        <translation>保持済み</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3912"/>
@@ -4433,53 +4433,53 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvert.cpp" line="583"/>
         <source>Copy to clipboard</source>
-        <translation type="unfinished">クリップボードにコピー</translation>
+        <translation>クリップボードにコピー</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="637"/>
         <source>Hide presets</source>
-        <translation type="unfinished"></translation>
+        <translation>プリセットを非表示</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="676"/>
         <source>Show presets</source>
-        <translation type="unfinished"></translation>
+        <translation>プリセットを表示</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1272"/>
         <source>Unreadable preset</source>
-        <translation type="unfinished"></translation>
+        <translation>読み込めないプリセット</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1282"/>
         <source>no action</source>
-        <translation type="unfinished"></translation>
+        <translation>操作なし</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgConvert.cpp" line="1282"/>
         <source>%n action(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n件の操作</numerusform>
         </translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="868"/>
         <location filename="DlgConvert.cpp" line="1293"/>
         <source>Source folder</source>
-        <translation type="unfinished"></translation>
+        <translation>ソースフォルダー</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1317"/>
         <location filename="DlgConvert.cpp" line="3818"/>
         <location filename="DlgConvert.cpp" line="3901"/>
         <source>Presets</source>
-        <translation type="unfinished">プリセット</translation>
+        <translation>プリセット</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgConvert.cpp" line="1338"/>
         <source>%n preset(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n件のプリセット</numerusform>
         </translation>
     </message>
     <message>
@@ -4488,54 +4488,61 @@ Do you want to continue?</source>
         <location filename="DlgConvert.cpp" line="3069"/>
         <location filename="DlgConvert.cpp" line="3088"/>
         <source>Load preset</source>
-        <translation type="unfinished">プリセットの読み込み</translation>
+        <translation>プリセットの読み込み</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1527"/>
         <source>Unable to read the preset:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>プリセットを読み込めません:
+%1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1582"/>
         <source>The preset &quot;%1&quot; has been modified.
 
 Load &quot;%2&quot; and discard the changes?</source>
-        <translation type="unfinished"></translation>
+        <translation>プリセット「%1」は変更されています。
+
+変更を破棄して「%2」を読み込みますか？</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1583"/>
         <source>Load the preset &quot;%1&quot;?
 
 The current settings will be replaced.</source>
-        <translation type="unfinished"></translation>
+        <translation>プリセット「%1」を読み込みますか？
+
+現在の設定は置き換えられます。</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1605"/>
         <source>Reload preset</source>
-        <translation type="unfinished"></translation>
+        <translation>プリセットを再読み込み</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1605"/>
         <source>The preset &quot;%1&quot; has been modified.
 
 Reload it and discard the changes?</source>
-        <translation type="unfinished"></translation>
+        <translation>プリセット「%1」は変更されています。
+
+変更を破棄して再読み込みしますか？</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1706"/>
         <source>Load preset...</source>
-        <translation type="unfinished"></translation>
+        <translation>プリセットの読み込み...</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1708"/>
         <source>Export for NConvert...</source>
-        <translation type="unfinished">NConvert用にエクスポート...</translation>
+        <translation>NConvert用にエクスポート...</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1710"/>
         <source>Sort by name</source>
-        <translation type="unfinished"></translation>
+        <translation>名前順に並べ替え</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="2731"/>
@@ -4550,35 +4557,37 @@ Reload it and discard the changes?</source>
     <message>
         <location filename="DlgConvert.cpp" line="3029"/>
         <source>Load</source>
-        <translation type="unfinished"></translation>
+        <translation>読み込み</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3029"/>
         <source>Reload</source>
-        <translation type="unfinished">再読み込み</translation>
+        <translation>再読み込み</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3030"/>
         <source>Remove from list</source>
-        <translation type="unfinished"></translation>
+        <translation>リストから削除</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3069"/>
         <source>This file is not a valid preset:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>このファイルは有効なプリセットではありません:
+%1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3108"/>
         <location filename="DlgConvert.cpp" line="3143"/>
         <source>Save preset</source>
-        <translation type="unfinished">プリセットを保存</translation>
+        <translation>プリセットを保存</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3108"/>
         <source>Unable to write the file:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルに書き込めません:
+%1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3182"/>
@@ -4599,44 +4608,46 @@ Reload it and discard the changes?</source>
     <message>
         <location filename="DlgConvert.cpp" line="3758"/>
         <source>%1 / %2 files</source>
-        <translation type="unfinished">%1 / %2 ファイル</translation>
+        <translation>%1 / %2 ファイル</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3768"/>
         <source>Started %1</source>
-        <translation type="unfinished"></translation>
+        <translation>開始時刻: %1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3768"/>
         <source>%1 elapsed</source>
-        <translation type="unfinished"></translation>
+        <translation>経過時間: %1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3770"/>
         <source>%1 remaining (end %2)</source>
-        <translation type="unfinished"></translation>
+        <translation>%1: 他のプリセットでも読み込まれる元ファイルが上書きされる可能性があります</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3809"/>
         <source>%1: may replace the original files, also read by the other presets</source>
-        <translation type="unfinished"></translation>
+        <translation>%1: 他のプリセットでも読み込まれる元ファイルが上書きされる可能性があります</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3814"/>
         <source>%1 and %2: same folder, filename and format</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 と %2: フォルダー、ファイル名、形式が同じです</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3818"/>
         <source>Do you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>続行しますか？</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3901"/>
         <source>The preset &apos;%1&apos; can&apos;t be read, or its output is not a folder.
 
 ZIP, email and FTP outputs are not possible with several presets.</source>
-        <translation type="unfinished"></translation>
+        <translation>プリセット「%1」を読み込めないか、出力先がフォルダーではありません。
+
+複数のプリセットを使用する場合、ZIP、メール、FTPへの出力はできません。</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="4719"/>
@@ -4720,7 +4731,7 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
         <location filename="DlgConvert.cpp" line="1342"/>
         <location filename="DlgConvert.cpp" line="3874"/>
         <source>Current settings</source>
-        <translation type="unfinished"></translation>
+        <translation>現在の設定</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3698"/>
@@ -5814,27 +5825,27 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvert.ui" line="62"/>
         <source>Save</source>
-        <translation type="unfinished">保存</translation>
+        <translation>保存</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="73"/>
         <source>Save preset as...</source>
-        <translation type="unfinished"></translation>
+        <translation>プリセットに名前を付けて保存...</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="76"/>
         <source>Save as...</source>
-        <translation type="unfinished">ファイル名を付けて保存...</translation>
+        <translation>ファイル名を付けて保存...</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="103"/>
         <source>Move up</source>
-        <translation type="unfinished"></translation>
+        <translation>上に移動</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="116"/>
         <source>Move down</source>
-        <translation type="unfinished"></translation>
+        <translation>下に移動</translation>
     </message>
     <message>
         <location filename="DlgConvert-old.ui" line="1068"/>
@@ -5875,72 +5886,72 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvert.ui" line="715"/>
         <source>Use this output for all active presets</source>
-        <translation type="unfinished"></translation>
+        <translation>この出力先をすべての有効なプリセットに使用する</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="800"/>
         <source>If file exists</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルが存在する場合</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="864"/>
         <source>Recipient</source>
-        <translation type="unfinished"></translation>
+        <translation>送信先</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="903"/>
         <source>Output filename</source>
-        <translation type="unfinished">出力ファイル名</translation>
+        <translation>出力ファイル名</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="996"/>
         <source>Template</source>
-        <translation type="unfinished"></translation>
+        <translation>テンプレート</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1091"/>
         <source>Example</source>
-        <translation type="unfinished"></translation>
+        <translation>例</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1160"/>
         <source>Preserve</source>
-        <translation type="unfinished"></translation>
+        <translation>保持</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1166"/>
         <source>Metadata</source>
-        <translation type="unfinished">メタデータ</translation>
+        <translation>メタデータ</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1173"/>
         <source>Color profile</source>
-        <translation type="unfinished">カラープロファイル</translation>
+        <translation>カラープロファイル</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1180"/>
         <source>Original date/time</source>
-        <translation type="unfinished"></translation>
+        <translation>元の日付と時刻</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1187"/>
         <source>Original extension</source>
-        <translation type="unfinished"></translation>
+        <translation>元の拡張子</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1216"/>
         <source>Keep multipage (when possible)</source>
-        <translation type="unfinished"></translation>
+        <translation>可能な場合はマルチページを保持する</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1223"/>
         <source>Convert all pages</source>
-        <translation type="unfinished"></translation>
+        <translation>すべてのページを変換する</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1233"/>
         <source>Advanced</source>
-        <translation type="unfinished"></translation>
+        <translation>詳細設定</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1315"/>
@@ -5950,7 +5961,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvert.ui" line="1336"/>
         <source>Exit</source>
-        <translation type="unfinished"></translation>
+        <translation>終了</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1416"/>
@@ -7421,32 +7432,32 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertText.ui" line="256"/>
         <source>Repeat</source>
-        <translation type="unfinished"></translation>
+        <translation>繰り返し</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="264"/>
         <source>None</source>
-        <translation type="unfinished">なし</translation>
+        <translation>なし</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="269"/>
         <source>Tile</source>
-        <translation type="unfinished">タイル</translation>
+        <translation>タイル</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="274"/>
         <source>Staggered tile</source>
-        <translation type="unfinished"></translation>
+        <translation>千鳥状のタイル</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="282"/>
         <source>X spacing</source>
-        <translation type="unfinished"></translation>
+        <translation>横方向の間隔</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="296"/>
         <source>Y spacing</source>
-        <translation type="unfinished"></translation>
+        <translation>縦方向の間隔</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="339"/>
@@ -7733,12 +7744,12 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertWatermark.ui" line="180"/>
         <source>Spacing</source>
-        <translation type="unfinished">間隔</translation>
+        <translation>間隔</translation>
     </message>
     <message>
         <location filename="DlgConvertWatermark.ui" line="215"/>
         <source>Staggered</source>
-        <translation type="unfinished"></translation>
+        <translation>千鳥配置</translation>
     </message>
     <message>
         <location filename="DlgConvertWatermark.ui" line="240"/>
@@ -8610,12 +8621,12 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgEditGps.ui" line="166"/>
         <source>Preview</source>
-        <translation type="unfinished">プレビュー</translation>
+        <translation>プレビュー</translation>
     </message>
     <message>
         <location filename="DlgEditGps.ui" line="188"/>
         <source>Map</source>
-        <translation type="unfinished">マップ</translation>
+        <translation>マップ</translation>
     </message>
     <message>
         <location filename="DlgEditGps.ui" line="225"/>
@@ -9490,7 +9501,7 @@ Please try to start with admin rights.</source>
     <message>
         <location filename="DlgFileReplace.ui" line="14"/>
         <source>File conflict</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルの競合</translation>
     </message>
     <message>
         <location filename="DlgFileReplace.ui" line="286"/>
@@ -9500,7 +9511,7 @@ Please try to start with admin rights.</source>
     <message>
         <location filename="DlgFileReplace.ui" line="494"/>
         <source>Do this for &amp;all conflicts</source>
-        <translation type="unfinished"></translation>
+        <translation>すべての競合に適用(&amp;A)</translation>
     </message>
     <message>
         <location filename="DlgFileReplace.ui" line="524"/>
@@ -10907,154 +10918,157 @@ Please make sure that files are not read-only!</oldsource>
     <message>
         <location filename="DlgPeople.ui" line="14"/>
         <source>Search Faces</source>
-        <translation type="unfinished"></translation>
+        <translation>顔を検索</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="36"/>
         <source>Stop</source>
-        <translation type="unfinished">停止</translation>
+        <translation>停止</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="121"/>
         <source>Apply</source>
-        <translation type="unfinished">適用</translation>
+        <translation>適用</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="131"/>
         <source>Hide face</source>
-        <translation type="unfinished"></translation>
+        <translation>顔を非表示</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="141"/>
         <location filename="DlgPeople.cpp" line="790"/>
         <location filename="DlgPeople.cpp" line="861"/>
         <source>Not a face</source>
-        <translation type="unfinished"></translation>
+        <translation>顔ではない</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="166"/>
         <source>Write...</source>
-        <translation type="unfinished">書き込み...</translation>
+        <translation>書き込み...</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="303"/>
         <source>Grouping faces needs the latest version of the FaceTag add-on.
 Update it now?</source>
-        <translation type="unfinished"></translation>
+        <translation>顔をグループ化するには、最新版のFaceTagアドオンが必要です。
+今すぐ更新しますか？</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="355"/>
         <source>Clear the name</source>
-        <translation type="unfinished"></translation>
+        <translation>名前を消去</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="356"/>
         <source>This is %1</source>
-        <translation type="unfinished"></translation>
+        <translation>この人物は%1です</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="356"/>
         <source>This is not %1</source>
-        <translation type="unfinished"></translation>
+        <translation>この人物は%1ではありません</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="370"/>
         <source>Show again</source>
-        <translation type="unfinished"></translation>
+        <translation>再表示</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="370"/>
         <source>Not this person</source>
-        <translation type="unfinished"></translation>
+        <translation>この人物ではない</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="410"/>
         <source>Names have been given to faces.
 
 Do you want to write them?</source>
-        <translation type="unfinished"></translation>
+        <translation>顔に名前が割り当てられました。
+
+名前を書き込みますか？</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="526"/>
         <source>Analysing photos: %1 / %2</source>
-        <translation type="unfinished"></translation>
+        <translation>写真を解析中: %1 / %2</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="528"/>
         <source>%n photo(s) analysed</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n枚の写真を解析済み</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="528"/>
         <source>%n face(s) to name</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>名前を付ける顔: %n件</numerusform>
         </translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="786"/>
         <location filename="DlgPeople.cpp" line="859"/>
         <source>Hidden</source>
-        <translation type="unfinished"></translation>
+        <translation>非表示</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="802"/>
         <source>Can&apos;t be compared</source>
-        <translation type="unfinished"></translation>
+        <translation>比較できません</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="827"/>
         <source>Looking for faces...</source>
-        <translation type="unfinished"></translation>
+        <translation>顔を検出中...</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="827"/>
         <source>No face to name.</source>
-        <translation type="unfinished"></translation>
+        <translation>名前を付ける顔がありません。</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="857"/>
         <source>%n face(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>顔: %n件</numerusform>
         </translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="863"/>
         <source>Named: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>名前設定済み: %1</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="865"/>
         <source>Suggestion: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>候補: %1</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="867"/>
         <source>Who is it?</source>
-        <translation type="unfinished"></translation>
+        <translation>この人物は誰ですか？</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="1284"/>
         <source>%n file(s) to write</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>書き込み対象のファイル: %n件</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="1295"/>
         <source>Write the face regions of %n file(s)?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n件のファイルに顔領域を書き込みますか？</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="1363"/>
         <source>%n face(s) not named: the person is already in the photo.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n件の顔に名前を付けられませんでした。この人物はすでに写真に含まれています。</numerusform>
         </translation>
     </message>
 </context>
@@ -11068,7 +11082,7 @@ Do you want to write them?</source>
     <message>
         <location filename="DlgPlugins.cpp" line="76"/>
         <source>Restart XnView MP to use the updated add-ons and plugins.</source>
-        <translation type="unfinished"></translation>
+        <translation>更新されたアドオンとプラグインを使用するには、XnView MPを再起動してください。</translation>
     </message>
 </context>
 <context>
@@ -11562,7 +11576,7 @@ Do you want to write them?</source>
     <message>
         <location filename="DlgProcess.ui" line="150"/>
         <source>Load last used settings</source>
-        <translation type="unfinished"></translation>
+        <translation>前回使用した設定を読み込む</translation>
     </message>
     <message>
         <location filename="DlgProcess.ui" line="157"/>
@@ -12901,7 +12915,7 @@ Do you want to remove them?</source>
     <message>
         <location filename="DlgSettingsBrowser.ui" line="125"/>
         <source>Keep the rating filter when changing folder</source>
-        <translation type="unfinished"></translation>
+        <translation>フォルダーを変更しても評価フィルターを維持する</translation>
     </message>
     <message>
         <location filename="DlgSettingsBrowser.ui" line="214"/>
@@ -14937,7 +14951,7 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsInterface.ui" line="2166"/>
         <source>Zoom &amp;&amp; pan: move like a magnifier</source>
-        <translation type="unfinished"></translation>
+        <translation>ズームと移動: 虫眼鏡のように操作</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="2177"/>
@@ -15531,52 +15545,52 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1238"/>
         <source>Details</source>
-        <translation type="unfinished">詳細</translation>
+        <translation>詳細</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1244"/>
         <source>Lines under the filename in Browser &gt; View &gt; View as &gt; Thumbnails + Details.</source>
-        <translation type="unfinished"></translation>
+        <translation>ブラウザー &gt; 表示 &gt; 表示形式 &gt; サムネイル＋詳細で、ファイル名の下に表示する行</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1256"/>
         <source>Filter</source>
-        <translation type="unfinished">フィルター</translation>
+        <translation>フィルター</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1266"/>
         <source>Use \t for a tab character, \n for a line break</source>
-        <translation type="unfinished"></translation>
+        <translation>タブ文字には \t、改行には \n を使用</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1310"/>
         <source>Insert the selected field in the selected cell</source>
-        <translation type="unfinished"></translation>
+        <translation>選択したセルに選択したフィールドを挿入</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1349"/>
         <source>Add a line</source>
-        <translation type="unfinished"></translation>
+        <translation>行を追加</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1356"/>
         <source>Remove the selected line</source>
-        <translation type="unfinished"></translation>
+        <translation>選択した行を削除</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1367"/>
         <source>Move up</source>
-        <translation type="unfinished"></translation>
+        <translation>上に移動</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1377"/>
         <source>Move down</source>
-        <translation type="unfinished"></translation>
+        <translation>下に移動</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1400"/>
         <source>Default</source>
-        <translation type="unfinished">デフォルト</translation>
+        <translation>デフォルト</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1467"/>
@@ -16908,17 +16922,17 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgTagPhoto.ui" line="108"/>
         <source>Detect faces on open</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルを開いたときに顔を検出する</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.ui" line="138"/>
         <source>Use the proposed names (shown in italic) for the unnamed faces</source>
-        <translation type="unfinished"></translation>
+        <translation>名前が付いていない顔に候補の名前（斜体で表示）を使用する</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.ui" line="141"/>
         <source>Accept suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>候補を採用</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.ui" line="151"/>
@@ -16938,12 +16952,12 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgTagPhoto.ui" line="175"/>
         <source>Ctrl+Enter: write and go to the next file</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Enter: 書き込んで次のファイルに移動</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.ui" line="178"/>
         <source>Write when changing file</source>
-        <translation type="unfinished"></translation>
+        <translation>ファイルの切り替え時に書き込む</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.ui" line="333"/>
@@ -16960,19 +16974,22 @@ Do you want to reassign?</source>
         <location filename="DlgTagPhoto.cpp" line="86"/>
         <source>Name suggestions need the latest version of the FaceTag add-on.
 Update it now?</source>
-        <translation type="unfinished"></translation>
+        <translation>名前の候補を表示するには、最新版のFaceTagアドオンが必要です。
+今すぐ更新しますか？</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.cpp" line="307"/>
         <source>%1 is already the name of another face of this photo.</source>
-        <translation type="unfinished"></translation>
+        <translation>この写真の別の顔には、すでに「%1」という名前が付いています。</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.cpp" line="385"/>
         <source>Face regions of this file have been modified.
 
 Do you want to write them?</source>
-        <translation type="unfinished"></translation>
+        <translation>このファイルの顔領域が変更されています。
+
+変更内容を書き込みますか？</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.cpp" line="475"/>
@@ -18545,14 +18562,14 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message numerus="yes">
         <location filename="FileOperation.cpp" line="917"/>
         <source>%n item(s) could not be deleted. They may be in use (opened in a viewer tab or in another application).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n件の項目を削除できませんでした。使用中の可能性があります（ビューアータブまたは他のアプリケーションで開かれているなど）。</numerusform>
         </translation>
     </message>
     <message>
         <location filename="FileOperation.cpp" line="921"/>
         <source>Delete items</source>
-        <translation type="unfinished">項目を削除</translation>
+        <translation>項目を削除</translation>
     </message>
 </context>
 <context>
@@ -18631,37 +18648,37 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="GeoPlaces.cpp" line="37"/>
         <source>Africa</source>
-        <translation type="unfinished"></translation>
+        <translation>アフリカ</translation>
     </message>
     <message>
         <location filename="GeoPlaces.cpp" line="37"/>
         <source>Antarctica</source>
-        <translation type="unfinished"></translation>
+        <translation>南極大陸</translation>
     </message>
     <message>
         <location filename="GeoPlaces.cpp" line="38"/>
         <source>Asia</source>
-        <translation type="unfinished"></translation>
+        <translation>アジア</translation>
     </message>
     <message>
         <location filename="GeoPlaces.cpp" line="38"/>
         <source>Europe</source>
-        <translation type="unfinished"></translation>
+        <translation>ヨーロッパ</translation>
     </message>
     <message>
         <location filename="GeoPlaces.cpp" line="38"/>
         <source>North America</source>
-        <translation type="unfinished"></translation>
+        <translation>北アメリカ</translation>
     </message>
     <message>
         <location filename="GeoPlaces.cpp" line="39"/>
         <source>Oceania</source>
-        <translation type="unfinished"></translation>
+        <translation>オセアニア</translation>
     </message>
     <message>
         <location filename="GeoPlaces.cpp" line="39"/>
         <source>South America</source>
-        <translation type="unfinished"></translation>
+        <translation>南アメリカ</translation>
     </message>
 </context>
 <context>
@@ -19009,7 +19026,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="ItemModel.cpp" line="1054"/>
         <source>Comment, annotation</source>
-        <translation type="unfinished"></translation>
+        <translation>コメント／注釈</translation>
     </message>
     <message>
         <location filename="ItemModel.cpp" line="1056"/>
@@ -19070,7 +19087,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="SearchField.cpp" line="51"/>
         <source>Geolocation</source>
-        <translation type="unfinished"></translation>
+        <translation>位置情報</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="52"/>
@@ -20940,27 +20957,27 @@ Do you want to continue?</source>
     <message>
         <location filename="InfoPropertiesView.cpp" line="244"/>
         <source>Location</source>
-        <translation type="unfinished">ロケーション</translation>
+        <translation>ロケーション</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="245"/>
         <source>Continent</source>
-        <translation type="unfinished"></translation>
+        <translation>大陸</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="246"/>
         <source>Country</source>
-        <translation type="unfinished">国</translation>
+        <translation>国</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="248"/>
         <source>State</source>
-        <translation type="unfinished">州/県名</translation>
+        <translation>州/県名</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="250"/>
         <source>City</source>
-        <translation type="unfinished">都市名</translation>
+        <translation>都市名</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="256"/>
@@ -20975,62 +20992,62 @@ Do you want to continue?</source>
     <message>
         <location filename="InfoPropertiesView.cpp" line="319"/>
         <source>Content Credentials</source>
-        <translation type="unfinished"></translation>
+        <translation>コンテンツ認証情報</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="322"/>
         <source>Status</source>
-        <translation type="unfinished">ステータス</translation>
+        <translation>ステータス</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="334"/>
         <source>Issues</source>
-        <translation type="unfinished"></translation>
+        <translation>問題</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="341"/>
         <source>Signed by</source>
-        <translation type="unfinished"></translation>
+        <translation>署名者</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="346"/>
         <source>Signed on</source>
-        <translation type="unfinished"></translation>
+        <translation>署名日時</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="349"/>
         <source>Software</source>
-        <translation type="unfinished">ソフトウェア</translation>
+        <translation>ソフトウェア</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="351"/>
         <source>Source</source>
-        <translation type="unfinished"></translation>
+        <translation>ソース</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="357"/>
         <source>Actions</source>
-        <translation type="unfinished">処理</translation>
+        <translation>処理</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="360"/>
         <source>Ingredients</source>
-        <translation type="unfinished"></translation>
+        <translation>素材</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="362"/>
         <source>Manifests</source>
-        <translation type="unfinished"></translation>
+        <translation>マニフェスト</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="364"/>
         <source>Active manifest</source>
-        <translation type="unfinished"></translation>
+        <translation>有効なマニフェスト</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="365"/>
         <source>Size</source>
-        <translation type="unfinished">サイズ</translation>
+        <translation>サイズ</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="540"/>
@@ -21940,7 +21957,7 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="BrowserMenu.h" line="683"/>
         <source>Search faces...</source>
-        <translation type="unfinished"></translation>
+        <translation>顔を検出...</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="687"/>
@@ -23235,7 +23252,7 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="xnview.cpp" line="1419"/>
         <source>Compare open images</source>
-        <translation type="unfinished"></translation>
+        <translation>開いている画像を比較</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="1420"/>
@@ -24848,13 +24865,15 @@ Do you want to continue?</oldsource>
         <location filename="MyHistogram.cpp" line="277"/>
         <source>Displays values on a linear scale, allowing extremely high peaks to be clipped (Photoshop-style). 
 Best for most images.</source>
-        <translation type="unfinished"></translation>
+        <translation>値を線形スケールで表示し、極端に高いピークは切り詰められます（Photoshop方式）。
+ほとんどの画像に適しています。</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="278"/>
         <source>Compresses high peaks to keep them within the scale, making lower values more visible (asinh stretching). 
 Best for astrophotography and HDR images.</source>
-        <translation type="unfinished"></translation>
+        <translation>高いピークを圧縮してスケール内に収め、低い値を見やすくします（逆双曲線正弦ストレッチ）。
+天体写真やHDR画像に適しています。</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="279"/>
@@ -24864,12 +24883,12 @@ Best for astrophotography and HDR images.</source>
     <message>
         <location filename="MyHistogram.cpp" line="278"/>
         <source>Non-linear adaptive scale</source>
-        <translation type="unfinished"></translation>
+        <translation>非線形適応スケール</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="279"/>
         <source>Useful for very high dynamic range images that have detail in extremely low and high value </source>
-        <translation type="unfinished"></translation>
+        <translation>極端に低い値と高い値の両方にディテールがある、非常にダイナミックレンジの広い画像に適しています </translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="281"/>
@@ -24991,7 +25010,7 @@ Best for astrophotography and HDR images.</source>
     <message>
         <location filename="MyTabBar.cpp" line="266"/>
         <source>Compare open images</source>
-        <translation type="unfinished"></translation>
+        <translation>開いている画像を比較</translation>
     </message>
     <message>
         <location filename="MyTabBar.cpp" line="275"/>
@@ -26399,12 +26418,12 @@ You can change it in Settings › Catalog.</oldsource>
     <message>
         <location filename="TagEntryDelegate.h" line="125"/>
         <source>Accept: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>採用: %1</translation>
     </message>
     <message>
         <location filename="TagEntryDelegate.h" line="130"/>
         <source>Reject</source>
-        <translation type="unfinished"></translation>
+        <translation>却下</translation>
     </message>
 </context>
 <context>
@@ -26841,7 +26860,9 @@ Do you want to keep the thumbnails?
         <source>There is a problem to update Catalog:
 (Error: %1)
 Please contact the developer.</source>
-        <translation type="unfinished"></translation>
+        <translation>カタログの更新中に問題が発生しました。
+（エラー: %1）
+開発者にお問い合わせください。</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="497"/>
@@ -26877,12 +26898,12 @@ Please contact the developer.</source>
     <message>
         <location filename="xnview.cpp" line="2654"/>
         <source>Compare</source>
-        <translation type="unfinished">比較</translation>
+        <translation>比較</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="2654"/>
         <source>At least 2 images must be opened in tabs.</source>
-        <translation type="unfinished"></translation>
+        <translation>2つ以上の画像をタブで開く必要があります。</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="2708"/>
