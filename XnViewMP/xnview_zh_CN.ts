@@ -140,7 +140,7 @@
     <message>
         <location filename="AboutWidget.ui" line="36"/>
         <source>General</source>
-        <translation>综述</translation>
+        <translation>概览</translation>
     </message>
     <message>
         <location filename="AboutWidget.ui" line="191"/>
@@ -180,7 +180,7 @@
     <message>
         <location filename="AboutWidget.ui" line="261"/>
         <source>Credits</source>
-        <translation>授权</translation>
+        <translation>致谢</translation>
     </message>
     <message>
         <location filename="AboutWidget.ui" line="275"/>
@@ -246,7 +246,7 @@
     <message>
         <location filename="AboutWidget.cpp" line="222"/>
         <source>Extension</source>
-        <translation>文件扩展名</translation>
+        <translation>扩展名</translation>
     </message>
     <message>
         <location filename="AboutWidget.cpp" line="265"/>
@@ -276,8 +276,8 @@
         <oldsource>Do you want to save changes to
 &quot;%1&quot;?
 </oldsource>
-        <translation>是否想要保存更改到
-“%1”？</translation>
+        <translation>是否将更改保存到
+「%1」？</translation>
     </message>
     <message>
         <location filename="ViewWindow.cpp" line="883"/>
@@ -313,7 +313,7 @@
     <message>
         <location filename="ViewWindow.cpp" line="3204"/>
         <source>The file &lt;%1&gt; is read-only. Please choose another file name.</source>
-        <translation>文件 &lt;%1&gt; 为只读文件。请选择其他文件名。</translation>
+        <translation>文件「%1」为只读文件。请选择其他文件名。</translation>
     </message>
     <message>
         <location filename="ViewWindow.cpp" line="3212"/>
@@ -323,7 +323,7 @@
     <message>
         <location filename="ViewWindow.cpp" line="3213"/>
         <source>&lt;%1&gt; already exists!</source>
-        <translation>&lt;%1&gt; 已存在！</translation>
+        <translation>「%1」已存在！</translation>
     </message>
     <message>
         <location filename="ViewWindow.cpp" line="3213"/>
@@ -406,22 +406,22 @@
         <location filename="ViewWindow.cpp" line="2468"/>
         <source>Would you like to discard your edits and delete 
 &quot;%1&quot;?</source>
-        <translation>是否要放弃编辑并删除
-&quot;%1&quot;？</translation>
+        <translation>是否放弃编辑并删除
+「%1」？</translation>
     </message>
     <message>
         <location filename="ViewWindow.cpp" line="2474"/>
         <source>Are you sure to delete 
 &quot;%1&quot;?</source>
-        <translation>您确定要删除 
-&quot;%1&quot;？</translation>
+        <translation>确定要删除
+「%1」吗？</translation>
     </message>
     <message>
         <location filename="ViewWindow.cpp" line="2478"/>
         <source>Are you sure to delete 
 &quot;%1&quot; (%2 items)?</source>
-        <translation>您确定要删除 
-&quot;%1&quot;（%2 项）？</translation>
+        <translation>确定要删除
+「%1」（%2 项）吗？</translation>
     </message>
     <message>
         <location filename="ViewWindow.cpp" line="3191"/>
@@ -499,7 +499,7 @@
     <message>
         <location filename="BannerProcess.h" line="53"/>
         <source>Abort</source>
-        <translation>放弃</translation>
+        <translation>中止</translation>
     </message>
     <message>
         <location filename="BannerProcess.h" line="54"/>
@@ -551,16 +551,16 @@
     <message>
         <location filename="Bookmarks.cpp" line="160"/>
         <source>Favorite doesn&apos;t exist</source>
-        <translation>收藏夹不存在</translation>
+        <translation>收藏项不存在</translation>
     </message>
     <message>
         <location filename="Bookmarks.cpp" line="160"/>
         <source>This favorite points to a folder which doesn&apos;t exist. 
 
 Do you want to delete the favorite &quot;%1&quot;?</source>
-        <translation>此收藏夹指向一个不存在的文件夹。
+        <translation>此收藏项指向的文件夹不存在。
 
-您想删除收藏夹&quot;%1&quot;吗？</translation>
+是否删除收藏项「%1」？</translation>
     </message>
 </context>
 <context>
@@ -576,7 +576,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="Bookmarks.cpp" line="370"/>
         <source>Label</source>
-        <translation>书签</translation>
+        <translation>名称</translation>
     </message>
     <message>
         <location filename="Bookmarks.cpp" line="371"/>
@@ -632,7 +632,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <location filename="BrowserWindow.cpp" line="1809"/>
         <source>Catalog Filter</source>
         <oldsource>Categories Filter</oldsource>
-        <translation>分类筛选器</translation>
+        <translation>缓存数据库筛选器</translation>
     </message>
     <message>
         <location filename="BrowserWindow.cpp" line="1820"/>
@@ -642,7 +642,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="BrowserWindow.cpp" line="1825"/>
         <source>Category Sets</source>
-        <translation>分类合集</translation>
+        <translation>分类集</translation>
     </message>
     <message>
         <location filename="BrowserWindow.cpp" line="1862"/>
@@ -801,7 +801,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="BrowserWindow.cpp" line="4682"/>
         <source>Open in file manager</source>
-        <translation>用资源管理器打开文件</translation>
+        <translation>在文件管理器中打开</translation>
     </message>
     <message>
         <location filename="BrowserWindow.cpp" line="4685"/>
@@ -871,7 +871,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="CategoryLineEdit.h" line="41"/>
         <source> [Create New]</source>
-        <translation> [新建]</translation>
+        <translation> 「新建」</translation>
     </message>
 </context>
 <context>
@@ -944,7 +944,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <location filename="CategorySets.cpp" line="303"/>
         <location filename="CategorySets.cpp" line="446"/>
         <source>Name:</source>
-        <translation>名称:</translation>
+        <translation>名称：</translation>
     </message>
     <message>
         <location filename="CategorySets.cpp" line="373"/>
@@ -1195,7 +1195,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="CompareWidget.cpp" line="626"/>
         <source>Zoom 100%</source>
-        <translation>正常尺寸</translation>
+        <translation>实际尺寸 100%</translation>
     </message>
     <message>
         <location filename="CompareWidget.cpp" line="629"/>
@@ -1258,7 +1258,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="CompareWindow.cpp" line="52"/>
         <source>Bottom</source>
-        <translation>底</translation>
+        <translation>底部</translation>
     </message>
     <message>
         <location filename="CompareWindow.cpp" line="52"/>
@@ -1281,7 +1281,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="ContactSheetProcess.h" line="44"/>
         <source>Abort</source>
-        <translation>撤销</translation>
+        <translation>中止</translation>
     </message>
     <message>
         <location filename="ContactSheetProcess.h" line="44"/>
@@ -1510,7 +1510,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <location filename="DlgConvertColors.h" line="177"/>
         <location filename="DlgConvertColors.h" line="187"/>
         <source>None</source>
-        <translation>没有</translation>
+        <translation>无</translation>
     </message>
     <message>
         <location filename="DlgConvertColors.h" line="166"/>
@@ -1596,7 +1596,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="DlgConvertProcess.h" line="2553"/>
         <source>Set DPI</source>
-        <translation>设定 DPI</translation>
+        <translation>更改 DPI</translation>
     </message>
     <message>
         <location filename="DlgConvertProcess.h" line="2592"/>
@@ -1728,7 +1728,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="DlgConvertProcess.h" line="3141"/>
         <source>Amount</source>
-        <translation>值</translation>
+        <translation>波幅</translation>
     </message>
     <message>
         <location filename="DlgConvertProcess.h" line="3183"/>
@@ -1839,7 +1839,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <location filename="DlgOffset.h" line="104"/>
         <location filename="DlgConvertProcess.h" line="4776"/>
         <source>Offset</source>
-        <translation>偏置</translation>
+        <translation>偏移</translation>
     </message>
     <message>
         <location filename="DlgConvertProcess.h" line="4802"/>
@@ -1919,7 +1919,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="DlgConvertText.h" line="31"/>
         <source>Left</source>
-        <translation>左</translation>
+        <translation>左对齐</translation>
     </message>
     <message>
         <location filename="DlgConvertText.h" line="32"/>
@@ -1929,7 +1929,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="DlgConvertText.h" line="33"/>
         <source>Right</source>
-        <translation>右</translation>
+        <translation>右对齐</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="930"/>
@@ -2716,7 +2716,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="DlgBanner.ui" line="23"/>
         <source>&lt;html&gt;&lt;p&gt;All banner specifications (font, color, size, etc.) carry forward from the previously created banner. An exception is text size, which is calculated to &apos;Best fit&apos; for banner height.&lt;/p&gt;&lt;p&gt;You may select multiple images to apply the same banner to several images at once. Note that the text will be the same size in all images, then.&lt;/p&gt;&lt;table border=&quot;0&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot;&gt;&lt;tr&gt;&lt;th colspan=&quot;2&quot; align=&quot;left&quot; style=&quot;border-bottom:1px solid gray;padding-top:15px&quot;&gt;Shortcuts&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Ctrl+Plus/Minus&lt;/td&gt;&lt;td style=&quot;padding-left:15px&quot;&gt;Increase/decrease font size by 2 points&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Ctrl+Shift+Plus/Minus&lt;/td&gt;&lt;td style=&quot;padding-left:15px&quot;&gt;Increase/decrease banner size by 1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Ctrl+S&lt;/td&gt;&lt;td style=&quot;padding-left:15px&quot;&gt;Start banner creation&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;p&gt;横幅的各项设置（字体、颜色、大小等）沿用上次创建横幅时的设置。文字大小除外，文字大小会按［最佳适配］根据横幅高度计算。&lt;/p&gt;&lt;p&gt;你可以选择多张图像，一次为它们添加横幅。请注意，每张图像上的文字大小相同。&lt;/p&gt;&lt;table border=&quot;0&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot;&gt;&lt;tr&gt;&lt;th colspan=&quot;2&quot; align=&quot;left&quot; style=&quot;border-bottom:1px solid gray;padding-top:15px&quot;&gt;快捷键&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Ctrl+Plus/Minus&lt;/td&gt;&lt;td style=&quot;padding-left:15px&quot;&gt;字体大小增加/减少 2 磅&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Ctrl+Shift+Plus/Minus&lt;/td&gt;&lt;td style=&quot;padding-left:15px&quot;&gt;字体大小增加/减少 10%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Ctrl+S&lt;/td&gt;&lt;td style=&quot;padding-left:15px&quot;&gt;开始创建横幅&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;p&gt;横幅的各项设置（字体、颜色、大小等）沿用上次创建横幅时的设置。文字大小除外，程序会根据横幅高度按「最佳适配」计算文字大小。&lt;/p&gt;&lt;p&gt;你可以选择多张图像，一次为它们添加横幅。请注意，每张图像上的文字大小相同。&lt;/p&gt;&lt;table border=&quot;0&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot;&gt;&lt;tr&gt;&lt;th colspan=&quot;2&quot; align=&quot;left&quot; style=&quot;border-bottom:1px solid gray;padding-top:15px&quot;&gt;快捷键&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Ctrl+Plus/Minus&lt;/td&gt;&lt;td style=&quot;padding-left:15px&quot;&gt;字体大小增加/减少 2 磅&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Ctrl+Shift+Plus/Minus&lt;/td&gt;&lt;td style=&quot;padding-left:15px&quot;&gt;横幅大小增加/减少 1%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Ctrl+S&lt;/td&gt;&lt;td style=&quot;padding-left:15px&quot;&gt;开始创建横幅&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <location filename="DlgBanner.ui" line="177"/>
@@ -2909,7 +2909,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="DlgBatchResize.ui" line="636"/>
         <source>Use gamma correction</source>
-        <translation>使用 Gamma 纠正</translation>
+        <translation>使用 Gamma 校正</translation>
     </message>
     <message>
         <location filename="DlgBatchResize.ui" line="661"/>
@@ -2919,7 +2919,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="DlgBatchResize.ui" line="672"/>
         <source>Nearest Neighbour</source>
-        <translation>最近的相邻点</translation>
+        <translation>最近邻</translation>
     </message>
     <message>
         <location filename="DlgBatchResize.ui" line="677"/>
@@ -2971,7 +2971,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="DlgBatchResize.ui" line="102"/>
         <source>Output</source>
-        <translation>导出</translation>
+        <translation>输出</translation>
     </message>
     <message>
         <location filename="DlgBatchResize.ui" line="851"/>
@@ -3048,7 +3048,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <location filename="DlgBatchResize.cpp" line="143"/>
         <source>Same as original</source>
         <oldsource>As original</oldsource>
-        <translation>和原文件一样</translation>
+        <translation>与原文件相同</translation>
     </message>
     <message>
         <location filename="DlgBatchResize.ui" line="1027"/>
@@ -3233,13 +3233,13 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="DlgBatchResize.cpp" line="507"/>
         <source>Choose output pathname</source>
-        <translation>选择导出路径</translation>
+        <translation>选择输出路径</translation>
     </message>
     <message>
         <location filename="DlgBatchResize.cpp" line="590"/>
         <source>The &apos;Use multiple CPU Cores&apos; setting was disabled. This setting can&apos;t be combined with &apos;Ask&apos; mode or multipage PDF files.</source>
         <oldsource>The &apos;Use CPU Cores&apos; setting was disabled. This setting can&apos;t be combined with &apos;Ask&apos; mode or multipage PDF files.</oldsource>
-        <translation>“使用多个 CPU 内核”设置已禁用。此设置不能与［询问］模式或多页 PDF 文件组合使用。</translation>
+        <translation>「使用多个 CPU 内核」已禁用。此设置不能与「询问」模式或多页 PDF 文件同时使用。</translation>
     </message>
     <message>
         <location filename="DlgBatchResize.cpp" line="638"/>
@@ -3297,12 +3297,12 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="DlgBatchResize.cpp" line="706"/>
         <source>[Finished]</source>
-        <translation>[完成]</translation>
+        <translation>「完成」</translation>
     </message>
     <message>
         <location filename="DlgBatchResize.cpp" line="1379"/>
         <source>&lt;br&gt;XnResize is provided as freeware for private or commercial use. &lt;br&gt;You are granted the right to use and to make an unlimited number of copies of these software.&lt;br&gt;&lt;br&gt;These software are provided &quot;as-is&quot;.&lt;br&gt;No warranty of any kind is expressed or implied.&lt;br&gt;The author will not be liable for data loss, damages, loss of profits or any other kind of loss while using or misusing this software.&lt;br&gt;&lt;br&gt;Any suggestions, feedback and comments are welcome. </source>
-        <translation>&lt;br&gt;XnResize作为免费软件提供，供私人或商业使用。&lt;br&gt;您有权使用和制作这些软件的无限数量的副本。&lt;br&gt;&lt;br&gt;这些软件是“按原样”提供的。&lt;br&gt;没有任何明示或暗示的担保。&lt;br&gt;作者对数据丢失、损坏和，使用或误用本软件造成利润损失或任何其他损失。&lt;br&gt;&lt;br&gt;欢迎提出任何建议、反馈和意见。</translation>
+        <translation>&lt;br&gt;XnResize 是免费软件，可供个人或商业使用。&lt;br&gt;您有权使用本软件，并可不限数量地复制本软件。&lt;br&gt;&lt;br&gt;本软件按「原样」提供。&lt;br&gt;本软件不提供任何明示或默示的保证。&lt;br&gt;作者对使用或误用本软件造成的数据丢失、损坏、利润损失或其他任何损失不承担责任。&lt;br&gt;&lt;br&gt;欢迎提出任何建议、反馈和意见。 </translation>
     </message>
     <message>
         <location filename="DlgBatchResize.cpp" line="1426"/>
@@ -3440,7 +3440,7 @@ Do you want to overwrite it?</oldsource>
     <message>
         <location filename="DlgCapture.ui" line="86"/>
         <source>Rectangle</source>
-        <translation>方形区域</translation>
+        <translation>矩形</translation>
     </message>
     <message>
         <location filename="DlgCapture.ui" line="96"/>
@@ -3576,7 +3576,7 @@ Do you want to overwrite it?</oldsource>
         <location filename="DlgCategorySetsSettings.cpp" line="165"/>
         <location filename="DlgCategorySetsSettings.cpp" line="233"/>
         <source>Name:</source>
-        <translation>名称:</translation>
+        <translation>名称：</translation>
     </message>
     <message>
         <location filename="DlgCategorySetsSettings.cpp" line="148"/>
@@ -3655,7 +3655,7 @@ Do you want to overwrite it?</oldsource>
     <message>
         <location filename="DlgClean.ui" line="122"/>
         <source>All other &apos;APP&apos; markers</source>
-        <translation>所有其他软件标签</translation>
+        <translation>所有其他「APP」标记</translation>
     </message>
 </context>
 <context>
@@ -3831,12 +3831,12 @@ Do you want to overwrite it?</oldsource>
     <message>
         <location filename="DlgContactSheet.ui" line="365"/>
         <source>Horizontal spacing</source>
-        <translation>横向间隔</translation>
+        <translation>水平间距</translation>
     </message>
     <message>
         <location filename="DlgContactSheet.ui" line="372"/>
         <source>Vertical spacing</source>
-        <translation>纵向间隔</translation>
+        <translation>垂直间距</translation>
     </message>
     <message>
         <location filename="DlgContactSheet.ui" line="421"/>
@@ -3977,12 +3977,12 @@ Do you want to overwrite it?</oldsource>
     <message>
         <location filename="DlgContactSheet.cpp" line="356"/>
         <source>Page number</source>
-        <translation>页编号</translation>
+        <translation>页码</translation>
     </message>
     <message>
         <location filename="DlgContactSheet.cpp" line="358"/>
         <source>Page count</source>
-        <translation>页数统计</translation>
+        <translation>总页数</translation>
     </message>
     <message>
         <location filename="DlgContactSheet.cpp" line="360"/>
@@ -4058,7 +4058,7 @@ Do you want to overwrite it?</oldsource>
         <location filename="DlgConvert.cpp" line="2230"/>
         <source>&lt;br&gt;XnConvert is provided as freeware for private (non commercial), or educational use, including non-profit organization. &lt;br&gt;Company must purchase licenses to be able to use it.&lt;br&gt;&lt;br&gt;You are granted the right to use and to make an unlimited number of copies of these software.&lt;br&gt;&lt;br&gt;These software are provided &quot;as-is&quot;.&lt;br&gt;No warranty of any kind is expressed or implied.&lt;br&gt;The author will not be liable for data loss, damages, loss of profits or any other kind of loss while using or misusing this software.&lt;br&gt;&lt;br&gt;Any suggestions, feedback and comments are welcome. </source>
         <oldsource>&lt;br&gt;XnConvert is provided as freeware&lt;br&gt;&lt;br&gt;You are granted the right to use and to make an unlimited number of copies of these software.&lt;br&gt;&lt;br&gt;These software are provided &quot;as-is&quot;.&lt;br&gt;No warranty of any kind is expressed or implied.&lt;br&gt;The author will not be liable for data loss, damages, loss of profits or any other kind of loss while using or misusing this software.&lt;br&gt;&lt;br&gt;Any suggestions, feedback and comments are welcome. </oldsource>
-        <translation>&lt;br&gt;XnView以免费软件(Freeware)的方式提供。 &lt;br&gt;&lt;br&gt;您被授予可使用及不限套数复制这些软件的权利。&lt;br&gt;&lt;br&gt;这些软件如原样提供。&lt;br&gt;不做任何明示或暗示的保证。&lt;br&gt;作者不承担使用或误用此软件所导致资料的遗失损坏、利润损失或任何种类的损失。&lt;br&gt;&lt;br&gt;欢迎任何建议、回馈和意见。 </translation>
+        <translation>&lt;br&gt;XnConvert 是免费软件，可供个人非商业使用或用于教育目的，也可供非营利组织使用。&lt;br&gt;公司必须购买许可证才能使用本软件。&lt;br&gt;&lt;br&gt;您有权使用本软件，并可不限数量地复制本软件。&lt;br&gt;&lt;br&gt;本软件按「原样」提供。&lt;br&gt;本软件不提供任何明示或默示的保证。&lt;br&gt;作者对使用或误用本软件造成的数据丢失、损坏、利润损失或其他任何损失不承担责任。&lt;br&gt;&lt;br&gt;欢迎提出任何建议、反馈和意见。 </translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="2414"/>
@@ -4138,7 +4138,7 @@ Do you want to overwrite it?</source>
         <location filename="DlgConvert.cpp" line="3556"/>
         <location filename="DlgConvert.cpp" line="3558"/>
         <source>[Finished]</source>
-        <translation>[完成]</translation>
+        <translation>「完成」</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgConvert.cpp" line="3733"/>
@@ -4159,7 +4159,7 @@ Do you want to overwrite it?</source>
         <location filename="DlgConvert.cpp" line="3740"/>
         <source>%n hour(s) and </source>
         <translation>
-            <numerusform>%n 小时和 </numerusform>
+            <numerusform>%n 小时 </numerusform>
         </translation>
     </message>
     <message>
@@ -4171,7 +4171,7 @@ Do you want to overwrite it?</source>
         <location filename="DlgConvert.cpp" line="533"/>
         <location filename="DlgConvert.cpp" line="1284"/>
         <source>Same as original</source>
-        <translation>和原始文件一样</translation>
+        <translation>与原文件相同</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1114"/>
@@ -4459,7 +4459,7 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
     <message>
         <location filename="ConvertLogModel.cpp" line="364"/>
         <source>Ratio</source>
-        <translation>比率</translation>
+        <translation>大小变化率</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="364"/>
@@ -4503,7 +4503,7 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
         <location filename="ConvertLogModel.cpp" line="494"/>
         <location filename="DlgConvert.cpp" line="4738"/>
         <source>Input files:</source>
-        <translation>已输入文件：</translation>
+        <translation>输入文件：</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="494"/>
@@ -4639,7 +4639,7 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
     <message>
         <location filename="DlgConvert.cpp" line="4634"/>
         <source>loaded</source>
-        <translation>已加载</translation>
+        <translation>已载入</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="4664"/>
@@ -4701,7 +4701,7 @@ Do you want to overwrite it?</oldsource>
         <source>The &apos;Delete original&apos; option is enabled
 
 Do you want to continue?</source>
-        <translation>已启用［删除原文件］。
+        <translation>已启用「删除原文件」。
 
 是否继续？</translation>
     </message>
@@ -4717,14 +4717,14 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvert.cpp" line="3848"/>
         <source>Choose output pathname</source>
-        <translation>选择导出路径名称</translation>
+        <translation>选择输出路径</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3947"/>
         <source>You have the option &apos;keep original file if result is larger&apos; and some actions. 
 
 Do you want to continue?</source>
-        <translation>当前配置包含［结果较大时保留原始文件］选项及一些操作。
+        <translation>当前配置包含「当编码结果较大时，保留原始文件」选项及一些操作。
 
 是否继续？</translation>
     </message>
@@ -4732,7 +4732,7 @@ Do you want to continue?</source>
         <location filename="DlgConvert.cpp" line="4098"/>
         <source>The &apos;Use multiple CPU Cores&apos; setting was disabled. This setting can&apos;t be combined with &apos;Ask&apos; mode or multipage PDF files.</source>
         <oldsource>The &apos;Use CPU Cores&apos; setting was disabled. This setting can&apos;t be combined with &apos;Ask&apos; mode or multipage PDF files.</oldsource>
-        <translation>已关闭［使用多个 CPU 核心］。该设置无法与［询问］模式或多页 PDF 文件同时使用。</translation>
+        <translation>「使用多个 CPU 内核」已禁用。此设置不能与「询问」模式或多页 PDF 文件同时使用。</translation>
     </message>
 </context>
 <context>
@@ -4771,7 +4771,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertAspectPad.ui" line="19"/>
         <source>Ratio</source>
-        <translation>比率</translation>
+        <translation>目标比例</translation>
     </message>
     <message>
         <location filename="DlgConvertAspectPad.ui" line="50"/>
@@ -4814,17 +4814,17 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertAutoCrop.ui" line="135"/>
         <source>Bottom</source>
-        <translation>底部</translation>
+        <translation>下</translation>
     </message>
     <message>
         <location filename="DlgConvertAutoCrop.ui" line="184"/>
         <source>Top</source>
-        <translation>顶部</translation>
+        <translation>上</translation>
     </message>
     <message>
         <location filename="DlgConvertAutoCrop.ui" line="125"/>
         <source>Left</source>
-        <translation>左边</translation>
+        <translation>左</translation>
     </message>
     <message>
         <location filename="DlgConvertAutoCrop.ui" line="104"/>
@@ -4849,7 +4849,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertAutoCrop.ui" line="194"/>
         <source>Right</source>
-        <translation>右边</translation>
+        <translation>右</translation>
     </message>
     <message>
         <location filename="DlgConvertAutoCrop.ui" line="220"/>
@@ -5196,7 +5196,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertCanvas.ui" line="382"/>
         <source>Follow orientation</source>
-        <translation>遵从方向</translation>
+        <translation>跟随方向</translation>
     </message>
     <message>
         <location filename="DlgConvertCanvas.ui" line="401"/>
@@ -5806,7 +5806,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvert-old.ui" line="933"/>
         <source>Load image...</source>
-        <translation>读取图像…</translation>
+        <translation>加载图像…</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="315"/>
@@ -5842,7 +5842,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvert-old.ui" line="138"/>
         <source>Remove all</source>
-        <translation>移除所有</translation>
+        <translation>全部移除</translation>
     </message>
     <message>
         <location filename="DlgConvert-old.ui" line="162"/>
@@ -5869,13 +5869,13 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvert-old.ui" line="789"/>
         <source>You can switch between tabs with &apos;space&apos; key</source>
-        <translation>你可以使用&apos;空格&apos;键切换标签卡</translation>
+        <translation>按「空格」键可切换标签卡</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1329"/>
         <location filename="DlgConvert-old.ui" line="1617"/>
         <source>Clear the &apos;Input&apos; file(s)</source>
-        <translation>清除‘输入’文件</translation>
+        <translation>清空「输入」文件列表</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="658"/>
@@ -5980,7 +5980,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvert.ui" line="1570"/>
         <source>Add &apos;Convert with XnConvert&apos; to context menu</source>
-        <translation>将添加‘用 XnConvert 转换’添加到系统右键菜单</translation>
+        <translation>在右键菜单中添加「用 XnConvert 转换」</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1595"/>
@@ -6072,7 +6072,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertColors.ui" line="166"/>
         <source>Alpha</source>
-        <translation>alpha</translation>
+        <translation>Alpha</translation>
     </message>
     <message>
         <location filename="DlgConvertColors.ui" line="35"/>
@@ -6261,7 +6261,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertDesaturate.ui" line="191"/>
         <source>Magenta</source>
-        <translation>紫</translation>
+        <translation>品红</translation>
     </message>
     <message>
         <location filename="DlgConvertDesaturate.ui" line="220"/>
@@ -6330,7 +6330,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertExtractChan.ui" line="38"/>
         <source>Alpha</source>
-        <translation>alpha</translation>
+        <translation>Alpha</translation>
     </message>
 </context>
 <context>
@@ -6436,7 +6436,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertInnerFrame.ui" line="46"/>
         <source>Offset</source>
-        <translation>偏置</translation>
+        <translation>偏移</translation>
     </message>
     <message>
         <location filename="DlgConvertInnerFrame.ui" line="39"/>
@@ -6531,7 +6531,7 @@ Do you want to continue?</source>
         <location filename="DlgConvertLevels.ui" line="38"/>
         <source>Luminance</source>
         <oldsource>Luminosity</oldsource>
-        <translation>光度</translation>
+        <translation>亮度</translation>
     </message>
     <message>
         <location filename="DlgConvertLevels.ui" line="43"/>
@@ -6613,7 +6613,7 @@ Do you want to continue?</source>
         <location filename="DlgConvertMask.ui" line="129"/>
         <source>Stretch</source>
         <oldsource>Stretch mask</oldsource>
-        <translation>拉伸遮罩</translation>
+        <translation>拉伸</translation>
     </message>
     <message>
         <location filename="DlgConvertMask.ui" line="136"/>
@@ -6978,7 +6978,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertResize.ui" line="127"/>
         <source>Fit</source>
-        <translation>自动调整</translation>
+        <translation>适应</translation>
     </message>
     <message>
         <location filename="DlgConvertResize.ui" line="132"/>
@@ -6988,12 +6988,12 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertResize.ui" line="137"/>
         <source>Longest side</source>
-        <translation>长边</translation>
+        <translation>最长边</translation>
     </message>
     <message>
         <location filename="DlgConvertResize.ui" line="142"/>
         <source>Shortest side</source>
-        <translation>短边</translation>
+        <translation>最短边</translation>
     </message>
     <message>
         <location filename="DlgConvertResize.ui" line="147"/>
@@ -7020,7 +7020,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertResize.ui" line="185"/>
         <source>Image size</source>
-        <translation>图像大小</translation>
+        <translation>图像尺寸</translation>
     </message>
     <message>
         <location filename="DlgConvertResize.ui" line="283"/>
@@ -7062,7 +7062,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertResize.ui" line="391"/>
         <source>Use gamma correction</source>
-        <translation>使用 Gamma 纠正</translation>
+        <translation>使用 Gamma 校正</translation>
     </message>
     <message>
         <location filename="DlgConvertResize.ui" line="398"/>
@@ -7077,7 +7077,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertResize.ui" line="434"/>
         <source>Always</source>
-        <translation>永远</translation>
+        <translation>始终</translation>
     </message>
     <message>
         <location filename="DlgConvertResize.ui" line="439"/>
@@ -7092,12 +7092,12 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertResize.ui" line="486"/>
         <source>Resample</source>
-        <translation>重采样</translation>
+        <translation>重新采样</translation>
     </message>
     <message>
         <location filename="DlgConvertResize.ui" line="500"/>
         <source>Nearest Neighbour</source>
-        <translation>最短距离法</translation>
+        <translation>最近邻</translation>
     </message>
     <message>
         <location filename="DlgConvertResize.ui" line="505"/>
@@ -7147,7 +7147,7 @@ Do you want to continue?</source>
         <location filename="DlgConvertRotate.ui" line="17"/>
         <location filename="DlgConvertRotate.ui" line="69"/>
         <source>Angle</source>
-        <translation>度</translation>
+        <translation>角度</translation>
     </message>
     <message>
         <location filename="DlgConvertRotate.ui" line="62"/>
@@ -7172,7 +7172,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertRotate.ui" line="188"/>
         <source>Auto crop</source>
-        <translation>自动裁切</translation>
+        <translation>自动裁剪</translation>
     </message>
     <message>
         <location filename="DlgConvertRotate.ui" line="195"/>
@@ -7500,12 +7500,12 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertText.ui" line="807"/>
         <source>Offset X</source>
-        <translation>X 偏置</translation>
+        <translation>X 偏移</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="824"/>
         <source>Offset Y</source>
-        <translation>Y 偏置</translation>
+        <translation>Y 偏移</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="841"/>
@@ -7523,7 +7523,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvertUnsharp.ui" line="72"/>
         <source>Amount</source>
-        <translation>总值</translation>
+        <translation>强度</translation>
     </message>
     <message>
         <location filename="DlgConvertUnsharp.ui" line="119"/>
@@ -7631,7 +7631,7 @@ Do you want to continue?</source>
         <location filename="DlgConvertWatermark.ui" line="103"/>
         <source>Longest side</source>
         <oldsource>Largest size</oldsource>
-        <translation>长边</translation>
+        <translation>最长边</translation>
     </message>
     <message>
         <location filename="DlgConvertWatermark.ui" line="108"/>
@@ -7782,7 +7782,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgCreateMulti.ui" line="191"/>
         <source>Directory</source>
-        <translation>目录</translation>
+        <translation>文件夹</translation>
     </message>
     <message>
         <location filename="DlgCreateMulti.ui" line="233"/>
@@ -7925,7 +7925,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgCulling.cpp" line="201"/>
         <source>Presets:</source>
-        <translation>预设:</translation>
+        <translation>预设：</translation>
     </message>
     <message>
         <location filename="DlgCulling.cpp" line="205"/>
@@ -8205,7 +8205,7 @@ Do you want to continue?</source>
         <location filename="DlgCurves.ui" line="22"/>
         <source>Luminance</source>
         <oldsource>Luminosity</oldsource>
-        <translation>明度</translation>
+        <translation>亮度</translation>
     </message>
     <message>
         <location filename="DlgCurves.ui" line="35"/>
@@ -8397,7 +8397,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgEditEXIF.ui" line="383"/>
         <source>Orientation</source>
-        <translation>方向</translation>
+        <translation>图像方向</translation>
     </message>
     <message>
         <location filename="DlgEditEXIF.ui" line="391"/>
@@ -8592,7 +8592,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgEditXMP.ui" line="156"/>
         <source>Clear all fields</source>
-        <translation>清空所有输入框</translation>
+        <translation>清空所有字段</translation>
     </message>
     <message>
         <location filename="DlgEditXMP.ui" line="163"/>
@@ -8621,7 +8621,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgEditXMP.cpp" line="142"/>
         <source>Field values are not loaded because &apos;Do not load field values&apos; is checked</source>
-        <translation>已勾选［不加载字段值］，因此未载入字段值</translation>
+        <translation>已勾选「不加载字段值」，因此未加载字段值</translation>
     </message>
     <message>
         <location filename="DlgEditXMP.cpp" line="257"/>
@@ -8907,7 +8907,7 @@ Please make sure that files are not read-only!</oldsource>
     <message>
         <location filename="DlgExport.cpp" line="313"/>
         <source>Black&amp;White</source>
-        <translation>黑与白(&amp;W)</translation>
+        <translation>黑白(&amp;W)</translation>
     </message>
     <message>
         <location filename="DlgExport.cpp" line="315"/>
@@ -8952,7 +8952,7 @@ Please make sure that files are not read-only!</oldsource>
     <message>
         <location filename="DlgExport.cpp" line="348"/>
         <source>None</source>
-        <translation>没有</translation>
+        <translation>无</translation>
     </message>
     <message>
         <location filename="DlgExport.cpp" line="348"/>
@@ -9105,7 +9105,7 @@ Please make sure that files are not read-only!</oldsource>
         <location filename="DlgExport.ui" line="430"/>
         <source>Subsampling</source>
         <oldsource>Subsampling factor</oldsource>
-        <translation>二次采样系数</translation>
+        <translation>二次采样</translation>
     </message>
     <message>
         <location filename="DlgExport.ui" line="441"/>
@@ -9125,7 +9125,7 @@ Please make sure that files are not read-only!</oldsource>
     <message>
         <location filename="DlgExport.ui" line="582"/>
         <source>Edit palette...</source>
-        <translation>编辑彩色地图…</translation>
+        <translation>编辑调色板…</translation>
     </message>
     <message>
         <location filename="DlgExport.ui" line="451"/>
@@ -9234,12 +9234,12 @@ Please make sure that files are not read-only!</oldsource>
     <message>
         <location filename="DlgFileAssociation.ui" line="56"/>
         <source>Select none</source>
-        <translation>全部取消选择</translation>
+        <translation>取消选择</translation>
     </message>
     <message>
         <location filename="DlgFileAssociation.ui" line="63"/>
         <source>Select all</source>
-        <translation>选择全部</translation>
+        <translation>全选</translation>
     </message>
     <message>
         <location filename="DlgFileAssociation.ui" line="87"/>
@@ -9307,7 +9307,7 @@ Please try to start with admin rights.</source>
     <message>
         <location filename="DlgFileListing.ui" line="95"/>
         <source>Text</source>
-        <translation>文字</translation>
+        <translation>文本</translation>
     </message>
     <message>
         <location filename="DlgFileListing.ui" line="116"/>
@@ -9317,7 +9317,7 @@ Please try to start with admin rights.</source>
     <message>
         <location filename="DlgFileListing.ui" line="179"/>
         <source>Include subfolders</source>
-        <translation>包括子目录</translation>
+        <translation>包含子文件夹</translation>
     </message>
     <message>
         <location filename="DlgFileListing.ui" line="186"/>
@@ -9411,7 +9411,7 @@ Please try to start with admin rights.</source>
     <message>
         <location filename="DlgFileReplace.ui" line="494"/>
         <source>Do this for &amp;all conflicts</source>
-        <translation type="unfinished"></translation>
+        <translation>对所有冲突执行相同操作(&amp;A)</translation>
     </message>
     <message>
         <location filename="DlgFileReplace.ui" line="524"/>
@@ -9526,7 +9526,7 @@ Please try to start with admin rights.</source>
     <message>
         <location filename="DlgFtp.cpp" line="239"/>
         <source>Abort</source>
-        <translation>取消</translation>
+        <translation>中止</translation>
     </message>
     <message>
         <location filename="DlgFtp.cpp" line="241"/>
@@ -9596,7 +9596,7 @@ Please try to start with admin rights.</source>
     <message>
         <location filename="DlgFtp.cpp" line="566"/>
         <source>Logged onto %1.</source>
-        <translation>已登录 %1。</translation>
+        <translation>已登录到 %1。</translation>
     </message>
     <message>
         <location filename="DlgFtp.cpp" line="605"/>
@@ -9669,7 +9669,7 @@ Please try to start with admin rights.</source>
     <message>
         <location filename="DlgFtp.ui" line="131"/>
         <source>X</source>
-        <translation>X</translation>
+        <translation>×</translation>
     </message>
 </context>
 <context>
@@ -9677,7 +9677,7 @@ Please try to start with admin rights.</source>
     <message>
         <location filename="DlgFtp.h" line="100"/>
         <source>Abort</source>
-        <translation>中断</translation>
+        <translation>中止</translation>
     </message>
     <message>
         <location filename="DlgFtp.h" line="206"/>
@@ -9790,7 +9790,7 @@ Please try to start with admin rights.</source>
         <location filename="DlgGrid.ui" line="97"/>
         <location filename="DlgGrid.ui" line="210"/>
         <source>Spacing</source>
-        <translation>间隔</translation>
+        <translation>间距</translation>
     </message>
     <message>
         <location filename="DlgGrid.ui" line="82"/>
@@ -9826,7 +9826,7 @@ Please try to start with admin rights.</source>
         <location filename="DlgGrid.ui" line="166"/>
         <location filename="DlgGrid.ui" line="252"/>
         <source>Offset</source>
-        <translation>偏置</translation>
+        <translation>偏移</translation>
     </message>
     <message>
         <location filename="DlgGrid.ui" line="178"/>
@@ -9846,7 +9846,7 @@ Please try to start with admin rights.</source>
     <message>
         <location filename="DlgGrid.ui" line="348"/>
         <source>Thickness</source>
-        <translation>厚度</translation>
+        <translation>线宽</translation>
     </message>
     <message>
         <location filename="DlgGrid.ui" line="362"/>
@@ -9895,7 +9895,7 @@ Please try to start with admin rights.</source>
     <message>
         <location filename="DlgHotFolder.ui" line="32"/>
         <source>Pathname</source>
-        <translation>路径名称</translation>
+        <translation>路径</translation>
     </message>
     <message>
         <location filename="DlgHotFolder.ui" line="42"/>
@@ -9915,7 +9915,7 @@ Please try to start with admin rights.</source>
     <message>
         <location filename="DlgHotFolder.h" line="73"/>
         <source>Choose a directory</source>
-        <translation>请选择一个目录</translation>
+        <translation>选择文件夹</translation>
     </message>
 </context>
 <context>
@@ -9942,7 +9942,7 @@ The internal folder structure will be flattered. </oldsource>
     <message>
         <location filename="DlgImport.ui" line="38"/>
         <source>Include subfolders</source>
-        <translation>包括子文件夹</translation>
+        <translation>包含子文件夹</translation>
     </message>
     <message>
         <location filename="DlgImport.ui" line="121"/>
@@ -9960,12 +9960,12 @@ Subfolders will be created. </source>
     <message>
         <location filename="DlgImport.ui" line="58"/>
         <source>Sort by</source>
-        <translation>排列方式</translation>
+        <translation>排序方式</translation>
     </message>
     <message>
         <location filename="DlgImport.ui" line="104"/>
         <source>Transfer files with no EXIF to &apos;Other Files&apos; folder</source>
-        <translation>将没有 EXIF 信息的文件传输到［其他文件］文件夹</translation>
+        <translation>将没有 EXIF 信息的文件传输到「其他文件」文件夹</translation>
     </message>
     <message>
         <location filename="DlgImport.ui" line="111"/>
@@ -10013,7 +10013,7 @@ Subfolders will be created. </source>
     <message>
         <location filename="DlgImport.ui" line="377"/>
         <source>Filter</source>
-        <translation>过滤器</translation>
+        <translation>筛选</translation>
     </message>
     <message>
         <location filename="DlgImport.ui" line="385"/>
@@ -10038,7 +10038,7 @@ Subfolders will be created. </source>
     <message>
         <location filename="DlgImport.ui" line="101"/>
         <source>The &apos;Other Files&apos; folder if doesn&apos;t exist will be created as a subfolder of destination.</source>
-        <translation>若［其他文件］文件夹不存在，会在目标文件夹下创建。</translation>
+        <translation>若「其他文件」文件夹不存在，会在目标文件夹下创建。</translation>
     </message>
     <message>
         <location filename="DlgImport.ui" line="191"/>
@@ -10195,12 +10195,12 @@ Subfolders will be created. </source>
     <message>
         <location filename="DlgIptc.cpp" line="324"/>
         <source>If you want to edit XMP metadata, please check the new &apos;Edit XMP&apos; dialog. </source>
-        <translation>如果要编辑 XMP 元数据, 请检查新的［编辑 XMP］对话框. </translation>
+        <translation>如需编辑 XMP 元数据，请查看新的「编辑 XMP」对话框。 </translation>
     </message>
     <message>
         <location filename="DlgIptc.cpp" line="368"/>
         <source>Field values are not loaded because &apos;Do not load field values&apos; is checked</source>
-        <translation>已勾选［不加载字段值］，因此未载入字段值</translation>
+        <translation>已勾选「不加载字段值」，因此未加载字段值</translation>
     </message>
     <message>
         <location filename="DlgIptc.cpp" line="1718"/>
@@ -10332,17 +10332,17 @@ Please make sure that files are not read-only!</oldsource>
         <location filename="DlgIptc.ui" line="882"/>
         <source>Clear all fields</source>
         <translatorcomment>tbc</translatorcomment>
-        <translation>清空所有栏目</translation>
+        <translation>清空所有字段</translation>
     </message>
     <message>
         <location filename="DlgIptc.ui" line="44"/>
         <source>Caption</source>
-        <translation>说明</translation>
+        <translation>图像说明</translation>
     </message>
     <message>
         <location filename="DlgIptc.ui" line="90"/>
         <source>Keywords</source>
-        <translation>关键字</translation>
+        <translation>关键词</translation>
     </message>
     <message>
         <location filename="DlgIptc.ui" line="102"/>
@@ -10439,7 +10439,7 @@ Please make sure that files are not read-only!</oldsource>
     <message>
         <location filename="DlgIptc.ui" line="716"/>
         <source>Multiple selection</source>
-        <translation>复选</translation>
+        <translation>允许多选</translation>
     </message>
     <message>
         <location filename="DlgIptc.ui" line="725"/>
@@ -10459,7 +10459,7 @@ Please make sure that files are not read-only!</oldsource>
     <message>
         <location filename="DlgIptc.ui" line="739"/>
         <source>Replace only if original value is empty</source>
-        <translation>仅当原值为空是替换</translation>
+        <translation>仅当原值为空时替换</translation>
     </message>
     <message>
         <location filename="DlgIptc.ui" line="664"/>
@@ -10508,7 +10508,7 @@ Please make sure that files are not read-only!</oldsource>
     <message>
         <location filename="DlgIptcTemplate.ui" line="20"/>
         <source>Name:</source>
-        <translation>文件名:</translation>
+        <translation>文件名：</translation>
     </message>
     <message>
         <location filename="DlgIptcTemplate.ui" line="41"/>
@@ -10537,7 +10537,7 @@ Please make sure that files are not read-only!</oldsource>
         <location filename="DlgKeywordProperties.ui" line="14"/>
         <source>Properties</source>
         <oldsource>Keyword properties</oldsource>
-        <translation>关键字属性</translation>
+        <translation>属性</translation>
     </message>
     <message>
         <location filename="DlgKeywordProperties.ui" line="20"/>
@@ -10557,7 +10557,7 @@ Please make sure that files are not read-only!</oldsource>
     <message>
         <location filename="DlgKeywordProperties.ui" line="50"/>
         <source>Shortcut</source>
-        <translation>快捷方式</translation>
+        <translation>快捷键</translation>
     </message>
     <message>
         <location filename="DlgKeywordProperties.ui" line="95"/>
@@ -10654,7 +10654,7 @@ Please make sure that files are not read-only!</oldsource>
     <message>
         <location filename="DlgMessage.cpp" line="77"/>
         <source>Catalog</source>
-        <translation>缓存</translation>
+        <translation>缓存数据库</translation>
     </message>
     <message>
         <location filename="DlgMessage.cpp" line="79"/>
@@ -10682,7 +10682,7 @@ Please make sure that files are not read-only!</oldsource>
     <message>
         <location filename="DlgNew.ui" line="85"/>
         <source>DPI</source>
-        <translation>分辨率(DPI)</translation>
+        <translation>DPI</translation>
     </message>
     <message>
         <location filename="DlgNew.ui" line="106"/>
@@ -10742,7 +10742,7 @@ Please make sure that files are not read-only!</oldsource>
     <message>
         <location filename="DlgOpenWith.ui" line="100"/>
         <source>Select all</source>
-        <translation>选择所有</translation>
+        <translation>全选</translation>
     </message>
     <message>
         <location filename="DlgOpenWith.ui" line="77"/>
@@ -10967,7 +10967,7 @@ Do you want to write them?</source>
     <message>
         <location filename="DlgPlugins.cpp" line="50"/>
         <source>Abort</source>
-        <translation>放弃</translation>
+        <translation>中止</translation>
     </message>
     <message>
         <location filename="DlgPlugins.cpp" line="76"/>
@@ -11094,7 +11094,7 @@ Do you want to write them?</source>
     <message>
         <location filename="DlgPrint.ui" line="284"/>
         <source>Vertical spacing</source>
-        <translation>垂直间隔</translation>
+        <translation>垂直间距</translation>
     </message>
     <message>
         <location filename="DlgPrint.ui" line="305"/>
@@ -11104,7 +11104,7 @@ Do you want to write them?</source>
     <message>
         <location filename="DlgPrint.ui" line="312"/>
         <source>Horizontal spacing</source>
-        <translation>水平间隔</translation>
+        <translation>水平间距</translation>
     </message>
     <message>
         <location filename="DlgPrint.ui" line="319"/>
@@ -11190,7 +11190,7 @@ Do you want to write them?</source>
     <message>
         <location filename="DlgPrint.ui" line="489"/>
         <source>Bottom</source>
-        <translation>底</translation>
+        <translation>下</translation>
     </message>
     <message>
         <location filename="DlgPrint.ui" line="496"/>
@@ -11384,12 +11384,12 @@ Do you want to write them?</source>
     <message>
         <location filename="DlgPrint.cpp" line="1627"/>
         <source>Page number</source>
-        <translation>页数</translation>
+        <translation>页码</translation>
     </message>
     <message>
         <location filename="DlgPrint.cpp" line="1629"/>
         <source>Page count</source>
-        <translation>页面统计</translation>
+        <translation>总页数</translation>
     </message>
     <message>
         <location filename="DlgPrint.cpp" line="1631"/>
@@ -11412,7 +11412,7 @@ Do you want to write them?</source>
     <message>
         <location filename="DlgProcess.cpp" line="56"/>
         <source>Zoom 100%</source>
-        <translation>正常尺寸</translation>
+        <translation>实际尺寸 100%</translation>
     </message>
     <message>
         <location filename="DlgProcess.cpp" line="58"/>
@@ -11435,7 +11435,7 @@ Do you want to write them?</source>
     <message>
         <location filename="DlgProcess.ui" line="24"/>
         <source>Presets:</source>
-        <translation>预设:</translation>
+        <translation>预设：</translation>
     </message>
     <message>
         <location filename="DlgProcess.ui" line="38"/>
@@ -11461,7 +11461,7 @@ Do you want to write them?</source>
     <message>
         <location filename="DlgProcess.ui" line="150"/>
         <source>Load last used settings</source>
-        <translation type="unfinished"></translation>
+        <translation>加载上次使用的设置</translation>
     </message>
     <message>
         <location filename="DlgProcess.ui" line="157"/>
@@ -11794,7 +11794,7 @@ Thank you for purchasing %1.</source>
         <source>Plugin is not installed. 
 Please install it via Tools › Plugins</source>
         <translation>插件未安装。
-请通过［工具］›［插件］安装。</translation>
+请通过「工具 › 插件」安装。</translation>
     </message>
 </context>
 <context>
@@ -11852,13 +11852,13 @@ Do you want to remove them?</source>
     <message>
         <location filename="DlgRename.cpp" line="1420"/>
         <source>Delete preset &apos;%1&apos;?</source>
-        <translation>是否删除预设“%1”？</translation>
+        <translation>是否删除预设「%1」？</translation>
     </message>
     <message>
         <location filename="DlgRename.cpp" line="1448"/>
         <source>Do you want to delete all your name templates?</source>
         <oldsource>Do you want to delete all your template&apos;s name?</oldsource>
-        <translation>是否想要删除您的命名模板?</translation>
+        <translation>是否删除所有命名模板？</translation>
     </message>
 </context>
 <context>
@@ -12004,7 +12004,7 @@ Do you want to remove them?</source>
     <message>
         <location filename="DlgRename.ui" line="351"/>
         <source>Remove all</source>
-        <translation>全部删除</translation>
+        <translation>全部移除</translation>
     </message>
     <message>
         <location filename="DlgRename.ui" line="441"/>
@@ -12056,7 +12056,7 @@ Do you want to remove them?</source>
     <message>
         <location filename="DlgRenameDup.ui" line="52"/>
         <source>Always</source>
-        <translation>一直</translation>
+        <translation>始终</translation>
     </message>
     <message>
         <location filename="DlgRenameDup.ui" line="59"/>
@@ -12066,7 +12066,7 @@ Do you want to remove them?</source>
     <message>
         <location filename="DlgRenameDup.ui" line="69"/>
         <source>Replace &apos;#&apos; with</source>
-        <translation>替换&apos;#&apos;</translation>
+        <translation>将「#」替换为</translation>
     </message>
     <message>
         <location filename="DlgRenameDup.ui" line="75"/>
@@ -12138,7 +12138,7 @@ Do you want to remove them?</source>
     <message>
         <location filename="DlgResize.ui" line="22"/>
         <source>Presets:</source>
-        <translation>预设:</translation>
+        <translation>预设：</translation>
     </message>
     <message>
         <location filename="DlgResize.ui" line="39"/>
@@ -12175,7 +12175,7 @@ Do you want to remove them?</source>
     <message>
         <location filename="DlgResize.ui" line="113"/>
         <source>Load &apos;Default values&apos;</source>
-        <translation>加载 &quot;默认值&quot;</translation>
+        <translation>加载「默认值」</translation>
     </message>
     <message>
         <location filename="DlgResize.ui" line="163"/>
@@ -12185,7 +12185,7 @@ Do you want to remove them?</source>
     <message>
         <location filename="DlgResize.ui" line="177"/>
         <source>Size (pixels)</source>
-        <translation>尺寸(像素)</translation>
+        <translation>尺寸（像素）</translation>
     </message>
     <message>
         <location filename="DlgResize.ui" line="182"/>
@@ -12232,7 +12232,7 @@ Do you want to remove them?</source>
     <message>
         <location filename="DlgResize.ui" line="387"/>
         <source>Nearest Neighbour</source>
-        <translation>临近像素</translation>
+        <translation>最近邻</translation>
     </message>
     <message>
         <location filename="DlgResize.ui" line="392"/>
@@ -12242,7 +12242,7 @@ Do you want to remove them?</source>
     <message>
         <location filename="DlgResize.ui" line="416"/>
         <source>Use gamma correction</source>
-        <translation>使用Gamma纠正</translation>
+        <translation>使用 Gamma 校正</translation>
     </message>
     <message>
         <location filename="DlgResize.ui" line="425"/>
@@ -12282,7 +12282,7 @@ Do you want to remove them?</source>
     <message>
         <location filename="DlgResize.ui" line="555"/>
         <source>Resolution</source>
-        <translation>单位</translation>
+        <translation>分辨率</translation>
     </message>
     <message>
         <location filename="DlgResize.ui" line="570"/>
@@ -12515,7 +12515,7 @@ Do you want to remove them?</source>
     <message>
         <location filename="DlgSearch.ui" line="499"/>
         <source>Abort</source>
-        <translation>放弃</translation>
+        <translation>中止</translation>
     </message>
     <message>
         <location filename="DlgSearch.ui" line="102"/>
@@ -12612,7 +12612,7 @@ Do you want to remove them?</source>
     <message>
         <location filename="DlgSearchProgress.cpp" line="56"/>
         <source>Files found (%1):</source>
-        <translation>找到的文件（%1）:</translation>
+        <translation>找到的文件（%1）：</translation>
     </message>
     <message>
         <location filename="DlgSearchProgress.cpp" line="88"/>
@@ -12638,7 +12638,7 @@ Do you want to remove them?</source>
     <message>
         <location filename="DlgSearchProgress.ui" line="31"/>
         <source>Current pathname:</source>
-        <translation>当前的路径:</translation>
+        <translation>当前的路径：</translation>
     </message>
 </context>
 <context>
@@ -12796,7 +12796,7 @@ Do you want to remove them?</source>
     <message>
         <location filename="DlgSettingsBrowser.ui" line="118"/>
         <source>Show &apos;Desktop&apos; in folder tree</source>
-        <translation>在文件夹树中显示［桌面］</translation>
+        <translation>在文件夹树中显示「桌面」</translation>
     </message>
     <message>
         <location filename="DlgSettingsBrowser.ui" line="125"/>
@@ -12877,7 +12877,7 @@ Do you want to remove them?</source>
     <message>
         <location filename="DlgSettingsBrowser.ui" line="365"/>
         <source>Thumbnails + Details</source>
-        <translation>缩略图 + 详情</translation>
+        <translation>缩略图 + 详细信息</translation>
     </message>
     <message>
         <location filename="DlgSettingsBrowser.ui" line="270"/>
@@ -13040,7 +13040,7 @@ Do you want to remove them?</source>
     <message>
         <location filename="DlgSettingsCache.cpp" line="167"/>
         <source>Database [catalog: %1 %2 - metadata: %5 %6 - thumbnails: %3 %4]</source>
-        <translation>数据库［缓存数据库：%1 %2 - 元数据：%5 %6 - 缩略图：%3 %4］</translation>
+        <translation>数据库「缓存数据库：%1 %2 - 元数据：%5 %6 - 缩略图：%3 %4」</translation>
     </message>
     <message>
         <location filename="DlgSettingsCache.cpp" line="272"/>
@@ -13064,10 +13064,10 @@ Do you want to remove them?</source>
 Do it only if you want to share same folder between several computers. 
 
 Do you want to change the &apos;base path&apos;?</source>
-        <translation>更改［基准路径］可能使缓存数据库中的记录与文件失去关联。
+        <translation>更改「文件基准路径」可能使缓存数据库中的记录与文件失去关联。
 仅当多台计算机需要共享同一个文件夹时才更改此路径。
 
-是否更改［基准路径］？</translation>
+是否更改「文件基准路径」？</translation>
     </message>
     <message>
         <location filename="DlgSettingsCache.cpp" line="452"/>
@@ -13176,7 +13176,7 @@ Do you want to remove entries assigned to a category?</oldsource>
     <message>
         <location filename="DlgSettingsCache.ui" line="36"/>
         <source>Catalog</source>
-        <translation>分类</translation>
+        <translation>缓存数据库</translation>
     </message>
     <message>
         <location filename="DlgSettingsCache.ui" line="42"/>
@@ -13228,7 +13228,7 @@ Do you want to remove entries assigned to a category?</oldsource>
         <location filename="DlgSettingsCache.ui" line="354"/>
         <source>Directory</source>
         <oldsource>Cached directory</oldsource>
-        <translation>缓存目录</translation>
+        <translation>文件夹</translation>
     </message>
     <message>
         <location filename="DlgSettingsCache.ui" line="359"/>
@@ -13331,7 +13331,7 @@ Do you want to remove entries assigned to a category?</oldsource>
     <message>
         <location filename="DlgSettings.ui" line="30"/>
         <source>Filter</source>
-        <translation>过滤器</translation>
+        <translation>筛选</translation>
     </message>
 </context>
 <context>
@@ -13393,7 +13393,7 @@ Thumbnail</source>
     <message>
         <location filename="DlgSettingsFilelist.cpp" line="292"/>
         <source>Archives</source>
-        <translation>档案</translation>
+        <translation>压缩文件</translation>
     </message>
     <message>
         <location filename="DlgSettingsFilelist.cpp" line="293"/>
@@ -13403,7 +13403,7 @@ Thumbnail</source>
     <message>
         <location filename="DlgSettingsFilelist.cpp" line="294"/>
         <source>Parent folder (&apos;..&apos;)</source>
-        <translation>父文件夹(&apos;…&apos;)</translation>
+        <translation>父文件夹（「..」）</translation>
     </message>
     <message>
         <location filename="DlgSettingsFilelist.cpp" line="295"/>
@@ -13481,7 +13481,7 @@ Thumbnail</source>
     <message>
         <location filename="DlgSettingsFilelist.ui" line="66"/>
         <source>Always</source>
-        <translation>总是</translation>
+        <translation>始终</translation>
     </message>
     <message>
         <location filename="DlgSettingsFilelist.ui" line="71"/>
@@ -13563,7 +13563,7 @@ Thumbnail</source>
         <source>Used by Filter › Custom</source>
         <oldsource>Used by Filter&gt;Custom</oldsource>
         <translatorcomment>是指在浏览器模式菜单的“筛选”-》“自定义”？？？</translatorcomment>
-        <translation>用于 筛选 › 自定义</translation>
+        <translation>用于「筛选 › 自定义」</translation>
     </message>
 </context>
 <context>
@@ -13581,7 +13581,7 @@ Thumbnail</source>
     <message>
         <location filename="DlgSettingsFormat.ui" line="80"/>
         <source>Select all</source>
-        <translation>选择全部</translation>
+        <translation>全选</translation>
     </message>
     <message>
         <location filename="DlgSettingsFormat.ui" line="87"/>
@@ -13804,7 +13804,7 @@ Thumbnail</source>
     <message>
         <location filename="DlgSettingsGeneral.ui" line="488"/>
         <source>Directory</source>
-        <translation>目录</translation>
+        <translation>文件夹</translation>
     </message>
     <message>
         <location filename="DlgSettingsGeneral.ui" line="392"/>
@@ -13834,12 +13834,12 @@ Thumbnail</source>
     <message>
         <location filename="DlgSettingsGeneral.ui" line="565"/>
         <source>Save as copy for &apos;Save&apos; action</source>
-        <translation>执行［保存］时存为副本</translation>
+        <translation>执行「保存」时存为副本</translation>
     </message>
     <message>
         <location filename="DlgSettingsGeneral.ui" line="579"/>
         <source>For &apos;Save as&apos;, use original format</source>
-        <translation>［另存为］时使用原文件格式</translation>
+        <translation>「另存为」时使用原文件格式</translation>
     </message>
     <message>
         <location filename="DlgSettingsGeneral.ui" line="759"/>
@@ -13902,7 +13902,7 @@ Thumbnail</source>
     <message>
         <location filename="DlgSettingsGeneral.ui" line="572"/>
         <source>For &apos;Save as&apos;, use original pathname</source>
-        <translation>［另存为］时使用原始路径</translation>
+        <translation>「另存为」时使用原始路径</translation>
     </message>
     <message>
         <location filename="DlgSettingsGeneral.ui" line="84"/>
@@ -14145,7 +14145,7 @@ Thumbnail</source>
         <location filename="DlgSettingsIntegration.cpp" line="157"/>
         <location filename="DlgSettingsIntegration.cpp" line="158"/>
         <source>Browse with XnViewMP</source>
-        <translation>使用 XnViewMP 浏览</translation>
+        <translation>用 XnView MP 浏览</translation>
     </message>
     <message>
         <location filename="DlgSettingsIntegration.cpp" line="420"/>
@@ -14194,7 +14194,7 @@ Thumbnail</source>
         <location filename="DlgSettingsIntegration.ui" line="51"/>
         <source>Add &apos;Browse with XnViewMP&apos; to context menu</source>
         <oldsource>Add &apos;Browse with XnViewMP&apos; to context menu (requires admin rights)</oldsource>
-        <translation>在右键菜单中添加［用 XnView MP 浏览］</translation>
+        <translation>在右键菜单中添加「用 XnView MP 浏览」</translation>
     </message>
     <message>
         <location filename="DlgSettingsIntegration.ui" line="58"/>
@@ -14216,7 +14216,7 @@ Thumbnail</source>
     <message>
         <location filename="DlgSettingsIntegration.ui" line="118"/>
         <source>Open &apos;Default Apps&apos;...</source>
-        <translation>打开［默认应用］…</translation>
+        <translation>打开「默认应用」…</translation>
     </message>
     <message>
         <location filename="DlgSettingsIntegration.ui" line="154"/>
@@ -14398,7 +14398,7 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsInterface.ui" line="118"/>
         <source>Purge &apos;Recent files and folders&apos; on exit</source>
-        <translation>退出时清理&quot;最近的文件&quot;记录</translation>
+        <translation>退出时清空「最近的文件和文件夹」</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="221"/>
@@ -14535,7 +14535,7 @@ Do you want to reassign?</source>
         <location filename="DlgSettingsInterface.ui" line="1522"/>
         <source>Browser</source>
         <oldsource>Browse mode</oldsource>
-        <translation>浏览器模式</translation>
+        <translation>浏览器</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="645"/>
@@ -14944,7 +14944,7 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsInterface.ui" line="2166"/>
         <source>Zoom &amp;&amp; pan: move like a magnifier</source>
-        <translation type="unfinished"></translation>
+        <translation>缩放 &amp;&amp; 平移：像放大镜一样移动</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="2202"/>
@@ -15262,7 +15262,7 @@ Do you want to reassign?</source>
         <location filename="DlgSettingsThumbnail.ui" line="117"/>
         <source>Use sharpen</source>
         <oldsource>Sharpen thumbnail</oldsource>
-        <translation>锐化缩略图</translation>
+        <translation>启用锐化</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="124"/>
@@ -15273,7 +15273,7 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="133"/>
         <source>Use gamma correction</source>
-        <translation>使用 Gamma 纠正</translation>
+        <translation>使用 Gamma 校正</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="173"/>
@@ -15293,12 +15293,12 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="483"/>
         <source>Top</source>
-        <translation>顶</translation>
+        <translation>顶部</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="493"/>
         <source>Bottom</source>
-        <translation>底</translation>
+        <translation>底部</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="684"/>
@@ -15354,7 +15354,7 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1244"/>
         <source>Lines under the filename in Browser &gt; View &gt; View as &gt; Thumbnails + Details.</source>
-        <translation>使用「浏览器 &gt; 查看 &gt; 查看方式 &gt; 缩略图 + 详细信息」时，显示在文件名下方的各行内容。</translation>
+        <translation>使用「浏览器 › 查看 › 查看方式 › 缩略图 + 详细信息」时，显示在文件名下方的各行内容。</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1256"/>
@@ -15523,7 +15523,7 @@ Do you want to reassign?</source>
         <location filename="DlgSettingsThumbnail.ui" line="526"/>
         <location filename="DlgSettingsThumbnail.ui" line="1282"/>
         <source>Left</source>
-        <translation>左</translation>
+        <translation>左对齐</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="488"/>
@@ -15535,7 +15535,7 @@ Do you want to reassign?</source>
         <location filename="DlgSettingsThumbnail.ui" line="536"/>
         <location filename="DlgSettingsThumbnail.ui" line="1287"/>
         <source>Right</source>
-        <translation>右</translation>
+        <translation>右对齐</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="576"/>
@@ -15570,7 +15570,7 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="858"/>
         <source>Color profile</source>
-        <translation>颜色配置文件</translation>
+        <translation>色彩配置文件</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="791"/>
@@ -15602,7 +15602,7 @@ Do you want to reassign?</source>
         <location filename="DlgSettingsThumbnail.ui" line="985"/>
         <source>Browser › View › View as › Thumbnails + Labels</source>
         <oldsource>Browser - Thumbnail</oldsource>
-        <translation>浏览器 › 查看 › 查看方式 › 缩略图 + 标签</translation>
+        <translation>「浏览器 › 查看 › 查看方式 › 缩略图 + 标签」</translation>
     </message>
 </context>
 <context>
@@ -15620,7 +15620,7 @@ Do you want to reassign?</source>
         <location filename="DlgSettingsView.ui" line="36"/>
         <source>Viewer</source>
         <oldsource>View</oldsource>
-        <translation>查看</translation>
+        <translation>查看器</translation>
     </message>
     <message>
         <location filename="DlgSettingsView.ui" line="299"/>
@@ -15660,7 +15660,7 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsView.ui" line="603"/>
         <source>Use gamma correction</source>
-        <translation>使用 Gamma 纠正</translation>
+        <translation>使用 Gamma 校正</translation>
     </message>
     <message>
         <location filename="DlgSettingsView.ui" line="680"/>
@@ -15699,7 +15699,7 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsView.ui" line="643"/>
         <source>Use sharpen</source>
-        <translation>使用锐化</translation>
+        <translation>启用锐化</translation>
     </message>
     <message>
         <location filename="DlgSettingsView.ui" line="479"/>
@@ -15710,7 +15710,7 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsView.ui" line="806"/>
         <source>Filter</source>
-        <translation>过滤器</translation>
+        <translation>筛选</translation>
     </message>
     <message>
         <location filename="DlgSettingsView.ui" line="818"/>
@@ -15751,7 +15751,7 @@ Do you want to reassign?</source>
         <location filename="DlgSettingsView.ui" line="898"/>
         <source>(From Settings › File list › Custom Filter)</source>
         <oldsource>(From Settings&gt;File list&gt;Custom Filter)</oldsource>
-        <translation>来自 设置 › 文件列表 › 自定义过滤器</translation>
+        <translation>（来自「设置 › 文件列表 › 自定义筛选」）</translation>
     </message>
     <message>
         <location filename="DlgSettingsView.ui" line="135"/>
@@ -15898,7 +15898,7 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsView.ui" line="373"/>
         <source>Navigation resets X/Y position (&apos;No fit&apos; only)</source>
-        <translation>导航时重置 X/Y 位置（仅限［不缩放］）</translation>
+        <translation>导航时重置 X/Y 位置（仅限「不缩放」）</translation>
     </message>
     <message>
         <location filename="DlgSettingsView.ui" line="514"/>
@@ -16076,7 +16076,7 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSimilar.ui" line="41"/>
         <source>Include subfolders</source>
-        <translation>包括子目录</translation>
+        <translation>包含子文件夹</translation>
     </message>
     <message>
         <location filename="DlgSimilar.ui" line="158"/>
@@ -16097,7 +16097,7 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSimilar.cpp" line="45"/>
         <source>Choose a directory</source>
-        <translation>请选择一个目录</translation>
+        <translation>选择文件夹</translation>
     </message>
     <message>
         <location filename="DlgSimilar.cpp" line="89"/>
@@ -16227,7 +16227,7 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSimilarResult.ui" line="708"/>
         <source>Sort by</source>
-        <translation>排列方式</translation>
+        <translation>排序方式</translation>
     </message>
     <message>
         <location filename="DlgSimilarResult.cpp" line="103"/>
@@ -16562,7 +16562,7 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgStartupWizard.ui" line="45"/>
         <source>Theme</source>
-        <translation>外观主题</translation>
+        <translation>主题</translation>
     </message>
     <message>
         <location filename="DlgStartupWizard.ui" line="56"/>
@@ -16607,7 +16607,7 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgStartupWizard.ui" line="134"/>
         <source>Add &apos;Browse with XnViewMP&apos; to context menu</source>
-        <translation>在右键菜单中添加［用 XnView MP 浏览］</translation>
+        <translation>在右键菜单中添加「用 XnView MP 浏览」</translation>
     </message>
     <message>
         <location filename="DlgStartupWizard.ui" line="171"/>
@@ -16643,12 +16643,12 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgStartupWizard.ui" line="164"/>
         <source>Open &apos;Default Apps&apos;</source>
-        <translation>打开［默认应用］</translation>
+        <translation>打开「默认应用」</translation>
     </message>
     <message>
         <location filename="DlgStartupWizard.ui" line="183"/>
         <source>Check for program updates</source>
-        <translation>检查更新</translation>
+        <translation>检查程序更新</translation>
     </message>
     <message>
         <location filename="DlgStartupWizard.ui" line="194"/>
@@ -17397,7 +17397,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgVideoGallery.ui" line="36"/>
         <source>Spacing</source>
-        <translation>间隔</translation>
+        <translation>间距</translation>
     </message>
     <message>
         <location filename="DlgVideoGallery.ui" line="59"/>
@@ -17555,7 +17555,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgWriteAvif.ui" line="112"/>
         <source>Subsampling</source>
-        <translation>次级采样</translation>
+        <translation>二次采样</translation>
     </message>
     <message>
         <location filename="DlgWriteAvif.ui" line="136"/>
@@ -17706,7 +17706,7 @@ Do you want to continue?</source>
         <location filename="DlgWriteJPEG.ui" line="153"/>
         <source>Subsampling</source>
         <oldsource>Subsampling factor</oldsource>
-        <translation>二次采样系数</translation>
+        <translation>二次采样</translation>
     </message>
     <message>
         <location filename="DlgWriteJPEG.ui" line="17"/>
@@ -17794,7 +17794,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgWriteJpegXR.ui" line="99"/>
         <source>Subsampling</source>
-        <translation>次级采样</translation>
+        <translation>二次采样</translation>
     </message>
     <message>
         <location filename="DlgWriteJpegXR.ui" line="126"/>
@@ -18246,7 +18246,7 @@ Do you want to continue?</source>
     <message>
         <location filename="Email.cpp" line="177"/>
         <source>Abort</source>
-        <translation>中断</translation>
+        <translation>中止</translation>
     </message>
 </context>
 <context>
@@ -18266,16 +18266,16 @@ Do you want to continue?</source>
         <location filename="FavoritesView.cpp" line="73"/>
         <source>Favorite doesn&apos;t exist</source>
         <oldsource>Favorite doens&apos;t exist</oldsource>
-        <translation>收藏不存在</translation>
+        <translation>收藏项不存在</translation>
     </message>
     <message>
         <location filename="FavoritesView.cpp" line="73"/>
         <source>This favorite points to a folder which doesn&apos;t exist. 
 
 Do you want to delete the favorite &quot;%1&quot;?</source>
-        <translation>此收藏夹指向一个不存在的文件夹。
+        <translation>此收藏项指向的文件夹不存在。
 
-您想删除收藏夹&quot;%1 &quot;吗？</translation>
+是否删除收藏项「%1」？</translation>
     </message>
     <message>
         <location filename="FavoritesView.cpp" line="106"/>
@@ -18435,7 +18435,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <location filename="FileListWidget.cpp" line="490"/>
         <location filename="FileListWidget.cpp" line="497"/>
         <source>Choose a directory</source>
-        <translation>选择一个目录</translation>
+        <translation>选择文件夹</translation>
     </message>
 </context>
 <context>
@@ -18443,14 +18443,14 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message numerus="yes">
         <location filename="FileOperation.cpp" line="917"/>
         <source>%n item(s) could not be deleted. They may be in use (opened in a viewer tab or in another application).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>无法删除 %n 项。这些项目可能正在使用中（已在查看器标签卡或其他应用程序中打开）。</numerusform>
         </translation>
     </message>
     <message>
         <location filename="FileOperation.cpp" line="921"/>
         <source>Delete items</source>
-        <translation type="unfinished">删除文件</translation>
+        <translation>删除文件</translation>
     </message>
 </context>
 <context>
@@ -18463,7 +18463,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="ThumbInfo.cpp" line="163"/>
         <source>Orientation</source>
-        <translation>方向</translation>
+        <translation>图像方向</translation>
     </message>
     <message>
         <location filename="ThumbInfo.cpp" line="164"/>
@@ -18483,7 +18483,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message>
         <location filename="ThumbInfo.cpp" line="167"/>
         <source>Keywords</source>
-        <translation>关键字</translation>
+        <translation>关键词</translation>
     </message>
     <message>
         <location filename="ThumbInfo.cpp" line="168"/>
@@ -18685,7 +18685,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <location filename="InfoPropertiesView.cpp" line="160"/>
         <source>Subsampling</source>
         <oldsource>Sub-sampling</oldsource>
-        <translation>次级采样</translation>
+        <translation>二次采样</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="164"/>
@@ -18701,7 +18701,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <location filename="InfoPropertiesView.cpp" line="183"/>
         <source>Origin</source>
         <translatorcomment>这个指方向？起点</translatorcomment>
-        <translation>方向起点</translation>
+        <translation>原点位置</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="186"/>
@@ -18928,7 +18928,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <location filename="SearchField.cpp" line="48"/>
         <location filename="TemplateData.cpp" line="2652"/>
         <source>Ratio</source>
-        <translation>比率</translation>
+        <translation>宽高比</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2550"/>
@@ -19490,7 +19490,7 @@ Do you want to continue?</source>
     <message>
         <location filename="InfoEXIFView.cpp" line="70"/>
         <source>Image</source>
-        <translation>图像拍摄信息</translation>
+        <translation>图像</translation>
     </message>
     <message>
         <location filename="InfoEXIFView.cpp" line="72"/>
@@ -19518,7 +19518,7 @@ Do you want to continue?</source>
     <message>
         <location filename="InfoEXIFView.cpp" line="109"/>
         <source>Image</source>
-        <translation>图像信息</translation>
+        <translation>图像</translation>
     </message>
     <message>
         <location filename="InfoEXIFView.cpp" line="113"/>
@@ -19533,7 +19533,7 @@ Do you want to continue?</source>
     <message>
         <location filename="InfoEXIFView.cpp" line="121"/>
         <source>GPS</source>
-        <translation>GPS 信息</translation>
+        <translation>GPS</translation>
     </message>
     <message>
         <location filename="InfoEXIFView.cpp" line="125"/>
@@ -20092,7 +20092,7 @@ Do you want to continue?</source>
     <message>
         <location filename="InfoFavoritesView.cpp" line="45"/>
         <source>Remove from Favorites panel</source>
-        <translation>从 &quot;收藏 &quot;面板移除</translation>
+        <translation>从「收藏夹」面板移除</translation>
     </message>
 </context>
 <context>
@@ -20100,7 +20100,7 @@ Do you want to continue?</source>
     <message>
         <location filename="InfoIPTCView.cpp" line="113"/>
         <source>Caption</source>
-        <translation>说明</translation>
+        <translation>图像说明</translation>
     </message>
     <message>
         <location filename="InfoIPTCView.cpp" line="117"/>
@@ -20171,7 +20171,7 @@ Do you want to continue?</source>
         <location filename="SearchField.cpp" line="60"/>
         <location filename="TemplateData.cpp" line="2783"/>
         <source>Keywords</source>
-        <translation>关键字</translation>
+        <translation>关键词</translation>
     </message>
     <message>
         <location filename="InfoIPTCView.cpp" line="35"/>
@@ -20716,7 +20716,7 @@ Do you want to continue?</source>
     <message>
         <location filename="InfoPropertiesView.cpp" line="214"/>
         <source>Camera</source>
-        <translation>照相机</translation>
+        <translation>相机</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="244"/>
@@ -20921,7 +20921,7 @@ Do you want to continue?</source>
     <message>
         <location filename="InfoPanel.cpp" line="95"/>
         <source>Add to Favorites panel</source>
-        <translation>添加到收藏夹面板</translation>
+        <translation>添加到「收藏夹」面板</translation>
     </message>
 </context>
 <context>
@@ -21482,7 +21482,7 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="BrowserMenu.h" line="25"/>
         <source>Free</source>
-        <translation>自由移动</translation>
+        <translation>自由布局</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="31"/>
@@ -21503,7 +21503,7 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="BrowserMenu.h" line="34"/>
         <source>Thumbnails + Details</source>
-        <translation>缩略图 + 详细</translation>
+        <translation>缩略图 + 详细信息</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="35"/>
@@ -21560,7 +21560,7 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="BrowserMenu.h" line="51"/>
         <source>Image size</source>
-        <translation>图像大小</translation>
+        <translation>图像尺寸</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="52"/>
@@ -21580,7 +21580,7 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="BrowserMenu.h" line="55"/>
         <source>Ratio</source>
-        <translation>图像比例</translation>
+        <translation>宽高比</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="56"/>
@@ -21762,7 +21762,7 @@ Do you want to continue?</oldsource>
         <location filename="BrowserMenu.h" line="529"/>
         <source>View as Thumbnails+Details</source>
         <oldsource>Views as Thumbnails+Details</oldsource>
-        <translation>显示为缩略图 + 详细</translation>
+        <translation>显示为缩略图 + 详细信息</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="530"/>
@@ -21963,7 +21963,7 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="CompareWidget.cpp" line="511"/>
         <source>Unrated</source>
-        <translation>不评级</translation>
+        <translation>未评级</translation>
     </message>
     <message>
         <location filename="CompareWidget.cpp" line="531"/>
@@ -22470,7 +22470,7 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="BrowserMenu.h" line="513"/>
         <source>Sort by</source>
-        <translation>排序</translation>
+        <translation>排序方式</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="514"/>
@@ -22990,7 +22990,7 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="xnview.cpp" line="1418"/>
         <source>Bottom</source>
-        <translation>窗口底部</translation>
+        <translation>底部</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="1419"/>
@@ -23174,7 +23174,7 @@ Do you want to continue?</oldsource>
         <location filename="ViewCropAction.cpp" line="178"/>
         <location filename="ViewMenu.h" line="357"/>
         <source>Free</source>
-        <translation>自由</translation>
+        <translation>不限制比例</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="358"/>
@@ -23404,7 +23404,7 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="ViewMenu.h" line="263"/>
         <source>Top</source>
-        <translation>顶</translation>
+        <translation>上</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="326"/>
@@ -23503,7 +23503,7 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="ViewMenu.h" line="360"/>
         <source>Select all</source>
-        <translation>选择全部</translation>
+        <translation>全选</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="361"/>
@@ -24294,7 +24294,7 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="Helper.h" line="199"/>
         <source>Choose a directory</source>
-        <translation>请选择一个目录</translation>
+        <translation>选择文件夹</translation>
     </message>
     <message>
         <location filename="Helper.h" line="213"/>
@@ -24449,7 +24449,7 @@ Do you want to continue?</oldsource>
     <message>
         <location filename="MyAddFolderProcess.h" line="296"/>
         <source>Abort</source>
-        <translation>放弃</translation>
+        <translation>中止</translation>
     </message>
     <message>
         <location filename="MyAddFolderProcess.h" line="296"/>
@@ -24682,7 +24682,7 @@ Best for astrophotography and HDR images.</source>
     <message>
         <location filename="MyProgressDialog.ui" line="67"/>
         <source>Abort</source>
-        <translation>放弃</translation>
+        <translation>中止</translation>
     </message>
 </context>
 <context>
@@ -24773,14 +24773,14 @@ You can change it in Settings › Catalog.</oldsource>
         <location filename="MyThumbView.cpp" line="1471"/>
         <source>%n object(s)</source>
         <translation>
-            <numerusform>%n个</numerusform>
+            <numerusform>%n 项</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="MyThumbView.cpp" line="1458"/>
         <source>%n object(s) selected [%3 %4]</source>
         <translation>
-            <numerusform>选中了%n个 [%3 %4]</numerusform>
+            <numerusform>已选中 %n 项「%3 %4」</numerusform>
         </translation>
     </message>
     <message numerus="yes">
@@ -24788,13 +24788,13 @@ You can change it in Settings › Catalog.</oldsource>
         <source>%n object(s) [%2 %3]</source>
         <oldsource>%1 object(s)</oldsource>
         <translation>
-            <numerusform>%n个 [%2 %3]</numerusform>
+            <numerusform>%n 项「%2 %3」</numerusform>
         </translation>
     </message>
     <message>
         <location filename="MyThumbView.cpp" line="1511"/>
         <source>[Free disk space: %1 %2]</source>
-        <translation>[剩余磁盘空间: %1 %2]</translation>
+        <translation>「剩余磁盘空间：%1 %2」</translation>
     </message>
     <message>
         <location filename="MyThumbView.cpp" line="1809"/>
@@ -25010,7 +25010,7 @@ You can change it in Settings › Catalog.</oldsource>
         <location filename="PaintWidget.ui" line="1421"/>
         <source>Thickness</source>
         <oldsource>Thickness:</oldsource>
-        <translation>宽度</translation>
+        <translation>线宽</translation>
     </message>
     <message>
         <location filename="PaintWidget.ui" line="1170"/>
@@ -25119,7 +25119,7 @@ You can change it in Settings › Catalog.</oldsource>
     <message>
         <location filename="PaintWidget.ui" line="761"/>
         <source>Left</source>
-        <translation>左</translation>
+        <translation>左对齐</translation>
     </message>
     <message>
         <location filename="PaintWidget.ui" line="1533"/>
@@ -25135,7 +25135,7 @@ You can change it in Settings › Catalog.</oldsource>
     <message>
         <location filename="PaintWidget.ui" line="795"/>
         <source>Right</source>
-        <translation>右</translation>
+        <translation>右对齐</translation>
     </message>
     <message>
         <location filename="PaintWidget.ui" line="917"/>
@@ -25216,12 +25216,12 @@ You can change it in Settings › Catalog.</oldsource>
         <location filename="PaintWidget.ui" line="1215"/>
         <source>Stretch</source>
         <oldsource>Stretch image</oldsource>
-        <translation>拉伸图像</translation>
+        <translation>拉伸</translation>
     </message>
     <message>
         <location filename="PaintWidget.cpp" line="447"/>
         <source>Draw [%1]</source>
-        <translation>绘制 [%1]</translation>
+        <translation>绘制「%1」</translation>
     </message>
     <message>
         <location filename="PaintWidget.cpp" line="604"/>
@@ -25474,7 +25474,7 @@ You can change it in Settings › Catalog.</oldsource>
         <location filename="qtcolorpicker.cpp" line="269"/>
         <location filename="qtcolorpicker.cpp" line="372"/>
         <source>Red</source>
-        <translation>红</translation>
+        <translation>红色</translation>
     </message>
     <message>
         <location filename="qtcolorpicker.cpp" line="270"/>
@@ -25510,7 +25510,7 @@ You can change it in Settings › Catalog.</oldsource>
         <location filename="qtcolorpicker.cpp" line="275"/>
         <location filename="qtcolorpicker.cpp" line="378"/>
         <source>Cyan</source>
-        <translation>青绿色</translation>
+        <translation>青色</translation>
     </message>
     <message>
         <location filename="qtcolorpicker.cpp" line="276"/>
@@ -25523,7 +25523,7 @@ You can change it in Settings › Catalog.</oldsource>
         <location filename="qtcolorpicker.cpp" line="380"/>
         <source>Magenta</source>
         <translatorcomment>洋红、品红？</translatorcomment>
-        <translation>紫红</translation>
+        <translation>品红色</translation>
     </message>
     <message>
         <location filename="qtcolorpicker.cpp" line="278"/>
@@ -26430,7 +26430,7 @@ You can change it in Settings › Catalog.</oldsource>
     <message>
         <location filename="WebCapture.h" line="74"/>
         <source>Abort</source>
-        <translation>取消</translation>
+        <translation>中止</translation>
     </message>
 </context>
 <context>
@@ -26491,7 +26491,7 @@ You can change it in Settings › Catalog.</oldsource>
         <location filename="DlgWritePDF.h" line="21"/>
         <location filename="DlgWritePDF.h" line="24"/>
         <source>None</source>
-        <translation>没有</translation>
+        <translation>无</translation>
     </message>
     <message>
         <location filename="DlgWriteTIFF.h" line="21"/>
@@ -26555,10 +26555,10 @@ You can change it in Settings › Catalog.</oldsource>
 
 Do you want to keep the thumbnails?
  (If you choose YES, the upgrade process will be slow)</source>
-        <translation>XnViewMP 将更新缓存数据库。此过程可能会持续一段时间。
+        <translation>XnView MP 将升级缓存数据库。此过程可能会持续一段时间。
 
 是否要保留缩略图？
-（若选“是”，则更新过程将需要较长时间）</translation>
+（选择「是」会延长升级时间）</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="418"/>
@@ -26571,7 +26571,9 @@ Do you want to keep the thumbnails?
         <source>There is a problem to update Catalog:
 (Error: %1)
 Please contact the developer.</source>
-        <translation type="unfinished"></translation>
+        <translation>更新缓存数据库时出现问题：
+（错误：%1）
+请联系开发人员。</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="497"/>
@@ -26591,7 +26593,7 @@ Please contact the developer.</source>
     <message>
         <location filename="xnview.cpp" line="506"/>
         <source>You need to update the catalog (Settings&gt;Catalog&gt;Update metadatas) if you want to use new node in &apos;Catalog Filter&apos;. </source>
-        <translation>如果要在 &quot;缓存数据库筛选器 &quot;中使用新节点，则需要更新目录（设置&gt;缓存数据库&gt;更新元数据）。 </translation>
+        <translation>若要在「缓存数据库筛选器」中使用新节点，需先更新缓存数据库（「设置 › 缓存数据库 › 更新元数据」）。 </translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="920"/>
@@ -26622,7 +26624,7 @@ Please contact the developer.</source>
     <message>
         <location filename="xnview.cpp" line="2708"/>
         <source>The tab bar is hidden, but tabs will still open. Set a tab limit in Settings&gt;Interface&gt;Tabs</source>
-        <translation>标签栏会被隐藏，但标签页仍会打开。在“设置”&gt;“界面”&gt;“标签页”中设置标签页限制</translation>
+        <translation>标签栏已隐藏，但标签卡仍会打开。请在「设置 › 界面 › 标签卡」中设置标签卡数量上限</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="3218"/>
@@ -26643,7 +26645,7 @@ will not be saved to the database.</source>
         <location filename="xnview.cpp" line="1470"/>
         <location filename="xnview.cpp" line="1486"/>
         <source>Session</source>
-        <translation>进程</translation>
+        <translation>会话</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="1601"/>
