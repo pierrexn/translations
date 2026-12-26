@@ -9306,7 +9306,7 @@ Te rugăm să încerci să pornești programul cu drepturi de administrator.</tr
     <message>
         <location filename="DlgFileReplace.ui" line="14"/>
         <source>File conflict</source>
-        <translation type="unfinished"></translation>
+        <translation>Conflict de fișiere</translation>
     </message>
     <message>
         <location filename="DlgFileReplace.ui" line="229"/>
@@ -9379,7 +9379,7 @@ Te rugăm să încerci să pornești programul cu drepturi de administrator.</tr
     <message>
         <location filename="DlgFileReplace.ui" line="494"/>
         <source>Do this for &amp;all conflicts</source>
-        <translation type="unfinished"></translation>
+        <translation>Fă asta pentru to&amp;ate conflictele</translation>
     </message>
     <message>
         <location filename="DlgFileReplace.ui" line="524"/>
@@ -11361,7 +11361,7 @@ Vrei să le scrii?</translation>
     <message>
         <location filename="DlgProcess.ui" line="150"/>
         <source>Load last used settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Încarcă ultimele setări folosite</translation>
     </message>
     <message>
         <location filename="DlgProcess.ui" line="38"/>
