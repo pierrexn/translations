@@ -745,7 +745,7 @@ Chcete smazat oblíbenou položku &quot;%1&quot;?</translation>
     <message>
         <location filename="BrowserWindow.cpp" line="2123"/>
         <source>Collapse all trees</source>
-        <translation type="unfinished"></translation>
+        <translation>Sbalit všechny stromy</translation>
     </message>
     <message>
         <location filename="BrowserWindow.cpp" line="2138"/>
@@ -2250,7 +2250,7 @@ Chcete smazat oblíbenou položku &quot;%1&quot;?</translation>
     <message>
         <location filename="DlgPlugins.h" line="92"/>
         <source>Update</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktualizovat</translation>
     </message>
     <message>
         <location filename="DlgPlugins.h" line="106"/>
@@ -4307,25 +4307,27 @@ Chcete ji znovu načíst a změny zrušit?</translation>
     <message>
         <location filename="DlgConvert.cpp" line="3030"/>
         <source>Remove from list</source>
-        <translation type="unfinished"></translation>
+        <translation>Odstranit ze seznamu</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3069"/>
         <source>This file is not a valid preset:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Tento soubor není platnou předvolbou:
+%1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3108"/>
         <location filename="DlgConvert.cpp" line="3143"/>
         <source>Save preset</source>
-        <translation type="unfinished">Uložit předvolbu</translation>
+        <translation>Uložit předvolbu</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3108"/>
         <source>Unable to write the file:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nelze zapsat soubor:
+%1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3331"/>
@@ -4340,44 +4342,46 @@ Chcete ji znovu načíst a změny zrušit?</translation>
     <message>
         <location filename="DlgConvert.cpp" line="3758"/>
         <source>%1 / %2 files</source>
-        <translation type="unfinished">%1 / %2 souborů</translation>
+        <translation>%1 / %2 souborů</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3768"/>
         <source>Started %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Zahájeno %1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3768"/>
         <source>%1 elapsed</source>
-        <translation type="unfinished"></translation>
+        <translation>Uplynulo %1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3770"/>
         <source>%1 remaining (end %2)</source>
-        <translation type="unfinished"></translation>
+        <translation>Zbývá %1 (konec %2)</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3809"/>
         <source>%1: may replace the original files, also read by the other presets</source>
-        <translation type="unfinished"></translation>
+        <translation>%1: může přepsat původní soubory, které využívají i ostatní předvolby</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3814"/>
         <source>%1 and %2: same folder, filename and format</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 a %2: stejná složka, název souboru a formát</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3818"/>
         <source>Do you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>Chcete pokračovat?</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3901"/>
         <source>The preset &apos;%1&apos; can&apos;t be read, or its output is not a folder.
 
 ZIP, email and FTP outputs are not possible with several presets.</source>
-        <translation type="unfinished"></translation>
+        <translation>Předvolbu „%1“ nelze načíst nebo její výstup není složka.
+
+U některých předvoleb není možné použít výstupy ve formátu ZIP, e-mailu a FTP.</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="4719"/>
@@ -4395,58 +4399,58 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
         <location filename="ConvertLogModel.cpp" line="443"/>
         <location filename="ConvertLogModel.cpp" line="454"/>
         <source>Page %1</source>
-        <translation type="unfinished">Strana %1</translation>
+        <translation>Strana %1</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="148"/>
         <location filename="ConvertLogModel.cpp" line="409"/>
         <source>Errors</source>
-        <translation type="unfinished"></translation>
+        <translation>Chyby</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="182"/>
         <location filename="ConvertLogModel.cpp" line="572"/>
         <source>Original</source>
-        <translation type="unfinished">Originál</translation>
+        <translation>Originál</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="364"/>
         <source>File</source>
-        <translation type="unfinished">Soubor</translation>
+        <translation>Soubor</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="364"/>
         <source>Output</source>
-        <translation type="unfinished">Výstup</translation>
+        <translation>Výstup</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="364"/>
         <source>Size</source>
-        <translation type="unfinished">Velikost</translation>
+        <translation>Velikost</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="364"/>
         <source>Ratio</source>
-        <translation type="unfinished">Poměr</translation>
+        <translation>Poměr</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="364"/>
         <source>Details</source>
-        <translation type="unfinished">Podrobnosti</translation>
+        <translation>Podrobnosti</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="403"/>
         <source>Summary</source>
-        <translation type="unfinished"></translation>
+        <translation>Shrnutí</translation>
     </message>
     <message numerus="yes">
         <location filename="ConvertLogModel.cpp" line="411"/>
         <location filename="DlgConvert.cpp" line="3763"/>
         <source>%n error(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%1 chyba</numerusform>
+            <numerusform>%1 chyby</numerusform>
+            <numerusform>%1 chyb</numerusform>
         </translation>
     </message>
     <message numerus="yes">
@@ -4454,7 +4458,7 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
         <location filename="ConvertLogModel.cpp" line="557"/>
         <location filename="DlgConvert.cpp" line="3760"/>
         <source>%n file(s)</source>
-        <translation type="unfinished">
+        <translation>
             <numerusform>%n soubor</numerusform>
             <numerusform>%n soubory</numerusform>
             <numerusform>%n souborů</numerusform>
@@ -4464,12 +4468,12 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
         <location filename="ConvertLogModel.cpp" line="462"/>
         <location filename="DlgConvert.cpp" line="4660"/>
         <source>Original kept: converted file was larger (%1)</source>
-        <translation type="unfinished"></translation>
+        <translation>Původní soubor zachován: převedený soubor byl větší (%1)</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="465"/>
         <source>Waiting</source>
-        <translation type="unfinished"></translation>
+        <translation>Čekání</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="494"/>
@@ -4514,12 +4518,12 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
     <message>
         <location filename="ConvertLogModel.cpp" line="495"/>
         <source>Errors:</source>
-        <translation type="unfinished"></translation>
+        <translation>Chyby:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="495"/>
         <source>Original kept, converted file larger:</source>
-        <translation type="unfinished"></translation>
+        <translation>Původní soubor zachován, převedený soubor je větší:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="496"/>
@@ -4534,38 +4538,38 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
     <message>
         <location filename="ConvertLogModel.cpp" line="542"/>
         <source>Loading...</source>
-        <translation type="unfinished"></translation>
+        <translation>Načítání...</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="543"/>
         <source>Processing...</source>
-        <translation type="unfinished"></translation>
+        <translation>Zpracování...</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="544"/>
         <source>Saving...</source>
-        <translation type="unfinished"></translation>
+        <translation>Ukládání...</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="546"/>
         <location filename="DlgConvert.cpp" line="3758"/>
         <source>Stopped</source>
-        <translation type="unfinished"></translation>
+        <translation>Zastaveno</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="574"/>
         <source>Deleted: %1, kept: %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Odstraněno: %1, ponecháno: %2</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="587"/>
         <source>Deleted</source>
-        <translation type="unfinished"></translation>
+        <translation>Smazáno</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="587"/>
         <source>Kept</source>
-        <translation type="unfinished"></translation>
+        <translation>Ponecháno</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3475"/>
@@ -5571,52 +5575,52 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="DlgConvert.ui" line="62"/>
         <source>Save</source>
-        <translation type="unfinished">Uložit</translation>
+        <translation>Uložit</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="73"/>
         <source>Save preset as...</source>
-        <translation type="unfinished"></translation>
+        <translation>Uložit předvolbu jako...</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="76"/>
         <source>Save as...</source>
-        <translation type="unfinished">Uložit jako...</translation>
+        <translation>Uložit jako...</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="103"/>
         <source>Move up</source>
-        <translation type="unfinished">Posunout nahoru</translation>
+        <translation>Posunout nahoru</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="116"/>
         <source>Move down</source>
-        <translation type="unfinished">Přejít dolů</translation>
+        <translation>Posunout dolů</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="715"/>
         <source>Use this output for all active presets</source>
-        <translation type="unfinished"></translation>
+        <translation>Použít tento výstup pro všechny aktivní předvolby</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="800"/>
         <source>If file exists</source>
-        <translation type="unfinished"></translation>
+        <translation>Pokud soubor existuje</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="864"/>
         <source>Recipient</source>
-        <translation type="unfinished"></translation>
+        <translation>Příjemce</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="903"/>
         <source>Output filename</source>
-        <translation type="unfinished">Jméno výstupního souboru</translation>
+        <translation>Jméno výstupního souboru</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="996"/>
         <source>Template</source>
-        <translation type="unfinished"></translation>
+        <translation>Šablona</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="1091"/>
@@ -7385,32 +7389,32 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="DlgConvertText.ui" line="256"/>
         <source>Repeat</source>
-        <translation type="unfinished"></translation>
+        <translation>Opakovat</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="264"/>
         <source>None</source>
-        <translation type="unfinished"></translation>
+        <translation>Žádný</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="269"/>
         <source>Tile</source>
-        <translation type="unfinished">Dlaždice</translation>
+        <translation>Dlaždice</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="274"/>
         <source>Staggered tile</source>
-        <translation type="unfinished"></translation>
+        <translation>Dlaždice pokládané střídavě</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="282"/>
         <source>X spacing</source>
-        <translation type="unfinished"></translation>
+        <translation>Rozestup X</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="296"/>
         <source>Y spacing</source>
-        <translation type="unfinished"></translation>
+        <translation>Rozestup Y</translation>
     </message>
     <message>
         <location filename="DlgConvertText.ui" line="339"/>
@@ -7700,12 +7704,12 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="DlgConvertWatermark.ui" line="180"/>
         <source>Spacing</source>
-        <translation type="unfinished"></translation>
+        <translation>Rozestup</translation>
     </message>
     <message>
         <location filename="DlgConvertWatermark.ui" line="215"/>
         <source>Staggered</source>
-        <translation type="unfinished"></translation>
+        <translation>Střídavě</translation>
     </message>
     <message>
         <location filename="DlgConvertWatermark.ui" line="240"/>
@@ -8365,12 +8369,12 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="DlgEditEXIF.ui" line="14"/>
         <source>Edit EXIF</source>
-        <translation type="unfinished"></translation>
+        <translation>Upravit EXIF</translation>
     </message>
     <message>
         <location filename="DlgEditEXIF.ui" line="26"/>
         <source>Manufacturer</source>
-        <translation type="unfinished">Výrobce</translation>
+        <translation>Výrobce</translation>
     </message>
     <message>
         <location filename="DlgEditEXIF.ui" line="36"/>
@@ -8395,12 +8399,12 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="DlgEditEXIF.ui" line="92"/>
         <source>Artist</source>
-        <translation type="unfinished">Umělec</translation>
+        <translation>Umělec</translation>
     </message>
     <message>
         <location filename="DlgEditEXIF.ui" line="106"/>
         <source>XP Title</source>
-        <translation type="unfinished">XP titulek</translation>
+        <translation>XP titulek</translation>
     </message>
     <message>
         <location filename="DlgEditEXIF.ui" line="120"/>
@@ -8415,17 +8419,17 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="DlgEditEXIF.ui" line="449"/>
         <source>Copyright</source>
-        <translation type="unfinished">Copyright</translation>
+        <translation>Autorská práva</translation>
     </message>
     <message>
         <location filename="DlgEditEXIF.ui" line="148"/>
         <source>User comment</source>
-        <translation type="unfinished">Uživatelský komentář</translation>
+        <translation>Uživatelský komentář</translation>
     </message>
     <message>
         <location filename="DlgEditEXIF.ui" line="162"/>
         <source>F-Number</source>
-        <translation type="unfinished">Hodnota F</translation>
+        <translation>Hodnota F</translation>
     </message>
     <message>
         <location filename="DlgEditEXIF.ui" line="199"/>
@@ -8440,12 +8444,12 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="DlgEditEXIF.ui" line="439"/>
         <source>Lens model</source>
-        <translation type="unfinished">Model čočky</translation>
+        <translation>Model čočky</translation>
     </message>
     <message>
         <location filename="DlgEditEXIF.ui" line="473"/>
         <source>Date modified</source>
-        <translation type="unfinished">Datum poslední změny</translation>
+        <translation>Datum úpravy</translation>
     </message>
     <message>
         <location filename="DlgEditEXIF.ui" line="480"/>
@@ -8470,7 +8474,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="DlgEditEXIF.ui" line="396"/>
         <source>1 - Horizontal</source>
-        <translation type="unfinished"></translation>
+        <translation>1 – Vodorovně</translation>
     </message>
     <message>
         <location filename="DlgEditEXIF.ui" line="401"/>
@@ -8495,7 +8499,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="DlgEditEXIF.ui" line="421"/>
         <source>6 - Rotate 90 CW</source>
-        <translation type="unfinished">8 – Otočit o 270° ve směru hodinových ručiček {6 ?} {90 ?}</translation>
+        <translation>6 – Otočit o 90° ve směru hodinových ručiček</translation>
     </message>
     <message>
         <location filename="DlgEditEXIF.ui" line="426"/>
@@ -8696,12 +8700,12 @@ Chcete změny uložit?</translation>
     <message>
         <location filename="DlgEditXMP.cpp" line="398"/>
         <source>Enter a template name</source>
-        <translation type="unfinished"></translation>
+        <translation>Zadejte název šablony</translation>
     </message>
     <message>
         <location filename="DlgEditXMP.cpp" line="398"/>
         <source>Template name:</source>
-        <translation type="unfinished"></translation>
+        <translation>Název šablony:</translation>
     </message>
     <message>
         <location filename="DlgEditXMP.cpp" line="452"/>
@@ -9395,7 +9399,7 @@ Zkuste prosím spustit program XnView s právy administrátora.</translation>
     <message>
         <location filename="DlgFileListing.cpp" line="36"/>
         <source>Current columns</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktuální sloupce</translation>
     </message>
     <message>
         <location filename="DlgFileListing.cpp" line="128"/>
@@ -9464,7 +9468,7 @@ Zkuste prosím spustit program XnView s právy administrátora.</translation>
     <message>
         <location filename="DlgFileReplace.ui" line="14"/>
         <source>File conflict</source>
-        <translation type="unfinished"></translation>
+        <translation>Konflikt souborů</translation>
     </message>
     <message>
         <location filename="DlgFileReplace.ui" line="286"/>
@@ -9474,7 +9478,7 @@ Zkuste prosím spustit program XnView s právy administrátora.</translation>
     <message>
         <location filename="DlgFileReplace.ui" line="494"/>
         <source>Do this for &amp;all conflicts</source>
-        <translation type="unfinished"></translation>
+        <translation>Provést pro &amp;všechny konflikty</translation>
     </message>
     <message>
         <location filename="DlgFileReplace.ui" line="524"/>
@@ -10123,7 +10127,7 @@ Budou vytvořeny odpovídající podsložky. </translation>
     <message>
         <location filename="DlgImport.cpp" line="223"/>
         <source>Open Metadata Template</source>
-        <translation type="unfinished"></translation>
+        <translation>Otevřít šablonu metadat</translation>
     </message>
     <message>
         <location filename="DlgImport.cpp" line="240"/>
@@ -10874,166 +10878,169 @@ Zkontrolujte prosím, že soubory nemají atribut Pouze pro čtení!</translatio
     <message>
         <location filename="DlgPeople.ui" line="14"/>
         <source>Search Faces</source>
-        <translation type="unfinished"></translation>
+        <translation>Vyhledat obličeje</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="36"/>
         <source>Stop</source>
-        <translation type="unfinished">Zastavit</translation>
+        <translation>Zastavit</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="121"/>
         <source>Apply</source>
-        <translation type="unfinished">Použít</translation>
+        <translation>Použít</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="131"/>
         <source>Hide face</source>
-        <translation type="unfinished"></translation>
+        <translation>Skrýt obličej</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="141"/>
         <location filename="DlgPeople.cpp" line="790"/>
         <location filename="DlgPeople.cpp" line="861"/>
         <source>Not a face</source>
-        <translation type="unfinished"></translation>
+        <translation>To není obličej</translation>
     </message>
     <message>
         <location filename="DlgPeople.ui" line="166"/>
         <source>Write...</source>
-        <translation type="unfinished">Zápis...</translation>
+        <translation>Zápis...</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="303"/>
         <source>Grouping faces needs the latest version of the FaceTag add-on.
 Update it now?</source>
-        <translation type="unfinished"></translation>
+        <translation>K seskupování tváří je potřeba nejnovější verze doplňku FaceTag.
+Chcete jej aktualizovat nyní?</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="355"/>
         <source>Clear the name</source>
-        <translation type="unfinished"></translation>
+        <translation>Vymazat jméno</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="356"/>
         <source>This is %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Toto je %1</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="356"/>
         <source>This is not %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Toto není %1</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="370"/>
         <source>Show again</source>
-        <translation type="unfinished"></translation>
+        <translation>Zobrazit znovu</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="370"/>
         <source>Not this person</source>
-        <translation type="unfinished"></translation>
+        <translation>Ne tato osoba</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="410"/>
         <source>Names have been given to faces.
 
 Do you want to write them?</source>
-        <translation type="unfinished"></translation>
+        <translation>K obličejům byla přiřazena jména.
+
+Chcete je zapsat?</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="526"/>
         <source>Analysing photos: %1 / %2</source>
-        <translation type="unfinished"></translation>
+        <translation>Analýza fotografií: %1 / %2</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="528"/>
         <source>%n photo(s) analysed</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n fotografie analyzována</numerusform>
+            <numerusform>%n fotografie analyzovány</numerusform>
+            <numerusform>%n fotografií analyzováno</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="528"/>
         <source>%n face(s) to name</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n obličej k přiřazení jména</numerusform>
+            <numerusform>%n obličeje k přiřazení jména</numerusform>
+            <numerusform>%n obličejů k přiřazení jména</numerusform>
         </translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="786"/>
         <location filename="DlgPeople.cpp" line="859"/>
         <source>Hidden</source>
-        <translation type="unfinished"></translation>
+        <translation>Skryté</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="802"/>
         <source>Can&apos;t be compared</source>
-        <translation type="unfinished"></translation>
+        <translation>Nelze porovnat</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="827"/>
         <source>Looking for faces...</source>
-        <translation type="unfinished"></translation>
+        <translation>Hledání obličejů...</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="827"/>
         <source>No face to name.</source>
-        <translation type="unfinished"></translation>
+        <translation>Žádný obličej k přiřazení jména.</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="857"/>
         <source>%n face(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n obličej</numerusform>
+            <numerusform>%n obličeje</numerusform>
+            <numerusform>%n obličejů</numerusform>
         </translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="863"/>
         <source>Named: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Pojmenováno: %1</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="865"/>
         <source>Suggestion: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Návrh: %1</translation>
     </message>
     <message>
         <location filename="DlgPeople.cpp" line="867"/>
         <source>Who is it?</source>
-        <translation type="unfinished"></translation>
+        <translation>Kdo je to?</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="1284"/>
         <source>%n file(s) to write</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n soubor k uložení</numerusform>
+            <numerusform>%n soubory k uložení</numerusform>
+            <numerusform>%n souborů k uložení</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="1295"/>
         <source>Write the face regions of %n file(s)?</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Zapsat oblasti obličejů do %1 souboru?</numerusform>
+            <numerusform>Zapsat oblasti obličejů do %1 souborů?</numerusform>
+            <numerusform>Zapsat oblasti obličejů do %1 souborů?</numerusform>
         </translation>
     </message>
     <message numerus="yes">
         <location filename="DlgPeople.cpp" line="1363"/>
         <source>%n face(s) not named: the person is already in the photo.</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n obličeji nebylo přiřazeno jméno: tato osoba se na fotografii již nachází.</numerusform>
+            <numerusform>%n obličejům nebylo přiřazeno jméno: tato osoba se na fotografii již nachází.</numerusform>
+            <numerusform>%n obličejům nebylo přiřazeno jméno: tato osoba se na fotografii již nachází.</numerusform>
         </translation>
     </message>
 </context>
@@ -11047,7 +11054,7 @@ Do you want to write them?</source>
     <message>
         <location filename="DlgPlugins.cpp" line="76"/>
         <source>Restart XnView MP to use the updated add-ons and plugins.</source>
-        <translation type="unfinished"></translation>
+        <translation>Restartujte program XnView MP, abyste mohli používat aktualizované doplňky a zásuvné moduly.</translation>
     </message>
 </context>
 <context>
@@ -11541,7 +11548,7 @@ Do you want to write them?</source>
     <message>
         <location filename="DlgProcess.ui" line="150"/>
         <source>Load last used settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Načíst naposledy použité nastavení</translation>
     </message>
     <message>
         <location filename="DlgProcess.ui" line="157"/>
@@ -12032,7 +12039,7 @@ Chcete je odstranit?</translation>
     <message>
         <location filename="DlgRename.ui" line="521"/>
         <source>Remove preset from list</source>
-        <translation type="unfinished">Odebrat předvolbu ze seznamu</translation>
+        <translation>Odebrat předvolbu ze seznamu</translation>
     </message>
     <message>
         <location filename="DlgRename.ui" line="110"/>
@@ -12799,7 +12806,7 @@ Chcete je odstranit?</translation>
     <message>
         <location filename="DlgSettings.cpp" line="359"/>
         <source>The changes will be applied after restarting the application.</source>
-        <translation type="unfinished"></translation>
+        <translation>Změny se projeví až po restartování aplikace.</translation>
     </message>
     <message>
         <location filename="DlgSettings.cpp" line="362"/>
@@ -12812,17 +12819,17 @@ Chcete je odstranit?</translation>
     <message>
         <location filename="DlgSettingsBrowser.cpp" line="381"/>
         <source>Clear All</source>
-        <translation type="unfinished"></translation>
+        <translation>Vymazat vše</translation>
     </message>
     <message>
         <location filename="DlgSettingsBrowser.cpp" line="381"/>
         <source>Remove all items from the list?</source>
-        <translation type="unfinished"></translation>
+        <translation>Odstranit všechny položky ze seznamu?</translation>
     </message>
     <message>
         <location filename="DlgSettingsBrowser.cpp" line="400"/>
         <source>Default</source>
-        <translation type="unfinished">Výchozí</translation>
+        <translation>Výchozí</translation>
     </message>
     <message>
         <location filename="DlgSettingsBrowser.cpp" line="400"/>
@@ -12842,7 +12849,7 @@ Chcete je odstranit?</translation>
     <message>
         <location filename="DlgSettingsBrowser.cpp" line="935"/>
         <source>Save Preset</source>
-        <translation type="unfinished"></translation>
+        <translation>Uložit předvolbu</translation>
     </message>
     <message>
         <location filename="DlgSettingsBrowser.cpp" line="935"/>
@@ -12886,7 +12893,7 @@ Chcete je odstranit?</translation>
     <message>
         <location filename="DlgSettingsBrowser.ui" line="125"/>
         <source>Keep the rating filter when changing folder</source>
-        <translation type="unfinished"></translation>
+        <translation>Při změně složky zachovat filtr podle hodnocení</translation>
     </message>
     <message>
         <location filename="DlgSettingsBrowser.ui" line="214"/>
@@ -14287,7 +14294,7 @@ Náhled</translation>
         <location filename="DlgSettingsIntegration.ui" line="58"/>
         <source>Add shell extension to context menu</source>
         <oldsource>Enable shell extension to context menu</oldsource>
-        <translation type="unfinished">Přidat rozšíření shellu do kontextového menu</translation>
+        <translation>Přidat rozšíření shellu do kontextového menu</translation>
     </message>
     <message>
         <location filename="DlgSettingsIntegration.ui" line="70"/>
@@ -14920,7 +14927,7 @@ Chcete znovu přiřadit?</translation>
     <message>
         <location filename="DlgSettingsInterface.ui" line="2166"/>
         <source>Zoom &amp;&amp; pan: move like a magnifier</source>
-        <translation type="unfinished"></translation>
+        <translation>Přiblížení a posun: pohyb jako u lupy</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="2177"/>
@@ -15451,7 +15458,7 @@ Chcete znovu přiřadit?</translation>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1266"/>
         <source>Use \t for a tab character, \n for a line break</source>
-        <translation type="unfinished"></translation>
+        <translation>Pro znak tabulátoru použijte \t, pro konec řádku \n</translation>
     </message>
     <message>
         <location filename="DlgSettingsThumbnail.ui" line="1310"/>
@@ -16418,7 +16425,7 @@ Chcete znovu přiřadit?</translation>
     <message>
         <location filename="DlgSlideshow.ui" line="349"/>
         <source>Watch folders for new files</source>
-        <translation type="unfinished"></translation>
+        <translation>Sledování složek pro nové soubory</translation>
     </message>
     <message>
         <location filename="DlgSlideshow.ui" line="586"/>
@@ -16727,7 +16734,7 @@ Chcete znovu přiřadit?</translation>
     <message>
         <location filename="DlgStartupWizard.ui" line="157"/>
         <source>Register application</source>
-        <translation type="unfinished">Registrovat aplikaci</translation>
+        <translation>Registrovat aplikaci</translation>
     </message>
     <message>
         <location filename="DlgStartupWizard.ui" line="164"/>
@@ -16895,17 +16902,17 @@ Chcete znovu přiřadit?</translation>
     <message>
         <location filename="DlgTagPhoto.ui" line="108"/>
         <source>Detect faces on open</source>
-        <translation type="unfinished"></translation>
+        <translation>Rozpoznat obličeje při otevření</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.ui" line="138"/>
         <source>Use the proposed names (shown in italic) for the unnamed faces</source>
-        <translation type="unfinished"></translation>
+        <translation>Pro nepojmenované obličeje použít navrhovaná jména (uvedená kurzívou)</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.ui" line="141"/>
         <source>Accept suggestions</source>
-        <translation type="unfinished"></translation>
+        <translation>Přijmout návrhy</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.ui" line="151"/>
@@ -16925,12 +16932,12 @@ Chcete znovu přiřadit?</translation>
     <message>
         <location filename="DlgTagPhoto.ui" line="175"/>
         <source>Ctrl+Enter: write and go to the next file</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Enter: uložit a přejít na další soubor</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.ui" line="178"/>
         <source>Write when changing file</source>
-        <translation type="unfinished"></translation>
+        <translation>Zapsat při změně souboru</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.ui" line="333"/>
@@ -16947,19 +16954,22 @@ Chcete znovu přiřadit?</translation>
         <location filename="DlgTagPhoto.cpp" line="86"/>
         <source>Name suggestions need the latest version of the FaceTag add-on.
 Update it now?</source>
-        <translation type="unfinished"></translation>
+        <translation>Pro návrhy jmen je potřeba nejnovější verze doplňku FaceTag.
+Chcete jej aktualizovat nyní?</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.cpp" line="307"/>
         <source>%1 is already the name of another face of this photo.</source>
-        <translation type="unfinished"></translation>
+        <translation>%1 je již jméno jiné osoby na této fotografii.</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.cpp" line="385"/>
         <source>Face regions of this file have been modified.
 
 Do you want to write them?</source>
-        <translation type="unfinished"></translation>
+        <translation>Oblasti obličeje v tomto souboru byly upraveny.
+
+Chcete je uložit?</translation>
     </message>
     <message>
         <location filename="DlgTagPhoto.cpp" line="475"/>
@@ -17251,17 +17261,17 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="DlgUpdateDatabase.ui" line="20"/>
         <source>Update database</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktualizovat databázi</translation>
     </message>
     <message>
         <location filename="DlgUpdateDatabase.ui" line="28"/>
         <source>Update from</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktualizovat z</translation>
     </message>
     <message>
         <location filename="DlgUpdateDatabase.ui" line="35"/>
         <source>Sidecar/Master files</source>
-        <translation type="unfinished"></translation>
+        <translation>Doprovodných / hlavních souborů</translation>
     </message>
     <message>
         <location filename="DlgUpdateDatabase.ui" line="42"/>
@@ -17281,7 +17291,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="DlgUpdateDatabase.cpp" line="21"/>
         <source>Stop</source>
-        <translation type="unfinished">Zastavit</translation>
+        <translation>Zastavit</translation>
     </message>
     <message>
         <location filename="DlgUpdateDatabase.cpp" line="51"/>
@@ -18104,7 +18114,7 @@ Chcete pokračovat?</translation>
         <location filename="DlgWriteWebP.ui" line="173"/>
         <source>File size (kB)</source>
         <oldsource>File size (kbytes)</oldsource>
-        <translation type="unfinished">Velikost souboru (KB)</translation>
+        <translation>Velikost souboru (KB)</translation>
     </message>
     <message>
         <location filename="DlgWriteWebP.ui" line="207"/>
@@ -18532,16 +18542,16 @@ Chcete smazat oblíbenou položku &quot;%1&quot;?</translation>
     <message numerus="yes">
         <location filename="FileOperation.cpp" line="917"/>
         <source>%n item(s) could not be deleted. They may be in use (opened in a viewer tab or in another application).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n položku se nepodařilo odstranit. Může být právě používána (otevřená v záložce prohlížeče nebo v jiné aplikaci).</numerusform>
+            <numerusform>%n položky se nepodařilo odstranit. Mohou být právě používány (otevřené v záložce prohlížeče nebo v jiné aplikaci).</numerusform>
+            <numerusform>%n položek se nepodařilo odstranit. Mohou být právě používány (otevřené v záložce prohlížeče nebo v jiné aplikaci).</numerusform>
         </translation>
     </message>
     <message>
         <location filename="FileOperation.cpp" line="921"/>
         <source>Delete items</source>
-        <translation type="unfinished">Odstranit položky</translation>
+        <translation>Odstranit položky</translation>
     </message>
 </context>
 <context>
@@ -18800,7 +18810,7 @@ Chcete smazat oblíbenou položku &quot;%1&quot;?</translation>
     <message>
         <location filename="InfoPropertiesView.cpp" line="219"/>
         <source>F-Number</source>
-        <translation type="unfinished">Hodnota F</translation>
+        <translation>Hodnota F</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="226"/>
@@ -19043,7 +19053,7 @@ Chcete smazat oblíbenou položku &quot;%1&quot;?</translation>
     <message>
         <location filename="SearchField.cpp" line="47"/>
         <source>Bits per sample</source>
-        <translation type="unfinished"></translation>
+        <translation>Bitů na vzorek</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="51"/>
@@ -19053,12 +19063,12 @@ Chcete smazat oblíbenou položku &quot;%1&quot;?</translation>
     <message>
         <location filename="SearchField.cpp" line="52"/>
         <source>All standard fields</source>
-        <translation type="unfinished"></translation>
+        <translation>Všechna standardní pole</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="53"/>
         <source>ExifTool value</source>
-        <translation type="unfinished"></translation>
+        <translation>Hodnota ExifTool</translation>
     </message>
     <message>
         <location filename="SearchField.cpp" line="152"/>
@@ -19656,7 +19666,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="DBFilterModel.cpp" line="2590"/>
         <source>Colour Space</source>
-        <translation type="unfinished"></translation>
+        <translation>Barevný prostor</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2022"/>
@@ -19691,7 +19701,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="DBFilterModel.cpp" line="2028"/>
         <source>Action</source>
-        <translation type="unfinished">Akce</translation>
+        <translation>Akce</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2029"/>
@@ -19716,7 +19726,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="TemplateData.cpp" line="2718"/>
         <source>Subject Distance Range</source>
-        <translation type="unfinished"></translation>
+        <translation>Rozsah vzdálenosti předmětu</translation>
     </message>
     <message>
         <location filename="TemplateData.cpp" line="2761"/>
@@ -20109,7 +20119,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="TemplateData.cpp" line="2754"/>
         <source>SubSecTime Digitized</source>
-        <translation type="unfinished"></translation>
+        <translation>SubSecTime – digitalizováno</translation>
     </message>
     <message>
         <location filename="TemplateData.cpp" line="2760"/>
@@ -20847,52 +20857,52 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="InfoPropertiesView.cpp" line="334"/>
         <source>Issues</source>
-        <translation type="unfinished"></translation>
+        <translation>Problémy</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="341"/>
         <source>Signed by</source>
-        <translation type="unfinished"></translation>
+        <translation>Podepsáno</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="346"/>
         <source>Signed on</source>
-        <translation type="unfinished"></translation>
+        <translation>Podepsáno dne</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="349"/>
         <source>Software</source>
-        <translation type="unfinished">Software</translation>
+        <translation>Software</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="351"/>
         <source>Source</source>
-        <translation type="unfinished">Zdroj</translation>
+        <translation>Zdroje</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="357"/>
         <source>Actions</source>
-        <translation type="unfinished">Akce</translation>
+        <translation>Akce</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="360"/>
         <source>Ingredients</source>
-        <translation type="unfinished"></translation>
+        <translation>Složení</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="362"/>
         <source>Manifests</source>
-        <translation type="unfinished"></translation>
+        <translation>Manifesty</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="364"/>
         <source>Active manifest</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktivní manifest</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="365"/>
         <source>Size</source>
-        <translation type="unfinished">Velikost</translation>
+        <translation>Velikost</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="540"/>
@@ -21764,7 +21774,7 @@ Chcete pokračovat?</translation>
         <location filename="BrowserMenu.h" line="83"/>
         <source>Checked file(s)</source>
         <oldsource>Tagged file(s)</oldsource>
-        <translation type="unfinished">Označené soubory</translation>
+        <translation>Označené soubory</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="84"/>
@@ -21950,12 +21960,12 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="BrowserMenu.h" line="466"/>
         <source>Check/Uncheck</source>
-        <translation type="unfinished">Zaškrtnout/Odškrtnout</translation>
+        <translation>Zaškrtnout/Odškrtnout</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="516"/>
         <source>Check</source>
-        <translation type="unfinished">Zkontrolovat</translation>
+        <translation>Zkontrolovat</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="521"/>
@@ -21980,7 +21990,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="BrowserMenu.h" line="556"/>
         <source>Open in file manager</source>
-        <translation type="unfinished">Otevřít v průzkumníku</translation>
+        <translation>Otevřít v průzkumníku</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="562"/>
@@ -22020,7 +22030,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="BrowserMenu.h" line="616"/>
         <source>Add/Replace metadata...</source>
-        <translation type="unfinished"></translation>
+        <translation>Přidat/nahradit metadata...</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="623"/>
@@ -22041,12 +22051,12 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="BrowserMenu.h" line="663"/>
         <source>Show channel</source>
-        <translation type="unfinished"></translation>
+        <translation>Zobrazit kanál</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="669"/>
         <source>Show clipping</source>
-        <translation type="unfinished"></translation>
+        <translation>Zobrazit ořez</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="670"/>
@@ -22089,7 +22099,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="BrowserMenu.h" line="683"/>
         <source>Search faces...</source>
-        <translation type="unfinished"></translation>
+        <translation>Vyhledat obličeje...</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="686"/>
@@ -22489,7 +22499,7 @@ Chcete pokračovat?</translation>
         <location filename="CompareWidget.cpp" line="507"/>
         <source>Check/Uncheck current</source>
         <oldsource>Tag/Untag current</oldsource>
-        <translation type="unfinished">Přidat / odebrat štítek na aktuální</translation>
+        <translation>Označit / odznačit aktuální</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="467"/>
@@ -22626,12 +22636,12 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="BrowserMenu.h" line="546"/>
         <source>Update catalog from files</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktualizovat katalog ze souborů</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="547"/>
         <source>Update catalog from files (+options)...</source>
-        <translation type="unfinished"></translation>
+        <translation>Aktualizovat katalog ze souborů (+ možnosti)...</translation>
     </message>
     <message>
         <location filename="BrowserMenu.h" line="549"/>
@@ -24035,7 +24045,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="ViewMenu.h" line="462"/>
         <source>Play/Pause media</source>
-        <translation type="unfinished"></translation>
+        <translation>Přehrávání / pozastavení médií</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="466"/>
@@ -24053,7 +24063,7 @@ Chcete pokračovat?</translation>
         <location filename="ViewMenu.h" line="469"/>
         <source>Use anti-aliasing</source>
         <oldsource>Use antialiasing</oldsource>
-        <translation type="unfinished">Použít antialiasing</translation>
+        <translation>Použít antialiasing</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="470"/>
@@ -24063,12 +24073,12 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="ViewMenu.h" line="471"/>
         <source>Show channel</source>
-        <translation type="unfinished"></translation>
+        <translation>Zobrazit kanál</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="472"/>
         <source>Gamma</source>
-        <translation type="unfinished">Gama</translation>
+        <translation>Gama</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="474"/>
@@ -24184,7 +24194,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="ViewMenu.h" line="522"/>
         <source>Remove horizontal strip</source>
-        <translation type="unfinished"></translation>
+        <translation>Odstranit vodorovný pruh</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="523"/>
@@ -24325,7 +24335,7 @@ Chcete pokračovat?</translation>
         <location filename="MyView.cpp" line="97"/>
         <location filename="ViewMenu.h" line="477"/>
         <source>Shadows + Highlights</source>
-        <translation type="unfinished"></translation>
+        <translation>Stíny + světla</translation>
     </message>
     <message>
         <location filename="MyView.cpp" line="106"/>
@@ -24563,7 +24573,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="MyDirModel.cpp" line="335"/>
         <source>My Computer</source>
-        <translation type="unfinished"></translation>
+        <translation>Tento počítač</translation>
     </message>
     <message>
         <location filename="MyDirModel.cpp" line="1093"/>
@@ -24651,7 +24661,7 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="MyHistogram.cpp" line="277"/>
         <source>Adaptive scale</source>
-        <translation type="unfinished"></translation>
+        <translation>Adaptivní měřítko</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="277"/>
@@ -24670,7 +24680,7 @@ Nejvhodnější pro astrofotografii a snímky v režimu HDR.</translation>
     <message>
         <location filename="MyHistogram.cpp" line="279"/>
         <source>Logarithmic scale</source>
-        <translation type="unfinished"></translation>
+        <translation>Logaritmické měřítko</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="278"/>
@@ -24685,12 +24695,12 @@ Nejvhodnější pro astrofotografii a snímky v režimu HDR.</translation>
     <message>
         <location filename="MyHistogram.cpp" line="281"/>
         <source>Ignore 0 and 255 for scaling</source>
-        <translation type="unfinished"></translation>
+        <translation>Při škálování ignorovat hodnoty 0 a 255</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="285"/>
         <source>Adaptive scale: clipped shadows and highlights don&apos;t flatten the rest of the histogram</source>
-        <translation type="unfinished"></translation>
+        <translation>Adaptivní měřítko: oříznuté stíny a světla nezplošťují zbytek histogramu</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="292"/>
@@ -24715,12 +24725,12 @@ Nejvhodnější pro astrofotografii a snímky v režimu HDR.</translation>
     <message>
         <location filename="MyHistogram.cpp" line="321"/>
         <source>Shadows + Highlights</source>
-        <translation type="unfinished"></translation>
+        <translation>Stíny + světla</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="322"/>
         <source>Highlights (per channel)</source>
-        <translation type="unfinished">Zvýraznění (na kanál)</translation>
+        <translation>Zvýraznění (na kanál)</translation>
     </message>
     <message>
         <location filename="MyHistogram.cpp" line="328"/>
@@ -24748,7 +24758,7 @@ Nejvhodnější pro astrofotografii a snímky v režimu HDR.</translation>
     <message>
         <location filename="MyLittleToolBar.h" line="725"/>
         <source>Toggle slider: thumbnail size / thumbnails per row</source>
-        <translation type="unfinished"></translation>
+        <translation>Přepnout posuvník: velikost miniatur / počet miniatur v řádku</translation>
     </message>
 </context>
 <context>
@@ -24756,7 +24766,7 @@ Nejvhodnější pro astrofotografii a snímky v režimu HDR.</translation>
     <message>
         <location filename="MyLittleToolBar.h" line="353"/>
         <source>Toggle slider: thumbnail size / thumbnails per row</source>
-        <translation type="unfinished"></translation>
+        <translation>Přepnout posuvník: velikost miniatur / počet miniatur v řádku</translation>
     </message>
 </context>
 <context>
@@ -24888,7 +24898,7 @@ Můžete ji změnit v nabídce Nastavení › Katalog.</translation>
     <message>
         <location filename="MyThumbView.cpp" line="1809"/>
         <source>Customize columns...</source>
-        <translation type="unfinished"></translation>
+        <translation>Přizpůsobit sloupce...</translation>
     </message>
 </context>
 <context>
@@ -25423,17 +25433,17 @@ Můžete ji změnit v nabídce Nastavení › Katalog.</translation>
     <message>
         <location filename="PromoBanner.h" line="57"/>
         <source>XnView Gallery, our photo gallery for Android, is available on Google Play.</source>
-        <translation type="unfinished"></translation>
+        <translation>XnView Gallery, naše fotogalerie pro Android, je k dispozici na Google Play.</translation>
     </message>
     <message>
         <location filename="PromoBanner.h" line="69"/>
         <source>Close</source>
-        <translation type="unfinished">Zavřít</translation>
+        <translation>Zavřít</translation>
     </message>
     <message>
         <location filename="PromoBanner.h" line="127"/>
         <source>Scan this code with your phone to open Google Play.</source>
-        <translation type="unfinished"></translation>
+        <translation>Pro otevření Google Play naskenujte tento kód svým telefonem.</translation>
     </message>
 </context>
 <context>
@@ -26215,12 +26225,12 @@ Můžete ji změnit v nabídce Nastavení › Katalog.</translation>
     <message>
         <location filename="TagEntryDelegate.h" line="125"/>
         <source>Accept: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Přijmout: %1</translation>
     </message>
     <message>
         <location filename="TagEntryDelegate.h" line="130"/>
         <source>Reject</source>
-        <translation type="unfinished"></translation>
+        <translation>Odmítnout</translation>
     </message>
 </context>
 <context>
@@ -26656,7 +26666,9 @@ Chcete zachovat náhledy?
         <source>There is a problem to update Catalog:
 (Error: %1)
 Please contact the developer.</source>
-        <translation type="unfinished"></translation>
+        <translation>Nastal problém při aktualizaci katalogu:
+(Chyba: %1)
+Obraťte se prosím na vývojáře.</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="497"/>
@@ -26708,7 +26720,7 @@ Please contact the developer.</source>
     <message>
         <location filename="xnview.cpp" line="2708"/>
         <source>The tab bar is hidden, but tabs will still open. Set a tab limit in Settings&gt;Interface&gt;Tabs</source>
-        <translation type="unfinished"></translation>
+        <translation>Lišta záložek je skrytá, ale záložky se i tak budou otevírat. Limit počtu záložek nastavíte v nabídce Nastavení &gt; Rozhraní &gt; Záložky.</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="3218"/>
