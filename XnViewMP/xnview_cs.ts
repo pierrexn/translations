@@ -441,7 +441,7 @@
     <message>
         <location filename="ActionPanelItem.cpp" line="70"/>
         <source>Enable/Disable this action</source>
-        <translation type="unfinished"></translation>
+        <translation>Povolit / zakázat tuto akci</translation>
     </message>
 </context>
 <context>
@@ -455,7 +455,7 @@
     <message>
         <location filename="AddressBar.cpp" line="1198"/>
         <source>Remove &quot;%1&quot; from the history?</source>
-        <translation type="unfinished"></translation>
+        <translation>Odstranit „%1“ z historie?</translation>
     </message>
 </context>
 <context>
@@ -930,7 +930,7 @@ Chcete smazat oblíbenou položku &quot;%1&quot;?</translation>
     <message>
         <location filename="CategorySets.cpp" line="107"/>
         <source>Show parent category</source>
-        <translation type="unfinished"></translation>
+        <translation>Zobrazit nadřazenou kategorii</translation>
     </message>
     <message>
         <location filename="CategorySets.cpp" line="206"/>
@@ -1298,213 +1298,213 @@ Chcete smazat oblíbenou položku &quot;%1&quot;?</translation>
     <message>
         <location filename="ContentCredentials.cpp" line="237"/>
         <source>file too large</source>
-        <translation type="unfinished"></translation>
+        <translation>soubor je příliš velký</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="302"/>
         <source>Not verified (Content Credentials add-on not installed)</source>
-        <translation type="unfinished"></translation>
+        <translation>Neověřeno (doplněk Content Credentials není nainstalován)</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="304"/>
         <source>Not verified: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Neověřeno: %1</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="306"/>
         <source>Invalid</source>
-        <translation type="unfinished"></translation>
+        <translation>Neplatné</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="308"/>
         <source>Valid, unknown signer</source>
-        <translation type="unfinished"></translation>
+        <translation>Platný, neznámý podepisující</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="310"/>
         <source>Valid, trusted signer</source>
-        <translation type="unfinished"></translation>
+        <translation>Platný a důvěryhodný podepisující</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="318"/>
         <source>Modified after signing</source>
-        <translation type="unfinished"></translation>
+        <translation>Změněno po podpisu</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="320"/>
         <source>Altered assertion</source>
-        <translation type="unfinished"></translation>
+        <translation>Pozměněné tvrzení</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="322"/>
         <source>Unknown signer</source>
-        <translation type="unfinished"></translation>
+        <translation>Neznámý podepisující</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="324"/>
         <source>Certificate expired</source>
-        <translation type="unfinished"></translation>
+        <translation>Certifikát vypršel</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="326"/>
         <source>Certificate revoked</source>
-        <translation type="unfinished"></translation>
+        <translation>Certifikát byl odvolán</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="328"/>
         <source>Invalid signature</source>
-        <translation type="unfinished"></translation>
+        <translation>Neplatný podpis</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="330"/>
         <source>Missing or altered history</source>
-        <translation type="unfinished"></translation>
+        <translation>Chybějící nebo pozměněná historie</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="340"/>
         <source>Created</source>
-        <translation type="unfinished"></translation>
+        <translation>Vytvořeno</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="341"/>
         <source>Opened</source>
-        <translation type="unfinished"></translation>
+        <translation>Otevřeno</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="342"/>
         <source>Edited</source>
-        <translation type="unfinished"></translation>
+        <translation>Upraveno</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="343"/>
         <source>Metadata edited</source>
-        <translation type="unfinished"></translation>
+        <translation>Metadata byla upravena</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="344"/>
         <source>Color adjustments</source>
-        <translation type="unfinished"></translation>
+        <translation>Nastavení barev</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="345"/>
         <source>Cropped</source>
-        <translation type="unfinished"></translation>
+        <translation>Oříznuto</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="346"/>
         <source>Resized</source>
-        <translation type="unfinished"></translation>
+        <translation>Změněné rozměry</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="347"/>
         <source>Orientation changed</source>
-        <translation type="unfinished"></translation>
+        <translation>Změněná orientace</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="348"/>
         <source>Filtered</source>
-        <translation type="unfinished"></translation>
+        <translation>Filtrováno</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="349"/>
         <source>Drawing</source>
-        <translation type="unfinished">Kresba</translation>
+        <translation>Kresba</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="350"/>
         <source>Placed</source>
-        <translation type="unfinished"></translation>
+        <translation>Umístěno</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="351"/>
         <source>Removed</source>
-        <translation type="unfinished"></translation>
+        <translation>Odstraněno</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="352"/>
         <source>Converted</source>
-        <translation type="unfinished"></translation>
+        <translation>Zkonvertováno</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="353"/>
         <source>Transcoded</source>
-        <translation type="unfinished"></translation>
+        <translation>Překódováno</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="354"/>
         <source>Repackaged</source>
-        <translation type="unfinished"></translation>
+        <translation>Znovu zabaleno</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="355"/>
         <source>Published</source>
-        <translation type="unfinished"></translation>
+        <translation>Publikováno</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="356"/>
         <source>Redacted</source>
-        <translation type="unfinished"></translation>
+        <translation>Zredigováno</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="370"/>
         <source>Generated by AI</source>
-        <translation type="unfinished"></translation>
+        <translation>Vytvořeno umělou inteligencí</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="371"/>
         <source>Edited with AI</source>
-        <translation type="unfinished"></translation>
+        <translation>Upraveno umělou inteligencí</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="372"/>
         <source>Composite including AI</source>
-        <translation type="unfinished"></translation>
+        <translation>Kompozice s umělou inteligencí</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="373"/>
         <source>Algorithmic media</source>
-        <translation type="unfinished"></translation>
+        <translation>Algoritmická média</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="374"/>
         <source>Digital capture</source>
-        <translation type="unfinished"></translation>
+        <translation>Digitální snímání</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="375"/>
         <source>Computational capture</source>
-        <translation type="unfinished"></translation>
+        <translation>Výpočetní snímání</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="376"/>
         <source>Composite capture</source>
-        <translation type="unfinished"></translation>
+        <translation>Kompozitní snímání</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="377"/>
         <source>Composite</source>
-        <translation type="unfinished"></translation>
+        <translation>Kompozit</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="378"/>
         <source>Screen capture</source>
-        <translation type="unfinished"></translation>
+        <translation>Snímek obrazovky</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="379"/>
         <source>Digital creation</source>
-        <translation type="unfinished"></translation>
+        <translation>Digitální tvorba</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="380"/>
         <location filename="ContentCredentials.cpp" line="381"/>
         <source>Scanned film</source>
-        <translation type="unfinished"></translation>
+        <translation>Naskenovaný film</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="382"/>
         <source>Scanned print</source>
-        <translation type="unfinished"></translation>
+        <translation>Naskenovaný tisk</translation>
     </message>
 </context>
 <context>
@@ -2412,7 +2412,7 @@ Chcete smazat oblíbenou položku &quot;%1&quot;?</translation>
         <location filename="DBFilterModel.cpp" line="178"/>
         <location filename="DBFilterModel.cpp" line="198"/>
         <source>Location</source>
-        <translation type="unfinished">Umístění</translation>
+        <translation>Umístění</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="182"/>
@@ -2452,7 +2452,7 @@ Chcete smazat oblíbenou položku &quot;%1&quot;?</translation>
     <message>
         <location filename="DBFilterModel.cpp" line="1867"/>
         <source>Other</source>
-        <translation type="unfinished"></translation>
+        <translation>Jiný</translation>
     </message>
     <message>
         <location filename="DBFilterModel.cpp" line="2012"/>
@@ -4158,12 +4158,12 @@ Chcete otevřít stránku pro stažení?</translation>
     <message>
         <location filename="DlgConvert.cpp" line="637"/>
         <source>Hide presets</source>
-        <translation type="unfinished"></translation>
+        <translation>Skrýt předvolby</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="676"/>
         <source>Show presets</source>
-        <translation type="unfinished"></translation>
+        <translation>Zobrazit předvolby</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1152"/>
@@ -4173,42 +4173,42 @@ Chcete otevřít stránku pro stažení?</translation>
     <message>
         <location filename="DlgConvert.cpp" line="1272"/>
         <source>Unreadable preset</source>
-        <translation type="unfinished"></translation>
+        <translation>Nečitelná předvolba</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1282"/>
         <source>no action</source>
-        <translation type="unfinished"></translation>
+        <translation>žádná akce</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgConvert.cpp" line="1282"/>
         <source>%n action(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n akce</numerusform>
+            <numerusform>%n akce</numerusform>
+            <numerusform>%n akcí</numerusform>
         </translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="868"/>
         <location filename="DlgConvert.cpp" line="1293"/>
         <source>Source folder</source>
-        <translation type="unfinished">Zdrojová složka</translation>
+        <translation>Zdrojová složka</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1317"/>
         <location filename="DlgConvert.cpp" line="3818"/>
         <location filename="DlgConvert.cpp" line="3901"/>
         <source>Presets</source>
-        <translation type="unfinished">Předvolby</translation>
+        <translation>Předvolby</translation>
     </message>
     <message numerus="yes">
         <location filename="DlgConvert.cpp" line="1338"/>
         <source>%n preset(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n předvolba</numerusform>
+            <numerusform>%n předvolby</numerusform>
+            <numerusform>%n předvoleb</numerusform>
         </translation>
     </message>
     <message>
@@ -4217,27 +4217,32 @@ Chcete otevřít stránku pro stažení?</translation>
         <location filename="DlgConvert.cpp" line="3069"/>
         <location filename="DlgConvert.cpp" line="3088"/>
         <source>Load preset</source>
-        <translation type="unfinished">Načíst předvolbu</translation>
+        <translation>Načíst předvolbu</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1527"/>
         <source>Unable to read the preset:
 %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Nelze načíst předvolbu:
+%1</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1582"/>
         <source>The preset &quot;%1&quot; has been modified.
 
 Load &quot;%2&quot; and discard the changes?</source>
-        <translation type="unfinished"></translation>
+        <translation>Předvolba „%1“ byla upravena.
+
+Chcete načíst „%2“ a změny zrušit?</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1583"/>
         <source>Load the preset &quot;%1&quot;?
 
 The current settings will be replaced.</source>
-        <translation type="unfinished"></translation>
+        <translation>Načíst předvolbu „%1“?
+
+Aktuální nastavení budou nahrazena.</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1605"/>
@@ -4256,17 +4261,17 @@ Chcete ji znovu načíst a změny zrušit?</translation>
     <message>
         <location filename="DlgConvert.cpp" line="1706"/>
         <source>Load preset...</source>
-        <translation type="unfinished"></translation>
+        <translation>Načíst předvolbu...</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1708"/>
         <source>Export for NConvert...</source>
-        <translation type="unfinished">Exportovat pro NConvert...</translation>
+        <translation>Exportovat pro NConvert...</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1710"/>
         <source>Sort by name</source>
-        <translation type="unfinished"></translation>
+        <translation>Seřadit podle názvu</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="2596"/>
@@ -4292,7 +4297,7 @@ Chcete ji znovu načíst a změny zrušit?</translation>
     <message>
         <location filename="DlgConvert.cpp" line="3029"/>
         <source>Load</source>
-        <translation type="unfinished"></translation>
+        <translation>Načíst</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="3029"/>
@@ -20832,12 +20837,12 @@ Chcete pokračovat?</translation>
     <message>
         <location filename="InfoPropertiesView.cpp" line="319"/>
         <source>Content Credentials</source>
-        <translation type="unfinished"></translation>
+        <translation>Údaje o obsahu</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="322"/>
         <source>Status</source>
-        <translation type="unfinished">Stav</translation>
+        <translation>Stav</translation>
     </message>
     <message>
         <location filename="InfoPropertiesView.cpp" line="334"/>
