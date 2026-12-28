@@ -9444,7 +9444,7 @@ Por favor tente, abrindo o programa como administrador.</translation>
     <message>
         <location filename="DlgFileReplace.ui" line="14"/>
         <source>File conflict</source>
-        <translation type="unfinished"></translation>
+        <translation>Conflito de ficheiros</translation>
     </message>
     <message>
         <location filename="DlgFileReplace.ui" line="286"/>
@@ -9454,7 +9454,7 @@ Por favor tente, abrindo o programa como administrador.</translation>
     <message>
         <location filename="DlgFileReplace.ui" line="494"/>
         <source>Do this for &amp;all conflicts</source>
-        <translation type="unfinished"></translation>
+        <translation>Fazer isto &amp;a todos os conflitos</translation>
     </message>
     <message>
         <location filename="DlgFileReplace.ui" line="524"/>
@@ -11511,7 +11511,7 @@ Deseja gravá-los?</translation>
     <message>
         <location filename="DlgProcess.ui" line="150"/>
         <source>Load last used settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Carregar as definições mais recentes</translation>
     </message>
     <message>
         <location filename="DlgProcess.ui" line="157"/>
@@ -14998,7 +14998,7 @@ Pretende redefinir?</translation>
     <message>
         <location filename="DlgSettingsInterface.ui" line="2166"/>
         <source>Zoom &amp;&amp; pan: move like a magnifier</source>
-        <translation type="unfinished"></translation>
+        <translation>Ampliação &amp;&amp; deslocação: mover como uma lupa</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="2202"/>
@@ -18497,15 +18497,15 @@ Deseja apagar o favorito &quot;%1&quot;?</translation>
     <message numerus="yes">
         <location filename="FileOperation.cpp" line="917"/>
         <source>%n item(s) could not be deleted. They may be in use (opened in a viewer tab or in another application).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n item não pôde ser apagado. Estará a ser usado (aberto num separador de visualização ou noutro programa).</numerusform>
+            <numerusform>%n itens não puderam ser apagados. Estarão a ser usados (abertos num separador de visualização ou noutro programa).</numerusform>
         </translation>
     </message>
     <message>
         <location filename="FileOperation.cpp" line="921"/>
         <source>Delete items</source>
-        <translation type="unfinished">Apagar os objectos</translation>
+        <translation>Apagar itens</translation>
     </message>
 </context>
 <context>
@@ -26626,7 +26626,9 @@ Quer manter as miniaturas?
         <source>There is a problem to update Catalog:
 (Error: %1)
 Please contact the developer.</source>
-        <translation type="unfinished"></translation>
+        <translation>Há um problema com a actualização do Catálogo:
+(Erro: %1)
+Por favor contactar o autor do programa.</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="497"/>
