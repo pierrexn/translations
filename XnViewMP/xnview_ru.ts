@@ -9479,7 +9479,7 @@ Please try to start with admin rights.</source>
     <message>
         <location filename="DlgFileReplace.ui" line="14"/>
         <source>File conflict</source>
-        <translation type="unfinished"></translation>
+        <translation>Конфликт файлов</translation>
     </message>
     <message>
         <location filename="DlgFileReplace.ui" line="286"/>
@@ -9489,7 +9489,7 @@ Please try to start with admin rights.</source>
     <message>
         <location filename="DlgFileReplace.ui" line="494"/>
         <source>Do this for &amp;all conflicts</source>
-        <translation type="unfinished"></translation>
+        <translation>Выполнить для всех конфликтов</translation>
     </message>
     <message>
         <location filename="DlgFileReplace.ui" line="524"/>
@@ -11564,7 +11564,7 @@ Do you want to write them?</source>
     <message>
         <location filename="DlgProcess.ui" line="150"/>
         <source>Load last used settings</source>
-        <translation type="unfinished"></translation>
+        <translation>Загрузить последние настройки</translation>
     </message>
     <message>
         <location filename="DlgProcess.ui" line="157"/>
@@ -14941,7 +14941,7 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsInterface.ui" line="2166"/>
         <source>Zoom &amp;&amp; pan: move like a magnifier</source>
-        <translation type="unfinished"></translation>
+        <translation>Масштабирование и панорамирование: перемещайте как лупу</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="2177"/>
@@ -18559,16 +18559,16 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
     <message numerus="yes">
         <location filename="FileOperation.cpp" line="917"/>
         <source>%n item(s) could not be deleted. They may be in use (opened in a viewer tab or in another application).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Не удалось удалить %n файл. Возможно, они открыты во вкладке просмотра или используются другим приложением.</numerusform>
+            <numerusform>Не удалось удалить %n файла. Возможно, они открыты во вкладке просмотра или используются другим приложением.</numerusform>
+            <numerusform>Не удалось удалить %n файлов. Возможно, они открыты во вкладке просмотра или используются другим приложением.</numerusform>
         </translation>
     </message>
     <message>
         <location filename="FileOperation.cpp" line="921"/>
         <source>Delete items</source>
-        <translation type="unfinished">Удаление элементов</translation>
+        <translation>Удаление элементов</translation>
     </message>
 </context>
 <context>
@@ -26682,7 +26682,9 @@ Do you want to keep the thumbnails?
         <source>There is a problem to update Catalog:
 (Error: %1)
 Please contact the developer.</source>
-        <translation type="unfinished"></translation>
+        <translation>Возникла проблема с обновлением Каталога:
+(Ошибка: % 1)
+Пожалуйста, свяжитесь с разработчиком.</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="497"/>
