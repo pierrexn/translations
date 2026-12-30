@@ -290,7 +290,7 @@
         <location filename="ViewWindow.cpp" line="2474"/>
         <location filename="ViewWindow.cpp" line="2478"/>
         <source>Delete items</source>
-        <translation>Șterge articole</translation>
+        <translation>Șterge articolele</translation>
     </message>
     <message>
         <location filename="ViewWindow.cpp" line="3512"/>
@@ -652,7 +652,7 @@ Vrei să ștergi favoritul „%1”?</translation>
     <message>
         <location filename="BrowserWindow.cpp" line="4153"/>
         <source>Delete items</source>
-        <translation>Șterge articole</translation>
+        <translation>Șterge articolele</translation>
     </message>
     <message>
         <location filename="BrowserWindow.cpp" line="3552"/>
@@ -4542,14 +4542,16 @@ Vrei să continui?</translation>
     <message>
         <location filename="DlgConvert.cpp" line="814"/>
         <source>Watched folders</source>
-        <translation type="unfinished">Dosare (Foldere) noi</translation>
+        <translation>Dosare urmărite (Foldere urmărite)</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="814"/>
         <source>New files arriving in the watched folders will be converted automatically with the current settings, while this window is open.
 
 Do you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>Fișierele noi care ajung în folderele (în dosare) monitorizate vor fi convertite automat, folosind setările curente, atât timp cât această fereastră rămâne deschisă.
+
+Vrei să continui?</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1325"/>
@@ -5757,7 +5759,7 @@ O reîncarci și renunți la modificări?</translation>
         <location filename="DlgConvert.ui" line="191"/>
         <source>Also known as hot folders</source>
         <oldsource>Hot folders...</oldsource>
-        <translation type="unfinished">Dosare noi...</translation>
+        <translation>Cunoscute și sub denumirea de foldere active (de dosare active)</translation>
     </message>
     <message>
         <location filename="DlgConvert-old.ui" line="1068"/>
@@ -5922,7 +5924,7 @@ O reîncarci și renunți la modificări?</translation>
     <message>
         <location filename="DlgConvert.ui" line="194"/>
         <source>Watched folders...</source>
-        <translation type="unfinished"></translation>
+        <translation>Foldere urmărite (Dosare urmărite)...</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="803"/>
@@ -9858,7 +9860,7 @@ Te rugăm să încerci să pornești programul cu drepturi de administrator.</tr
         <location filename="DlgHotFolder.ui" line="14"/>
         <source>Watched folders</source>
         <oldsource>Hot folders</oldsource>
-        <translation type="unfinished">Dosare (Foldere) noi</translation>
+        <translation>Dosare urmărite (Foldere urmărite)</translation>
     </message>
 </context>
 <context>
@@ -14803,7 +14805,7 @@ Dorești să-l reatribui?</translation>
         <location filename="DlgSettingsInterface.ui" line="2103"/>
         <location filename="DlgSettingsInterface.ui" line="2187"/>
         <source>Zoom &amp; pan (click to lock)</source>
-        <translation type="unfinished"></translation>
+        <translation>Mărire/Micșorare (Scalare) și panoramare (dă clic pentru deblocare)</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1634"/>
@@ -14830,7 +14832,7 @@ Dorești să-l reatribui?</translation>
     <message>
         <location filename="DlgSettingsInterface.ui" line="2211"/>
         <source>Zoom &amp;&amp; pan: move like a magnifier</source>
-        <translation type="unfinished"></translation>
+        <translation>Mărire/Micșorare (Scalare) și panoramare: deplasare ca la o lupă</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="2222"/>
@@ -16722,7 +16724,9 @@ Vrei să le scrii?</translation>
         <source>This will overwrite the XMP face regions of the file.
 
 Do you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>Această acțiune va suprascrie regiunile faciale XMP din fișier.
+
+Vrei să continui?</translation>
     </message>
 </context>
 <context>
@@ -18246,16 +18250,16 @@ Dorești să ștergi favoritul „%1”?</translation>
     <message numerus="yes">
         <location filename="FileOperation.cpp" line="916"/>
         <source>%n item(s) could not be deleted. They may be in use (opened in a viewer tab or in another application).</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n element nu a putut fi șters. Este posibil ca acesta să fie în uz (deschis într-o filă de vizualizare sau într-o altă aplicație).</numerusform>
+            <numerusform>%n elemente nu a putut fi șters. Este posibil ca acesta să fie în uz (deschis într-o filă de vizualizare sau într-o altă aplicație).</numerusform>
+            <numerusform>%n de elemente nu a putut fi șters. Este posibil ca acesta să fie în uz (deschis într-o filă de vizualizare sau într-o altă aplicație).</numerusform>
         </translation>
     </message>
     <message>
         <location filename="FileOperation.cpp" line="920"/>
         <source>Delete items</source>
-        <translation type="unfinished">Șterge articole</translation>
+        <translation>Șterge articolele</translation>
     </message>
 </context>
 <context>
@@ -23586,7 +23590,7 @@ Vrei să continui?</translation>
         <location filename="ViewMenu.h" line="468"/>
         <source>Show face regions</source>
         <oldsource>Show people&apos;s region</oldsource>
-        <translation type="unfinished">Arată regiunea oamenilor</translation>
+        <translation>Afișează regiunile feței</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="323"/>
@@ -26256,7 +26260,9 @@ Vrei să păstrezi miniaturile?
         <source>There is a problem to update Catalog:
 (Error: %1)
 Please contact the developer.</source>
-        <translation type="unfinished"></translation>
+        <translation>A apărut o problemă la actualizarea catalogului:
+(Eroarea: %1)
+Te rugăm să contactezi dezvoltatorul.</translation>
     </message>
     <message>
         <location filename="xnview.cpp" line="497"/>
