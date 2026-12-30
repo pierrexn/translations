@@ -4396,14 +4396,16 @@ Möchten Sie fortfahren?</translation>
     <message>
         <location filename="DlgConvert.cpp" line="814"/>
         <source>Watched folders</source>
-        <translation type="unfinished">Überwachte Ordner</translation>
+        <translation>Überwachte Ordner</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="814"/>
         <source>New files arriving in the watched folders will be converted automatically with the current settings, while this window is open.
 
 Do you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>Neue Dateien in den überwachten Ordnern werden, solange dieses Fenster geöffnet ist, automatisch mit den aktuellen Einstellungen konvertiert.
+
+Möchten Sie fortfahren?</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1325"/>
@@ -5593,7 +5595,7 @@ Möchten Sie fortfahren?</translation>
     <message>
         <location filename="DlgConvert.ui" line="194"/>
         <source>Watched folders...</source>
-        <translation type="unfinished"></translation>
+        <translation>Überwachte Ordner...</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="374"/>
@@ -5766,7 +5768,7 @@ Möchten Sie fortfahren?</translation>
         <location filename="DlgConvert.ui" line="191"/>
         <source>Also known as hot folders</source>
         <oldsource>Hot folders...</oldsource>
-        <translation type="unfinished">Ordner überwachen...</translation>
+        <translation>Auch als &apos;Hotfolders&apos; bekannt</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="253"/>
@@ -9911,7 +9913,7 @@ Bitte versuchen Sie, mit Administratorrechten zu starten.</translation>
         <location filename="DlgHotFolder.ui" line="14"/>
         <source>Watched folders</source>
         <oldsource>Hot folders</oldsource>
-        <translation type="unfinished">Überwachte Ordner</translation>
+        <translation>Überwachte Ordner</translation>
     </message>
     <message>
         <location filename="DlgHotFolder.ui" line="27"/>
@@ -14827,7 +14829,7 @@ Möchten Sie neu zuweisen?</translation>
         <location filename="DlgSettingsInterface.ui" line="2172"/>
         <source>Zoom &amp; pan</source>
         <oldsource>Zoom &amp; move</oldsource>
-        <translation>Zoomen und verschieben</translation>
+        <translation>Zoomen &amp; verschieben</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1626"/>
@@ -14840,7 +14842,7 @@ Möchten Sie neu zuweisen?</translation>
         <location filename="DlgSettingsInterface.ui" line="2103"/>
         <location filename="DlgSettingsInterface.ui" line="2187"/>
         <source>Zoom &amp; pan (click to lock)</source>
-        <translation type="unfinished"></translation>
+        <translation>Zoomen &amp; verschieben (zum Fixieren klicken)</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1819"/>
@@ -14866,7 +14868,7 @@ Möchten Sie neu zuweisen?</translation>
     <message>
         <location filename="DlgSettingsInterface.ui" line="2211"/>
         <source>Zoom &amp;&amp; pan: move like a magnifier</source>
-        <translation>Vergrößern &amp;&amp; verschieben: sich wie mit einer Lupe bewegen</translation>
+        <translation>Zoomen &amp;&amp; verschieben: sich wie mit einer Lupe bewegen</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="2222"/>
@@ -16901,7 +16903,7 @@ Es jetzt aktualisieren?</translation>
         <source>Face regions of this file have been modified.
 
 Do you want to write them?</source>
-        <translation>Die Gesichtsbereiche dieser Datei wurden verändert.
+        <translation>Gesichtsbereiche dieser Datei wurden verändert.
 
 Möchten Sie sie schreiben?</translation>
     </message>
@@ -16915,7 +16917,9 @@ Möchten Sie sie schreiben?</translation>
         <source>This will overwrite the XMP face regions of the file.
 
 Do you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>Dadurch werden die XMP-Gesichtsbereiche der Datei überschrieben.
+
+Möchten Sie fortfahren?</translation>
     </message>
 </context>
 <context>
@@ -23671,7 +23675,7 @@ Möchten Sie fortfahren?</translation>
         <location filename="ViewMenu.h" line="468"/>
         <source>Show face regions</source>
         <oldsource>Show people&apos;s region</oldsource>
-        <translation type="unfinished">Bildbereiche von Personen anzeigen</translation>
+        <translation>Gesichtsbereiche anzeigen</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="481"/>
