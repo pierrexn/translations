@@ -4634,14 +4634,16 @@ The current settings will be replaced.</source>
     <message>
         <location filename="DlgConvert.cpp" line="814"/>
         <source>Watched folders</source>
-        <translation type="unfinished">Папки отслеживания</translation>
+        <translation>Отслеживаемые папки</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="814"/>
         <source>New files arriving in the watched folders will be converted automatically with the current settings, while this window is open.
 
 Do you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>Пока это окно открыто, новые файлы в отслеживаемых папках будут автоматически конвертироваться с текущими настройками.
+
+Вы хотите продолжить?</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1350"/>
@@ -5639,7 +5641,7 @@ Do you want to continue?</source>
     <message>
         <location filename="DlgConvert.ui" line="194"/>
         <source>Watched folders...</source>
-        <translation type="unfinished"></translation>
+        <translation>Отслеживаемые папки…</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="718"/>
@@ -5820,7 +5822,7 @@ Do you want to continue?</source>
         <location filename="DlgConvert.ui" line="191"/>
         <source>Also known as hot folders</source>
         <oldsource>Hot folders...</oldsource>
-        <translation type="unfinished">Папки отслеживания...</translation>
+        <translation>Также известны как «горячие папки»</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="253"/>
@@ -9992,7 +9994,7 @@ Please try to start with admin rights.</source>
         <location filename="DlgHotFolder.ui" line="14"/>
         <source>Watched folders</source>
         <oldsource>Hot folders</oldsource>
-        <translation type="unfinished">Папки отслеживания</translation>
+        <translation>Отслеживаемые папки</translation>
     </message>
     <message>
         <location filename="DlgHotFolder.ui" line="27"/>
@@ -14947,7 +14949,7 @@ Do you want to reassign?</source>
         <location filename="DlgSettingsInterface.ui" line="2103"/>
         <location filename="DlgSettingsInterface.ui" line="2187"/>
         <source>Zoom &amp; pan (click to lock)</source>
-        <translation type="unfinished"></translation>
+        <translation>Масштабирование и перемещение (щёлкните, чтобы зафиксировать)</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1819"/>
@@ -17030,7 +17032,9 @@ Do you want to write them?</source>
         <source>This will overwrite the XMP face regions of the file.
 
 Do you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>Области лиц в XMP-данных файла будут перезаписаны.
+
+Вы хотите продолжить?</translation>
     </message>
 </context>
 <context>
@@ -23800,7 +23804,7 @@ Do you want to continue?</oldsource>
         <location filename="ViewMenu.h" line="468"/>
         <source>Show face regions</source>
         <oldsource>Show people&apos;s region</oldsource>
-        <translation type="unfinished">Показывать области лиц</translation>
+        <translation>Показывать области лиц</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="521"/>
