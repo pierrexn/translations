@@ -305,67 +305,67 @@
         <translation>&lt; Leeg &gt;</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3191"/>
+        <location filename="ViewWindow.cpp" line="3187"/>
         <source>Image will be converted to 24-bit RGB (8bits per channel)</source>
         <translation>Afbeelding wordt geconverteerd naar 24-bits RGB (8-bits per kanaal)</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3204"/>
+        <location filename="ViewWindow.cpp" line="3200"/>
         <source>The file &lt;%1&gt; is read-only. Please choose another file name.</source>
         <translation>Het bestand &lt;%1&gt; is alleen-lezen. Kies een andere bestandsnaam.</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3212"/>
+        <location filename="ViewWindow.cpp" line="3208"/>
         <source>Confirm Save</source>
         <translation>Opslaan bevestigen</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3213"/>
+        <location filename="ViewWindow.cpp" line="3209"/>
         <source>&lt;%1&gt; already exists!</source>
         <translation>&lt;%1&gt; bestaat al!</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3213"/>
+        <location filename="ViewWindow.cpp" line="3209"/>
         <source>Do you want to overwrite it?</source>
         <translation>Wilt u het overschrijven?</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3237"/>
-        <location filename="ViewWindow.cpp" line="3373"/>
-        <location filename="ViewWindow.cpp" line="3424"/>
+        <location filename="ViewWindow.cpp" line="3233"/>
+        <location filename="ViewWindow.cpp" line="3369"/>
+        <location filename="ViewWindow.cpp" line="3420"/>
         <source>Saving image...</source>
         <oldsource>Saving picture...</oldsource>
         <translation>Afbeelding opslaan…</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3239"/>
-        <location filename="ViewWindow.cpp" line="3426"/>
+        <location filename="ViewWindow.cpp" line="3235"/>
+        <location filename="ViewWindow.cpp" line="3422"/>
         <source>Error</source>
         <translation>Fout</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3239"/>
-        <location filename="ViewWindow.cpp" line="3426"/>
+        <location filename="ViewWindow.cpp" line="3235"/>
+        <location filename="ViewWindow.cpp" line="3422"/>
         <source>An error occurred during saving!</source>
         <translation>Er trad een fout op bij het opslaan!</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3516"/>
+        <location filename="ViewWindow.cpp" line="3512"/>
         <source>Properties</source>
         <translation>Eigenschappen</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="4326"/>
+        <location filename="ViewWindow.cpp" line="4322"/>
         <source>Expand canvas</source>
         <translation>Doek uitbreiden</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="4326"/>
+        <location filename="ViewWindow.cpp" line="4322"/>
         <source>Do you want to expand the canvas?</source>
         <translation>Wilt u het doek uitbreiden?</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="4753"/>
+        <location filename="ViewWindow.cpp" line="4749"/>
         <source>Colors count</source>
         <translation>Aantal kleuren</translation>
     </message>
@@ -423,13 +423,13 @@
 &quot;%1&quot; (%2 items)?</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3191"/>
-        <location filename="ViewWindow.cpp" line="3204"/>
+        <location filename="ViewWindow.cpp" line="3187"/>
+        <location filename="ViewWindow.cpp" line="3200"/>
         <source>Save</source>
         <translation>Opslaan</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="4753"/>
+        <location filename="ViewWindow.cpp" line="4749"/>
         <source>Number of unique colors: %1</source>
         <translation>Aantal unieke kleuren: %1</translation>
     </message>
@@ -509,30 +509,30 @@
 <context>
     <name>BaseViewWindow</name>
     <message>
-        <location filename="ViewWindow.cpp" line="3997"/>
-        <location filename="ViewWindow.cpp" line="5264"/>
+        <location filename="ViewWindow.cpp" line="3993"/>
+        <location filename="ViewWindow.cpp" line="5260"/>
         <source>Error</source>
         <translation>Fout</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3997"/>
-        <location filename="ViewWindow.cpp" line="5255"/>
-        <location filename="ViewWindow.cpp" line="5264"/>
+        <location filename="ViewWindow.cpp" line="3993"/>
+        <location filename="ViewWindow.cpp" line="5251"/>
+        <location filename="ViewWindow.cpp" line="5260"/>
         <source>File can&apos;t be loaded!</source>
         <translation>Bestand niet kunnen laden!</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="5255"/>
+        <location filename="ViewWindow.cpp" line="5251"/>
         <source>For viewing and converting PDF/PS/EPS/AI files, XnView MP requires Ghostscript %1 to be installed on your system.</source>
         <translation>Om PDF/PS/EPS/AI-bestanden te bekijken of te converteren, dient Ghostscript %1 op uw systeem te zijn geïnstalleerd.</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="5256"/>
+        <location filename="ViewWindow.cpp" line="5252"/>
         <source>Please visit the %1 for more information.</source>
         <translation>Bezoek de %1 voor meer informatie.</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="5268"/>
+        <location filename="ViewWindow.cpp" line="5264"/>
         <source>&lt; Empty &gt;</source>
         <translation>&lt; Leeg &gt;</translation>
     </message>
@@ -1544,7 +1544,7 @@ Wil je de favoriet &quot;%1&quot; verwijderen?</translation>
         <translation>Kleurdiepte aanpassen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2881"/>
+        <location filename="DlgConvert.cpp" line="2889"/>
         <location filename="DlgConvertProcess.h" line="375"/>
         <source>Adjust</source>
         <translation>Aanpassen</translation>
@@ -1927,268 +1927,268 @@ Wil je de favoriet &quot;%1&quot; verwijderen?</translation>
         <translation>Rechts</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="930"/>
+        <location filename="DlgConvert.cpp" line="938"/>
         <source>Automatic levels</source>
         <translation>Automatische niveaus</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="931"/>
+        <location filename="DlgConvert.cpp" line="939"/>
         <source>Automatic contrast</source>
         <translation>Automatisch contrast</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="932"/>
+        <location filename="DlgConvert.cpp" line="940"/>
         <source>Negative</source>
         <translation>Negatief</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="933"/>
+        <location filename="DlgConvert.cpp" line="941"/>
         <source>Desaturate</source>
         <translation>Desatureer</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="936"/>
+        <location filename="DlgConvert.cpp" line="944"/>
         <source>Logarithmic LUT</source>
         <oldsource>Logarithmic lut</oldsource>
         <translation>Logaritmische LUT</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="938"/>
+        <location filename="DlgConvert.cpp" line="946"/>
         <source>Normalize</source>
         <translation>Normaliseren</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="942"/>
+        <location filename="DlgConvert.cpp" line="950"/>
         <source>Equalize</source>
         <translation>Gelijkmaken</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="943"/>
+        <location filename="DlgConvert.cpp" line="951"/>
         <location filename="Dlg1SliderPanel.h" line="87"/>
         <source>Sepia</source>
         <translation>Sepia</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="944"/>
+        <location filename="DlgConvert.cpp" line="952"/>
         <location filename="Dlg1SliderPanel.h" line="69"/>
         <source>Solarize</source>
         <translation>Overbelichten</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="953"/>
+        <location filename="DlgConvert.cpp" line="961"/>
         <source>Exposure</source>
         <translation>Belichting</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="961"/>
+        <location filename="DlgConvert.cpp" line="969"/>
         <location filename="DlgFilter.cpp" line="47"/>
         <source>Enhance detail</source>
         <translation>Details versterken</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="962"/>
+        <location filename="DlgConvert.cpp" line="970"/>
         <location filename="DlgFilter.cpp" line="48"/>
         <source>Enhance focus</source>
         <translation>Focus versterken</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="963"/>
+        <location filename="DlgConvert.cpp" line="971"/>
         <location filename="DlgFilter.cpp" line="49"/>
         <source>Enhance edges</source>
         <translation>Randen versterken</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="964"/>
+        <location filename="DlgConvert.cpp" line="972"/>
         <location filename="DlgFilter.cpp" line="50"/>
         <source>Focus restoration</source>
         <translation>Focus herstellen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="966"/>
+        <location filename="DlgConvert.cpp" line="974"/>
         <location filename="DlgFilter.cpp" line="57"/>
         <source>Emboss</source>
         <translation>Reliëf aanbrengen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="967"/>
+        <location filename="DlgConvert.cpp" line="975"/>
         <location filename="DlgFilter.cpp" line="58"/>
         <source>Emboss more</source>
         <translation>Reliëf versterken</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="968"/>
+        <location filename="DlgConvert.cpp" line="976"/>
         <location filename="DlgFilter.cpp" line="41"/>
         <source>Average</source>
         <translation>Gemiddeld</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="969"/>
-        <location filename="DlgConvert.cpp" line="2882"/>
+        <location filename="DlgConvert.cpp" line="977"/>
+        <location filename="DlgConvert.cpp" line="2890"/>
         <location filename="DlgFilter.cpp" line="42"/>
         <source>Blur</source>
         <translation>Vervagen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="970"/>
+        <location filename="DlgConvert.cpp" line="978"/>
         <location filename="DlgFilter.cpp" line="43"/>
         <source>Soften</source>
         <translation>Verzachten</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="971"/>
+        <location filename="DlgConvert.cpp" line="979"/>
         <location filename="DlgFilter.cpp" line="44"/>
         <source>Gaussian blur</source>
         <translation>Gaussiaans vervagen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="972"/>
+        <location filename="DlgConvert.cpp" line="980"/>
         <location filename="DlgFilter.cpp" line="59"/>
         <source>Maximum</source>
         <translation>Maximum</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="973"/>
+        <location filename="DlgConvert.cpp" line="981"/>
         <location filename="DlgFilter.cpp" line="60"/>
         <source>Minimum</source>
         <translation>Minimum</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="974"/>
+        <location filename="DlgConvert.cpp" line="982"/>
         <location filename="DlgFilter.cpp" line="61"/>
         <source>Median box</source>
         <translation>Mediaan rechthoek</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="975"/>
+        <location filename="DlgConvert.cpp" line="983"/>
         <location filename="DlgFilter.cpp" line="62"/>
         <source>Median cross</source>
         <translation>Mediaan diagonaal</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="976"/>
+        <location filename="DlgConvert.cpp" line="984"/>
         <location filename="DlgFilter.cpp" line="56"/>
         <source>Sharpen</source>
         <translation>Verscherpen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="978"/>
+        <location filename="DlgConvert.cpp" line="986"/>
         <location filename="DlgFilter.cpp" line="64"/>
         <source>Reduce noise</source>
         <translation>Ruis onderdrukken</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="987"/>
+        <location filename="DlgConvert.cpp" line="995"/>
         <location filename="DlgFilter.cpp" line="73"/>
         <source>Mosaic</source>
         <translation>Mozaïek</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="988"/>
+        <location filename="DlgConvert.cpp" line="996"/>
         <location filename="DlgFilter.cpp" line="74"/>
         <source>Slice</source>
         <translation>Plakje</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="989"/>
+        <location filename="DlgConvert.cpp" line="997"/>
         <location filename="DlgFilter.cpp" line="75"/>
         <source>Tile</source>
         <translation>Tegel</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="990"/>
+        <location filename="DlgConvert.cpp" line="998"/>
         <location filename="DlgFilter.cpp" line="76"/>
         <source>Shear</source>
         <translation>Scheren</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="991"/>
+        <location filename="DlgConvert.cpp" line="999"/>
         <location filename="DlgFilter.cpp" line="77"/>
         <source>Oil painting</source>
         <translation>Olieverf schilderij</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="992"/>
+        <location filename="DlgConvert.cpp" line="1000"/>
         <location filename="DlgFilter.cpp" line="78"/>
         <source>Oil painting 2</source>
         <translation>Olieverf schilderij 2</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="993"/>
+        <location filename="DlgConvert.cpp" line="1001"/>
         <location filename="DlgFilter.cpp" line="79"/>
         <source>Swirl</source>
         <translation>Werveling</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="994"/>
+        <location filename="DlgConvert.cpp" line="1002"/>
         <location filename="DlgFilter.cpp" line="80"/>
         <source>Spread</source>
         <translation>Verspreiden</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="995"/>
+        <location filename="DlgConvert.cpp" line="1003"/>
         <location filename="DlgFilter.cpp" line="81"/>
         <source>Lens</source>
         <translation>Lens</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="998"/>
+        <location filename="DlgConvert.cpp" line="1006"/>
         <location filename="DlgFilter.cpp" line="84"/>
         <source>Band</source>
         <translation>Band</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1011"/>
+        <location filename="DlgConvert.cpp" line="1019"/>
         <location filename="DlgFilter.cpp" line="97"/>
         <source>Pointillize</source>
         <translation>Pointillisme</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2880"/>
+        <location filename="DlgConvert.cpp" line="2888"/>
         <source>Add</source>
         <translation>Toevoegen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2883"/>
+        <location filename="DlgConvert.cpp" line="2891"/>
         <source>Channel</source>
         <translation>Kanaal</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2884"/>
+        <location filename="DlgConvert.cpp" line="2892"/>
         <source>Enhance</source>
         <translation>Verbeteren</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2885"/>
+        <location filename="DlgConvert.cpp" line="2893"/>
         <source>Frame</source>
         <translation>Kader</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2886"/>
+        <location filename="DlgConvert.cpp" line="2894"/>
         <source>Metadata</source>
         <translation>Metagegevens</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2887"/>
+        <location filename="DlgConvert.cpp" line="2895"/>
         <source>Noise</source>
         <translation>Ruis</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2888"/>
+        <location filename="DlgConvert.cpp" line="2896"/>
         <source>Pixelate</source>
         <translation>Pixeleren</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2889"/>
+        <location filename="DlgConvert.cpp" line="2897"/>
         <source>Stylize</source>
         <translation>Stileren</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2890"/>
+        <location filename="DlgConvert.cpp" line="2898"/>
         <source>Transform</source>
         <translation>Transformeren</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2891"/>
+        <location filename="DlgConvert.cpp" line="2899"/>
         <source>Video</source>
         <translation>Video</translation>
     </message>
@@ -4050,29 +4050,29 @@ Overschrijven?</translation>
 <context>
     <name>DlgConvert</name>
     <message>
-        <location filename="DlgConvert.cpp" line="1791"/>
+        <location filename="DlgConvert.cpp" line="1799"/>
         <source>_result</source>
         <translation>_resultaat</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2230"/>
+        <location filename="DlgConvert.cpp" line="2238"/>
         <source>&lt;br&gt;XnConvert is provided as freeware for private (non commercial), or educational use, including non-profit organization. &lt;br&gt;Company must purchase licenses to be able to use it.&lt;br&gt;&lt;br&gt;You are granted the right to use and to make an unlimited number of copies of these software.&lt;br&gt;&lt;br&gt;These software are provided &quot;as-is&quot;.&lt;br&gt;No warranty of any kind is expressed or implied.&lt;br&gt;The author will not be liable for data loss, damages, loss of profits or any other kind of loss while using or misusing this software.&lt;br&gt;&lt;br&gt;Any suggestions, feedback and comments are welcome. </source>
         <oldsource>&lt;br&gt;XnConvert is provided as freeware&lt;br&gt;&lt;br&gt;You are granted the right to use and to make an unlimited number of copies of these software.&lt;br&gt;&lt;br&gt;These software are provided &quot;as-is&quot;.&lt;br&gt;No warranty of any kind is expressed or implied.&lt;br&gt;The author will not be liable for data loss, damages, loss of profits or any other kind of loss while using or misusing this software.&lt;br&gt;&lt;br&gt;Any suggestions, feedback and comments are welcome. </oldsource>
         <translation>&lt;br&gt;XnConvert wordt aangeboden als freeware voor privé (niet-commercieel) of educatief gebruik, inclusief non-profit organisatie. &lt;br&gt;Bedrijven moet licenties kopen om het te kunnen gebruiken.&lt;br&gt; &lt;br&gt;Je krijgt het recht om deze software te gebruiken en een onbeperkt aantal kopieën te maken.&lt;br&gt; &lt;br&gt;Deze software wordt geleverd &quot;as-is&quot;.&lt;br&gt;Geen enkele garantie wordt uitgedrukt of geïmpliceerd.&lt;br&gt; De auteur is niet aansprakelijk voor gegevensverlies, schade, winstderving of enig ander verlies tijdens het gebruik of misbruik van deze software.&lt;br&gt; &lt;br&gt;Alle suggesties, feedback en opmerkingen zijn welkom. </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2414"/>
+        <location filename="DlgConvert.cpp" line="2422"/>
         <source>Please restart application.</source>
         <oldsource>Please restart XnConvert</oldsource>
         <translation>Toepassing opnieuw starten.</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2436"/>
+        <location filename="DlgConvert.cpp" line="2444"/>
         <source>New version</source>
         <translation>Nieuwe versie</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2437"/>
+        <location filename="DlgConvert.cpp" line="2445"/>
         <source>The %1 version of XnConvert is available. 
 
 Do you want to go on the download page?</source>
@@ -4082,23 +4082,23 @@ Do you want to go on the download page?</source>
 Wil je naar de download-pagina gaan?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2770"/>
+        <location filename="DlgConvert.cpp" line="2778"/>
         <source>Export script</source>
         <translation>Script exporteren</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2776"/>
+        <location filename="DlgConvert.cpp" line="2784"/>
         <source>Would you like to export filenames, too?</source>
         <translation>Wenst u de bestandsnamen ook te exporteren?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3182"/>
-        <location filename="DlgConvert.cpp" line="3186"/>
+        <location filename="DlgConvert.cpp" line="3190"/>
+        <location filename="DlgConvert.cpp" line="3194"/>
         <source>Parameters</source>
         <translation>Parameters</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3220"/>
+        <location filename="DlgConvert.cpp" line="3228"/>
         <source>Input: %n file(s)</source>
         <translation>
             <numerusform>Invoer: %n bestand</numerusform>
@@ -4106,17 +4106,17 @@ Wil je naar de download-pagina gaan?</translation>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3270"/>
+        <location filename="DlgConvert.cpp" line="3278"/>
         <source>Choose ZIP filename</source>
         <translation>Kies een ZIP bestandsnaam</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3475"/>
+        <location filename="DlgConvert.cpp" line="3484"/>
         <source>Overwrite</source>
         <translation>Overschrijven</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3476"/>
+        <location filename="DlgConvert.cpp" line="3485"/>
         <source>Output file already exist. 
 
 Do you want to overwrite it?</source>
@@ -4126,23 +4126,23 @@ Do you want to overwrite it?</source>
 Overschrijven?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3487"/>
+        <location filename="DlgConvert.cpp" line="3496"/>
         <source>: saved</source>
         <translation>: opgeslagen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3513"/>
+        <location filename="DlgConvert.cpp" line="3522"/>
         <source>Uploading image(s) to server...</source>
         <translation>Afbeelding(en) uploaden naar server…</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3556"/>
-        <location filename="DlgConvert.cpp" line="3558"/>
+        <location filename="DlgConvert.cpp" line="3565"/>
+        <location filename="DlgConvert.cpp" line="3567"/>
         <source>[Finished]</source>
         <translation>[Gereed]</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3733"/>
+        <location filename="DlgConvert.cpp" line="3742"/>
         <source>%n second(s) remaining</source>
         <translation>
             <numerusform>%n seconde resterend</numerusform>
@@ -4150,8 +4150,8 @@ Overschrijven?</translation>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3736"/>
-        <location filename="DlgConvert.cpp" line="3740"/>
+        <location filename="DlgConvert.cpp" line="3745"/>
+        <location filename="DlgConvert.cpp" line="3749"/>
         <source>%n minute(s) remaining</source>
         <translation>
             <numerusform>%n minuut resterend</numerusform>
@@ -4159,7 +4159,7 @@ Overschrijven?</translation>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3740"/>
+        <location filename="DlgConvert.cpp" line="3749"/>
         <source>%n hour(s) and </source>
         <translation>
             <numerusform>%n uur en </numerusform>
@@ -4167,18 +4167,18 @@ Overschrijven?</translation>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3922"/>
+        <location filename="DlgConvert.cpp" line="3931"/>
         <source>Output filename</source>
         <translation>Naam uitvoerbestand</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="533"/>
-        <location filename="DlgConvert.cpp" line="1284"/>
+        <location filename="DlgConvert.cpp" line="1292"/>
         <source>Same as original</source>
         <translation>Zoals origineel</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1114"/>
+        <location filename="DlgConvert.cpp" line="1122"/>
         <source>Convert with XnConvert</source>
         <translation>Converteren met XnConvert</translation>
     </message>
@@ -4203,22 +4203,22 @@ Overschrijven?</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1152"/>
+        <location filename="DlgConvert.cpp" line="1160"/>
         <source>Export log</source>
         <translation>Exporteer log</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1272"/>
+        <location filename="DlgConvert.cpp" line="1280"/>
         <source>Unreadable preset</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1282"/>
+        <location filename="DlgConvert.cpp" line="1290"/>
         <source>no action</source>
         <translation type="unfinished"></translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="1282"/>
+        <location filename="DlgConvert.cpp" line="1290"/>
         <source>%n action(s)</source>
         <translation type="unfinished">
             <numerusform></numerusform>
@@ -4226,20 +4226,32 @@ Overschrijven?</translation>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="868"/>
-        <location filename="DlgConvert.cpp" line="1293"/>
+        <location filename="DlgConvert.cpp" line="876"/>
+        <location filename="DlgConvert.cpp" line="1301"/>
         <source>Source folder</source>
         <translation type="unfinished">Bronmap</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1317"/>
-        <location filename="DlgConvert.cpp" line="3818"/>
-        <location filename="DlgConvert.cpp" line="3901"/>
+        <location filename="DlgConvert.cpp" line="814"/>
+        <source>Watched folders</source>
+        <translation type="unfinished">Veelgebruikte mappen</translation>
+    </message>
+    <message>
+        <location filename="DlgConvert.cpp" line="814"/>
+        <source>New files arriving in the watched folders will be converted automatically with the current settings, while this window is open.
+
+Do you want to continue?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgConvert.cpp" line="1325"/>
+        <location filename="DlgConvert.cpp" line="3827"/>
+        <location filename="DlgConvert.cpp" line="3910"/>
         <source>Presets</source>
         <translation type="unfinished">Voorinstellingen</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="1338"/>
+        <location filename="DlgConvert.cpp" line="1346"/>
         <source>%n preset(s)</source>
         <translation type="unfinished">
             <numerusform></numerusform>
@@ -4247,173 +4259,173 @@ Overschrijven?</translation>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1527"/>
-        <location filename="DlgConvert.cpp" line="1585"/>
-        <location filename="DlgConvert.cpp" line="3069"/>
-        <location filename="DlgConvert.cpp" line="3088"/>
+        <location filename="DlgConvert.cpp" line="1535"/>
+        <location filename="DlgConvert.cpp" line="1593"/>
+        <location filename="DlgConvert.cpp" line="3077"/>
+        <location filename="DlgConvert.cpp" line="3096"/>
         <source>Load preset</source>
         <translation type="unfinished">Voorinstellingen laden</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1527"/>
+        <location filename="DlgConvert.cpp" line="1535"/>
         <source>Unable to read the preset:
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1582"/>
+        <location filename="DlgConvert.cpp" line="1590"/>
         <source>The preset &quot;%1&quot; has been modified.
 
 Load &quot;%2&quot; and discard the changes?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1583"/>
+        <location filename="DlgConvert.cpp" line="1591"/>
         <source>Load the preset &quot;%1&quot;?
 
 The current settings will be replaced.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1605"/>
+        <location filename="DlgConvert.cpp" line="1613"/>
         <source>Reload preset</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1605"/>
+        <location filename="DlgConvert.cpp" line="1613"/>
         <source>The preset &quot;%1&quot; has been modified.
 
 Reload it and discard the changes?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1706"/>
+        <location filename="DlgConvert.cpp" line="1714"/>
         <source>Load preset...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1708"/>
+        <location filename="DlgConvert.cpp" line="1716"/>
         <source>Export for NConvert...</source>
         <translation type="unfinished">NConvert .bat exporteren…</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1710"/>
+        <location filename="DlgConvert.cpp" line="1718"/>
         <source>Sort by name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2596"/>
-        <location filename="DlgConvert.cpp" line="2605"/>
+        <location filename="DlgConvert.cpp" line="2604"/>
+        <location filename="DlgConvert.cpp" line="2613"/>
         <source>Actions</source>
         <translation>Acties</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2725"/>
+        <location filename="DlgConvert.cpp" line="2733"/>
         <source>Load image...</source>
         <translation>Afbeelding laden…</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2731"/>
+        <location filename="DlgConvert.cpp" line="2739"/>
         <source>Remove file from filelist</source>
         <translation>Bestand van bestandenlijst verwijderen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2738"/>
+        <location filename="DlgConvert.cpp" line="2746"/>
         <source>Use image from input files</source>
         <translation>Afbeeldingen van invoerbestanden gebruiken</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3029"/>
+        <location filename="DlgConvert.cpp" line="3037"/>
         <source>Load</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3029"/>
+        <location filename="DlgConvert.cpp" line="3037"/>
         <source>Reload</source>
         <translation type="unfinished">Opnieuw laden</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3030"/>
+        <location filename="DlgConvert.cpp" line="3038"/>
         <source>Remove from list</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3069"/>
+        <location filename="DlgConvert.cpp" line="3077"/>
         <source>This file is not a valid preset:
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3108"/>
-        <location filename="DlgConvert.cpp" line="3143"/>
+        <location filename="DlgConvert.cpp" line="3116"/>
+        <location filename="DlgConvert.cpp" line="3151"/>
         <source>Save preset</source>
         <translation type="unfinished">Voorinstelling opslaan</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3108"/>
+        <location filename="DlgConvert.cpp" line="3116"/>
         <source>Unable to write the file:
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3331"/>
+        <location filename="DlgConvert.cpp" line="3339"/>
         <source>Cancel batch processing</source>
         <translation>Verwerking van reeks annuleren</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3331"/>
+        <location filename="DlgConvert.cpp" line="3339"/>
         <source>Do you want to cancel current batch processing?</source>
         <translation>Wilt u de lopende verwerking van de reeks annuleren?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3758"/>
+        <location filename="DlgConvert.cpp" line="3767"/>
         <source>%1 / %2 files</source>
         <translation type="unfinished">%1 / %2 bestanden</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3768"/>
+        <location filename="DlgConvert.cpp" line="3777"/>
         <source>Started %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3768"/>
+        <location filename="DlgConvert.cpp" line="3777"/>
         <source>%1 elapsed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3770"/>
+        <location filename="DlgConvert.cpp" line="3779"/>
         <source>%1 remaining (end %2)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3809"/>
+        <location filename="DlgConvert.cpp" line="3818"/>
         <source>%1: may replace the original files, also read by the other presets</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3814"/>
+        <location filename="DlgConvert.cpp" line="3823"/>
         <source>%1 and %2: same folder, filename and format</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3818"/>
+        <location filename="DlgConvert.cpp" line="3827"/>
         <source>Do you want to continue?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3901"/>
+        <location filename="DlgConvert.cpp" line="3910"/>
         <source>The preset &apos;%1&apos; can&apos;t be read, or its output is not a folder.
 
 ZIP, email and FTP outputs are not possible with several presets.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4719"/>
+        <location filename="DlgConvert.cpp" line="4728"/>
         <source>Loading error(s):</source>
         <translation>Fout(en) bij het laden:</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4727"/>
+        <location filename="DlgConvert.cpp" line="4736"/>
         <source>Saving error(s):</source>
         <translation>Fout(en) bij het opslaan:</translation>
     </message>
@@ -4468,7 +4480,7 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
     </message>
     <message numerus="yes">
         <location filename="ConvertLogModel.cpp" line="411"/>
-        <location filename="DlgConvert.cpp" line="3763"/>
+        <location filename="DlgConvert.cpp" line="3772"/>
         <source>%n error(s)</source>
         <translation type="unfinished">
             <numerusform></numerusform>
@@ -4478,7 +4490,7 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
     <message numerus="yes">
         <location filename="ConvertLogModel.cpp" line="446"/>
         <location filename="ConvertLogModel.cpp" line="557"/>
-        <location filename="DlgConvert.cpp" line="3760"/>
+        <location filename="DlgConvert.cpp" line="3769"/>
         <source>%n file(s)</source>
         <translation type="unfinished">
             <numerusform>%n bestand</numerusform>
@@ -4487,7 +4499,7 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="462"/>
-        <location filename="DlgConvert.cpp" line="4660"/>
+        <location filename="DlgConvert.cpp" line="4669"/>
         <source>Original kept: converted file was larger (%1)</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4498,31 +4510,31 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="494"/>
-        <location filename="DlgConvert.cpp" line="4738"/>
+        <location filename="DlgConvert.cpp" line="4747"/>
         <source>Input files:</source>
         <translation>Invoerbestanden:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="494"/>
-        <location filename="DlgConvert.cpp" line="4739"/>
+        <location filename="DlgConvert.cpp" line="4748"/>
         <source>Extracted pages:</source>
         <translation>Uitgepakte pagina&apos;s:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="494"/>
-        <location filename="DlgConvert.cpp" line="4742"/>
+        <location filename="DlgConvert.cpp" line="4751"/>
         <source>New files:</source>
         <translation>Nieuwe bestanden:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="494"/>
-        <location filename="DlgConvert.cpp" line="4744"/>
+        <location filename="DlgConvert.cpp" line="4753"/>
         <source>Overwritten:</source>
         <translation>Overschreven:</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="495"/>
-        <location filename="DlgConvert.cpp" line="4746"/>
+        <location filename="DlgConvert.cpp" line="4755"/>
         <source>Skipped:</source>
         <translation>Overgeslagen:</translation>
     </message>
@@ -4573,7 +4585,7 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="546"/>
-        <location filename="DlgConvert.cpp" line="3758"/>
+        <location filename="DlgConvert.cpp" line="3767"/>
         <source>Stopped</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4593,70 +4605,70 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3603"/>
+        <location filename="DlgConvert.cpp" line="3612"/>
         <source>uploaded</source>
         <translation>geüpload</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3611"/>
+        <location filename="DlgConvert.cpp" line="3620"/>
         <source>not an image</source>
         <oldsource>not a picture</oldsource>
         <translation>geen afbeelding</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3614"/>
+        <location filename="DlgConvert.cpp" line="3623"/>
         <source>open error</source>
         <translation>fout bij openen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3617"/>
+        <location filename="DlgConvert.cpp" line="3626"/>
         <source>create error</source>
         <translation>fout bij aanmaken</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3620"/>
+        <location filename="DlgConvert.cpp" line="3629"/>
         <source>has read-only attribute, and can&apos;t be overwritten!</source>
         <translation>is schrijfbeveiligd en kan dus niet worden overschreven!</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3623"/>
+        <location filename="DlgConvert.cpp" line="3632"/>
         <source>skipped, file already exists!</source>
         <translation>overgeslagen, bestand bestaat al!</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3625"/>
+        <location filename="DlgConvert.cpp" line="3634"/>
         <source>failed</source>
         <translation>mislukt</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4619"/>
+        <location filename="DlgConvert.cpp" line="4628"/>
         <source>loading</source>
         <translation>Ladende</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4634"/>
+        <location filename="DlgConvert.cpp" line="4643"/>
         <source>loaded</source>
         <translation>geladen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4664"/>
+        <location filename="DlgConvert.cpp" line="4673"/>
         <source>saved</source>
         <translation>opgeslagen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3697"/>
+        <location filename="DlgConvert.cpp" line="3706"/>
         <source>Overwrite file</source>
         <oldsource>Overwrite file?</oldsource>
         <translation>Bestand overschrijven</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1342"/>
-        <location filename="DlgConvert.cpp" line="3874"/>
+        <location filename="DlgConvert.cpp" line="1350"/>
+        <location filename="DlgConvert.cpp" line="3883"/>
         <source>Current settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3698"/>
+        <location filename="DlgConvert.cpp" line="3707"/>
         <source>Destination already has a file named: 
 %1
 
@@ -4669,32 +4681,32 @@ Do you want to overwrite it?</oldsource>
 Overschrijven?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3700"/>
+        <location filename="DlgConvert.cpp" line="3709"/>
         <source>Yes to &amp;all</source>
         <translation>Ja voor &amp;Alles</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3701"/>
+        <location filename="DlgConvert.cpp" line="3710"/>
         <source>&amp;Yes</source>
         <translation>&amp;Ja</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3702"/>
+        <location filename="DlgConvert.cpp" line="3711"/>
         <source>&amp;No</source>
         <translation>&amp;Nee</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3703"/>
+        <location filename="DlgConvert.cpp" line="3712"/>
         <source>&amp;Rename</source>
         <translation>He&amp;rnoemen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3704"/>
+        <location filename="DlgConvert.cpp" line="3713"/>
         <source>&amp;Cancel</source>
         <translation>&amp;Annuleren</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3912"/>
+        <location filename="DlgConvert.cpp" line="3921"/>
         <source>The &apos;Delete original&apos; option is enabled
 
 Do you want to continue?</source>
@@ -4703,7 +4715,7 @@ Do you want to continue?</source>
 Wil je doorgaan?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3922"/>
+        <location filename="DlgConvert.cpp" line="3931"/>
         <source>Output filename will be the same for all converted files. 
 
 Do you want to continue?</source>
@@ -4712,12 +4724,12 @@ Do you want to continue?</source>
 Wil je doorgaan?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3848"/>
+        <location filename="DlgConvert.cpp" line="3857"/>
         <source>Choose output pathname</source>
         <translation>Kies een uitvoerpad</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3947"/>
+        <location filename="DlgConvert.cpp" line="3956"/>
         <source>You have the option &apos;keep original file if result is larger&apos; and some actions. 
 
 Do you want to continue?</source>
@@ -4726,7 +4738,7 @@ Do you want to continue?</source>
 Doorgaan?</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4098"/>
+        <location filename="DlgConvert.cpp" line="4107"/>
         <source>The &apos;Use multiple CPU Cores&apos; setting was disabled. This setting can&apos;t be combined with &apos;Ask&apos; mode or multipage PDF files.</source>
         <oldsource>The &apos;Use CPU Cores&apos; setting was disabled. This setting can&apos;t be combined with &apos;Ask&apos; mode or multipage PDF files.</oldsource>
         <translation>De instelling &apos;Meerdere CPU-kernen gebruiken&apos; is uitgeschakeld. Deze instelling kan niet worden gecombineerd met de modus &apos;Vragen&apos; of pdf-bestanden met meerdere pagina&apos;s.</translation>
@@ -5303,7 +5315,7 @@ Doorgaan?</translation>
         <translation>Map toevoegen…</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1693"/>
+        <location filename="DlgConvert.ui" line="1696"/>
         <location filename="DlgConvert-old.ui" line="101"/>
         <source>Load format settings...</source>
         <translation>Formaatinstellingen laden…</translation>
@@ -5319,8 +5331,8 @@ Doorgaan?</translation>
         <translation>Alles verwijderen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="215"/>
-        <location filename="DlgConvert.ui" line="227"/>
+        <location filename="DlgConvert.ui" line="218"/>
+        <location filename="DlgConvert.ui" line="230"/>
         <location filename="DlgConvert-old.ui" line="148"/>
         <source>Actions</source>
         <translation>Acties</translation>
@@ -5336,7 +5348,7 @@ Doorgaan?</translation>
         <translation>&gt;</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="277"/>
+        <location filename="DlgConvert.ui" line="280"/>
         <location filename="DlgConvert-old.ui" line="195"/>
         <source>Clear all</source>
         <translation>Alles wissen</translation>
@@ -5347,28 +5359,28 @@ Doorgaan?</translation>
         <translation>Parameters</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="328"/>
+        <location filename="DlgConvert.ui" line="331"/>
         <location filename="DlgConvert-old.ui" line="726"/>
         <source>Update preview</source>
         <translation>Voorbeeld bijwerken</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="354"/>
+        <location filename="DlgConvert.ui" line="357"/>
         <location filename="DlgConvert-old.ui" line="752"/>
         <source>Apply actions</source>
         <translation>Acties toepassen</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="139"/>
-        <location filename="DlgConvert.ui" line="374"/>
-        <location filename="DlgConvert.ui" line="401"/>
-        <location filename="DlgConvert.ui" line="415"/>
-        <location filename="DlgConvert.ui" line="429"/>
-        <location filename="DlgConvert.ui" line="443"/>
-        <location filename="DlgConvert.ui" line="547"/>
-        <location filename="DlgConvert.ui" line="564"/>
-        <location filename="DlgConvert.ui" line="581"/>
-        <location filename="DlgConvert.ui" line="598"/>
+        <location filename="DlgConvert.ui" line="377"/>
+        <location filename="DlgConvert.ui" line="404"/>
+        <location filename="DlgConvert.ui" line="418"/>
+        <location filename="DlgConvert.ui" line="432"/>
+        <location filename="DlgConvert.ui" line="446"/>
+        <location filename="DlgConvert.ui" line="550"/>
+        <location filename="DlgConvert.ui" line="567"/>
+        <location filename="DlgConvert.ui" line="584"/>
+        <location filename="DlgConvert.ui" line="601"/>
         <location filename="DlgConvert-old.ui" line="755"/>
         <location filename="DlgConvert-old.ui" line="830"/>
         <location filename="DlgConvert-old.ui" line="847"/>
@@ -5380,7 +5392,7 @@ Doorgaan?</translation>
         <translation>…</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="315"/>
+        <location filename="DlgConvert.ui" line="318"/>
         <location filename="DlgConvert-old.ui" line="777"/>
         <source>Preview</source>
         <translation>Voorbeeld</translation>
@@ -5401,25 +5413,25 @@ Doorgaan?</translation>
         <translation>Ná</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="561"/>
+        <location filename="DlgConvert.ui" line="564"/>
         <location filename="DlgConvert-old.ui" line="827"/>
         <source>Previous file</source>
         <translation>Vorig bestand</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="578"/>
+        <location filename="DlgConvert.ui" line="581"/>
         <location filename="DlgConvert-old.ui" line="844"/>
         <source>Next file</source>
         <translation>Volgend bestand</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="440"/>
+        <location filename="DlgConvert.ui" line="443"/>
         <location filename="DlgConvert-old.ui" line="871"/>
         <source>Best fit</source>
         <translation>Best passend</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1329"/>
+        <location filename="DlgConvert.ui" line="1332"/>
         <location filename="DlgConvert-old.ui" line="1617"/>
         <source>Clear the &apos;Input&apos; file(s)</source>
         <translation>Bestandenlijst wissen</translation>
@@ -5435,15 +5447,15 @@ Doorgaan?</translation>
         <translation>Afbeelding laden…</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="658"/>
-        <location filename="DlgConvert.ui" line="670"/>
+        <location filename="DlgConvert.ui" line="661"/>
+        <location filename="DlgConvert.ui" line="673"/>
         <location filename="DlgConvert-old.ui" line="962"/>
         <location filename="DlgConvert-old.ui" line="974"/>
         <source>Output</source>
         <translation>Uitvoer</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1382"/>
+        <location filename="DlgConvert.ui" line="1385"/>
         <location filename="DlgConvert-old.ui" line="1658"/>
         <source>Status</source>
         <translation>Status</translation>
@@ -5469,7 +5481,7 @@ Doorgaan?</translation>
         <translation>Bronmap</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="371"/>
+        <location filename="DlgConvert.ui" line="374"/>
         <source>Show original</source>
         <translation>Origineel weergeven</translation>
     </message>
@@ -5499,31 +5511,31 @@ Doorgaan?</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="544"/>
+        <location filename="DlgConvert.ui" line="547"/>
         <source>First file</source>
         <translation>Eerste bestand</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="595"/>
+        <location filename="DlgConvert.ui" line="598"/>
         <source>Last file</source>
         <translation>Laatste bestand</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="679"/>
-        <location filename="DlgConvert.ui" line="740"/>
+        <location filename="DlgConvert.ui" line="682"/>
+        <location filename="DlgConvert.ui" line="743"/>
         <location filename="DlgConvert-old.ui" line="989"/>
         <location filename="DlgConvert-old.ui" line="1083"/>
         <source>Folder</source>
         <translation>Map</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="684"/>
+        <location filename="DlgConvert.ui" line="687"/>
         <location filename="DlgConvert-old.ui" line="994"/>
         <source>E-Mail</source>
         <translation>E-mail</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="694"/>
+        <location filename="DlgConvert.ui" line="697"/>
         <location filename="DlgConvert-old.ui" line="1004"/>
         <source>FTP</source>
         <translation>FTP</translation>
@@ -5544,78 +5556,78 @@ Doorgaan?</translation>
         <translation>Album:</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="984"/>
+        <location filename="DlgConvert.ui" line="987"/>
         <location filename="DlgConvert-old.ui" line="1370"/>
         <location filename="DlgConvert-old.ui" line="1379"/>
         <source>Filename</source>
         <translation>Bestandsnaam</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="996"/>
+        <location filename="DlgConvert.ui" line="999"/>
         <source>Template</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1006"/>
+        <location filename="DlgConvert.ui" line="1009"/>
         <location filename="DlgConvert-old.ui" line="1389"/>
         <source>Case</source>
         <translation>Schrijfwijze</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1016"/>
+        <location filename="DlgConvert.ui" line="1019"/>
         <location filename="DlgConvert-old.ui" line="1397"/>
         <source>No change</source>
         <translation>Geen wijzigingen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1021"/>
+        <location filename="DlgConvert.ui" line="1024"/>
         <location filename="DlgConvert-old.ui" line="1402"/>
         <source>Name &amp; extension lowercase</source>
         <translation>Naam &amp; extensie kleine letters</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1026"/>
+        <location filename="DlgConvert.ui" line="1029"/>
         <location filename="DlgConvert-old.ui" line="1407"/>
         <source>Name &amp; extension uppercase</source>
         <translation>Naam &amp; extensie in kapitalen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1031"/>
+        <location filename="DlgConvert.ui" line="1034"/>
         <location filename="DlgConvert-old.ui" line="1412"/>
         <source>Name lowercase</source>
         <translation>Naam in kleine letters</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1036"/>
+        <location filename="DlgConvert.ui" line="1039"/>
         <location filename="DlgConvert-old.ui" line="1417"/>
         <source>Name uppercase</source>
         <translation>Naam in kapitalen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1041"/>
+        <location filename="DlgConvert.ui" line="1044"/>
         <location filename="DlgConvert-old.ui" line="1422"/>
         <source>Extension lowercase</source>
         <translation>Extensie in kleine letters</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1046"/>
+        <location filename="DlgConvert.ui" line="1049"/>
         <location filename="DlgConvert-old.ui" line="1427"/>
         <source>Extension uppercase</source>
         <translation>Extensie in kapitalen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1051"/>
+        <location filename="DlgConvert.ui" line="1054"/>
         <location filename="DlgConvert-old.ui" line="1432"/>
         <source>First letters uppercase</source>
         <translation>Eerste letters in kapitalen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1091"/>
+        <location filename="DlgConvert.ui" line="1094"/>
         <source>Example</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1114"/>
+        <location filename="DlgConvert.ui" line="1117"/>
         <location filename="DlgConvert-old.ui" line="1449"/>
         <source>Format</source>
         <translation>Formaat</translation>
@@ -5626,17 +5638,17 @@ Doorgaan?</translation>
         <translation>Zoals origineel</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1595"/>
+        <location filename="DlgConvert.ui" line="1598"/>
         <source>Note: You need to start with admin rights to be able to change this setting</source>
         <translation>Opmerking: Start opnieuw met beheerdersrechten om deze instelling te kunnen wijzigen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1631"/>
+        <location filename="DlgConvert.ui" line="1634"/>
         <source>Preview background color</source>
         <translation>Achtergrondkleur voorvertoning</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1684"/>
+        <location filename="DlgConvert.ui" line="1687"/>
         <source>Use color based on file format</source>
         <translation>Gebruik kleuren op basis van het bestandsformaat</translation>
     </message>
@@ -5646,13 +5658,13 @@ Doorgaan?</translation>
         <translation>Voorinstelling opslaan</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1802"/>
+        <location filename="DlgConvert.ui" line="1805"/>
         <source>&amp;Convert</source>
         <translation>&amp;Converteren</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="962"/>
-        <location filename="DlgConvert.ui" line="1133"/>
+        <location filename="DlgConvert.ui" line="965"/>
+        <location filename="DlgConvert.ui" line="1136"/>
         <location filename="DlgConvert-old.ui" line="1223"/>
         <location filename="DlgConvert-old.ui" line="1285"/>
         <location filename="DlgConvert-old.ui" line="1322"/>
@@ -5671,31 +5683,31 @@ Doorgaan?</translation>
         <translation>Als uitvoerbestaand al bestaat</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="813"/>
+        <location filename="DlgConvert.ui" line="816"/>
         <location filename="DlgConvert-old.ui" line="1508"/>
         <source>Replace</source>
         <translation>Vervangen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="818"/>
+        <location filename="DlgConvert.ui" line="821"/>
         <location filename="DlgConvert-old.ui" line="1513"/>
         <source>Ask</source>
         <translation>Vragen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="823"/>
+        <location filename="DlgConvert.ui" line="826"/>
         <location filename="DlgConvert-old.ui" line="1518"/>
         <source>Skip</source>
         <translation>Overslaan</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="828"/>
+        <location filename="DlgConvert.ui" line="831"/>
         <location filename="DlgConvert-old.ui" line="1523"/>
         <source>Rename</source>
         <translation>Hernoemen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="752"/>
+        <location filename="DlgConvert.ui" line="755"/>
         <location filename="DlgConvert-old.ui" line="1533"/>
         <source>Keep folder structure</source>
         <translation>Mappenstructuur behouden</translation>
@@ -5716,13 +5728,13 @@ Doorgaan?</translation>
         <translation>Kleurprofiel behouden</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1246"/>
+        <location filename="DlgConvert.ui" line="1249"/>
         <location filename="DlgConvert-old.ui" line="1561"/>
         <source>Delete original</source>
         <translation>Origineel verwijderen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1210"/>
+        <location filename="DlgConvert.ui" line="1213"/>
         <location filename="DlgConvert-old.ui" line="1575"/>
         <source>Multipage</source>
         <translation>Meerpagina</translation>
@@ -5738,7 +5750,7 @@ Doorgaan?</translation>
         <translation>Alle pagina&apos;s van een meerpagina-bestand converteren</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1309"/>
+        <location filename="DlgConvert.ui" line="1312"/>
         <location filename="DlgConvert-old.ui" line="1604"/>
         <source>After conversion</source>
         <translation>Na conversie</translation>
@@ -5749,227 +5761,233 @@ Doorgaan?</translation>
         <translation>Windows verkenner openen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1343"/>
+        <location filename="DlgConvert.ui" line="1346"/>
         <source>Beep at the end of process</source>
         <translation>Pieptoon bij voltooiing</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1729"/>
+        <location filename="DlgConvert.ui" line="1732"/>
         <location filename="DlgConvert-old.ui" line="1763"/>
         <source>About</source>
         <translation>Over</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1438"/>
+        <location filename="DlgConvert.ui" line="1441"/>
         <location filename="DlgConvert-old.ui" line="1798"/>
         <source>Language</source>
         <translation>Taal</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="191"/>
-        <source>Hot folders...</source>
-        <translation>Veelgebruikte mappen…</translation>
+        <source>Also known as hot folders</source>
+        <oldsource>Hot folders...</oldsource>
+        <translation type="unfinished">Veelgebruikte mappen…</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="250"/>
+        <location filename="DlgConvert.ui" line="253"/>
         <source>Add action&gt;</source>
         <translation>Actie toevoegen&gt;</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="398"/>
+        <location filename="DlgConvert.ui" line="401"/>
         <source>Zoom in</source>
         <translation>Inzoomen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="412"/>
+        <location filename="DlgConvert.ui" line="415"/>
         <source>Zoom out</source>
         <translation>Uitzoomen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1072"/>
+        <location filename="DlgConvert.ui" line="1075"/>
         <source>Start index</source>
         <translation>Start index</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1239"/>
+        <location filename="DlgConvert.ui" line="1242"/>
         <source>Keep original file when encoded result is larger (experimental)</source>
         <oldsource>Keep original file when encoded result is larger</oldsource>
         <translation>Het originele bestand behouden als het resultaat groter is (experimenteel)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="778"/>
+        <location filename="DlgConvert.ui" line="781"/>
         <source>Keep parent folder</source>
         <translation>Bovenliggende map behouden</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="715"/>
+        <location filename="DlgConvert.ui" line="194"/>
+        <source>Watched folders...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgConvert.ui" line="718"/>
         <source>Use this output for all active presets</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="800"/>
+        <location filename="DlgConvert.ui" line="803"/>
         <source>If file exists</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="864"/>
+        <location filename="DlgConvert.ui" line="867"/>
         <source>Recipient</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="903"/>
+        <location filename="DlgConvert.ui" line="906"/>
         <source>Output filename</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1160"/>
+        <location filename="DlgConvert.ui" line="1163"/>
         <source>Preserve</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1166"/>
+        <location filename="DlgConvert.ui" line="1169"/>
         <source>Metadata</source>
         <translation type="unfinished">Metagegevens</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1173"/>
+        <location filename="DlgConvert.ui" line="1176"/>
         <source>Color profile</source>
         <translation type="unfinished">Kleurprofiel</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1180"/>
+        <location filename="DlgConvert.ui" line="1183"/>
         <source>Original date/time</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1187"/>
+        <location filename="DlgConvert.ui" line="1190"/>
         <source>Original extension</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1216"/>
+        <location filename="DlgConvert.ui" line="1219"/>
         <source>Keep multipage (when possible)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1223"/>
+        <location filename="DlgConvert.ui" line="1226"/>
         <source>Convert all pages</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1233"/>
+        <location filename="DlgConvert.ui" line="1236"/>
         <source>Advanced</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1253"/>
+        <location filename="DlgConvert.ui" line="1256"/>
         <source>Use multiple CPU Cores</source>
         <oldsource>Use CPU Cores</oldsource>
         <translation>Meerdere CPU-kernen gebruiken</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1315"/>
+        <location filename="DlgConvert.ui" line="1318"/>
         <source>Open File Manager</source>
         <translation>Bestandsbeheer openen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1322"/>
+        <location filename="DlgConvert.ui" line="1325"/>
         <source>Open in Browser</source>
         <translation>Openen in verkenner</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1416"/>
+        <location filename="DlgConvert.ui" line="1419"/>
         <source>Settings</source>
         <translation>Instellingen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1469"/>
+        <location filename="DlgConvert.ui" line="1472"/>
         <source>Theme</source>
         <translation>Thema</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1477"/>
+        <location filename="DlgConvert.ui" line="1480"/>
         <source>Default</source>
         <translation>Standaard</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1482"/>
+        <location filename="DlgConvert.ui" line="1485"/>
         <source>Light</source>
         <translation>Licht</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1487"/>
+        <location filename="DlgConvert.ui" line="1490"/>
         <source>Dark</source>
         <translation>Donker</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1492"/>
+        <location filename="DlgConvert.ui" line="1495"/>
         <source>Black</source>
         <translation>Zwart</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1517"/>
+        <location filename="DlgConvert.ui" line="1520"/>
         <source>Check for program updates</source>
         <translation>Op nieuwe versie controleren</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1525"/>
+        <location filename="DlgConvert.ui" line="1528"/>
         <source>Never</source>
         <translation>Nooit</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1530"/>
+        <location filename="DlgConvert.ui" line="1533"/>
         <source>Daily</source>
         <translation>Dagelijks</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1535"/>
+        <location filename="DlgConvert.ui" line="1538"/>
         <source>Weekly</source>
         <translation>Wekelijks</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1540"/>
+        <location filename="DlgConvert.ui" line="1543"/>
         <source>Monthly</source>
         <translation>Maandelijks</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1663"/>
+        <location filename="DlgConvert.ui" line="1666"/>
         <source>Clear filename field at startup</source>
         <translation>Bestandsnaam-veld wissen bij opstarten</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1563"/>
+        <location filename="DlgConvert.ui" line="1566"/>
         <location filename="DlgConvert-old.ui" line="1825"/>
         <source>Load last script used at startup</source>
         <translation>Bij opstarten laatstgebruikte script laden</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1336"/>
+        <location filename="DlgConvert.ui" line="1339"/>
         <source>Exit</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1570"/>
+        <location filename="DlgConvert.ui" line="1573"/>
         <source>Add &apos;Convert with XnConvert&apos; to context menu</source>
         <translation>&apos;Converteren met XnConvert&apos; toevoegen aan context-menu</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1656"/>
+        <location filename="DlgConvert.ui" line="1659"/>
         <source>Save actions list at exiting</source>
         <translation>Actielijst opslaan bij Afsluiten</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1677"/>
+        <location filename="DlgConvert.ui" line="1680"/>
         <source>Rotate images according to EXIF orientation tag</source>
         <translation>Afbeeldingen draaien op basis van EXIF-oriëntatie</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1670"/>
+        <location filename="DlgConvert.ui" line="1673"/>
         <source>Restore previous input file list</source>
         <translation>Vorige lijst met invoerbestanden herstellen</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1619"/>
+        <location filename="DlgConvert.ui" line="1622"/>
         <source>Registration...</source>
         <translation>Registratie…</translation>
     </message>
@@ -5989,7 +6007,7 @@ Doorgaan?</translation>
         <translation>NConvert .bat exporteren…</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1795"/>
+        <location filename="DlgConvert.ui" line="1798"/>
         <location filename="DlgConvert-old.ui" line="1943"/>
         <source>Stop</source>
         <translation>Stoppen</translation>
@@ -6005,7 +6023,7 @@ Doorgaan?</translation>
         <translation>Annuleren</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1813"/>
+        <location filename="DlgConvert.ui" line="1816"/>
         <source>Close</source>
         <translation>Sluiten</translation>
     </message>
@@ -9889,8 +9907,9 @@ Probeer te beginnen met beheerdersrechten.</translation>
     <name>DlgHotFolder</name>
     <message>
         <location filename="DlgHotFolder.ui" line="14"/>
-        <source>Hot folders</source>
-        <translation>Veelgebruikte mappen</translation>
+        <source>Watched folders</source>
+        <oldsource>Hot folders</oldsource>
+        <translation type="unfinished">Veelgebruikte mappen</translation>
     </message>
     <message>
         <location filename="DlgHotFolder.ui" line="27"/>
@@ -14491,21 +14510,21 @@ Opnieuw toewijzen?</translation>
         <location filename="DlgSettingsInterface.ui" line="376"/>
         <location filename="DlgSettingsInterface.ui" line="1505"/>
         <location filename="DlgSettingsInterface.ui" line="1586"/>
-        <location filename="DlgSettingsInterface.ui" line="1656"/>
-        <location filename="DlgSettingsInterface.ui" line="1706"/>
-        <location filename="DlgSettingsInterface.ui" line="1756"/>
-        <location filename="DlgSettingsInterface.ui" line="1838"/>
-        <location filename="DlgSettingsInterface.ui" line="1888"/>
-        <location filename="DlgSettingsInterface.ui" line="1978"/>
-        <location filename="DlgSettingsInterface.ui" line="2028"/>
-        <location filename="DlgSettingsInterface.ui" line="2107"/>
-        <location filename="DlgSettingsInterface.ui" line="2187"/>
-        <location filename="DlgSettingsInterface.ui" line="2219"/>
-        <location filename="DlgSettingsInterface.ui" line="2251"/>
-        <location filename="DlgSettingsInterface.ui" line="2297"/>
-        <location filename="DlgSettingsInterface.ui" line="2428"/>
-        <location filename="DlgSettingsInterface.ui" line="2477"/>
-        <location filename="DlgSettingsInterface.ui" line="2513"/>
+        <location filename="DlgSettingsInterface.ui" line="1661"/>
+        <location filename="DlgSettingsInterface.ui" line="1716"/>
+        <location filename="DlgSettingsInterface.ui" line="1771"/>
+        <location filename="DlgSettingsInterface.ui" line="1858"/>
+        <location filename="DlgSettingsInterface.ui" line="1913"/>
+        <location filename="DlgSettingsInterface.ui" line="2008"/>
+        <location filename="DlgSettingsInterface.ui" line="2063"/>
+        <location filename="DlgSettingsInterface.ui" line="2147"/>
+        <location filename="DlgSettingsInterface.ui" line="2232"/>
+        <location filename="DlgSettingsInterface.ui" line="2264"/>
+        <location filename="DlgSettingsInterface.ui" line="2296"/>
+        <location filename="DlgSettingsInterface.ui" line="2342"/>
+        <location filename="DlgSettingsInterface.ui" line="2473"/>
+        <location filename="DlgSettingsInterface.ui" line="2522"/>
+        <location filename="DlgSettingsInterface.ui" line="2558"/>
         <source>Do nothing</source>
         <translation>Geen actie</translation>
     </message>
@@ -14561,17 +14580,17 @@ Opnieuw toewijzen?</translation>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1606"/>
         <location filename="DlgSettingsInterface.ui" line="1616"/>
-        <location filename="DlgSettingsInterface.ui" line="1676"/>
-        <location filename="DlgSettingsInterface.ui" line="1686"/>
-        <location filename="DlgSettingsInterface.ui" line="1726"/>
+        <location filename="DlgSettingsInterface.ui" line="1681"/>
+        <location filename="DlgSettingsInterface.ui" line="1691"/>
         <location filename="DlgSettingsInterface.ui" line="1736"/>
-        <location filename="DlgSettingsInterface.ui" line="1776"/>
-        <location filename="DlgSettingsInterface.ui" line="1786"/>
-        <location filename="DlgSettingsInterface.ui" line="1868"/>
-        <location filename="DlgSettingsInterface.ui" line="1918"/>
-        <location filename="DlgSettingsInterface.ui" line="2008"/>
-        <location filename="DlgSettingsInterface.ui" line="2058"/>
-        <location filename="DlgSettingsInterface.ui" line="2137"/>
+        <location filename="DlgSettingsInterface.ui" line="1746"/>
+        <location filename="DlgSettingsInterface.ui" line="1791"/>
+        <location filename="DlgSettingsInterface.ui" line="1801"/>
+        <location filename="DlgSettingsInterface.ui" line="1888"/>
+        <location filename="DlgSettingsInterface.ui" line="1943"/>
+        <location filename="DlgSettingsInterface.ui" line="2038"/>
+        <location filename="DlgSettingsInterface.ui" line="2093"/>
+        <location filename="DlgSettingsInterface.ui" line="2177"/>
         <source>Previous file</source>
         <translation>Vorig bestand</translation>
     </message>
@@ -14700,10 +14719,10 @@ Opnieuw toewijzen?</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1411"/>
-        <location filename="DlgSettingsInterface.ui" line="2207"/>
-        <location filename="DlgSettingsInterface.ui" line="2239"/>
-        <location filename="DlgSettingsInterface.ui" line="2271"/>
-        <location filename="DlgSettingsInterface.ui" line="2317"/>
+        <location filename="DlgSettingsInterface.ui" line="2252"/>
+        <location filename="DlgSettingsInterface.ui" line="2284"/>
+        <location filename="DlgSettingsInterface.ui" line="2316"/>
+        <location filename="DlgSettingsInterface.ui" line="2362"/>
         <source>Horizontal scroll</source>
         <oldsource>Scroll left/right</oldsource>
         <translation>Horizontaal bladeren</translation>
@@ -14711,10 +14730,10 @@ Opnieuw toewijzen?</translation>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1416"/>
         <location filename="DlgSettingsInterface.ui" line="1446"/>
-        <location filename="DlgSettingsInterface.ui" line="2192"/>
-        <location filename="DlgSettingsInterface.ui" line="2224"/>
-        <location filename="DlgSettingsInterface.ui" line="2256"/>
-        <location filename="DlgSettingsInterface.ui" line="2302"/>
+        <location filename="DlgSettingsInterface.ui" line="2237"/>
+        <location filename="DlgSettingsInterface.ui" line="2269"/>
+        <location filename="DlgSettingsInterface.ui" line="2301"/>
+        <location filename="DlgSettingsInterface.ui" line="2347"/>
         <source>Previous/next file</source>
         <translation>Vorig/volgend bestand</translation>
     </message>
@@ -14730,59 +14749,72 @@ Opnieuw toewijzen?</translation>
         <translation>Op/neer</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="1629"/>
-        <location filename="DlgSettingsInterface.ui" line="1931"/>
-        <location filename="DlgSettingsInterface.ui" line="2093"/>
-        <location filename="DlgSettingsInterface.ui" line="2332"/>
+        <location filename="DlgSettingsInterface.ui" line="1626"/>
+        <location filename="DlgSettingsInterface.ui" line="1701"/>
+        <location filename="DlgSettingsInterface.ui" line="1756"/>
+        <location filename="DlgSettingsInterface.ui" line="1811"/>
+        <location filename="DlgSettingsInterface.ui" line="1898"/>
+        <location filename="DlgSettingsInterface.ui" line="1953"/>
+        <location filename="DlgSettingsInterface.ui" line="2048"/>
+        <location filename="DlgSettingsInterface.ui" line="2103"/>
+        <location filename="DlgSettingsInterface.ui" line="2187"/>
+        <source>Zoom &amp; pan (click to lock)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgSettingsInterface.ui" line="1634"/>
+        <location filename="DlgSettingsInterface.ui" line="1961"/>
+        <location filename="DlgSettingsInterface.ui" line="2133"/>
+        <location filename="DlgSettingsInterface.ui" line="2377"/>
         <source>No modifier</source>
         <translation>Geen aanpassing</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1611"/>
-        <location filename="DlgSettingsInterface.ui" line="1681"/>
-        <location filename="DlgSettingsInterface.ui" line="1731"/>
-        <location filename="DlgSettingsInterface.ui" line="1781"/>
-        <location filename="DlgSettingsInterface.ui" line="1863"/>
-        <location filename="DlgSettingsInterface.ui" line="1913"/>
-        <location filename="DlgSettingsInterface.ui" line="2003"/>
-        <location filename="DlgSettingsInterface.ui" line="2053"/>
-        <location filename="DlgSettingsInterface.ui" line="2132"/>
+        <location filename="DlgSettingsInterface.ui" line="1686"/>
+        <location filename="DlgSettingsInterface.ui" line="1741"/>
+        <location filename="DlgSettingsInterface.ui" line="1796"/>
+        <location filename="DlgSettingsInterface.ui" line="1883"/>
+        <location filename="DlgSettingsInterface.ui" line="1938"/>
+        <location filename="DlgSettingsInterface.ui" line="2033"/>
+        <location filename="DlgSettingsInterface.ui" line="2088"/>
+        <location filename="DlgSettingsInterface.ui" line="2172"/>
         <source>Zoom &amp; pan</source>
         <oldsource>Zoom &amp; move</oldsource>
         <translation>Zoomen &amp; verplaatsen</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="1799"/>
-        <location filename="DlgSettingsInterface.ui" line="1941"/>
-        <location filename="DlgSettingsInterface.ui" line="2325"/>
+        <location filename="DlgSettingsInterface.ui" line="1819"/>
+        <location filename="DlgSettingsInterface.ui" line="1971"/>
+        <location filename="DlgSettingsInterface.ui" line="2370"/>
         <source>Ctrl</source>
         <translation>Ctrl</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1569"/>
-        <location filename="DlgSettingsInterface.ui" line="1961"/>
-        <location filename="DlgSettingsInterface.ui" line="2286"/>
+        <location filename="DlgSettingsInterface.ui" line="1991"/>
+        <location filename="DlgSettingsInterface.ui" line="2331"/>
         <source>Alt</source>
         <translation>Alt</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="1639"/>
-        <location filename="DlgSettingsInterface.ui" line="1951"/>
-        <location filename="DlgSettingsInterface.ui" line="2279"/>
+        <location filename="DlgSettingsInterface.ui" line="1644"/>
+        <location filename="DlgSettingsInterface.ui" line="1981"/>
+        <location filename="DlgSettingsInterface.ui" line="2324"/>
         <source>Shift</source>
         <translation>Shift</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2177"/>
+        <location filename="DlgSettingsInterface.ui" line="2222"/>
         <source>Wheel</source>
         <translation>Wiel</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1441"/>
-        <location filename="DlgSettingsInterface.ui" line="2197"/>
-        <location filename="DlgSettingsInterface.ui" line="2229"/>
-        <location filename="DlgSettingsInterface.ui" line="2261"/>
-        <location filename="DlgSettingsInterface.ui" line="2307"/>
+        <location filename="DlgSettingsInterface.ui" line="2242"/>
+        <location filename="DlgSettingsInterface.ui" line="2274"/>
+        <location filename="DlgSettingsInterface.ui" line="2306"/>
+        <location filename="DlgSettingsInterface.ui" line="2352"/>
         <source>Vertical scroll</source>
         <oldsource>Scroll up/down</oldsource>
         <translation>Verticaal bladeren</translation>
@@ -14799,52 +14831,52 @@ Opnieuw toewijzen?</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1591"/>
-        <location filename="DlgSettingsInterface.ui" line="1661"/>
-        <location filename="DlgSettingsInterface.ui" line="1711"/>
-        <location filename="DlgSettingsInterface.ui" line="1761"/>
-        <location filename="DlgSettingsInterface.ui" line="1843"/>
-        <location filename="DlgSettingsInterface.ui" line="1893"/>
-        <location filename="DlgSettingsInterface.ui" line="1983"/>
-        <location filename="DlgSettingsInterface.ui" line="2033"/>
-        <location filename="DlgSettingsInterface.ui" line="2112"/>
+        <location filename="DlgSettingsInterface.ui" line="1666"/>
+        <location filename="DlgSettingsInterface.ui" line="1721"/>
+        <location filename="DlgSettingsInterface.ui" line="1776"/>
+        <location filename="DlgSettingsInterface.ui" line="1863"/>
+        <location filename="DlgSettingsInterface.ui" line="1918"/>
+        <location filename="DlgSettingsInterface.ui" line="2013"/>
+        <location filename="DlgSettingsInterface.ui" line="2068"/>
+        <location filename="DlgSettingsInterface.ui" line="2152"/>
         <source>Pan image</source>
         <oldsource>Move image</oldsource>
         <translation>Afbeelding verplaatsen</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1596"/>
-        <location filename="DlgSettingsInterface.ui" line="1666"/>
-        <location filename="DlgSettingsInterface.ui" line="1716"/>
-        <location filename="DlgSettingsInterface.ui" line="1766"/>
-        <location filename="DlgSettingsInterface.ui" line="1848"/>
-        <location filename="DlgSettingsInterface.ui" line="1898"/>
-        <location filename="DlgSettingsInterface.ui" line="1988"/>
-        <location filename="DlgSettingsInterface.ui" line="2038"/>
-        <location filename="DlgSettingsInterface.ui" line="2117"/>
+        <location filename="DlgSettingsInterface.ui" line="1671"/>
+        <location filename="DlgSettingsInterface.ui" line="1726"/>
+        <location filename="DlgSettingsInterface.ui" line="1781"/>
+        <location filename="DlgSettingsInterface.ui" line="1868"/>
+        <location filename="DlgSettingsInterface.ui" line="1923"/>
+        <location filename="DlgSettingsInterface.ui" line="2018"/>
+        <location filename="DlgSettingsInterface.ui" line="2073"/>
+        <location filename="DlgSettingsInterface.ui" line="2157"/>
         <source>Make selection</source>
         <translation>Maak een selectie</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1601"/>
-        <location filename="DlgSettingsInterface.ui" line="1671"/>
-        <location filename="DlgSettingsInterface.ui" line="1721"/>
-        <location filename="DlgSettingsInterface.ui" line="1771"/>
-        <location filename="DlgSettingsInterface.ui" line="1853"/>
-        <location filename="DlgSettingsInterface.ui" line="1903"/>
-        <location filename="DlgSettingsInterface.ui" line="1993"/>
-        <location filename="DlgSettingsInterface.ui" line="2043"/>
-        <location filename="DlgSettingsInterface.ui" line="2122"/>
+        <location filename="DlgSettingsInterface.ui" line="1676"/>
+        <location filename="DlgSettingsInterface.ui" line="1731"/>
+        <location filename="DlgSettingsInterface.ui" line="1786"/>
+        <location filename="DlgSettingsInterface.ui" line="1873"/>
+        <location filename="DlgSettingsInterface.ui" line="1928"/>
+        <location filename="DlgSettingsInterface.ui" line="2023"/>
+        <location filename="DlgSettingsInterface.ui" line="2078"/>
+        <location filename="DlgSettingsInterface.ui" line="2162"/>
         <source>Zoom selection</source>
         <oldsource>Zoomed selection</oldsource>
         <translation>Selectie zoomen</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2087"/>
+        <location filename="DlgSettingsInterface.ui" line="2127"/>
         <source>Middle button</source>
         <translation>Middenknop</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="1825"/>
+        <location filename="DlgSettingsInterface.ui" line="1845"/>
         <source>Right button</source>
         <translation>Rechterknop</translation>
     </message>
@@ -14912,19 +14944,19 @@ Opnieuw toewijzen?</translation>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1495"/>
         <location filename="DlgSettingsInterface.ui" line="1621"/>
-        <location filename="DlgSettingsInterface.ui" line="1691"/>
-        <location filename="DlgSettingsInterface.ui" line="1741"/>
-        <location filename="DlgSettingsInterface.ui" line="1791"/>
-        <location filename="DlgSettingsInterface.ui" line="1858"/>
-        <location filename="DlgSettingsInterface.ui" line="1873"/>
-        <location filename="DlgSettingsInterface.ui" line="1908"/>
-        <location filename="DlgSettingsInterface.ui" line="1923"/>
-        <location filename="DlgSettingsInterface.ui" line="1998"/>
-        <location filename="DlgSettingsInterface.ui" line="2013"/>
-        <location filename="DlgSettingsInterface.ui" line="2048"/>
-        <location filename="DlgSettingsInterface.ui" line="2063"/>
-        <location filename="DlgSettingsInterface.ui" line="2127"/>
-        <location filename="DlgSettingsInterface.ui" line="2142"/>
+        <location filename="DlgSettingsInterface.ui" line="1696"/>
+        <location filename="DlgSettingsInterface.ui" line="1751"/>
+        <location filename="DlgSettingsInterface.ui" line="1806"/>
+        <location filename="DlgSettingsInterface.ui" line="1878"/>
+        <location filename="DlgSettingsInterface.ui" line="1893"/>
+        <location filename="DlgSettingsInterface.ui" line="1933"/>
+        <location filename="DlgSettingsInterface.ui" line="1948"/>
+        <location filename="DlgSettingsInterface.ui" line="2028"/>
+        <location filename="DlgSettingsInterface.ui" line="2043"/>
+        <location filename="DlgSettingsInterface.ui" line="2083"/>
+        <location filename="DlgSettingsInterface.ui" line="2098"/>
+        <location filename="DlgSettingsInterface.ui" line="2167"/>
+        <location filename="DlgSettingsInterface.ui" line="2182"/>
         <source>Next file</source>
         <translation>Volgend bestand</translation>
     </message>
@@ -14939,67 +14971,67 @@ Opnieuw toewijzen?</translation>
         <translation>Esc-toets sluit</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2166"/>
+        <location filename="DlgSettingsInterface.ui" line="2211"/>
         <source>Zoom &amp;&amp; pan: move like a magnifier</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2202"/>
-        <location filename="DlgSettingsInterface.ui" line="2234"/>
-        <location filename="DlgSettingsInterface.ui" line="2266"/>
-        <location filename="DlgSettingsInterface.ui" line="2312"/>
+        <location filename="DlgSettingsInterface.ui" line="2247"/>
+        <location filename="DlgSettingsInterface.ui" line="2279"/>
+        <location filename="DlgSettingsInterface.ui" line="2311"/>
+        <location filename="DlgSettingsInterface.ui" line="2357"/>
         <source>Zoom in/out</source>
         <translation>Zoom in/uit</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2400"/>
+        <location filename="DlgSettingsInterface.ui" line="2445"/>
         <source>Double click</source>
         <oldsource>Doublie click</oldsource>
         <translation>Dubbelklik</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2449"/>
+        <location filename="DlgSettingsInterface.ui" line="2494"/>
         <source>Middle click</source>
         <translation>Middenklik</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2485"/>
+        <location filename="DlgSettingsInterface.ui" line="2530"/>
         <source>Enter</source>
         <translation>Enter</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2408"/>
-        <location filename="DlgSettingsInterface.ui" line="2457"/>
-        <location filename="DlgSettingsInterface.ui" line="2493"/>
+        <location filename="DlgSettingsInterface.ui" line="2453"/>
+        <location filename="DlgSettingsInterface.ui" line="2502"/>
+        <location filename="DlgSettingsInterface.ui" line="2538"/>
         <source>Browser ↔ Fullscreen | Viewer ↔ Fullscreen</source>
         <oldsource>Browser &lt;&gt; Fullscreen | Viewer &lt;&gt; Fullscreen</oldsource>
         <translation>Verkenner ↔ Volledig scherm | Viewer ↔ Volledig scherm</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2386"/>
+        <location filename="DlgSettingsInterface.ui" line="2431"/>
         <source>Switching modes</source>
         <translation>Modus wisselen</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2413"/>
-        <location filename="DlgSettingsInterface.ui" line="2462"/>
-        <location filename="DlgSettingsInterface.ui" line="2498"/>
+        <location filename="DlgSettingsInterface.ui" line="2458"/>
+        <location filename="DlgSettingsInterface.ui" line="2507"/>
+        <location filename="DlgSettingsInterface.ui" line="2543"/>
         <source>Browser ↔ Viewer</source>
         <oldsource>Browser &lt;&gt; Viewer</oldsource>
         <translation>Verkenner ↔ Viewer</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2418"/>
-        <location filename="DlgSettingsInterface.ui" line="2467"/>
-        <location filename="DlgSettingsInterface.ui" line="2503"/>
+        <location filename="DlgSettingsInterface.ui" line="2463"/>
+        <location filename="DlgSettingsInterface.ui" line="2512"/>
+        <location filename="DlgSettingsInterface.ui" line="2548"/>
         <source>Browser → Fullscreen → Viewer</source>
         <oldsource>Browser &gt; Fullscreen &gt; Viewer</oldsource>
         <translation>Verkenner → Volledig scherm → Viewer</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2423"/>
-        <location filename="DlgSettingsInterface.ui" line="2472"/>
-        <location filename="DlgSettingsInterface.ui" line="2508"/>
+        <location filename="DlgSettingsInterface.ui" line="2468"/>
+        <location filename="DlgSettingsInterface.ui" line="2517"/>
+        <location filename="DlgSettingsInterface.ui" line="2553"/>
         <source>Browser → Viewer → Fullscreen</source>
         <oldsource>Browser &gt; Viewer &gt; Fullscreen</oldsource>
         <translation>Verkenner → Viewer → Volledig scherm</translation>
@@ -16872,12 +16904,10 @@ Do you want to write them?</source>
     </message>
     <message>
         <location filename="DlgTagPhoto.cpp" line="475"/>
-        <source>This will overwrite XMP face&apos;s regions of the file. 
+        <source>This will overwrite the XMP face regions of the file.
 
 Do you want to continue?</source>
-        <translation>Dit overschrijft de XMP gezichtsregio&apos;s van het bestand.
-
-Doorgaan?</translation>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -18431,7 +18461,7 @@ Wil je de favoriet &quot;%1&quot; verwijderen&quot;?</translation>
 <context>
     <name>FileOperation</name>
     <message numerus="yes">
-        <location filename="FileOperation.cpp" line="917"/>
+        <location filename="FileOperation.cpp" line="916"/>
         <source>%n item(s) could not be deleted. They may be in use (opened in a viewer tab or in another application).</source>
         <translation type="unfinished">
             <numerusform></numerusform>
@@ -18439,7 +18469,7 @@ Wil je de favoriet &quot;%1&quot; verwijderen&quot;?</translation>
         </translation>
     </message>
     <message>
-        <location filename="FileOperation.cpp" line="921"/>
+        <location filename="FileOperation.cpp" line="920"/>
         <source>Delete items</source>
         <translation type="unfinished">Objecten verwijderen</translation>
     </message>
@@ -20975,7 +21005,7 @@ Wil je doorgaan?</translation>
         <translation>Type</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="5170"/>
+        <location filename="ItemModel.cpp" line="5195"/>
         <source>New Folder %1</source>
         <translation>Nieuwe map %1</translation>
     </message>
@@ -20983,13 +21013,13 @@ Wil je doorgaan?</translation>
 <context>
     <name>ItemProcess</name>
     <message>
-        <location filename="ItemProcess.cpp" line="306"/>
+        <location filename="ItemProcess.cpp" line="309"/>
         <source>Lossless Crop</source>
         <translation>Verliesloos bijsnijden</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="307"/>
-        <location filename="ItemProcess.cpp" line="375"/>
+        <location filename="ItemProcess.cpp" line="310"/>
+        <location filename="ItemProcess.cpp" line="378"/>
         <source>JPEG lossless operation will modify original file(s), and may remove some unused pixels (width and height must be multiple of 8 pixels)!
 
 Do you want to continue?</source>
@@ -20998,47 +21028,47 @@ Do you want to continue?</source>
 Wilt u doorgaan?</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="331"/>
-        <location filename="ItemProcess.cpp" line="363"/>
-        <location filename="ItemProcess.cpp" line="416"/>
-        <location filename="ItemProcess.cpp" line="509"/>
+        <location filename="ItemProcess.cpp" line="334"/>
+        <location filename="ItemProcess.cpp" line="366"/>
+        <location filename="ItemProcess.cpp" line="419"/>
+        <location filename="ItemProcess.cpp" line="512"/>
         <source>Problem</source>
         <translation>Probleem</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="332"/>
-        <location filename="ItemProcess.cpp" line="364"/>
-        <location filename="ItemProcess.cpp" line="417"/>
+        <location filename="ItemProcess.cpp" line="335"/>
+        <location filename="ItemProcess.cpp" line="367"/>
+        <location filename="ItemProcess.cpp" line="420"/>
         <source>An error has occurred, the lossless rotation can&apos;t be executed.</source>
         <oldsource>An error occured, the lossless rotation can&apos;t be executed.</oldsource>
         <translation>Er is een fout opgetreden, het verliesloos draaien kan niet worden uitgevoerd.</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="374"/>
+        <location filename="ItemProcess.cpp" line="377"/>
         <source>Lossless Operation</source>
         <translation>Verliesloze bewerking</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="452"/>
-        <location filename="ItemProcess.cpp" line="462"/>
-        <location filename="ItemProcess.cpp" line="470"/>
-        <location filename="ItemProcess.cpp" line="476"/>
+        <location filename="ItemProcess.cpp" line="455"/>
+        <location filename="ItemProcess.cpp" line="465"/>
+        <location filename="ItemProcess.cpp" line="473"/>
+        <location filename="ItemProcess.cpp" line="479"/>
         <source>Info</source>
         <translation>Info</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="453"/>
-        <location filename="ItemProcess.cpp" line="471"/>
+        <location filename="ItemProcess.cpp" line="456"/>
+        <location filename="ItemProcess.cpp" line="474"/>
         <source>This file contains more than one page/image, so it&apos;s not possible to rotate it.</source>
         <translation>Dit bestand bevat meer dan één pagina/afbeelding, dus is het niet mogelijk om deze te draaien.</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="463"/>
+        <location filename="ItemProcess.cpp" line="466"/>
         <source>This file uses a nonwritable format, so it&apos;s not possible to rotate it.</source>
         <translation>Dit bestand gebruikt een niet-schrijfbaar formaat, dus het is niet mogelijk om deze te draaien.</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="477"/>
+        <location filename="ItemProcess.cpp" line="480"/>
         <source>Image will be converted to 24-bit RGB (8bits per channel). 
 
 Do you want to continue?</source>
@@ -21050,7 +21080,7 @@ Do you want to continue?</oldsource>
 Doorgaan?</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="510"/>
+        <location filename="ItemProcess.cpp" line="513"/>
         <source>An error has occurred.</source>
         <oldsource>An error occured.</oldsource>
         <translation>Er is een fout opgetreden.</translation>
@@ -23705,8 +23735,9 @@ Doorgaan?</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="468"/>
-        <source>Show people&apos;s region</source>
-        <translation>Toon de regio van mensen</translation>
+        <source>Show face regions</source>
+        <oldsource>Show people&apos;s region</oldsource>
+        <translation type="unfinished">Toon de regio van mensen</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="487"/>
@@ -24177,33 +24208,33 @@ Doorgaan?</translation>
         <translation>Vaste verhouding</translation>
     </message>
     <message>
-        <location filename="MyView.cpp" line="91"/>
-        <location filename="MyView.cpp" line="108"/>
+        <location filename="MyView.cpp" line="92"/>
+        <location filename="MyView.cpp" line="109"/>
         <location filename="ViewMenu.h" line="475"/>
         <source>Shadows</source>
         <translation>Schaduwen</translation>
     </message>
     <message>
-        <location filename="MyView.cpp" line="93"/>
-        <location filename="MyView.cpp" line="111"/>
+        <location filename="MyView.cpp" line="94"/>
+        <location filename="MyView.cpp" line="112"/>
         <location filename="ViewMenu.h" line="476"/>
         <source>Highlights</source>
         <translation>Oplichting</translation>
     </message>
     <message>
-        <location filename="MyView.cpp" line="95"/>
+        <location filename="MyView.cpp" line="96"/>
         <location filename="ViewMenu.h" line="478"/>
         <source>Highlights (per channel)</source>
         <translation>Oplichting (per kanaal)</translation>
     </message>
     <message>
-        <location filename="MyView.cpp" line="97"/>
+        <location filename="MyView.cpp" line="98"/>
         <location filename="ViewMenu.h" line="477"/>
         <source>Shadows + Highlights</source>
         <translation>Schaduw + Oplichting</translation>
     </message>
     <message>
-        <location filename="MyView.cpp" line="106"/>
+        <location filename="MyView.cpp" line="107"/>
         <location filename="ViewMenu.h" line="479"/>
         <source>Clipping warning</source>
         <translation>Waarschuwing voor oversturing</translation>
@@ -24760,23 +24791,23 @@ Dit is te wijzigen in Instellingen › Catalogus.</translation>
 <context>
     <name>MyView</name>
     <message>
-        <location filename="MyView.cpp" line="617"/>
+        <location filename="MyView.cpp" line="661"/>
         <source>RGB/A</source>
         <translation>RGB/A</translation>
     </message>
     <message>
-        <location filename="MyView.cpp" line="620"/>
+        <location filename="MyView.cpp" line="664"/>
         <source>RGB</source>
         <translation>RGB</translation>
     </message>
     <message>
-        <location filename="MyView.cpp" line="1173"/>
+        <location filename="MyView.cpp" line="1217"/>
         <source>For viewing and converting PDF/PS/EPS/AI files, XnView MP requires Ghostscript %1 to be installed on your system.</source>
         <oldsource>For viewing and converting PDF/PS/EPS/AI files, XnView MP requires Ghostscript %1 to be installed on your system. </oldsource>
         <translation>Om PDF/PS/EPS/AI-bestanden te bekijken of te converteren, dient Ghostscript %1 op uw systeem te zijn geïnstalleerd.</translation>
     </message>
     <message>
-        <location filename="MyView.cpp" line="1174"/>
+        <location filename="MyView.cpp" line="1218"/>
         <source>Please visit the XnView %1 for more information.</source>
         <translation>Bezoek de XnView %1 voor meer informatie.</translation>
     </message>
@@ -25281,7 +25312,7 @@ Dit is te wijzigen in Instellingen › Catalogus.</translation>
 <context>
     <name>PreviewInfo</name>
     <message>
-        <location filename="PreviewInfo.cpp" line="797"/>
+        <location filename="PreviewInfo.cpp" line="794"/>
         <source>Preview</source>
         <translation>Voorbeeld</translation>
     </message>
@@ -25880,7 +25911,8 @@ Dit is te wijzigen in Instellingen › Catalogus.</translation>
 <context>
     <name>Rename</name>
     <message>
-        <location filename="ItemModel.cpp" line="4753"/>
+        <location filename="ItemModel.cpp" line="4769"/>
+        <location filename="ItemModel.cpp" line="4774"/>
         <source>An error has occurred during renaming!</source>
         <oldsource>An error occured during renaming!</oldsource>
         <translation>Er is een fout opgetreden bij het hernoemen!</translation>

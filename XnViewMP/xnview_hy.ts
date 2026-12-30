@@ -264,8 +264,8 @@
 <context>
     <name>AbstractViewWindow</name>
     <message>
-        <location filename="ViewWindow.cpp" line="3191"/>
-        <location filename="ViewWindow.cpp" line="3204"/>
+        <location filename="ViewWindow.cpp" line="3187"/>
+        <location filename="ViewWindow.cpp" line="3200"/>
         <source>Save</source>
         <translation>Պահել</translation>
     </message>
@@ -275,7 +275,7 @@
         <translation>Պատկերակ %1/%2</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="4753"/>
+        <location filename="ViewWindow.cpp" line="4749"/>
         <source>Colors count</source>
         <translation>Գույների քանակը</translation>
     </message>
@@ -287,7 +287,7 @@
         <translation>Ջնջել միույթները</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3516"/>
+        <location filename="ViewWindow.cpp" line="3512"/>
         <source>Properties</source>
         <translation>Հատկությունները</translation>
     </message>
@@ -318,14 +318,14 @@
         <translation>Հարմարեցնել գործիքագոտին...</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3239"/>
-        <location filename="ViewWindow.cpp" line="3426"/>
+        <location filename="ViewWindow.cpp" line="3235"/>
+        <location filename="ViewWindow.cpp" line="3422"/>
         <source>Error</source>
         <translation>Սխալ</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3239"/>
-        <location filename="ViewWindow.cpp" line="3426"/>
+        <location filename="ViewWindow.cpp" line="3235"/>
+        <location filename="ViewWindow.cpp" line="3422"/>
         <source>An error occurred during saving!</source>
         <translation>Սխալ՝ պահպանելիս:</translation>
     </message>
@@ -364,17 +364,17 @@
 &quot;%1&quot;-ը (%2 միույթներ):</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3212"/>
+        <location filename="ViewWindow.cpp" line="3208"/>
         <source>Confirm Save</source>
         <translation>Հաստատել պահպանումը</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3213"/>
+        <location filename="ViewWindow.cpp" line="3209"/>
         <source>&lt;%1&gt; already exists!</source>
         <translation>&lt;%1&gt;-ն արդեն առկա է:</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3213"/>
+        <location filename="ViewWindow.cpp" line="3209"/>
         <source>Do you want to overwrite it?</source>
         <translation>Ցանկանո՞ւմ եք վրագրել այն:</translation>
     </message>
@@ -386,12 +386,12 @@
 &quot;%1&quot;-ը:</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3191"/>
+        <location filename="ViewWindow.cpp" line="3187"/>
         <source>Image will be converted to 24-bit RGB (8bits per channel)</source>
         <translation>Պատկերը կփոխարկվի 24 բիթ RGB (8 բիթ ալիքի համար)</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="4753"/>
+        <location filename="ViewWindow.cpp" line="4749"/>
         <source>Number of unique colors: %1</source>
         <translation>Եզակի գույների քանակը. %1</translation>
     </message>
@@ -403,24 +403,24 @@
 &quot;%1&quot;-ում:</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3237"/>
-        <location filename="ViewWindow.cpp" line="3373"/>
-        <location filename="ViewWindow.cpp" line="3424"/>
+        <location filename="ViewWindow.cpp" line="3233"/>
+        <location filename="ViewWindow.cpp" line="3369"/>
+        <location filename="ViewWindow.cpp" line="3420"/>
         <source>Saving image...</source>
         <translation>Պատկերը պահվում է...</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3204"/>
+        <location filename="ViewWindow.cpp" line="3200"/>
         <source>The file &lt;%1&gt; is read-only. Please choose another file name.</source>
         <translation>&lt;%1&gt; ֆայլը միայն կարդալու համար է: Ընտրեք այլ անուն:</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="4326"/>
+        <location filename="ViewWindow.cpp" line="4322"/>
         <source>Expand canvas</source>
         <translation>Ընդարձակել կտավը</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="4326"/>
+        <location filename="ViewWindow.cpp" line="4322"/>
         <source>Do you want to expand the canvas?</source>
         <translation>Ցանկանո՞ւմ եք ընդարձակել կտավը:</translation>
     </message>
@@ -505,30 +505,30 @@
 <context>
     <name>BaseViewWindow</name>
     <message>
-        <location filename="ViewWindow.cpp" line="3997"/>
-        <location filename="ViewWindow.cpp" line="5264"/>
+        <location filename="ViewWindow.cpp" line="3993"/>
+        <location filename="ViewWindow.cpp" line="5260"/>
         <source>Error</source>
         <translation>Սխալ</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="3997"/>
-        <location filename="ViewWindow.cpp" line="5255"/>
-        <location filename="ViewWindow.cpp" line="5264"/>
+        <location filename="ViewWindow.cpp" line="3993"/>
+        <location filename="ViewWindow.cpp" line="5251"/>
+        <location filename="ViewWindow.cpp" line="5260"/>
         <source>File can&apos;t be loaded!</source>
         <translation>Ֆայլը չի կարող բեռնվել:</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="5268"/>
+        <location filename="ViewWindow.cpp" line="5264"/>
         <source>&lt; Empty &gt;</source>
         <translation>&lt; Դատարկ &gt;</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="5256"/>
+        <location filename="ViewWindow.cpp" line="5252"/>
         <source>Please visit the %1 for more information.</source>
         <translation>Այցելեք %1՝ լրացուցիչ տեղեկությունների համար:</translation>
     </message>
     <message>
-        <location filename="ViewWindow.cpp" line="5255"/>
+        <location filename="ViewWindow.cpp" line="5251"/>
         <source>For viewing and converting PDF/PS/EPS/AI files, XnView MP requires Ghostscript %1 to be installed on your system.</source>
         <translation>PDF/PS/EPS/AI ֆայլերը դիտելու և փոխարկելու համար XnView MP-ն պահանջում է, որպեսզի Ghostscript %1-ը տեղադրված լինի ձեր համակարգչում:</translation>
     </message>
@@ -1500,8 +1500,8 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>HLS</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="969"/>
-        <location filename="DlgConvert.cpp" line="2882"/>
+        <location filename="DlgConvert.cpp" line="977"/>
+        <location filename="DlgConvert.cpp" line="2890"/>
         <location filename="DlgFilter.cpp" line="42"/>
         <source>Blur</source>
         <translation>Սվաղում</translation>
@@ -1517,7 +1517,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>Ձախ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="995"/>
+        <location filename="DlgConvert.cpp" line="1003"/>
         <location filename="DlgFilter.cpp" line="81"/>
         <source>Lens</source>
         <translation>Լինզա</translation>
@@ -1535,7 +1535,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>Տեքստ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="989"/>
+        <location filename="DlgConvert.cpp" line="997"/>
         <location filename="DlgFilter.cpp" line="75"/>
         <source>Tile</source>
         <translation>Կղմինդր</translation>
@@ -1561,25 +1561,25 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>Աջ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="943"/>
+        <location filename="DlgConvert.cpp" line="951"/>
         <location filename="Dlg1SliderPanel.h" line="87"/>
         <source>Sepia</source>
         <translation>Դարչնագույն</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="990"/>
+        <location filename="DlgConvert.cpp" line="998"/>
         <location filename="DlgFilter.cpp" line="76"/>
         <source>Shear</source>
         <translation>Դեֆորմացիա</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="988"/>
+        <location filename="DlgConvert.cpp" line="996"/>
         <location filename="DlgFilter.cpp" line="74"/>
         <source>Slice</source>
         <translation>Շերտեր</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="993"/>
+        <location filename="DlgConvert.cpp" line="1001"/>
         <location filename="DlgFilter.cpp" line="79"/>
         <source>Swirl</source>
         <translation>Պտտում</translation>
@@ -1590,7 +1590,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>Ալիքներ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="930"/>
+        <location filename="DlgConvert.cpp" line="938"/>
         <source>Automatic levels</source>
         <translation>Automatic levels</translation>
     </message>
@@ -1605,7 +1605,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>Գույնի բալանսը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="961"/>
+        <location filename="DlgConvert.cpp" line="969"/>
         <location filename="DlgFilter.cpp" line="47"/>
         <source>Enhance detail</source>
         <translation>Ավելի մանրամասն</translation>
@@ -1621,13 +1621,13 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>Ուժեղացնել գույները</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="991"/>
+        <location filename="DlgConvert.cpp" line="999"/>
         <location filename="DlgFilter.cpp" line="77"/>
         <source>Oil painting</source>
         <translation>Oil painting</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="978"/>
+        <location filename="DlgConvert.cpp" line="986"/>
         <location filename="DlgFilter.cpp" line="64"/>
         <source>Reduce noise</source>
         <translation>Նվազեցնել աղմուկը</translation>
@@ -1639,13 +1639,13 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>Վերև աջ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="972"/>
+        <location filename="DlgConvert.cpp" line="980"/>
         <location filename="DlgFilter.cpp" line="59"/>
         <source>Maximum</source>
         <translation>Առավելագույն</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="964"/>
+        <location filename="DlgConvert.cpp" line="972"/>
         <location filename="DlgFilter.cpp" line="50"/>
         <source>Focus restoration</source>
         <translation>Վերականգնել ֆոկուսը</translation>
@@ -1662,13 +1662,13 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>Կանաչ-Կարմիր-Կապույտ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="973"/>
+        <location filename="DlgConvert.cpp" line="981"/>
         <location filename="DlgFilter.cpp" line="60"/>
         <source>Minimum</source>
         <translation>Նվազագույն</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2881"/>
+        <location filename="DlgConvert.cpp" line="2889"/>
         <location filename="DlgConvertProcess.h" line="375"/>
         <source>Adjust</source>
         <translation>Կարգի բերել</translation>
@@ -1689,7 +1689,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>Կենտրոն</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="966"/>
+        <location filename="DlgConvert.cpp" line="974"/>
         <location filename="DlgFilter.cpp" line="57"/>
         <source>Emboss</source>
         <translation>Ուռեցնել</translation>
@@ -1717,13 +1717,13 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>Հայելին</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="987"/>
+        <location filename="DlgConvert.cpp" line="995"/>
         <location filename="DlgFilter.cpp" line="73"/>
         <source>Mosaic</source>
         <translation>Խճանկար</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="975"/>
+        <location filename="DlgConvert.cpp" line="983"/>
         <location filename="DlgFilter.cpp" line="62"/>
         <source>Median cross</source>
         <translation>Median cross</translation>
@@ -1744,13 +1744,13 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>Պտտել</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="970"/>
+        <location filename="DlgConvert.cpp" line="978"/>
         <location filename="DlgFilter.cpp" line="43"/>
         <source>Soften</source>
         <translation>Փափկեցում</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="994"/>
+        <location filename="DlgConvert.cpp" line="1002"/>
         <location filename="DlgFilter.cpp" line="80"/>
         <source>Spread</source>
         <translation>Ընդյալնվող</translation>
@@ -1762,7 +1762,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>Ներքև ձախ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="944"/>
+        <location filename="DlgConvert.cpp" line="952"/>
         <location filename="Dlg1SliderPanel.h" line="69"/>
         <source>Solarize</source>
         <translation>Solarize</translation>
@@ -1836,18 +1836,18 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>3D եզրագիծ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="942"/>
+        <location filename="DlgConvert.cpp" line="950"/>
         <source>Equalize</source>
         <translation>Հավասարեցում</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="968"/>
+        <location filename="DlgConvert.cpp" line="976"/>
         <location filename="DlgFilter.cpp" line="41"/>
         <source>Average</source>
         <translation>Միջին</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="938"/>
+        <location filename="DlgConvert.cpp" line="946"/>
         <source>Normalize</source>
         <translation>Կարգավորել</translation>
     </message>
@@ -1857,13 +1857,13 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>Կայել DPI</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="976"/>
+        <location filename="DlgConvert.cpp" line="984"/>
         <location filename="DlgFilter.cpp" line="56"/>
         <source>Sharpen</source>
         <translation>Հստակեցնել</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="967"/>
+        <location filename="DlgConvert.cpp" line="975"/>
         <location filename="DlgFilter.cpp" line="58"/>
         <source>Emboss more</source>
         <translation>Փորագրել</translation>
@@ -1879,7 +1879,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>Ավելացնել դիմակ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="931"/>
+        <location filename="DlgConvert.cpp" line="939"/>
         <source>Automatic contrast</source>
         <translation>Ինքնաշխատ հակադրում</translation>
     </message>
@@ -1890,7 +1890,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>Պաստառապատել</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1011"/>
+        <location filename="DlgConvert.cpp" line="1019"/>
         <location filename="DlgFilter.cpp" line="97"/>
         <source>Pointillize</source>
         <translation>Pointillize</translation>
@@ -1906,25 +1906,25 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>Կանաչ-Կապույտ-Կարմիր</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="962"/>
+        <location filename="DlgConvert.cpp" line="970"/>
         <location filename="DlgFilter.cpp" line="48"/>
         <source>Enhance focus</source>
         <translation>Enhance focus</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="963"/>
+        <location filename="DlgConvert.cpp" line="971"/>
         <location filename="DlgFilter.cpp" line="49"/>
         <source>Enhance edges</source>
         <translation>Enhance edges</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="971"/>
+        <location filename="DlgConvert.cpp" line="979"/>
         <location filename="DlgFilter.cpp" line="44"/>
         <source>Gaussian blur</source>
         <translation>Gaussian blur</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="932"/>
+        <location filename="DlgConvert.cpp" line="940"/>
         <source>Negative</source>
         <translation>Բացասական</translation>
     </message>
@@ -1977,7 +1977,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>Սպիտակի սահմանափակում %</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="974"/>
+        <location filename="DlgConvert.cpp" line="982"/>
         <location filename="DlgFilter.cpp" line="61"/>
         <source>Median box</source>
         <translation>Median box</translation>
@@ -1988,13 +1988,13 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>Փոխել գույնը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="992"/>
+        <location filename="DlgConvert.cpp" line="1000"/>
         <location filename="DlgFilter.cpp" line="78"/>
         <source>Oil painting 2</source>
         <translation>Յուղանկար 2</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="998"/>
+        <location filename="DlgConvert.cpp" line="1006"/>
         <location filename="DlgFilter.cpp" line="84"/>
         <source>Band</source>
         <translation>Խումբ</translation>
@@ -2078,7 +2078,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>Շեղում</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="933"/>
+        <location filename="DlgConvert.cpp" line="941"/>
         <source>Desaturate</source>
         <translation>Ապահագեցում</translation>
     </message>
@@ -2144,62 +2144,62 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         <translation>Ջնջել ալֆա ալիքը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="936"/>
+        <location filename="DlgConvert.cpp" line="944"/>
         <source>Logarithmic LUT</source>
         <translation>Լոգարիթմ LUT</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="953"/>
+        <location filename="DlgConvert.cpp" line="961"/>
         <source>Exposure</source>
         <translation>Խոցելիություն</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2880"/>
+        <location filename="DlgConvert.cpp" line="2888"/>
         <source>Add</source>
         <translation>Ավելացնել</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2883"/>
+        <location filename="DlgConvert.cpp" line="2891"/>
         <source>Channel</source>
         <translation>Ալիք</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2884"/>
+        <location filename="DlgConvert.cpp" line="2892"/>
         <source>Enhance</source>
         <translation>Կատարելագործել</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2885"/>
+        <location filename="DlgConvert.cpp" line="2893"/>
         <source>Frame</source>
         <translation>Շրջանակ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2886"/>
+        <location filename="DlgConvert.cpp" line="2894"/>
         <source>Metadata</source>
         <translation>Մետատվյալներ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2887"/>
+        <location filename="DlgConvert.cpp" line="2895"/>
         <source>Noise</source>
         <translation>Աղմուկ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2888"/>
+        <location filename="DlgConvert.cpp" line="2896"/>
         <source>Pixelate</source>
         <translation>Փիքսելավորում</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2889"/>
+        <location filename="DlgConvert.cpp" line="2897"/>
         <source>Stylize</source>
         <translation>Ոճավորել</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2890"/>
+        <location filename="DlgConvert.cpp" line="2898"/>
         <source>Transform</source>
         <translation>Փոխակերպել</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2891"/>
+        <location filename="DlgConvert.cpp" line="2899"/>
         <source>Video</source>
         <translation>Տեսանյութեր</translation>
     </message>
@@ -4017,37 +4017,37 @@ Do you want to overwrite it?</source>
 <context>
     <name>DlgConvert</name>
     <message>
-        <location filename="DlgConvert.cpp" line="3702"/>
+        <location filename="DlgConvert.cpp" line="3711"/>
         <source>&amp;No</source>
         <translation>&amp;Ոչ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3701"/>
+        <location filename="DlgConvert.cpp" line="3710"/>
         <source>&amp;Yes</source>
         <translation>&amp;Այո</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2725"/>
+        <location filename="DlgConvert.cpp" line="2733"/>
         <source>Load image...</source>
         <translation>Բեռնել պատկեր...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3614"/>
+        <location filename="DlgConvert.cpp" line="3623"/>
         <source>open error</source>
         <translation>բացելու սխալ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4664"/>
+        <location filename="DlgConvert.cpp" line="4673"/>
         <source>saved</source>
         <translation>պահվեց</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3617"/>
+        <location filename="DlgConvert.cpp" line="3626"/>
         <source>create error</source>
         <translation>ստեղծելու սխալ</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3740"/>
+        <location filename="DlgConvert.cpp" line="3749"/>
         <source>%n hour(s) and </source>
         <translation>
             <numerusform>%n ժամ է մնացել</numerusform>
@@ -4055,23 +4055,23 @@ Do you want to overwrite it?</source>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3270"/>
+        <location filename="DlgConvert.cpp" line="3278"/>
         <source>Choose ZIP filename</source>
         <translation>Ընտրեք ZIP-ի անունը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3556"/>
-        <location filename="DlgConvert.cpp" line="3558"/>
+        <location filename="DlgConvert.cpp" line="3565"/>
+        <location filename="DlgConvert.cpp" line="3567"/>
         <source>[Finished]</source>
         <translation>[Ավարտվեց]</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3922"/>
+        <location filename="DlgConvert.cpp" line="3931"/>
         <source>Output filename</source>
         <translation>Արտածվող ֆայլի անուն</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3733"/>
+        <location filename="DlgConvert.cpp" line="3742"/>
         <source>%n second(s) remaining</source>
         <translation>
             <numerusform>%n վայրկյան է մնացել</numerusform>
@@ -4079,34 +4079,34 @@ Do you want to overwrite it?</source>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1791"/>
+        <location filename="DlgConvert.cpp" line="1799"/>
         <source>_result</source>
         <translation>_արդյունքը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3625"/>
+        <location filename="DlgConvert.cpp" line="3634"/>
         <source>failed</source>
         <translation>ձախողում</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4634"/>
+        <location filename="DlgConvert.cpp" line="4643"/>
         <source>loaded</source>
         <translation>բեռնում</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3603"/>
+        <location filename="DlgConvert.cpp" line="3612"/>
         <source>uploaded</source>
         <translation>վերբեռնված է</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2596"/>
-        <location filename="DlgConvert.cpp" line="2605"/>
+        <location filename="DlgConvert.cpp" line="2604"/>
+        <location filename="DlgConvert.cpp" line="2613"/>
         <source>Actions</source>
         <translation>Գործողություն</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3736"/>
-        <location filename="DlgConvert.cpp" line="3740"/>
+        <location filename="DlgConvert.cpp" line="3745"/>
+        <location filename="DlgConvert.cpp" line="3749"/>
         <source>%n minute(s) remaining</source>
         <translation>
             <numerusform>%n րոպե է մնացել</numerusform>
@@ -4114,28 +4114,28 @@ Do you want to overwrite it?</source>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3182"/>
-        <location filename="DlgConvert.cpp" line="3186"/>
+        <location filename="DlgConvert.cpp" line="3190"/>
+        <location filename="DlgConvert.cpp" line="3194"/>
         <source>Parameters</source>
         <translation>Ցուցիչներ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3620"/>
+        <location filename="DlgConvert.cpp" line="3629"/>
         <source>has read-only attribute, and can&apos;t be overwritten!</source>
         <translation>ունի միայն կարդալ հատկանիշ և չի կարող վրագրվել</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3704"/>
+        <location filename="DlgConvert.cpp" line="3713"/>
         <source>&amp;Cancel</source>
         <translation>&amp;Չեղարկել</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2770"/>
+        <location filename="DlgConvert.cpp" line="2778"/>
         <source>Export script</source>
         <translation>Արտահանել սկրիպտը</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="3220"/>
+        <location filename="DlgConvert.cpp" line="3228"/>
         <source>Input: %n file(s)</source>
         <translation>
             <numerusform>Ներքին տվյալներ. %n ֆայլ</numerusform>
@@ -4143,72 +4143,72 @@ Do you want to overwrite it?</source>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3703"/>
+        <location filename="DlgConvert.cpp" line="3712"/>
         <source>&amp;Rename</source>
         <translation>&amp;Վերանվանել</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3487"/>
+        <location filename="DlgConvert.cpp" line="3496"/>
         <source>: saved</source>
         <translation>։ պահվեց</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2436"/>
+        <location filename="DlgConvert.cpp" line="2444"/>
         <source>New version</source>
         <translation>Նոր տարբերակը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3475"/>
+        <location filename="DlgConvert.cpp" line="3484"/>
         <source>Overwrite</source>
         <translation>Վրագրել</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3513"/>
+        <location filename="DlgConvert.cpp" line="3522"/>
         <source>Uploading image(s) to server...</source>
         <translation>Պատկերը վերբեռնվում է...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3623"/>
+        <location filename="DlgConvert.cpp" line="3632"/>
         <source>skipped, file already exists!</source>
         <translation>բաց է թողնված, ֆայլը արդեն առկա է</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1114"/>
+        <location filename="DlgConvert.cpp" line="1122"/>
         <source>Convert with XnConvert</source>
         <translation>Փոխարկել XnConvert-ով</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2738"/>
+        <location filename="DlgConvert.cpp" line="2746"/>
         <source>Use image from input files</source>
         <translation>Օգտ. պատկերը ներմուծված ֆայլերից</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="494"/>
-        <location filename="DlgConvert.cpp" line="4738"/>
+        <location filename="DlgConvert.cpp" line="4747"/>
         <source>Input files:</source>
         <translation>Ներածել ֆայլեր.</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="494"/>
-        <location filename="DlgConvert.cpp" line="4739"/>
+        <location filename="DlgConvert.cpp" line="4748"/>
         <source>Extracted pages:</source>
         <translation>Արտաբերված էջեր.</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="494"/>
-        <location filename="DlgConvert.cpp" line="4742"/>
+        <location filename="DlgConvert.cpp" line="4751"/>
         <source>New files:</source>
         <translation>Նոր ֆայլեր.</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="494"/>
-        <location filename="DlgConvert.cpp" line="4744"/>
+        <location filename="DlgConvert.cpp" line="4753"/>
         <source>Overwritten:</source>
         <translation>Վրագրված.</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="495"/>
-        <location filename="DlgConvert.cpp" line="4746"/>
+        <location filename="DlgConvert.cpp" line="4755"/>
         <source>Skipped:</source>
         <translation>Բաց է թողվել.</translation>
     </message>
@@ -4218,22 +4218,22 @@ Do you want to overwrite it?</source>
         <translation>Տևողություն.</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3848"/>
+        <location filename="DlgConvert.cpp" line="3857"/>
         <source>Choose output pathname</source>
         <translation>Ընտրեք արտահանելու ուղու անուն</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3700"/>
+        <location filename="DlgConvert.cpp" line="3709"/>
         <source>Yes to &amp;all</source>
         <translation>Այո &amp;բոլորի համար</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4619"/>
+        <location filename="DlgConvert.cpp" line="4628"/>
         <source>loading</source>
         <translation>բեռնում</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2230"/>
+        <location filename="DlgConvert.cpp" line="2238"/>
         <source>&lt;br&gt;XnConvert is provided as freeware for private (non commercial), or educational use, including non-profit organization. &lt;br&gt;Company must purchase licenses to be able to use it.&lt;br&gt;&lt;br&gt;You are granted the right to use and to make an unlimited number of copies of these software.&lt;br&gt;&lt;br&gt;These software are provided &quot;as-is&quot;.&lt;br&gt;No warranty of any kind is expressed or implied.&lt;br&gt;The author will not be liable for data loss, damages, loss of profits or any other kind of loss while using or misusing this software.&lt;br&gt;&lt;br&gt;Any suggestions, feedback and comments are welcome. </source>
         <translation>&lt;br&gt;XnConvert-ն անվճար ծրագիր է՝ անձնական կամ առևտրային օգտագործման համար:&lt;br&gt;Դուք իրավունք ունեք տարածելու և օգտագործելու ծրագրի անսահմանափակ թվով օրինակներ։ &lt;br&gt;&lt;br&gt;Այս ծրագիրը տարածվում է ՚ինչպես որ կա տարբերակով։&lt;br&gt;Որևէ երաշխիք չի տրամադրվում։&lt;br&gt; Հեղինակը պատասխանատու չէ տվյալների կորստի, վնասներ ունենալու և այլ տվյալներ կորցնելու համար։&lt;br&gt;&lt;br&gt; Մենք ողջունում ենք ցանկացած առաջարկություն, արձագանք և մեկնաբանություն։</translation>
     </message>
@@ -4243,23 +4243,23 @@ Do you want to overwrite it?</source>
         <translation>Պահել մատյանը որպես...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1152"/>
+        <location filename="DlgConvert.cpp" line="1160"/>
         <source>Export log</source>
         <translation>Արտահանել մատյանը</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="533"/>
-        <location filename="DlgConvert.cpp" line="1284"/>
+        <location filename="DlgConvert.cpp" line="1292"/>
         <source>Same as original</source>
         <translation>Նույնը, ինչ սկզբնականը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4098"/>
+        <location filename="DlgConvert.cpp" line="4107"/>
         <source>The &apos;Use multiple CPU Cores&apos; setting was disabled. This setting can&apos;t be combined with &apos;Ask&apos; mode or multipage PDF files.</source>
         <translation>&apos;Օգտագործել CPU-ի բազմակի միջուկները&apos; կարգավորումը անջատված է: Այս կարգավորումը չի կարող միակցվել &apos;Հարցնել&apos; կերպում կամ բազմաէջ PDF ֆայլերում:</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2776"/>
+        <location filename="DlgConvert.cpp" line="2784"/>
         <source>Would you like to export filenames, too?</source>
         <translation>Ցանկանո՞ւմ եք արտահանել ֆայլերի անունները:</translation>
     </message>
@@ -4279,32 +4279,32 @@ Do you want to overwrite it?</source>
         <translation>Ֆայլի չափի հարաբերակցություն.</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3331"/>
+        <location filename="DlgConvert.cpp" line="3339"/>
         <source>Cancel batch processing</source>
         <translation>Չեղարկել փաթեթային մշակումը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3331"/>
+        <location filename="DlgConvert.cpp" line="3339"/>
         <source>Do you want to cancel current batch processing?</source>
         <translation>Չեղարկե՞լ ընթացիկ փաթեթային մշակումը:</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4719"/>
+        <location filename="DlgConvert.cpp" line="4728"/>
         <source>Loading error(s):</source>
         <translation>Բեռնման սխալ(ներ).</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="4727"/>
+        <location filename="DlgConvert.cpp" line="4736"/>
         <source>Saving error(s):</source>
         <translation>Պահելու սխալ(ներ).</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2414"/>
+        <location filename="DlgConvert.cpp" line="2422"/>
         <source>Please restart application.</source>
         <translation>Վերամեկնարկեք ծրագիրը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2437"/>
+        <location filename="DlgConvert.cpp" line="2445"/>
         <source>The %1 version of XnConvert is available. 
 
 Do you want to go on the download page?</source>
@@ -4313,7 +4313,7 @@ Do you want to go on the download page?</source>
 Անցնե՞լ ներբեռնումների էջին:</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3476"/>
+        <location filename="DlgConvert.cpp" line="3485"/>
         <source>Output file already exist. 
 
 Do you want to overwrite it?</source>
@@ -4322,12 +4322,12 @@ Do you want to overwrite it?</source>
 Վրագրե՞լ այն:</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3697"/>
+        <location filename="DlgConvert.cpp" line="3706"/>
         <source>Overwrite file</source>
         <translation>Վրագրել ֆայլը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3912"/>
+        <location filename="DlgConvert.cpp" line="3921"/>
         <source>The &apos;Delete original&apos; option is enabled
 
 Do you want to continue?</source>
@@ -4336,7 +4336,7 @@ Do you want to continue?</source>
 Շարունակե՞լ:</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3922"/>
+        <location filename="DlgConvert.cpp" line="3931"/>
         <source>Output filename will be the same for all converted files. 
 
 Do you want to continue?</source>
@@ -4345,7 +4345,7 @@ Do you want to continue?</source>
 Շարունակե՞լ:</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3947"/>
+        <location filename="DlgConvert.cpp" line="3956"/>
         <source>You have the option &apos;keep original file if result is larger&apos; and some actions. 
 
 Do you want to continue?</source>
@@ -4354,7 +4354,7 @@ Do you want to continue?</source>
 Շարունակե՞լ:</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3698"/>
+        <location filename="DlgConvert.cpp" line="3707"/>
         <source>Destination already has a file named: 
 %1
 
@@ -4365,12 +4365,12 @@ Do you want to overwrite it?</source>
 Վրագրե՞լ այն:</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3611"/>
+        <location filename="DlgConvert.cpp" line="3620"/>
         <source>not an image</source>
         <translation>պատկեր չէ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="2731"/>
+        <location filename="DlgConvert.cpp" line="2739"/>
         <source>Remove file from filelist</source>
         <translation>Հեռացնել ֆայլը ֆայլերի ցանկից</translation>
     </message>
@@ -4425,7 +4425,7 @@ Do you want to overwrite it?</source>
     </message>
     <message numerus="yes">
         <location filename="ConvertLogModel.cpp" line="411"/>
-        <location filename="DlgConvert.cpp" line="3763"/>
+        <location filename="DlgConvert.cpp" line="3772"/>
         <source>%n error(s)</source>
         <translation>
             <numerusform>%n սխալ</numerusform>
@@ -4435,7 +4435,7 @@ Do you want to overwrite it?</source>
     <message numerus="yes">
         <location filename="ConvertLogModel.cpp" line="446"/>
         <location filename="ConvertLogModel.cpp" line="557"/>
-        <location filename="DlgConvert.cpp" line="3760"/>
+        <location filename="DlgConvert.cpp" line="3769"/>
         <source>%n file(s)</source>
         <translation type="unfinished">
             <numerusform>%1 ֆայլ(եր)</numerusform>
@@ -4469,7 +4469,7 @@ Do you want to overwrite it?</source>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="546"/>
-        <location filename="DlgConvert.cpp" line="3758"/>
+        <location filename="DlgConvert.cpp" line="3767"/>
         <source>Stopped</source>
         <translation>Ընդհատված</translation>
     </message>
@@ -4499,17 +4499,17 @@ Do you want to overwrite it?</source>
         <translation>Ցուցադրել նախակայումները</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1272"/>
+        <location filename="DlgConvert.cpp" line="1280"/>
         <source>Unreadable preset</source>
         <translation>Անհաշվելի նախակայում</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1282"/>
+        <location filename="DlgConvert.cpp" line="1290"/>
         <source>no action</source>
         <translation>չկա գործողություն</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="1282"/>
+        <location filename="DlgConvert.cpp" line="1290"/>
         <source>%n action(s)</source>
         <translation>
             <numerusform>%n գործողություն</numerusform>
@@ -4517,20 +4517,32 @@ Do you want to overwrite it?</source>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="868"/>
-        <location filename="DlgConvert.cpp" line="1293"/>
+        <location filename="DlgConvert.cpp" line="876"/>
+        <location filename="DlgConvert.cpp" line="1301"/>
         <source>Source folder</source>
         <translation type="unfinished">Աղբյուր պանակ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1317"/>
-        <location filename="DlgConvert.cpp" line="3818"/>
-        <location filename="DlgConvert.cpp" line="3901"/>
+        <location filename="DlgConvert.cpp" line="814"/>
+        <source>Watched folders</source>
+        <translation type="unfinished">Թեժ պանակներ</translation>
+    </message>
+    <message>
+        <location filename="DlgConvert.cpp" line="814"/>
+        <source>New files arriving in the watched folders will be converted automatically with the current settings, while this window is open.
+
+Do you want to continue?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgConvert.cpp" line="1325"/>
+        <location filename="DlgConvert.cpp" line="3827"/>
+        <location filename="DlgConvert.cpp" line="3910"/>
         <source>Presets</source>
         <translation type="unfinished">Նախակայումներ</translation>
     </message>
     <message numerus="yes">
-        <location filename="DlgConvert.cpp" line="1338"/>
+        <location filename="DlgConvert.cpp" line="1346"/>
         <source>%n preset(s)</source>
         <translation>
             <numerusform>%n նախակայում</numerusform>
@@ -4538,114 +4550,114 @@ Do you want to overwrite it?</source>
         </translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1527"/>
-        <location filename="DlgConvert.cpp" line="1585"/>
-        <location filename="DlgConvert.cpp" line="3069"/>
-        <location filename="DlgConvert.cpp" line="3088"/>
+        <location filename="DlgConvert.cpp" line="1535"/>
+        <location filename="DlgConvert.cpp" line="1593"/>
+        <location filename="DlgConvert.cpp" line="3077"/>
+        <location filename="DlgConvert.cpp" line="3096"/>
         <source>Load preset</source>
         <translation type="unfinished">Բեռնել նախակայում</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1527"/>
+        <location filename="DlgConvert.cpp" line="1535"/>
         <source>Unable to read the preset:
 %1</source>
         <translation>Հնարավոր չէ կարդալ նախակայում՝
 %1</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1582"/>
+        <location filename="DlgConvert.cpp" line="1590"/>
         <source>The preset &quot;%1&quot; has been modified.
 
 Load &quot;%2&quot; and discard the changes?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1583"/>
+        <location filename="DlgConvert.cpp" line="1591"/>
         <source>Load the preset &quot;%1&quot;?
 
 The current settings will be replaced.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1706"/>
+        <location filename="DlgConvert.cpp" line="1714"/>
         <source>Load preset...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1708"/>
+        <location filename="DlgConvert.cpp" line="1716"/>
         <source>Export for NConvert...</source>
         <translation type="unfinished">Արտահանել NConvert-ի համար...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1710"/>
+        <location filename="DlgConvert.cpp" line="1718"/>
         <source>Sort by name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3029"/>
+        <location filename="DlgConvert.cpp" line="3037"/>
         <source>Load</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3030"/>
+        <location filename="DlgConvert.cpp" line="3038"/>
         <source>Remove from list</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3069"/>
+        <location filename="DlgConvert.cpp" line="3077"/>
         <source>This file is not a valid preset:
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3108"/>
-        <location filename="DlgConvert.cpp" line="3143"/>
+        <location filename="DlgConvert.cpp" line="3116"/>
+        <location filename="DlgConvert.cpp" line="3151"/>
         <source>Save preset</source>
         <translation type="unfinished">Պահել նախակայումը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3108"/>
+        <location filename="DlgConvert.cpp" line="3116"/>
         <source>Unable to write the file:
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3758"/>
+        <location filename="DlgConvert.cpp" line="3767"/>
         <source>%1 / %2 files</source>
         <translation type="unfinished">%1 / %2 ֆայլեր</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3768"/>
+        <location filename="DlgConvert.cpp" line="3777"/>
         <source>Started %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3768"/>
+        <location filename="DlgConvert.cpp" line="3777"/>
         <source>%1 elapsed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3770"/>
+        <location filename="DlgConvert.cpp" line="3779"/>
         <source>%1 remaining (end %2)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3809"/>
+        <location filename="DlgConvert.cpp" line="3818"/>
         <source>%1: may replace the original files, also read by the other presets</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3814"/>
+        <location filename="DlgConvert.cpp" line="3823"/>
         <source>%1 and %2: same folder, filename and format</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3818"/>
+        <location filename="DlgConvert.cpp" line="3827"/>
         <source>Do you want to continue?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3901"/>
+        <location filename="DlgConvert.cpp" line="3910"/>
         <source>The preset &apos;%1&apos; can&apos;t be read, or its output is not a folder.
 
 ZIP, email and FTP outputs are not possible with several presets.</source>
@@ -4657,31 +4669,31 @@ ZIP, email and FTP outputs are not possible with several presets.</source>
         <translation type="unfinished">Պատճենել մեկուսաշրջույթ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1342"/>
-        <location filename="DlgConvert.cpp" line="3874"/>
+        <location filename="DlgConvert.cpp" line="1350"/>
+        <location filename="DlgConvert.cpp" line="3883"/>
         <source>Current settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1605"/>
+        <location filename="DlgConvert.cpp" line="1613"/>
         <source>Reload preset</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="1605"/>
+        <location filename="DlgConvert.cpp" line="1613"/>
         <source>The preset &quot;%1&quot; has been modified.
 
 Reload it and discard the changes?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.cpp" line="3029"/>
+        <location filename="DlgConvert.cpp" line="3037"/>
         <source>Reload</source>
         <translation type="unfinished">Կրկին բեռնել</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="462"/>
-        <location filename="DlgConvert.cpp" line="4660"/>
+        <location filename="DlgConvert.cpp" line="4669"/>
         <source>Original kept: converted file was larger (%1)</source>
         <translation type="unfinished"></translation>
     </message>
@@ -5214,15 +5226,15 @@ Reload it and discard the changes?</source>
     <name>DlgConvertClass</name>
     <message>
         <location filename="DlgConvert.ui" line="139"/>
-        <location filename="DlgConvert.ui" line="374"/>
-        <location filename="DlgConvert.ui" line="401"/>
-        <location filename="DlgConvert.ui" line="415"/>
-        <location filename="DlgConvert.ui" line="429"/>
-        <location filename="DlgConvert.ui" line="443"/>
-        <location filename="DlgConvert.ui" line="547"/>
-        <location filename="DlgConvert.ui" line="564"/>
-        <location filename="DlgConvert.ui" line="581"/>
-        <location filename="DlgConvert.ui" line="598"/>
+        <location filename="DlgConvert.ui" line="377"/>
+        <location filename="DlgConvert.ui" line="404"/>
+        <location filename="DlgConvert.ui" line="418"/>
+        <location filename="DlgConvert.ui" line="432"/>
+        <location filename="DlgConvert.ui" line="446"/>
+        <location filename="DlgConvert.ui" line="550"/>
+        <location filename="DlgConvert.ui" line="567"/>
+        <location filename="DlgConvert.ui" line="584"/>
+        <location filename="DlgConvert.ui" line="601"/>
         <location filename="DlgConvert-old.ui" line="755"/>
         <location filename="DlgConvert-old.ui" line="830"/>
         <location filename="DlgConvert-old.ui" line="847"/>
@@ -5234,38 +5246,38 @@ Reload it and discard the changes?</source>
         <translation>...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="818"/>
+        <location filename="DlgConvert.ui" line="821"/>
         <location filename="DlgConvert-old.ui" line="1513"/>
         <source>Ask</source>
         <translation>Հարցում</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="694"/>
+        <location filename="DlgConvert.ui" line="697"/>
         <location filename="DlgConvert-old.ui" line="1004"/>
         <source>FTP</source>
         <translation>FTP</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1006"/>
+        <location filename="DlgConvert.ui" line="1009"/>
         <location filename="DlgConvert-old.ui" line="1389"/>
         <source>Case</source>
         <translation>Գրանցատեղի</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="823"/>
+        <location filename="DlgConvert.ui" line="826"/>
         <location filename="DlgConvert-old.ui" line="1518"/>
         <source>Skip</source>
         <translation>Բաց թողնել</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1795"/>
+        <location filename="DlgConvert.ui" line="1798"/>
         <location filename="DlgConvert-old.ui" line="1943"/>
         <source>Stop</source>
         <translation>Կանգնեցնել</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="962"/>
-        <location filename="DlgConvert.ui" line="1133"/>
+        <location filename="DlgConvert.ui" line="965"/>
+        <location filename="DlgConvert.ui" line="1136"/>
         <location filename="DlgConvert-old.ui" line="1223"/>
         <location filename="DlgConvert-old.ui" line="1285"/>
         <location filename="DlgConvert-old.ui" line="1322"/>
@@ -5279,14 +5291,14 @@ Reload it and discard the changes?</source>
         <translation>Բեռնել պատկեր...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="984"/>
+        <location filename="DlgConvert.ui" line="987"/>
         <location filename="DlgConvert-old.ui" line="1370"/>
         <location filename="DlgConvert-old.ui" line="1379"/>
         <source>Filename</source>
         <translation>Ֆայլի անուն</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1729"/>
+        <location filename="DlgConvert.ui" line="1732"/>
         <location filename="DlgConvert-old.ui" line="1763"/>
         <source>About</source>
         <translation>Ծրագրի մասին</translation>
@@ -5297,12 +5309,12 @@ Reload it and discard the changes?</source>
         <translation>Հետո</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1530"/>
+        <location filename="DlgConvert.ui" line="1533"/>
         <source>Daily</source>
         <translation>Ամեն օր</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1525"/>
+        <location filename="DlgConvert.ui" line="1528"/>
         <source>Never</source>
         <translation>Երբեք</translation>
     </message>
@@ -5322,13 +5334,13 @@ Reload it and discard the changes?</source>
         <translation>Պահպանել տվյալները</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1309"/>
+        <location filename="DlgConvert.ui" line="1312"/>
         <location filename="DlgConvert-old.ui" line="1604"/>
         <source>After conversion</source>
         <translation>Փոխարկումից հետո</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1693"/>
+        <location filename="DlgConvert.ui" line="1696"/>
         <location filename="DlgConvert-old.ui" line="101"/>
         <source>Load format settings...</source>
         <translation>Բեռնել ձևաչափի կարգավորումները...</translation>
@@ -5339,24 +5351,24 @@ Reload it and discard the changes?</source>
         <translation>Երբ ֆայլը արդեն գոյություն ունի</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="328"/>
+        <location filename="DlgConvert.ui" line="331"/>
         <location filename="DlgConvert-old.ui" line="726"/>
         <source>Update preview</source>
         <translation>Թարմացնել նախատեսքը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1021"/>
+        <location filename="DlgConvert.ui" line="1024"/>
         <location filename="DlgConvert-old.ui" line="1402"/>
         <source>Name &amp; extension lowercase</source>
         <translation>Անունը և ընդլայնումը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="398"/>
+        <location filename="DlgConvert.ui" line="401"/>
         <source>Zoom in</source>
         <translation>Մեծացնել</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1046"/>
+        <location filename="DlgConvert.ui" line="1049"/>
         <location filename="DlgConvert-old.ui" line="1427"/>
         <source>Extension uppercase</source>
         <translation>Ընդլայնումը</translation>
@@ -5368,7 +5380,7 @@ Reload it and discard the changes?</source>
         <translation>Փաթեթային մշակում</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1210"/>
+        <location filename="DlgConvert.ui" line="1213"/>
         <location filename="DlgConvert-old.ui" line="1575"/>
         <source>Multipage</source>
         <translation>Բազմաէջային</translation>
@@ -5379,12 +5391,12 @@ Reload it and discard the changes?</source>
         <translation>Հեռացնել չզտվածը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1540"/>
+        <location filename="DlgConvert.ui" line="1543"/>
         <source>Monthly</source>
         <translation>Ամեն ամիս</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="684"/>
+        <location filename="DlgConvert.ui" line="687"/>
         <location filename="DlgConvert-old.ui" line="994"/>
         <source>E-Mail</source>
         <translation>Էլ. հասցե</translation>
@@ -5405,15 +5417,15 @@ Reload it and discard the changes?</source>
         <translation>Չեղարկել</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="679"/>
-        <location filename="DlgConvert.ui" line="740"/>
+        <location filename="DlgConvert.ui" line="682"/>
+        <location filename="DlgConvert.ui" line="743"/>
         <location filename="DlgConvert-old.ui" line="989"/>
         <location filename="DlgConvert-old.ui" line="1083"/>
         <source>Folder</source>
         <translation>Պանակ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1114"/>
+        <location filename="DlgConvert.ui" line="1117"/>
         <location filename="DlgConvert-old.ui" line="1449"/>
         <source>Format</source>
         <translation>Ձևաչափ</translation>
@@ -5424,8 +5436,8 @@ Reload it and discard the changes?</source>
         <translation>Ավելացնել պանակ...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="658"/>
-        <location filename="DlgConvert.ui" line="670"/>
+        <location filename="DlgConvert.ui" line="661"/>
+        <location filename="DlgConvert.ui" line="673"/>
         <location filename="DlgConvert-old.ui" line="962"/>
         <location filename="DlgConvert-old.ui" line="974"/>
         <source>Output</source>
@@ -5442,24 +5454,24 @@ Reload it and discard the changes?</source>
         <translation>Ջնջել</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="828"/>
+        <location filename="DlgConvert.ui" line="831"/>
         <location filename="DlgConvert-old.ui" line="1523"/>
         <source>Rename</source>
         <translation>Վերանվանել</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1382"/>
+        <location filename="DlgConvert.ui" line="1385"/>
         <location filename="DlgConvert-old.ui" line="1658"/>
         <source>Status</source>
         <translation>Վիճակը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1535"/>
+        <location filename="DlgConvert.ui" line="1538"/>
         <source>Weekly</source>
         <translation>Ամեն շաբաթ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1031"/>
+        <location filename="DlgConvert.ui" line="1034"/>
         <location filename="DlgConvert-old.ui" line="1412"/>
         <source>Name lowercase</source>
         <translation>Անունը</translation>
@@ -5470,7 +5482,7 @@ Reload it and discard the changes?</source>
         <translation>Պահպանել գույնի պրոֆիլը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="412"/>
+        <location filename="DlgConvert.ui" line="415"/>
         <source>Zoom out</source>
         <translation>Փոքրացնել</translation>
     </message>
@@ -5480,7 +5492,7 @@ Reload it and discard the changes?</source>
         <translation>Ընտրանքներ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1016"/>
+        <location filename="DlgConvert.ui" line="1019"/>
         <location filename="DlgConvert-old.ui" line="1397"/>
         <source>No change</source>
         <translation>Չկա փոփոխություն</translation>
@@ -5496,14 +5508,14 @@ Reload it and discard the changes?</source>
         <translation>Բացել ֆայլի ցուցադրիչը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="315"/>
+        <location filename="DlgConvert.ui" line="318"/>
         <location filename="DlgConvert-old.ui" line="777"/>
         <source>Preview</source>
         <translation>Դիտում</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="215"/>
-        <location filename="DlgConvert.ui" line="227"/>
+        <location filename="DlgConvert.ui" line="218"/>
+        <location filename="DlgConvert.ui" line="230"/>
         <location filename="DlgConvert-old.ui" line="148"/>
         <source>Actions</source>
         <translation>Գործողություն</translation>
@@ -5519,7 +5531,7 @@ Reload it and discard the changes?</source>
         <translation>Մնացել է՝</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1438"/>
+        <location filename="DlgConvert.ui" line="1441"/>
         <location filename="DlgConvert-old.ui" line="1798"/>
         <source>Language</source>
         <translation>Լեզուն</translation>
@@ -5530,7 +5542,7 @@ Reload it and discard the changes?</source>
         <translation>Որպես սկզբնական</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="813"/>
+        <location filename="DlgConvert.ui" line="816"/>
         <location filename="DlgConvert-old.ui" line="1508"/>
         <source>Replace</source>
         <translation>Փոխել</translation>
@@ -5546,7 +5558,7 @@ Reload it and discard the changes?</source>
         <translation>Սխալ.</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1041"/>
+        <location filename="DlgConvert.ui" line="1044"/>
         <location filename="DlgConvert-old.ui" line="1422"/>
         <source>Extension lowercase</source>
         <translation>Ընդլայնումը</translation>
@@ -5562,13 +5574,13 @@ Reload it and discard the changes?</source>
         <translation>Կարող եք անցում կատարել էջերի միջև &apos;space&apos; ստեղնով</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1246"/>
+        <location filename="DlgConvert.ui" line="1249"/>
         <location filename="DlgConvert-old.ui" line="1561"/>
         <source>Delete original</source>
         <translation>Ջնջել սկզբնականը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1026"/>
+        <location filename="DlgConvert.ui" line="1029"/>
         <location filename="DlgConvert-old.ui" line="1407"/>
         <source>Name &amp; extension uppercase</source>
         <translation>Անունը և ընդլայնումը</translation>
@@ -5579,13 +5591,13 @@ Reload it and discard the changes?</source>
         <translation>Փոխել</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="277"/>
+        <location filename="DlgConvert.ui" line="280"/>
         <location filename="DlgConvert-old.ui" line="195"/>
         <source>Clear all</source>
         <translation>Մաքրել</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="561"/>
+        <location filename="DlgConvert.ui" line="564"/>
         <location filename="DlgConvert-old.ui" line="827"/>
         <source>Previous file</source>
         <translation>Նախորդ ֆայլը</translation>
@@ -5601,7 +5613,7 @@ Reload it and discard the changes?</source>
         <translation>Հեռացնել զտվածը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1051"/>
+        <location filename="DlgConvert.ui" line="1054"/>
         <location filename="DlgConvert-old.ui" line="1432"/>
         <source>First letters uppercase</source>
         <translation>Առաջին տառը մեծատառ</translation>
@@ -5612,7 +5624,7 @@ Reload it and discard the changes?</source>
         <translation>Կարող եք վերցնել և գցել ֆայլերը այս ցանկում։</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="440"/>
+        <location filename="DlgConvert.ui" line="443"/>
         <location filename="DlgConvert-old.ui" line="871"/>
         <source>Best fit</source>
         <translation>Լավագույն հարմարեցում</translation>
@@ -5623,7 +5635,7 @@ Reload it and discard the changes?</source>
         <translation>Աղբյուր պանակ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1416"/>
+        <location filename="DlgConvert.ui" line="1419"/>
         <source>Settings</source>
         <translation>Կարգավորումներ</translation>
     </message>
@@ -5643,63 +5655,63 @@ Reload it and discard the changes?</source>
         <translation>Փոխարկել բազմաէջային ֆայլը բազմաէջային ֆայլի (երբ հնարավոր է)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1563"/>
+        <location filename="DlgConvert.ui" line="1566"/>
         <location filename="DlgConvert-old.ui" line="1825"/>
         <source>Load last script used at startup</source>
         <translation>Բեռնել վերջին սկրիպտը, որը օգտ. է մեկնարկի ժամանակ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1036"/>
+        <location filename="DlgConvert.ui" line="1039"/>
         <location filename="DlgConvert-old.ui" line="1417"/>
         <source>Name uppercase</source>
         <translation>Անունը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1517"/>
+        <location filename="DlgConvert.ui" line="1520"/>
         <source>Check for program updates</source>
         <translation>Ստուգել թարմացումները</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="752"/>
+        <location filename="DlgConvert.ui" line="755"/>
         <location filename="DlgConvert-old.ui" line="1533"/>
         <source>Keep folder structure</source>
         <translation>Պահպանել պանակի կառուցվածքը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="578"/>
+        <location filename="DlgConvert.ui" line="581"/>
         <location filename="DlgConvert-old.ui" line="844"/>
         <source>Next file</source>
         <translation>Հաջորդ ֆայլը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="354"/>
+        <location filename="DlgConvert.ui" line="357"/>
         <location filename="DlgConvert-old.ui" line="752"/>
         <source>Apply actions</source>
         <translation>Գործադրել</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="250"/>
+        <location filename="DlgConvert.ui" line="253"/>
         <source>Add action&gt;</source>
         <translation>Հավելել գործողություն»</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1329"/>
+        <location filename="DlgConvert.ui" line="1332"/>
         <location filename="DlgConvert-old.ui" line="1617"/>
         <source>Clear the &apos;Input&apos; file(s)</source>
         <translation>Մաքրել &apos;Ներմուծված&apos; ֆայլերը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1570"/>
+        <location filename="DlgConvert.ui" line="1573"/>
         <source>Add &apos;Convert with XnConvert&apos; to context menu</source>
         <translation>Հավելել &apos;Փոխարկել XnConvert&apos;-ով հարցումը ցանկում</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1656"/>
+        <location filename="DlgConvert.ui" line="1659"/>
         <source>Save actions list at exiting</source>
         <translation>Փակելիս պահել գործողությունների ցանկը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1677"/>
+        <location filename="DlgConvert.ui" line="1680"/>
         <source>Rotate images according to EXIF orientation tag</source>
         <translation>Պտտել պատկերները համաձայն EXIF-ի տվյալների</translation>
     </message>
@@ -5725,61 +5737,62 @@ Reload it and discard the changes?</source>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="191"/>
-        <source>Hot folders...</source>
-        <translation>Թեժ պանակներ...</translation>
+        <source>Also known as hot folders</source>
+        <oldsource>Hot folders...</oldsource>
+        <translation type="unfinished">Թեժ պանակներ...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="778"/>
+        <location filename="DlgConvert.ui" line="781"/>
         <source>Keep parent folder</source>
         <translation>Պահպանել ծնող պանակը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1322"/>
+        <location filename="DlgConvert.ui" line="1325"/>
         <source>Open in Browser</source>
         <translation>Բացել դիտարկիչում</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1631"/>
+        <location filename="DlgConvert.ui" line="1634"/>
         <source>Preview background color</source>
         <translation>Նախադիտման խորքի գույն</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1663"/>
+        <location filename="DlgConvert.ui" line="1666"/>
         <source>Clear filename field at startup</source>
         <translation>Մաքրել ֆայլի անունը մեկնարկի ժամանակ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1813"/>
+        <location filename="DlgConvert.ui" line="1816"/>
         <source>Close</source>
         <translation>Փակել</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1072"/>
+        <location filename="DlgConvert.ui" line="1075"/>
         <source>Start index</source>
         <translation>Մեկնարկային դասիչ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1595"/>
+        <location filename="DlgConvert.ui" line="1598"/>
         <source>Note: You need to start with admin rights to be able to change this setting</source>
         <translation>Նշում. Դուք պետք է մեկնարկեք վարիչի իրավունքներով՝ տվյալ կարգավորումը փոխելու համար</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1670"/>
+        <location filename="DlgConvert.ui" line="1673"/>
         <source>Restore previous input file list</source>
         <translation>Վերականգնել նախկինում ներածված ֆայլի ցանկը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1802"/>
+        <location filename="DlgConvert.ui" line="1805"/>
         <source>&amp;Convert</source>
         <translation>&amp;Փոխարկել</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1619"/>
+        <location filename="DlgConvert.ui" line="1622"/>
         <source>Registration...</source>
         <translation>Գրանցում...</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1253"/>
+        <location filename="DlgConvert.ui" line="1256"/>
         <source>Use multiple CPU Cores</source>
         <translation>Օգտ. բազմակի CPU-ի միջուկները</translation>
     </message>
@@ -5789,57 +5802,57 @@ Reload it and discard the changes?</source>
         <translation>Պահել նախակայումը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1684"/>
+        <location filename="DlgConvert.ui" line="1687"/>
         <source>Use color based on file format</source>
         <translation>Օգտագործել գույներ՝ ըստ ֆայլի ձևաչափի</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1343"/>
+        <location filename="DlgConvert.ui" line="1346"/>
         <source>Beep at the end of process</source>
         <translation>Ձայնարձակել ընթացքի վերջում</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1469"/>
+        <location filename="DlgConvert.ui" line="1472"/>
         <source>Theme</source>
         <translation>Ոճ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1477"/>
+        <location filename="DlgConvert.ui" line="1480"/>
         <source>Default</source>
         <translation>Սկզբնադիր</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1482"/>
+        <location filename="DlgConvert.ui" line="1485"/>
         <source>Light</source>
         <translation>Բաց</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1487"/>
+        <location filename="DlgConvert.ui" line="1490"/>
         <source>Dark</source>
         <translation>Մուգ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1239"/>
+        <location filename="DlgConvert.ui" line="1242"/>
         <source>Keep original file when encoded result is larger (experimental)</source>
         <translation>Պահել բնօրինակ ֆայլը, երբ կոդվավորված արդյունքն ավելի մեծ է (փորձարարական)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="371"/>
+        <location filename="DlgConvert.ui" line="374"/>
         <source>Show original</source>
         <translation>Ցուցադրել սկզբնականը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="544"/>
+        <location filename="DlgConvert.ui" line="547"/>
         <source>First file</source>
         <translation>Առաջին ֆայլը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="595"/>
+        <location filename="DlgConvert.ui" line="598"/>
         <source>Last file</source>
         <translation>Վերջին ֆայլը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1315"/>
+        <location filename="DlgConvert.ui" line="1318"/>
         <source>Open File Manager</source>
         <translation>Բացել ֆայլերի կառավարիչը</translation>
     </message>
@@ -5849,7 +5862,7 @@ Reload it and discard the changes?</source>
         <translation>&amp;Ընտրանքներ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1492"/>
+        <location filename="DlgConvert.ui" line="1495"/>
         <source>Black</source>
         <translation>Սև</translation>
     </message>
@@ -5879,77 +5892,82 @@ Reload it and discard the changes?</source>
         <translation type="unfinished">Շարժել ներքև</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="800"/>
+        <location filename="DlgConvert.ui" line="194"/>
+        <source>Watched folders...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgConvert.ui" line="803"/>
         <source>If file exists</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="864"/>
+        <location filename="DlgConvert.ui" line="867"/>
         <source>Recipient</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="903"/>
+        <location filename="DlgConvert.ui" line="906"/>
         <source>Output filename</source>
         <translation type="unfinished">Արտածվող ֆայլի անուն</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="996"/>
+        <location filename="DlgConvert.ui" line="999"/>
         <source>Template</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1091"/>
+        <location filename="DlgConvert.ui" line="1094"/>
         <source>Example</source>
         <translation>Օրինակ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1160"/>
+        <location filename="DlgConvert.ui" line="1163"/>
         <source>Preserve</source>
         <translation>Պահպանել</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1166"/>
+        <location filename="DlgConvert.ui" line="1169"/>
         <source>Metadata</source>
         <translation>Մետատվյալներ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1173"/>
+        <location filename="DlgConvert.ui" line="1176"/>
         <source>Color profile</source>
         <translation type="unfinished">Գույնային սխեմա</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1180"/>
+        <location filename="DlgConvert.ui" line="1183"/>
         <source>Original date/time</source>
         <translation>Սկզբնական ամսաթիվ/ժամանակ</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1187"/>
+        <location filename="DlgConvert.ui" line="1190"/>
         <source>Original extension</source>
         <translation>Սկզբնական ընդլայնում</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1216"/>
+        <location filename="DlgConvert.ui" line="1219"/>
         <source>Keep multipage (when possible)</source>
         <translation>Պահել բազմակի էջը (երբ հնարավոր է)</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1223"/>
+        <location filename="DlgConvert.ui" line="1226"/>
         <source>Convert all pages</source>
         <translation>Փոխարկել բոլոր էջերը</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1233"/>
+        <location filename="DlgConvert.ui" line="1236"/>
         <source>Advanced</source>
         <translation>Ընդլայնված</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="1336"/>
+        <location filename="DlgConvert.ui" line="1339"/>
         <source>Exit</source>
         <translation>Փակել</translation>
     </message>
     <message>
-        <location filename="DlgConvert.ui" line="715"/>
+        <location filename="DlgConvert.ui" line="718"/>
         <source>Use this output for all active presets</source>
         <translation>Օգտագործել այս արտածումը բոլոր ակտիվ նախակայումների համար</translation>
     </message>
@@ -9772,8 +9790,9 @@ Please try to start with admin rights.</source>
     <name>DlgHotFolder</name>
     <message>
         <location filename="DlgHotFolder.ui" line="14"/>
-        <source>Hot folders</source>
-        <translation>Թեժ պանակներ</translation>
+        <source>Watched folders</source>
+        <oldsource>Hot folders</oldsource>
+        <translation type="unfinished">Թեժ պանակներ</translation>
     </message>
     <message>
         <location filename="DlgHotFolder.ui" line="56"/>
@@ -14262,21 +14281,21 @@ Do you want to reassign?</source>
         <location filename="DlgSettingsInterface.ui" line="376"/>
         <location filename="DlgSettingsInterface.ui" line="1505"/>
         <location filename="DlgSettingsInterface.ui" line="1586"/>
-        <location filename="DlgSettingsInterface.ui" line="1656"/>
-        <location filename="DlgSettingsInterface.ui" line="1706"/>
-        <location filename="DlgSettingsInterface.ui" line="1756"/>
-        <location filename="DlgSettingsInterface.ui" line="1838"/>
-        <location filename="DlgSettingsInterface.ui" line="1888"/>
-        <location filename="DlgSettingsInterface.ui" line="1978"/>
-        <location filename="DlgSettingsInterface.ui" line="2028"/>
-        <location filename="DlgSettingsInterface.ui" line="2107"/>
-        <location filename="DlgSettingsInterface.ui" line="2187"/>
-        <location filename="DlgSettingsInterface.ui" line="2219"/>
-        <location filename="DlgSettingsInterface.ui" line="2251"/>
-        <location filename="DlgSettingsInterface.ui" line="2297"/>
-        <location filename="DlgSettingsInterface.ui" line="2428"/>
-        <location filename="DlgSettingsInterface.ui" line="2477"/>
-        <location filename="DlgSettingsInterface.ui" line="2513"/>
+        <location filename="DlgSettingsInterface.ui" line="1661"/>
+        <location filename="DlgSettingsInterface.ui" line="1716"/>
+        <location filename="DlgSettingsInterface.ui" line="1771"/>
+        <location filename="DlgSettingsInterface.ui" line="1858"/>
+        <location filename="DlgSettingsInterface.ui" line="1913"/>
+        <location filename="DlgSettingsInterface.ui" line="2008"/>
+        <location filename="DlgSettingsInterface.ui" line="2063"/>
+        <location filename="DlgSettingsInterface.ui" line="2147"/>
+        <location filename="DlgSettingsInterface.ui" line="2232"/>
+        <location filename="DlgSettingsInterface.ui" line="2264"/>
+        <location filename="DlgSettingsInterface.ui" line="2296"/>
+        <location filename="DlgSettingsInterface.ui" line="2342"/>
+        <location filename="DlgSettingsInterface.ui" line="2473"/>
+        <location filename="DlgSettingsInterface.ui" line="2522"/>
+        <location filename="DlgSettingsInterface.ui" line="2558"/>
         <source>Do nothing</source>
         <translation>Ոչինչ չանել</translation>
     </message>
@@ -14381,10 +14400,10 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1416"/>
         <location filename="DlgSettingsInterface.ui" line="1446"/>
-        <location filename="DlgSettingsInterface.ui" line="2192"/>
-        <location filename="DlgSettingsInterface.ui" line="2224"/>
-        <location filename="DlgSettingsInterface.ui" line="2256"/>
-        <location filename="DlgSettingsInterface.ui" line="2302"/>
+        <location filename="DlgSettingsInterface.ui" line="2237"/>
+        <location filename="DlgSettingsInterface.ui" line="2269"/>
+        <location filename="DlgSettingsInterface.ui" line="2301"/>
+        <location filename="DlgSettingsInterface.ui" line="2347"/>
         <source>Previous/next file</source>
         <translation>Նախորդ/Հաջորդ ֆայլը</translation>
     </message>
@@ -14405,32 +14424,45 @@ Do you want to reassign?</source>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1596"/>
-        <location filename="DlgSettingsInterface.ui" line="1666"/>
-        <location filename="DlgSettingsInterface.ui" line="1716"/>
-        <location filename="DlgSettingsInterface.ui" line="1766"/>
-        <location filename="DlgSettingsInterface.ui" line="1848"/>
-        <location filename="DlgSettingsInterface.ui" line="1898"/>
-        <location filename="DlgSettingsInterface.ui" line="1988"/>
-        <location filename="DlgSettingsInterface.ui" line="2038"/>
-        <location filename="DlgSettingsInterface.ui" line="2117"/>
+        <location filename="DlgSettingsInterface.ui" line="1671"/>
+        <location filename="DlgSettingsInterface.ui" line="1726"/>
+        <location filename="DlgSettingsInterface.ui" line="1781"/>
+        <location filename="DlgSettingsInterface.ui" line="1868"/>
+        <location filename="DlgSettingsInterface.ui" line="1923"/>
+        <location filename="DlgSettingsInterface.ui" line="2018"/>
+        <location filename="DlgSettingsInterface.ui" line="2073"/>
+        <location filename="DlgSettingsInterface.ui" line="2157"/>
         <source>Make selection</source>
         <translation>Ընտրում</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2087"/>
+        <location filename="DlgSettingsInterface.ui" line="1626"/>
+        <location filename="DlgSettingsInterface.ui" line="1701"/>
+        <location filename="DlgSettingsInterface.ui" line="1756"/>
+        <location filename="DlgSettingsInterface.ui" line="1811"/>
+        <location filename="DlgSettingsInterface.ui" line="1898"/>
+        <location filename="DlgSettingsInterface.ui" line="1953"/>
+        <location filename="DlgSettingsInterface.ui" line="2048"/>
+        <location filename="DlgSettingsInterface.ui" line="2103"/>
+        <location filename="DlgSettingsInterface.ui" line="2187"/>
+        <source>Zoom &amp; pan (click to lock)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="DlgSettingsInterface.ui" line="2127"/>
         <source>Middle button</source>
         <translation>Միջին կոճակը</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="1825"/>
+        <location filename="DlgSettingsInterface.ui" line="1845"/>
         <source>Right button</source>
         <translation>Աջ կոճակը</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2202"/>
-        <location filename="DlgSettingsInterface.ui" line="2234"/>
-        <location filename="DlgSettingsInterface.ui" line="2266"/>
-        <location filename="DlgSettingsInterface.ui" line="2312"/>
+        <location filename="DlgSettingsInterface.ui" line="2247"/>
+        <location filename="DlgSettingsInterface.ui" line="2279"/>
+        <location filename="DlgSettingsInterface.ui" line="2311"/>
+        <location filename="DlgSettingsInterface.ui" line="2357"/>
         <source>Zoom in/out</source>
         <translation>Չափի որոշում</translation>
     </message>
@@ -14458,19 +14490,19 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1495"/>
         <location filename="DlgSettingsInterface.ui" line="1621"/>
-        <location filename="DlgSettingsInterface.ui" line="1691"/>
-        <location filename="DlgSettingsInterface.ui" line="1741"/>
-        <location filename="DlgSettingsInterface.ui" line="1791"/>
-        <location filename="DlgSettingsInterface.ui" line="1858"/>
-        <location filename="DlgSettingsInterface.ui" line="1873"/>
-        <location filename="DlgSettingsInterface.ui" line="1908"/>
-        <location filename="DlgSettingsInterface.ui" line="1923"/>
-        <location filename="DlgSettingsInterface.ui" line="1998"/>
-        <location filename="DlgSettingsInterface.ui" line="2013"/>
-        <location filename="DlgSettingsInterface.ui" line="2048"/>
-        <location filename="DlgSettingsInterface.ui" line="2063"/>
-        <location filename="DlgSettingsInterface.ui" line="2127"/>
-        <location filename="DlgSettingsInterface.ui" line="2142"/>
+        <location filename="DlgSettingsInterface.ui" line="1696"/>
+        <location filename="DlgSettingsInterface.ui" line="1751"/>
+        <location filename="DlgSettingsInterface.ui" line="1806"/>
+        <location filename="DlgSettingsInterface.ui" line="1878"/>
+        <location filename="DlgSettingsInterface.ui" line="1893"/>
+        <location filename="DlgSettingsInterface.ui" line="1933"/>
+        <location filename="DlgSettingsInterface.ui" line="1948"/>
+        <location filename="DlgSettingsInterface.ui" line="2028"/>
+        <location filename="DlgSettingsInterface.ui" line="2043"/>
+        <location filename="DlgSettingsInterface.ui" line="2083"/>
+        <location filename="DlgSettingsInterface.ui" line="2098"/>
+        <location filename="DlgSettingsInterface.ui" line="2167"/>
+        <location filename="DlgSettingsInterface.ui" line="2182"/>
         <source>Next file</source>
         <translation>Հաջորդ ֆայլը</translation>
     </message>
@@ -14482,17 +14514,17 @@ Do you want to reassign?</source>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1606"/>
         <location filename="DlgSettingsInterface.ui" line="1616"/>
-        <location filename="DlgSettingsInterface.ui" line="1676"/>
-        <location filename="DlgSettingsInterface.ui" line="1686"/>
-        <location filename="DlgSettingsInterface.ui" line="1726"/>
+        <location filename="DlgSettingsInterface.ui" line="1681"/>
+        <location filename="DlgSettingsInterface.ui" line="1691"/>
         <location filename="DlgSettingsInterface.ui" line="1736"/>
-        <location filename="DlgSettingsInterface.ui" line="1776"/>
-        <location filename="DlgSettingsInterface.ui" line="1786"/>
-        <location filename="DlgSettingsInterface.ui" line="1868"/>
-        <location filename="DlgSettingsInterface.ui" line="1918"/>
-        <location filename="DlgSettingsInterface.ui" line="2008"/>
-        <location filename="DlgSettingsInterface.ui" line="2058"/>
-        <location filename="DlgSettingsInterface.ui" line="2137"/>
+        <location filename="DlgSettingsInterface.ui" line="1746"/>
+        <location filename="DlgSettingsInterface.ui" line="1791"/>
+        <location filename="DlgSettingsInterface.ui" line="1801"/>
+        <location filename="DlgSettingsInterface.ui" line="1888"/>
+        <location filename="DlgSettingsInterface.ui" line="1943"/>
+        <location filename="DlgSettingsInterface.ui" line="2038"/>
+        <location filename="DlgSettingsInterface.ui" line="2093"/>
+        <location filename="DlgSettingsInterface.ui" line="2177"/>
         <source>Previous file</source>
         <translation>Նախորդ ֆայլը</translation>
     </message>
@@ -14533,22 +14565,22 @@ Do you want to reassign?</source>
         <translation>Դիտարկիչ - Նախադիտում</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2166"/>
+        <location filename="DlgSettingsInterface.ui" line="2211"/>
         <source>Zoom &amp;&amp; pan: move like a magnifier</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2449"/>
+        <location filename="DlgSettingsInterface.ui" line="2494"/>
         <source>Middle click</source>
         <translation>Միջին սեղմում</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2485"/>
+        <location filename="DlgSettingsInterface.ui" line="2530"/>
         <source>Enter</source>
         <translation>Մուտքագրել</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2400"/>
+        <location filename="DlgSettingsInterface.ui" line="2445"/>
         <source>Double click</source>
         <translation>Կրկնակի սեղմում</translation>
     </message>
@@ -14577,94 +14609,94 @@ Do you want to reassign?</source>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1411"/>
-        <location filename="DlgSettingsInterface.ui" line="2207"/>
-        <location filename="DlgSettingsInterface.ui" line="2239"/>
-        <location filename="DlgSettingsInterface.ui" line="2271"/>
-        <location filename="DlgSettingsInterface.ui" line="2317"/>
+        <location filename="DlgSettingsInterface.ui" line="2252"/>
+        <location filename="DlgSettingsInterface.ui" line="2284"/>
+        <location filename="DlgSettingsInterface.ui" line="2316"/>
+        <location filename="DlgSettingsInterface.ui" line="2362"/>
         <source>Horizontal scroll</source>
         <translation>Հորիզոնական ոլորում</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1441"/>
-        <location filename="DlgSettingsInterface.ui" line="2197"/>
-        <location filename="DlgSettingsInterface.ui" line="2229"/>
-        <location filename="DlgSettingsInterface.ui" line="2261"/>
-        <location filename="DlgSettingsInterface.ui" line="2307"/>
+        <location filename="DlgSettingsInterface.ui" line="2242"/>
+        <location filename="DlgSettingsInterface.ui" line="2274"/>
+        <location filename="DlgSettingsInterface.ui" line="2306"/>
+        <location filename="DlgSettingsInterface.ui" line="2352"/>
         <source>Vertical scroll</source>
         <translation>Ուղղահայաց ոլորում</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1601"/>
-        <location filename="DlgSettingsInterface.ui" line="1671"/>
-        <location filename="DlgSettingsInterface.ui" line="1721"/>
-        <location filename="DlgSettingsInterface.ui" line="1771"/>
-        <location filename="DlgSettingsInterface.ui" line="1853"/>
-        <location filename="DlgSettingsInterface.ui" line="1903"/>
-        <location filename="DlgSettingsInterface.ui" line="1993"/>
-        <location filename="DlgSettingsInterface.ui" line="2043"/>
-        <location filename="DlgSettingsInterface.ui" line="2122"/>
+        <location filename="DlgSettingsInterface.ui" line="1676"/>
+        <location filename="DlgSettingsInterface.ui" line="1731"/>
+        <location filename="DlgSettingsInterface.ui" line="1786"/>
+        <location filename="DlgSettingsInterface.ui" line="1873"/>
+        <location filename="DlgSettingsInterface.ui" line="1928"/>
+        <location filename="DlgSettingsInterface.ui" line="2023"/>
+        <location filename="DlgSettingsInterface.ui" line="2078"/>
+        <location filename="DlgSettingsInterface.ui" line="2162"/>
         <source>Zoom selection</source>
         <translation>Դիտափոխման ընտրում</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="1629"/>
-        <location filename="DlgSettingsInterface.ui" line="1931"/>
-        <location filename="DlgSettingsInterface.ui" line="2093"/>
-        <location filename="DlgSettingsInterface.ui" line="2332"/>
+        <location filename="DlgSettingsInterface.ui" line="1634"/>
+        <location filename="DlgSettingsInterface.ui" line="1961"/>
+        <location filename="DlgSettingsInterface.ui" line="2133"/>
+        <location filename="DlgSettingsInterface.ui" line="2377"/>
         <source>No modifier</source>
         <translation>Առանց փոփոխիչի</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="1799"/>
-        <location filename="DlgSettingsInterface.ui" line="1941"/>
-        <location filename="DlgSettingsInterface.ui" line="2325"/>
+        <location filename="DlgSettingsInterface.ui" line="1819"/>
+        <location filename="DlgSettingsInterface.ui" line="1971"/>
+        <location filename="DlgSettingsInterface.ui" line="2370"/>
         <source>Ctrl</source>
         <translation>Ctrl</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1569"/>
-        <location filename="DlgSettingsInterface.ui" line="1961"/>
-        <location filename="DlgSettingsInterface.ui" line="2286"/>
+        <location filename="DlgSettingsInterface.ui" line="1991"/>
+        <location filename="DlgSettingsInterface.ui" line="2331"/>
         <source>Alt</source>
         <translation>Alt</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="1639"/>
-        <location filename="DlgSettingsInterface.ui" line="1951"/>
-        <location filename="DlgSettingsInterface.ui" line="2279"/>
+        <location filename="DlgSettingsInterface.ui" line="1644"/>
+        <location filename="DlgSettingsInterface.ui" line="1981"/>
+        <location filename="DlgSettingsInterface.ui" line="2324"/>
         <source>Shift</source>
         <translation>Shift</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2177"/>
+        <location filename="DlgSettingsInterface.ui" line="2222"/>
         <source>Wheel</source>
         <translation>Անիվ</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2408"/>
-        <location filename="DlgSettingsInterface.ui" line="2457"/>
-        <location filename="DlgSettingsInterface.ui" line="2493"/>
+        <location filename="DlgSettingsInterface.ui" line="2453"/>
+        <location filename="DlgSettingsInterface.ui" line="2502"/>
+        <location filename="DlgSettingsInterface.ui" line="2538"/>
         <source>Browser ↔ Fullscreen | Viewer ↔ Fullscreen</source>
         <translation>Դիտարկիչ ↔ Լիաէկրան | Դիտակ ↔ Լիաէկրան</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2413"/>
-        <location filename="DlgSettingsInterface.ui" line="2462"/>
-        <location filename="DlgSettingsInterface.ui" line="2498"/>
+        <location filename="DlgSettingsInterface.ui" line="2458"/>
+        <location filename="DlgSettingsInterface.ui" line="2507"/>
+        <location filename="DlgSettingsInterface.ui" line="2543"/>
         <source>Browser ↔ Viewer</source>
         <translation>Դիտարկիչ ↔ Դիտակ</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2418"/>
-        <location filename="DlgSettingsInterface.ui" line="2467"/>
-        <location filename="DlgSettingsInterface.ui" line="2503"/>
+        <location filename="DlgSettingsInterface.ui" line="2463"/>
+        <location filename="DlgSettingsInterface.ui" line="2512"/>
+        <location filename="DlgSettingsInterface.ui" line="2548"/>
         <source>Browser → Fullscreen → Viewer</source>
         <translation>Դիտարկիչ → Լիաէկրան → Դիտակ</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2423"/>
-        <location filename="DlgSettingsInterface.ui" line="2472"/>
-        <location filename="DlgSettingsInterface.ui" line="2508"/>
+        <location filename="DlgSettingsInterface.ui" line="2468"/>
+        <location filename="DlgSettingsInterface.ui" line="2517"/>
+        <location filename="DlgSettingsInterface.ui" line="2553"/>
         <source>Browser → Viewer → Fullscreen</source>
         <translation>Դիտարկիչ → Դիտակ → Լիաէկրան</translation>
     </message>
@@ -14775,7 +14807,7 @@ Do you want to reassign?</source>
         <translation>(a3a3w[wum</translation>
     </message>
     <message>
-        <location filename="DlgSettingsInterface.ui" line="2386"/>
+        <location filename="DlgSettingsInterface.ui" line="2431"/>
         <source>Switching modes</source>
         <translation>Փոխարկման կերպեր</translation>
     </message>
@@ -14787,27 +14819,27 @@ Do you want to reassign?</source>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1591"/>
-        <location filename="DlgSettingsInterface.ui" line="1661"/>
-        <location filename="DlgSettingsInterface.ui" line="1711"/>
-        <location filename="DlgSettingsInterface.ui" line="1761"/>
-        <location filename="DlgSettingsInterface.ui" line="1843"/>
-        <location filename="DlgSettingsInterface.ui" line="1893"/>
-        <location filename="DlgSettingsInterface.ui" line="1983"/>
-        <location filename="DlgSettingsInterface.ui" line="2033"/>
-        <location filename="DlgSettingsInterface.ui" line="2112"/>
+        <location filename="DlgSettingsInterface.ui" line="1666"/>
+        <location filename="DlgSettingsInterface.ui" line="1721"/>
+        <location filename="DlgSettingsInterface.ui" line="1776"/>
+        <location filename="DlgSettingsInterface.ui" line="1863"/>
+        <location filename="DlgSettingsInterface.ui" line="1918"/>
+        <location filename="DlgSettingsInterface.ui" line="2013"/>
+        <location filename="DlgSettingsInterface.ui" line="2068"/>
+        <location filename="DlgSettingsInterface.ui" line="2152"/>
         <source>Pan image</source>
         <translation>Անցնել պատկերին</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1611"/>
-        <location filename="DlgSettingsInterface.ui" line="1681"/>
-        <location filename="DlgSettingsInterface.ui" line="1731"/>
-        <location filename="DlgSettingsInterface.ui" line="1781"/>
-        <location filename="DlgSettingsInterface.ui" line="1863"/>
-        <location filename="DlgSettingsInterface.ui" line="1913"/>
-        <location filename="DlgSettingsInterface.ui" line="2003"/>
-        <location filename="DlgSettingsInterface.ui" line="2053"/>
-        <location filename="DlgSettingsInterface.ui" line="2132"/>
+        <location filename="DlgSettingsInterface.ui" line="1686"/>
+        <location filename="DlgSettingsInterface.ui" line="1741"/>
+        <location filename="DlgSettingsInterface.ui" line="1796"/>
+        <location filename="DlgSettingsInterface.ui" line="1883"/>
+        <location filename="DlgSettingsInterface.ui" line="1938"/>
+        <location filename="DlgSettingsInterface.ui" line="2033"/>
+        <location filename="DlgSettingsInterface.ui" line="2088"/>
+        <location filename="DlgSettingsInterface.ui" line="2172"/>
         <source>Zoom &amp; pan</source>
         <translation>Չափափոխել և անցնել</translation>
     </message>
@@ -16598,15 +16630,6 @@ Do you want to reassign?</source>
         <translation>Ավելացնել</translation>
     </message>
     <message>
-        <location filename="DlgTagPhoto.cpp" line="475"/>
-        <source>This will overwrite XMP face&apos;s regions of the file. 
-
-Do you want to continue?</source>
-        <translation>Սա կվերագրի ֆայլի XMP դեմքի շրջանները: 
-
-Շարունակե՞լ:</translation>
-    </message>
-    <message>
         <location filename="DlgTagPhoto.ui" line="108"/>
         <source>Detect faces on open</source>
         <translation>Բացված դեմքերը հայտնաբերել</translation>
@@ -16651,6 +16674,13 @@ Do you want to write them?</source>
         <translation>Այս ֆայլի դեմքի հատվածները փոփոխվել են։
 
 Ցանկանո՞ւմ եք դրանք գրել։</translation>
+    </message>
+    <message>
+        <location filename="DlgTagPhoto.cpp" line="475"/>
+        <source>This will overwrite the XMP face regions of the file.
+
+Do you want to continue?</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -18172,7 +18202,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
 <context>
     <name>FileOperation</name>
     <message numerus="yes">
-        <location filename="FileOperation.cpp" line="917"/>
+        <location filename="FileOperation.cpp" line="916"/>
         <source>%n item(s) could not be deleted. They may be in use (opened in a viewer tab or in another application).</source>
         <translation type="unfinished">
             <numerusform></numerusform>
@@ -18180,7 +18210,7 @@ Do you want to delete the favorite &quot;%1&quot;?</source>
         </translation>
     </message>
     <message>
-        <location filename="FileOperation.cpp" line="921"/>
+        <location filename="FileOperation.cpp" line="920"/>
         <source>Delete items</source>
         <translation type="unfinished">Ջնջել միույթները</translation>
     </message>
@@ -20680,7 +20710,7 @@ Do you want to continue?</source>
         <translation>Տեսակը</translation>
     </message>
     <message>
-        <location filename="ItemModel.cpp" line="5170"/>
+        <location filename="ItemModel.cpp" line="5195"/>
         <source>New Folder %1</source>
         <translation> %1 նոր պանակ</translation>
     </message>
@@ -20713,21 +20743,21 @@ Do you want to continue?</source>
 <context>
     <name>ItemProcess</name>
     <message>
-        <location filename="ItemProcess.cpp" line="452"/>
-        <location filename="ItemProcess.cpp" line="462"/>
-        <location filename="ItemProcess.cpp" line="470"/>
-        <location filename="ItemProcess.cpp" line="476"/>
+        <location filename="ItemProcess.cpp" line="455"/>
+        <location filename="ItemProcess.cpp" line="465"/>
+        <location filename="ItemProcess.cpp" line="473"/>
+        <location filename="ItemProcess.cpp" line="479"/>
         <source>Info</source>
         <translation>Տեղեկություն</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="463"/>
+        <location filename="ItemProcess.cpp" line="466"/>
         <source>This file uses a nonwritable format, so it&apos;s not possible to rotate it.</source>
         <translation>Այս ֆայլը օգտագործում է չգրվող տեսակ, ուստի հնարավոր չէ պտտել այն։</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="307"/>
-        <location filename="ItemProcess.cpp" line="375"/>
+        <location filename="ItemProcess.cpp" line="310"/>
+        <location filename="ItemProcess.cpp" line="378"/>
         <source>JPEG lossless operation will modify original file(s), and may remove some unused pixels (width and height must be multiple of 8 pixels)!
 
 Do you want to continue?</source>
@@ -20736,26 +20766,26 @@ Do you want to continue?</source>
 Շարունակե՞լ։</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="331"/>
-        <location filename="ItemProcess.cpp" line="363"/>
-        <location filename="ItemProcess.cpp" line="416"/>
-        <location filename="ItemProcess.cpp" line="509"/>
+        <location filename="ItemProcess.cpp" line="334"/>
+        <location filename="ItemProcess.cpp" line="366"/>
+        <location filename="ItemProcess.cpp" line="419"/>
+        <location filename="ItemProcess.cpp" line="512"/>
         <source>Problem</source>
         <translation>Խնդիր</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="453"/>
-        <location filename="ItemProcess.cpp" line="471"/>
+        <location filename="ItemProcess.cpp" line="456"/>
+        <location filename="ItemProcess.cpp" line="474"/>
         <source>This file contains more than one page/image, so it&apos;s not possible to rotate it.</source>
         <translation>Ֆայլը պարունակում է մեկից ավելի էջեր, ուստի հնարավոր չէ պտտել այն։</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="306"/>
+        <location filename="ItemProcess.cpp" line="309"/>
         <source>Lossless Crop</source>
         <translation>Առանց կորստի եզրատում</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="374"/>
+        <location filename="ItemProcess.cpp" line="377"/>
         <source>Lossless Operation</source>
         <translation>Առանց կորստի գործողություն</translation>
     </message>
@@ -20788,19 +20818,19 @@ Do you want to continue?</source>
         <translation>Այս ձևաչափով պահելիս որոշ մետատվյալներ չեն պահվի:</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="332"/>
-        <location filename="ItemProcess.cpp" line="364"/>
-        <location filename="ItemProcess.cpp" line="417"/>
+        <location filename="ItemProcess.cpp" line="335"/>
+        <location filename="ItemProcess.cpp" line="367"/>
+        <location filename="ItemProcess.cpp" line="420"/>
         <source>An error has occurred, the lossless rotation can&apos;t be executed.</source>
         <translation>Սխալ է տեղի ունեցնել, առանց կորստի պտտումը չի կարող կատարվել:</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="510"/>
+        <location filename="ItemProcess.cpp" line="513"/>
         <source>An error has occurred.</source>
         <translation>Սխալ է տեղի ունեցնել:</translation>
     </message>
     <message>
-        <location filename="ItemProcess.cpp" line="477"/>
+        <location filename="ItemProcess.cpp" line="480"/>
         <source>Image will be converted to 24-bit RGB (8bits per channel). 
 
 Do you want to continue?</source>
@@ -23481,8 +23511,9 @@ Do you want to continue?</source>
     </message>
     <message>
         <location filename="ViewMenu.h" line="468"/>
-        <source>Show people&apos;s region</source>
-        <translation>Ցուցադրել մարդկանց տարածաշրջանը</translation>
+        <source>Show face regions</source>
+        <oldsource>Show people&apos;s region</oldsource>
+        <translation type="unfinished">Ցուցադրել մարդկանց տարածաշրջանը</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="549"/>
@@ -23815,33 +23846,33 @@ Do you want to continue?</source>
         <translation>Կենտրոնացնել պատկերը</translation>
     </message>
     <message>
-        <location filename="MyView.cpp" line="91"/>
-        <location filename="MyView.cpp" line="108"/>
+        <location filename="MyView.cpp" line="92"/>
+        <location filename="MyView.cpp" line="109"/>
         <location filename="ViewMenu.h" line="475"/>
         <source>Shadows</source>
         <translation>Ստվերներ</translation>
     </message>
     <message>
-        <location filename="MyView.cpp" line="93"/>
-        <location filename="MyView.cpp" line="111"/>
+        <location filename="MyView.cpp" line="94"/>
+        <location filename="MyView.cpp" line="112"/>
         <location filename="ViewMenu.h" line="476"/>
         <source>Highlights</source>
         <translation>Գունանշումներ</translation>
     </message>
     <message>
-        <location filename="MyView.cpp" line="95"/>
+        <location filename="MyView.cpp" line="96"/>
         <location filename="ViewMenu.h" line="478"/>
         <source>Highlights (per channel)</source>
         <translation>Գունանշումներ (ալիքի համար)</translation>
     </message>
     <message>
-        <location filename="MyView.cpp" line="97"/>
+        <location filename="MyView.cpp" line="98"/>
         <location filename="ViewMenu.h" line="477"/>
         <source>Shadows + Highlights</source>
         <translation>Ստվերներ + Գունանշումներ</translation>
     </message>
     <message>
-        <location filename="MyView.cpp" line="106"/>
+        <location filename="MyView.cpp" line="107"/>
         <location filename="ViewMenu.h" line="479"/>
         <source>Clipping warning</source>
         <translation>Զգուշացման կտրում</translation>
@@ -24404,22 +24435,22 @@ You can change it in Settings › Catalog.</source>
 <context>
     <name>MyView</name>
     <message>
-        <location filename="MyView.cpp" line="620"/>
+        <location filename="MyView.cpp" line="664"/>
         <source>RGB</source>
         <translation>RGB</translation>
     </message>
     <message>
-        <location filename="MyView.cpp" line="617"/>
+        <location filename="MyView.cpp" line="661"/>
         <source>RGB/A</source>
         <translation>RGB/A</translation>
     </message>
     <message>
-        <location filename="MyView.cpp" line="1174"/>
+        <location filename="MyView.cpp" line="1218"/>
         <source>Please visit the XnView %1 for more information.</source>
         <translation>Այցելեք XnView %1՝ լրացուցիչ տեղեկույունների համար:</translation>
     </message>
     <message>
-        <location filename="MyView.cpp" line="1173"/>
+        <location filename="MyView.cpp" line="1217"/>
         <source>For viewing and converting PDF/PS/EPS/AI files, XnView MP requires Ghostscript %1 to be installed on your system.</source>
         <translation>PDF/PS/EPS/AI ֆայլերը դիտելու և փոխարկելու համար XnView MP-ն պահանջում է, որպեսզի Ghostscript %1-ը տեղադրված լինի ձեր համակարգչում:</translation>
     </message>
@@ -24918,7 +24949,7 @@ You can change it in Settings › Catalog.</source>
 <context>
     <name>PreviewInfo</name>
     <message>
-        <location filename="PreviewInfo.cpp" line="797"/>
+        <location filename="PreviewInfo.cpp" line="794"/>
         <source>Preview</source>
         <translation>Նախադիտել</translation>
     </message>
@@ -25504,7 +25535,8 @@ You can change it in Settings › Catalog.</source>
 <context>
     <name>Rename</name>
     <message>
-        <location filename="ItemModel.cpp" line="4753"/>
+        <location filename="ItemModel.cpp" line="4769"/>
+        <location filename="ItemModel.cpp" line="4774"/>
         <source>An error has occurred during renaming!</source>
         <translation>Սխալ՝ անվանափոխելիս:</translation>
     </message>
