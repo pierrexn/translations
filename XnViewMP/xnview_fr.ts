@@ -1406,12 +1406,12 @@ Voulez-vous effacer le favori &quot;%1&quot;?</translation>
     <message>
         <location filename="ContentCredentials.cpp" line="350"/>
         <source>Placed</source>
-        <translation type="unfinished"></translation>
+        <translation>Placé</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="351"/>
         <source>Removed</source>
-        <translation type="unfinished"></translation>
+        <translation>Supprimé</translation>
     </message>
     <message>
         <location filename="ContentCredentials.cpp" line="352"/>
@@ -4228,7 +4228,7 @@ Voulez-vous l&apos;écraser ?</translation>
     <message>
         <location filename="ConvertLogModel.cpp" line="364"/>
         <source>Ratio</source>
-        <translation type="unfinished"></translation>
+        <translation>Ratio</translation>
     </message>
     <message>
         <location filename="ConvertLogModel.cpp" line="364"/>
@@ -4412,14 +4412,16 @@ Voulez-vous continuer?</translation>
     <message>
         <location filename="DlgConvert.cpp" line="814"/>
         <source>Watched folders</source>
-        <translation type="unfinished">Dossiers favoris</translation>
+        <translation>Dossiers surveillés</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="814"/>
         <source>New files arriving in the watched folders will be converted automatically with the current settings, while this window is open.
 
 Do you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>Les nouveaux fichiers arrivant dans les dossiers surveillés seront convertis automatiquement selon les paramètres actuels, tant que cette fenêtre restera ouverte.
+
+Souhaitez-vous continuer&#x202f;?</translation>
     </message>
     <message>
         <location filename="DlgConvert.cpp" line="1325"/>
@@ -5862,7 +5864,7 @@ Voulez-vous continuer ?</translation>
     <message>
         <location filename="DlgConvert.ui" line="194"/>
         <source>Watched folders...</source>
-        <translation type="unfinished"></translation>
+        <translation>Dossiers surveillés...</translation>
     </message>
     <message>
         <location filename="DlgConvert.ui" line="718"/>
@@ -9921,7 +9923,7 @@ Essayez de relancer avec les droits administrateur.</translation>
         <location filename="DlgHotFolder.ui" line="14"/>
         <source>Watched folders</source>
         <oldsource>Hot folders</oldsource>
-        <translation type="unfinished">Dossiers favoris</translation>
+        <translation>Dossiers surveillés</translation>
     </message>
     <message>
         <location filename="DlgHotFolder.ui" line="27"/>
@@ -14777,7 +14779,7 @@ Voulez-vous le réaffecter ?</translation>
         <location filename="DlgSettingsInterface.ui" line="2103"/>
         <location filename="DlgSettingsInterface.ui" line="2187"/>
         <source>Zoom &amp; pan (click to lock)</source>
-        <translation type="unfinished"></translation>
+        <translation>Zoom et panoramique (cliquer pour verrouiller)</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="1634"/>
@@ -14991,7 +14993,7 @@ Voulez-vous le réaffecter ?</translation>
     <message>
         <location filename="DlgSettingsInterface.ui" line="2211"/>
         <source>Zoom &amp;&amp; pan: move like a magnifier</source>
-        <translation type="unfinished"></translation>
+        <translation>Zoom et panoramique&#xa0;: se déplacer comme avec une loupe</translation>
     </message>
     <message>
         <location filename="DlgSettingsInterface.ui" line="2247"/>
@@ -16929,7 +16931,9 @@ Souhaitez-vous les enregistrer&#x202f;?</translation>
         <source>This will overwrite the XMP face regions of the file.
 
 Do you want to continue?</source>
-        <translation type="unfinished"></translation>
+        <translation>Cette opération écrasera les zones faciales XMP du fichier.
+
+Souhaitez-vous continuer&#x202f;?</translation>
     </message>
 </context>
 <context>
@@ -23619,7 +23623,7 @@ Voulez-vous continuer ?</translation>
         <location filename="ViewMenu.h" line="468"/>
         <source>Show face regions</source>
         <oldsource>Show people&apos;s region</oldsource>
-        <translation type="unfinished">Afficher les régions des personnes</translation>
+        <translation>Afficher les zones du visage</translation>
     </message>
     <message>
         <location filename="ViewMenu.h" line="481"/>
