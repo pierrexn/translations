@@ -292,7 +292,7 @@
     "paywallSearchTitle": "图像搜索不限次数",
     "paywallSearchText": "使用相机识别藏品，包括宝可梦、游戏王和迪士尼洛卡纳的卡牌。",
     "paywallBestBadge": "功能最全",
-    "paywallPremiumText": "CLUB 权益 + COLEKA 估价、无限次图像搜索、清单打印",
+    "paywallPremiumText": "Club 权益 + COLEKA 估价、无限次图像搜索、清单打印",
     "paywallClubText": "可联系买家，每月可进行 300 次图像搜索",
     "paywallChoose": "选择 {plan}",
     "@paywallChoose": {
